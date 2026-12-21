@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "id": "occlusion-terminology-cusps-occlusal-curves-centric-relation-and-centric-contacts",
+    "title": "Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts",
+    "category": "Occlusion and Malocclusion",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 1,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/occlusion-terminology-cusps-occlusal-curves-centric-relation-and-centric-contacts",
+    "order": 1,
+    "tags": [
+      "Occlusion and Malocclusion",
+      "ortho",
+      "occlusion-terminology-cusps-occlusal-curves-centric-relation-and-centric-contacts"
+    ]
+  },
+  {
+    "id": "eccentric-occlusion-disclusion-and-andrews-six-keys-to-normal-occlusion",
+    "title": "Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion",
+    "category": "Occlusion and Malocclusion",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 2,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/eccentric-occlusion-disclusion-and-andrews-six-keys-to-normal-occlusion",
+    "order": 2,
+    "tags": [
+      "Occlusion and Malocclusion",
+      "ortho",
+      "eccentric-occlusion-disclusion-and-andrews-six-keys-to-normal-occlusion"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-and-malocclusion",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion and Malocclusion",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 3,
+    "type": "cheat-sheet",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-and-malocclusion",
+    "order": 3,
+    "tags": [
+      "Rapid Revision & Cheat Sheet",
+      "ortho",
+      "rapid-revision-master-cheat-sheet-occlusion-and-malocclusion"
+    ]
+  }
+]
