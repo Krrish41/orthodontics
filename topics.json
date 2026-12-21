@@ -38,6 +38,63 @@
     ]
   },
   {
+    "id": "types-of-malocclusion-intra-arch-inter-arch-and-skeletal",
+    "title": "Types of Malocclusion: Intra-arch, Inter-arch and Skeletal",
+    "category": "Occlusion and Malocclusion",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 3,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/types-of-malocclusion-intra-arch-inter-arch-and-skeletal",
+    "order": 3,
+    "tags": [
+      "Occlusion and Malocclusion",
+      "ortho",
+      "types-of-malocclusion-intra-arch-inter-arch-and-skeletal"
+    ]
+  },
+  {
+    "id": "angle-s-classification-of-malocclusion",
+    "title": "Angle's Classification of Malocclusion",
+    "category": "Occlusion and Malocclusion",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 4,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/angle-s-classification-of-malocclusion",
+    "order": 4,
+    "tags": [
+      "Occlusion and Malocclusion",
+      "ortho",
+      "angle-s-classification-of-malocclusion"
+    ]
+  },
+  {
+    "id": "dewey-lischer-simon-bennet-and-ackerman-proffit-classifications-of-malocclusion",
+    "title": "Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion",
+    "category": "Occlusion and Malocclusion",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 5,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/dewey-lischer-simon-bennet-and-ackerman-proffit-classifications-of-malocclusion",
+    "order": 5,
+    "tags": [
+      "Occlusion and Malocclusion",
+      "ortho",
+      "dewey-lischer-simon-bennet-and-ackerman-proffit-classifications-of-malocclusion"
+    ]
+  },
+  {
     "id": "rapid-revision-master-cheat-sheet-occlusion-and-malocclusion",
     "title": "Rapid Revision Master Cheat Sheet: Occlusion and Malocclusion",
     "category": "Rapid Revision & Cheat Sheet",
@@ -46,10 +103,10 @@
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
-    "chapter": 3,
+    "chapter": 6,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-and-malocclusion",
-    "order": 3,
+    "order": 6,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

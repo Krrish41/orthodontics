@@ -66,6 +66,87 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "occ_ch07_types_of_malocclusion": {
+        "title": "Types of Malocclusion Explorer (OAS p81-87)",
+        "types": [
+            {
+                "name": "Intra-arch Malocclusion",
+                "badge": "Within One Arch",
+                "hemodynamics": "Tipping | Displacement | Rotation | Transposition",
+                "summary": "Variations in individual tooth position and malocclusions affecting a group of teeth within an arch, including spacing and crowding."
+            },
+            {
+                "name": "Inter-arch Malocclusion",
+                "badge": "Arch to Arch",
+                "hemodynamics": "Sagittal | Vertical | Transverse",
+                "summary": "Malrelation of dental arches to one another on bony bases that may be normally related: pre-normal and post-normal occlusion, deep bite and open bite, crossbite."
+            },
+            {
+                "name": "Skeletal Malocclusion",
+                "badge": "Bony Bases",
+                "hemodynamics": "Size | Position | Relationship of Jaws",
+                "summary": "Prognathism or retrognathism of one or both jaws (sagittal), narrow or wide jaws (transverse, crossbites) and vertical variations affecting lower facial height."
+            }
+        ]
+    },
+    "occ_ch07_angle_classification": {
+        "title": "Angle's Classification Explorer (1899, OAS p87-94)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Normal Molar Relation",
+                "hemodynamics": "MB Cusp in Buccal Groove | Normal Skeletal and Muscles",
+                "summary": "Dental irregularities such as crowding, spacing, rotations or missing teeth; bimaxillary protrusion is most often placed here."
+            },
+            {
+                "name": "Class II Division 1",
+                "badge": "Proclined, Increased Overjet",
+                "hemodynamics": "Lip Trap | Low Tongue | V-shaped Arch",
+                "summary": "DB cusp of upper 6 in lower buccal groove; short hypotonic upper lip, hyperactive buccinator and mentalis, deep palate, convex profile."
+            },
+            {
+                "name": "Class II Division 2",
+                "badge": "Retroclined Centrals",
+                "hemodynamics": "Deep Bite | Square Arch | Backward Closure",
+                "summary": "Lingually inclined upper centrals with labially tipped laterals; normal perioral muscles; lower labial gingiva may be traumatized."
+            },
+            {
+                "name": "Class III (True and Pseudo)",
+                "badge": "Mesial Lower Molar",
+                "hemodynamics": "MB Cusp Between Lower 6 and 7",
+                "summary": "True: skeletal, genetic (large or forward mandible, small or retropositioned maxilla). Pseudo: postural or habitual forward closure from prematurities, early loss of deciduous posteriors or enlarged adenoids."
+            }
+        ]
+    },
+    "occ_ch07_other_classifications": {
+        "title": "Other Classifications Explorer (OAS p94-98)",
+        "types": [
+            {
+                "name": "Dewey",
+                "badge": "Modification of Angle",
+                "hemodynamics": "Class I: 5 Types | Class III: 3 Types",
+                "summary": "Class I types: crowded anteriors, protrusive maxillary incisors, anterior crossbite, posterior crossbite, mesially drifted molar. Class III types 1-3 by incisor relation and crowding."
+            },
+            {
+                "name": "Lischer",
+                "badge": "Neutro / Disto / Mesio",
+                "hemodynamics": "Plus Tooth-Position Terms",
+                "summary": "Neutrocclusion, distocclusion, mesioclusion; buccocclusion, linguocclusion, supra- and infraocclusion, mesio-, disto-, trans-, axi- and torsiversion."
+            },
+            {
+                "name": "Simon",
+                "badge": "Craniometric, 3 Planes",
+                "hemodynamics": "FH | Orbital | Mid-sagittal",
+                "summary": "Attraction and abstraction (FH), protraction and retraction (orbital; Law of Canine), distraction and contraction (mid-sagittal)."
+            },
+            {
+                "name": "Bennet and Ackerman-Profitt",
+                "badge": "Etiology / Venn",
+                "hemodynamics": "Classes I-III | Five Steps",
+                "summary": "Bennet: local causes, developmental bone defects, arch and facial contour relationship. Ackerman-Profitt: alignment, profile, type, class, bite depth."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -82,6 +163,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Working-side canines in contact while all posterior teeth on both sides are apart.",
         "diagnosis": "Canine guided occlusion.",
         "viva_pearl": "Usually seen in young individuals with unworn dentition (p77)."
+    },
+    {
+        "id": "spot_ch07_lip_trap",
+        "title": "Lower Lip Behind Proclined Upper Incisors",
+        "clue": "Increased overjet with the lower lip cushioning the palatal aspect of the upper incisors and a short upper lip that fails to seal.",
+        "diagnosis": "Lip trap in Angle's Class II division 1 malocclusion.",
+        "viva_pearl": "Low tongue and unrestrained buccinator give a V-shaped upper arch (p89)."
+    },
+    {
+        "id": "spot_ch07_div2",
+        "title": "Retroclined Upper Centrals With Flared Laterals",
+        "clue": "Class II molars, deep overbite, square arch, upper centrals tipped lingually and laterals overlapping them labially.",
+        "diagnosis": "Angle's Class II division 2 malocclusion.",
+        "viva_pearl": "Normal perioral muscles; may show a backward path of closure (p92)."
     },
 ]
 
@@ -100,6 +195,33 @@ COMPARISON_PAIRS = [
         "table": [
             ["Condylar guidance", "Discludes most distal posterior teeth", "Fixed anatomic factor"],
             ["Incisal guidance", "Discludes more mesial teeth", "Controllable by anterior tooth form and arrangement"]
+        ]
+    },
+    {
+        "id": "comp_class2_div1_div2",
+        "title": "Class II Division 1 versus Division 2 (OAS p93)",
+        "table": [
+            ["Overjet / profile", "Div 1: increased, convex", "Div 2: decreased, straight or mildly convex"],
+            ["Lips / muscles", "Div 1: short incompetent lips, increased mentalis and buccinator", "Div 2: normal lips and muscle activity"],
+            ["Arch / palate", "Div 1: V shaped narrow, deep palate", "Div 2: U shaped square, normal depth"],
+            ["Closure / face", "Div 1: normal path, normal or increased LFH, malar not prominent", "Div 2: backward path, decreased LFH, malar prominent"]
+        ]
+    },
+    {
+        "id": "comp_true_pseudo_class3",
+        "title": "True versus Pseudo Class III (OAS p93)",
+        "table": [
+            ["True Class III", "Skeletal, genetic", "Large or forward mandible; small or retropositioned maxilla; combination"],
+            ["Pseudo Class III", "Postural or habitual forward closure", "Occlusal prematurities; early loss of deciduous posteriors; enlarged adenoids"]
+        ]
+    },
+    {
+        "id": "comp_simon_planes",
+        "title": "Simon's Planes (OAS p95-96)",
+        "table": [
+            ["Frankfort horizontal", "Vertical", "Attraction (closer) / abstraction (farther)"],
+            ["Orbital", "Sagittal", "Retraction (closer) / protraction (farther)"],
+            ["Mid-sagittal", "Transverse", "Contraction (closer) / distraction (away)"]
         ]
     },
 ]
