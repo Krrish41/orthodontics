@@ -147,6 +147,151 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "dx_ch11_diagnostic_aids_case_history": {
+        "title": "Diagnostic Aids Explorer (OAS p133-139)",
+        "types": [
+            {
+                "name": "Essential Diagnostic Aids",
+                "badge": "All Cases",
+                "hemodynamics": "Simple | No Expensive Equipment",
+                "summary": "Case history, clinical examination, study models, periapical / bite wing / panoramic radiographs, facial photographs."
+            },
+            {
+                "name": "Supplemental Diagnostic Aids",
+                "badge": "Selected Cases",
+                "hemodynamics": "Specialized Equipment",
+                "summary": "Cephalometric, occlusal, lateral jaw and cone shift radiographs; EMG; hand-wrist radiographs; endocrine tests; BMR; diagnostic setup; occlusograms."
+            },
+            {
+                "name": "Case History",
+                "badge": "Patient and Parent",
+                "hemodynamics": "Personal | Complaint | Medical | Dental | Pre/Post-natal | Family",
+                "summary": "Chief complaint in the patient's own words; aspirin may impede tooth movement; forceps delivery can retard mandibular growth; skeletal Class II, III and clefts are inherited."
+            },
+            {
+                "name": "Body Build",
+                "badge": "General Examination",
+                "hemodynamics": "Aesthetic | Pletoric | Athletic",
+                "summary": "Thin with narrow arches, obese with large square arches, normal with normal arches; Sheldon: ectomorphic, mesomorphic, endomorphic."
+            }
+        ]
+    },
+    "dx_ch11_extraoral_intraoral_examination": {
+        "title": "Extra-oral Examination Explorer (OAS p139-145)",
+        "types": [
+            {
+                "name": "Head and Face Types",
+                "badge": "Form",
+                "hemodynamics": "Meso / Dolico / Brachycephalic | Meso / Eury / Leptoprosopic",
+                "summary": "Dolicocephalic heads have narrow arches and brachycephalic heads broad arches; euryprosopic is broad and short, leptoprosopic long and narrow."
+            },
+            {
+                "name": "Profile",
+                "badge": "Two Lines",
+                "hemodynamics": "Straight | Convex | Concave",
+                "summary": "Forehead to soft tissue A and A to soft tissue pogonion; convex in Class II div 1, concave in Class III."
+            },
+            {
+                "name": "Jaw Relationship",
+                "badge": "Finger Test",
+                "hemodynamics": "Max Base 2-3 mm Ahead",
+                "summary": "Index finger on soft tissue A, middle on B: even (Class I), upwards (Class II), downwards (Class III)."
+            },
+            {
+                "name": "Lips and Nasolabial Angle",
+                "badge": "Soft Tissue",
+                "hemodynamics": "Competent | Incompetent | Potentially Incompetent | Everted",
+                "summary": "Nasolabial angle normally 110 degrees; reduced with proclined incisors or prognathic maxilla, increased with retrognathic maxilla or retroclined incisors."
+            }
+        ]
+    },
+    "dx_ch11_functional_examination": {
+        "title": "Functional Examination Explorer (OAS p146-148)",
+        "types": [
+            {
+                "name": "Rest Position and Freeway Space",
+                "badge": "3 mm",
+                "hemodynamics": "Phonetic | Command | Non-command",
+                "summary": "Measured directly intra-orally (Vernier calipers), directly extra-orally (nose and chin marks) or indirectly (cephalograms, kinesiography)."
+            },
+            {
+                "name": "Path of Closure",
+                "badge": "Rest to Occlusion",
+                "hemodynamics": "Forward | Backward | Lateral",
+                "summary": "Forward in mild prenormalcy, backward in Class II div 2, lateral with prematurities and narrow maxilla."
+            },
+            {
+                "name": "Respiration",
+                "badge": "Nasal / Oral / Oro-nasal",
+                "hemodynamics": "Mirror | Cotton | Water | Observation",
+                "summary": "Mirror fogging side, cotton fluttering, ability to hold water, and dilation of external nares on inspiration."
+            },
+            {
+                "name": "TMJ, Swallowing, Speech",
+                "badge": "Function",
+                "hemodynamics": "40-45 mm Opening | Infantile Swallow to 2 Years",
+                "summary": "Persisting infantile swallow: tongue tip protrusion, perioral contraction, no molar contact; tongue thrusters lisp, cleft palate gives nasal tone."
+            }
+        ]
+    },
+    "dx_ch11_records_models_radiographs": {
+        "title": "Diagnostic Records Explorer (OAS p148-156)",
+        "types": [
+            {
+                "name": "Study Models and Set-up",
+                "badge": "Plaster Records",
+                "hemodynamics": "Gnathostatic | Kesling Set-up",
+                "summary": "Accurate plaster reproductions; gnathostatic base trimmed to FH; set-up cut 3 mm apical to gingival margin and reset in red wax."
+            },
+            {
+                "name": "Photographs and EMG",
+                "badge": "Soft Tissue and Muscle",
+                "hemodynamics": "3 Extra-oral Views | 85-90 mV",
+                "summary": "Frontal, profile, oblique with FH parallel to floor; EMG with surface or needle electrodes for lip, mentalis, buccinator and temporalis activity."
+            },
+            {
+                "name": "Intra-oral Radiographs",
+                "badge": "IOPA, Bite Wing, Occlusal",
+                "hemodynamics": "Paralleling Preferred",
+                "summary": "IOPA for teeth and roots, bite wing for proximal caries and crestal bone, occlusal for impactions, supernumeraries and expansion effects."
+            },
+            {
+                "name": "Extra-oral Radiographs",
+                "badge": "OPG, Ceph, Hand-wrist",
+                "hemodynamics": "Cephalostat With Ear Rods",
+                "summary": "Panoramic for overall development, cephalograms (lateral, PA) for standardized analysis, hand-wrist for skeletal age."
+            }
+        ]
+    },
+    "dx_ch11_recent_advances_diagnostic_aids": {
+        "title": "Recent Diagnostic Aids Explorer (OAS p156-160)",
+        "types": [
+            {
+                "name": "Xeroradiography",
+                "badge": "Carlson 1937",
+                "hemodynamics": "Selenium Plate | Edge Enhancement",
+                "summary": "Dry electrostatic process; image on Xerox opaque paper; positive or negative; plate reused up to 1000 times."
+            },
+            {
+                "name": "Digi Graph",
+                "badge": "No Radiation",
+                "hemodynamics": "Sonic Digitizing | 14 Analyses",
+                "summary": "Landmarks digitized on skin as X, Y, Z co-ordinates; independent of head position."
+            },
+            {
+                "name": "MRI, Tomography, Subtraction",
+                "badge": "Imaging",
+                "hemodynamics": "Non-ionising | Fulcrum | Structured Noise Removed",
+                "summary": "MRI useless in bony lesions; tomography blurs outside the layer; subtraction shows only what changed."
+            },
+            {
+                "name": "Holography, Photocephalometry, Cine",
+                "badge": "3-D, Soft Tissue, Motion",
+                "hemodynamics": "Thomas 1978 | 240 Frames per Second",
+                "summary": "Holograms store models and measure tooth movement; photographs superimposed on cephalograms with metallic markers; cineradiography records swallowing."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -177,6 +322,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Class II molars, deep overbite, square arch, upper centrals tipped lingually and laterals overlapping them labially.",
         "diagnosis": "Angle's Class II division 2 malocclusion.",
         "viva_pearl": "Normal perioral muscles; may show a backward path of closure (p92)."
+    },
+    {
+        "id": "spot_ch11_blanch_test",
+        "title": "Upper Lip Stretched, Papilla Turns White",
+        "clue": "Thick, low maxillary labial frenum with a midline diastema; stretching the lip upwards and outwards blanches the inter-dental papilla.",
+        "diagnosis": "Positive blanch test: abnormal maxillary labial frenum.",
+        "viva_pearl": "A low fibrous frenum prevents the central incisors approximating, predisposing to midline diastema (p145)."
+    },
+    {
+        "id": "spot_ch11_mirror_test",
+        "title": "Fogging on the Oral Side of a Double Mirror",
+        "clue": "Double-sided mirror held between nose and mouth fogs on the oral side; anterior marginal gingivitis from open lip posture.",
+        "diagnosis": "Mouth breathing.",
+        "viva_pearl": "Other tests: cotton (butterfly), water retention, observation of external nares (p147)."
     },
 ]
 
@@ -222,6 +381,22 @@ COMPARISON_PAIRS = [
             ["Frankfort horizontal", "Vertical", "Attraction (closer) / abstraction (farther)"],
             ["Orbital", "Sagittal", "Retraction (closer) / protraction (farther)"],
             ["Mid-sagittal", "Transverse", "Contraction (closer) / distraction (away)"]
+        ]
+    },
+    {
+        "id": "comp_essential_supplemental_aids",
+        "title": "Essential versus Supplemental Diagnostic Aids (OAS p133-134)",
+        "table": [
+            ["Essential", "All cases; simple, no expensive equipment", "Case history, examination, models, IOPA / bite wing / OPG, photographs"],
+            ["Supplemental", "Not all cases; specialized equipment", "Cephalogram, occlusal, EMG, hand-wrist, endocrine tests, BMR, set-up, occlusograms"]
+        ]
+    },
+    {
+        "id": "comp_iopa_opg",
+        "title": "IOPA versus Panoramic Radiograph (OAS p153-155)",
+        "table": [
+            ["IOPA", "Localized, excellent clarity, low dose", "Many films; not with gag reflex or trismus"],
+            ["Panoramic", "Both arches, low exposure, no mouth opening needed", "Distortion; anterior inclination not seen; expensive"]
         ]
     },
 ]

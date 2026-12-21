@@ -2,13 +2,13 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapter 6 (Occlusion - Basic Concepts).
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11 onwards as added.
 """
 
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Occlusion and Malocclusion",
+        "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
         "badge": "Rapid Revision Master Cheat Sheet",
         "category": "Rapid Revision & Cheat Sheet",
         "reading_time": "6 min read",
@@ -20,7 +20,8 @@ CHAPTERS = [
             "Andrews' six keys from 120 models of ideal occlusion (p77).",
             "Angle (1899): Class I upper 6 MB cusp in lower buccal groove; Class II upper 6 DB cusp in lower buccal groove; Class III upper 6 MB cusp between lower 6 and 7 (p88-92).",
             "Simon's Law of Canine: orbital plane passes through the distal third of the upper canine (p96).",
-            "Ackerman-Profitt five steps: alignment, profile, type, class, bite depth (p97-98)."
+            "Ackerman-Profitt five steps: alignment, profile, type, class, bite depth (p97-98).",
+            "Orthodontic diagnosis: freeway space 3 mm, nasolabial angle 110 degrees, mouth opening 40-45 mm, maxillary base 2-3 mm ahead (p141-147)."
         ],
         "clinical_pearl": "For rapid recall of Chapters 6 and 7 keep the numbers sharp: 4 inch (curve of Spee circle), 1-2 mm (CO ahead of CR), 1.5 mm (Andrews' curve of Spee), 120 models (Andrews), 1899 (Angle), Dewey 5 + 3 types, Simon 3 planes, Bennet 3 classes, Ackerman-Profitt 5 steps.",
         "viva_questions": [
@@ -33,7 +34,9 @@ CHAPTERS = [
             "What is the Class III molar relation? (Answer: Upper 6 mesio-buccal cusp in the interdental space between lower first and second molars [p92].)",
             "What is lip trap? (Answer: Lower lip cushioning the palatal aspect of the upper incisors in Class II division 1 [p89].)",
             "Name Simon's three planes. (Answer: Frankfort horizontal, orbital and mid-sagittal [p95].)",
-            "What is Bennet's classification based on? (Answer: Etiology [p96].)"
+            "What is Bennet's classification based on? (Answer: Etiology [p96].)",
+            "What is the normal freeway space? (Answer: 3 mm in the canine region [p146].)",
+            "Who proposed the diagnostic set-up? (Answer: H.D. Kesling [p148].)"
         ],
         "sections": [
             {
@@ -88,6 +91,30 @@ CHAPTERS = [
 | Bennet classes | 3 | p96 |
 | Ackerman-Profitt | 1960 as printed; 5 steps | p96-98 |
 | Drawbacks of Angle | 7 (a to g) | p93-94 |"""
+            },
+            {
+                "title": "5. Orthodontic Diagnosis (Chapter 11)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Diagnostic aids | Essential (5) and supplemental (7) | p133-134 |
+| Body build | Aesthetic, Pletoric, Athletic; Sheldon: ecto-, meso-, endomorphic | p138-139 |
+| Head / face | Meso-, dolico-, brachycephalic; meso-, eury-, leptoprosopic | p139 |
+| Maxillary base ahead of mandibular | 2-3 mm | p141 |
+| FH-mandibular plane | Meet at occiput normally; beyond = low angle; anterior = high angle | p142 |
+| Lips cover upper incisors | All but incisal 2-3 mm; lower lip covers 2-3 mm of upper incisal edge | p143 |
+| Nose | One third of total facial height | p144 |
+| Nasolabial angle | 110 degrees | p144 |
+| Third rugae | In line with canines | p145 |
+| Freeway space | 3 mm (canine region) | p146 |
+| Mouth opening | 40-45 mm | p147 |
+| Infantile swallow | Till 1 1/2 to 2 years | p147 |
+| Diagnostic set-up | H.D. Kesling; cut 3 mm apical to gingival margin; red wax | p148, p150 |
+| Muscle resting potential | 85-90 mV | p151 |
+| X-rays | Roentgen 1895 | p152 |
+| Xeroradiography | Carlson 1937; plate reused 1000 times | p156 |
+| Digi Graph | 14 analyses | p157 |
+| Photocephalometry | Thomas 1978 | p160 |
+| Cineradiography | 240 frames per second | p160 |"""
             }
         ],
         "comparisons": [],

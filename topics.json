@@ -95,22 +95,117 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-and-malocclusion",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion and Malocclusion",
+    "id": "orthodontic-diagnosis-diagnostic-aids-case-history-and-general-examination",
+    "title": "Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination",
+    "category": "Diagnosis",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 6,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/orthodontic-diagnosis-diagnostic-aids-case-history-and-general-examination",
+    "order": 6,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "orthodontic-diagnosis-diagnostic-aids-case-history-and-general-examination"
+    ]
+  },
+  {
+    "id": "extra-oral-and-intra-oral-examination-in-orthodontic-diagnosis",
+    "title": "Extra-oral and Intra-oral Examination in Orthodontic Diagnosis",
+    "category": "Diagnosis",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 7,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/extra-oral-and-intra-oral-examination-in-orthodontic-diagnosis",
+    "order": 7,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "extra-oral-and-intra-oral-examination-in-orthodontic-diagnosis"
+    ]
+  },
+  {
+    "id": "functional-examination-rest-position-freeway-space-path-of-closure-respiration-tmj-swallowing-and-speech",
+    "title": "Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech",
+    "category": "Diagnosis",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 8,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/functional-examination-rest-position-freeway-space-path-of-closure-respiration-tmj-swallowing-and-speech",
+    "order": 8,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "functional-examination-rest-position-freeway-space-path-of-closure-respiration-tmj-swallowing-and-speech"
+    ]
+  },
+  {
+    "id": "diagnostic-records-study-models-diagnostic-set-up-photographs-electromyography-and-radiographs",
+    "title": "Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs",
+    "category": "Diagnosis",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 9,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/diagnostic-records-study-models-diagnostic-set-up-photographs-electromyography-and-radiographs",
+    "order": 9,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "diagnostic-records-study-models-diagnostic-set-up-photographs-electromyography-and-radiographs"
+    ]
+  },
+  {
+    "id": "recent-advances-in-orthodontic-diagnostic-aids",
+    "title": "Recent Advances in Orthodontic Diagnostic Aids",
+    "category": "Diagnosis",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 10,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/recent-advances-in-orthodontic-diagnostic-aids",
+    "order": 10,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "recent-advances-in-orthodontic-diagnostic-aids"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
     "category": "Rapid Revision & Cheat Sheet",
     "readMinutes": 5,
     "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
-    "chapter": 6,
+    "chapter": 11,
     "type": "cheat-sheet",
-    "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-and-malocclusion",
-    "order": 6,
+    "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "order": 11,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",
-      "rapid-revision-master-cheat-sheet-occlusion-and-malocclusion"
+      "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis"
     ]
   }
 ]

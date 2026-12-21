@@ -38,12 +38,13 @@ ACCENT_CONTRAST = _PORTAL_TOK['accentContrast']
 from content.chapters import CHAPTERS as c1
 from content.occ_occlusion_basic_concepts import CHAPTERS as c_occ06
 from content.occ_classification_of_malocclusion import CHAPTERS as c_occ07
+from content.dx_orthodontic_diagnosis import CHAPTERS as c_dx11
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_cheat
+ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

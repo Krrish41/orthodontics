@@ -296,6 +296,158 @@ def _svg_ch07_other():
         </svg>''')
 
 
+def _panel(x, y, w, h, title):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#101a33" stroke="#8b5cf6" stroke-width="1.5" rx="8"/>'
+            f'<text x="{x + w / 2}" y="{y + 22}" fill="#c4b5fd" font-size="12" font-weight="700" text-anchor="middle">{title}</text>')
+
+
+def _lines(x, y, rows, colour="#cbd5e1", size=10.5, step=17, anchor="start"):
+    return "".join(f'<text x="{x}" y="{y + i * step}" fill="{colour}" font-size="{size}" text-anchor="{anchor}">{r}</text>'
+                   for i, r in enumerate(rows))
+
+
+def _svg_ch11_aids():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">ORTHODONTIC DIAGNOSTIC AIDS &amp; CASE HISTORY (OAS p133-139)</text>',
+             '<rect x="300" y="48" width="220" height="34" rx="8" fill="#4c1d95" stroke="#a78bfa"/>',
+             '<text x="410" y="70" fill="#f8fafc" font-size="12" font-weight="700" text-anchor="middle">Diagnostic aids</text>',
+             '<path d="M410 82 L410 96 L210 96 L210 108 M410 96 L610 96 L610 108" fill="none" stroke="#a78bfa" stroke-width="1.6"/>',
+             _panel(24, 108, 372, 190, "ESSENTIAL (all cases, simple)"),
+             _lines(44, 156, ["1. Case history", "2. Clinical examination", "3. Study models",
+                              "4. Radiographs: periapical, bite wing, panoramic", "5. Facial photographs"]),
+             _panel(424, 108, 372, 190, "SUPPLEMENTAL (selected cases)"),
+             _lines(444, 152, ["1. Ceph, occlusal, lateral jaw, cone shift films", "2. Electromyography",
+                               "3. Hand-wrist radiographs (bone age)", "4. Endocrine tests", "5. Basal metabolic rate",
+                               "6. Diagnostic setup", "7. Occlusograms"], size=10, step=16),
+             _panel(24, 312, 772, 140, "CASE HISTORY SEQUENCE, THEN GENERAL EXAMINATION")]
+    steps = ["Personal", "Chief", "Medical", "Dental", "Pre-natal", "Post-natal", "Family", "General"]
+    subs = ["name, age, sex", "own words", "aspirin, epilepsy", "eruption, trauma", "forceps, drugs", "feeding, habits", "Class II/III, cleft", "gait, build"]
+    for i, (s, t) in enumerate(zip(steps, subs)):
+        x = 40 + i * 94
+        parts.append(f'<rect x="{x}" y="352" width="84" height="40" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.2"/>')
+        parts.append(f'<text x="{x + 42}" y="376" fill="#f8fafc" font-size="10.5" font-weight="700" text-anchor="middle">{s}</text>')
+        parts.append(f'<text x="{x + 42}" y="410" fill="#94a3b8" font-size="9" text-anchor="middle">{t}</text>')
+        if i < 7:
+            parts.append(f'<path d="M{x + 84} 372 L{x + 94} 372" stroke="#f59e0b" stroke-width="2"/>')
+    parts.append('<text x="410" y="438" fill="#fbbf24" font-size="10" text-anchor="middle">Body build: Aesthetic (narrow arches), Pletoric (large square), Athletic (normal); Sheldon: ecto-, meso-, endomorphic</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch11_profile():
+    return (_SVG_OPEN.format(w=820, h=470) + '''
+            <rect width="820" height="470" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">PROFILE LINES, FACIAL THIRDS &amp; NASOLABIAL ANGLE (OAS p140-144)</text>''' +
+            _panel(24, 48, 500, 404, "SOFT TISSUE PROFILE") + '''
+            <path d="M250 80 Q300 84 312 140 Q318 176 322 196 L352 236 L326 246 Q334 262 330 276 Q340 290 330 306 Q326 330 316 340 Q320 372 296 392 Q260 410 230 404" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+            <circle cx="314" cy="150" r="4" fill="#e2e8f0"/><text x="300" y="146" fill="#94a3b8" font-size="9.5" text-anchor="end">Forehead</text>
+            <circle cx="326" cy="266" r="4" fill="#f59e0b"/><text x="350" y="270" fill="#fbbf24" font-size="9.5">Soft tissue A</text>
+            <circle cx="318" cy="370" r="4" fill="#f59e0b"/><text x="340" y="374" fill="#fbbf24" font-size="9.5">Soft tissue pogonion</text>
+            <line x1="314" y1="150" x2="326" y2="266" stroke="#10b981" stroke-width="2"/>
+            <line x1="326" y1="266" x2="318" y2="370" stroke="#10b981" stroke-width="2"/>
+            <text x="140" y="300" fill="#34d399" font-size="10" text-anchor="middle">Straight: lines nearly in line</text>
+            <text x="140" y="318" fill="#34d399" font-size="10" text-anchor="middle">Convex: Class II div 1</text>
+            <text x="140" y="336" fill="#34d399" font-size="10" text-anchor="middle">Concave: Class III</text>
+            <line x1="40" y1="80" x2="500" y2="80" stroke="#64748b" stroke-dasharray="5,4"/><text x="60" y="74" fill="#94a3b8" font-size="9">Hair line</text>
+            <line x1="40" y1="176" x2="500" y2="176" stroke="#64748b" stroke-dasharray="5,4"/><text x="60" y="170" fill="#94a3b8" font-size="9">Supraorbital ridge</text>
+            <line x1="40" y1="244" x2="500" y2="244" stroke="#64748b" stroke-dasharray="5,4"/><text x="60" y="238" fill="#94a3b8" font-size="9">Base of nose</text>
+            <line x1="40" y1="404" x2="500" y2="404" stroke="#64748b" stroke-dasharray="5,4"/><text x="60" y="398" fill="#94a3b8" font-size="9">Inferior border of chin</text>
+            <text x="470" y="130" fill="#c4b5fd" font-size="10" text-anchor="middle">1/3</text><text x="470" y="214" fill="#c4b5fd" font-size="10" text-anchor="middle">1/3</text><text x="470" y="330" fill="#c4b5fd" font-size="10" text-anchor="middle">1/3</text>
+            <path d="M352 236 L326 246 L330 276" fill="none" stroke="#ef4444" stroke-width="2"/>
+            <text x="420" y="256" fill="#fca5a5" font-size="10" text-anchor="middle">Nasolabial 110 deg</text>''' +
+            _panel(540, 48, 256, 404, "KEY VALUES") +
+            _lines(556, 96, ["Max base 2-3 mm ahead", "Finger test:", "  Class I hand even", "  Class II points up", "  Class III points down",
+                             "FH-mand plane meet:", "  occiput = normal", "  beyond = low angle", "  anterior = high angle",
+                             "Nose = 1/3 face height", "Upper lip = 1/3 lower face", "Lips: competent,", "  incompetent, potentially", "  incompetent, everted",
+                             "Nasolabial angle:", "  smaller: proclined incisors", "  larger: retroclined incisors", "Third rugae = canine line",
+                             "Blanch test: frenum"], size=10, step=18) +
+            '</svg>')
+
+
+def _svg_ch11_functional():
+    return (_SVG_OPEN.format(w=820, h=420) + '''
+            <rect width="820" height="420" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">REST POSITION, FREEWAY SPACE &amp; PATHS OF CLOSURE (OAS p146-147)</text>''' +
+            _panel(24, 48, 380, 350, "REST POSITION (lateral)") + '''
+            <path d="M90 150 L300 150 L300 190 L90 190 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
+            <text x="195" y="174" fill="#94a3b8" font-size="10" text-anchor="middle">Maxillary teeth</text>
+            <path d="M90 214 L300 214 L300 254 L90 254 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
+            <text x="195" y="238" fill="#94a3b8" font-size="10" text-anchor="middle">Mandibular teeth</text>
+            <line x1="320" y1="190" x2="320" y2="214" stroke="#f59e0b" stroke-width="2"/>
+            <path d="M314 196 L320 190 L326 196 M314 208 L320 214 L326 208" fill="none" stroke="#f59e0b" stroke-width="2"/>
+            <text x="336" y="200" fill="#fbbf24" font-size="10">3 mm</text><text x="336" y="214" fill="#fbbf24" font-size="9">(canine)</text>
+            <circle cx="70" cy="110" r="5" fill="#10b981"/><text x="82" y="114" fill="#34d399" font-size="9.5">Nose mark</text>
+            <circle cx="70" cy="300" r="5" fill="#10b981"/><text x="82" y="304" fill="#34d399" font-size="9.5">Chin mark</text>
+            <line x1="70" y1="116" x2="70" y2="294" stroke="#10b981" stroke-dasharray="4,3"/>''' +
+            _lines(40, 334, ["Rest distance minus occlusion distance = freeway space", "Record: phonetic (M, C, Mississippi), command, non-command",
+                             "Measure: Vernier calipers, nose-chin marks, two cephalograms"], size=9.5, step=16) +
+            _panel(420, 48, 376, 350, "PATHS OF CLOSURE") + '''
+            <circle cx="608" cy="120" r="10" fill="#4c1d95" stroke="#a78bfa"/><text x="608" y="102" fill="#c4b5fd" font-size="10" text-anchor="middle">Rest</text>
+            <path d="M608 132 L520 232" stroke="#10b981" stroke-width="2.5"/><path d="M520 232 L524 218 L532 226 Z" fill="#10b981"/>
+            <path d="M608 132 L608 232" stroke="#f59e0b" stroke-width="2.5"/><path d="M608 232 L602 220 L614 220 Z" fill="#f59e0b"/>
+            <path d="M608 132 L696 232" stroke="#ef4444" stroke-width="2.5"/><path d="M696 232 L684 226 L692 218 Z" fill="#ef4444"/>
+            <text x="510" y="256" fill="#34d399" font-size="10.5" text-anchor="middle">Forward</text>
+            <text x="608" y="256" fill="#fbbf24" font-size="10.5" text-anchor="middle">Lateral</text>
+            <text x="706" y="256" fill="#fca5a5" font-size="10.5" text-anchor="middle">Backward</text>''' +
+            _lines(436, 290, ["Forward: mild skeletal prenormalcy, edge to edge", "Lateral: prematurities, narrow maxillary arch",
+                              "Backward: Class II div 2 (retroclined incisors)", "Mouth opening 40-45 mm; infantile swallow to 2 yr",
+                              "Breathing tests: mirror, cotton, water, nares"], size=9.5, step=18) +
+            '<text x="608" y="388" fill="#94a3b8" font-size="9" text-anchor="middle">Arrows schematic only, not to scale</text></svg>')
+
+
+def _svg_ch11_records():
+    return (_SVG_OPEN.format(w=820, h=440) + '''
+            <rect width="820" height="440" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">PARALLELING vs BISECTING ANGLE &amp; DIAGNOSTIC SET-UP CUTS (OAS p150-152)</text>''' +
+            _panel(24, 48, 250, 370, "PARALLELING (long cone)") + '''
+            <path d="M120 120 L150 120 L156 200 L150 300 L120 300 L114 200 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
+            <line x1="190" y1="110" x2="190" y2="310" stroke="#10b981" stroke-width="4"/><text x="200" y="104" fill="#34d399" font-size="10">Film</text>
+            <line x1="60" y1="210" x2="186" y2="210" stroke="#f59e0b" stroke-width="2"/><path d="M186 210 L176 204 L176 216 Z" fill="#f59e0b"/>
+            <text x="70" y="200" fill="#fbbf24" font-size="10">Central ray</text>''' +
+            _lines(149, 350, ["Film parallel to long axis", "Ray at right angles to", "tooth and film; preferred"], size=10, step=16, anchor="middle") +
+            _panel(286, 48, 250, 370, "BISECTING ANGLE") + '''
+            <path d="M370 120 L400 120 L406 200 L400 300 L370 300 L364 200 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
+            <line x1="404" y1="300" x2="470" y2="120" stroke="#10b981" stroke-width="4"/><text x="474" y="116" fill="#34d399" font-size="10">Film</text>
+            <line x1="404" y1="300" x2="440" y2="120" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5,4"/><text x="446" y="160" fill="#c4b5fd" font-size="9.5">Bisector</text>
+            <line x1="330" y1="196" x2="424" y2="214" stroke="#f59e0b" stroke-width="2"/><path d="M424 214 L412 206 L410 218 Z" fill="#f59e0b"/>''' +
+            _lines(411, 350, ["Ray at right angles to the", "plane bisecting the angle", "between tooth axis and film"], size=10, step=16, anchor="middle") +
+            _panel(548, 48, 248, 370, "SET-UP CUTS (Kesling)") + '''
+            <rect x="572" y="150" width="200" height="120" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
+            <path d="M582 150 Q602 120 622 150 M622 150 Q642 120 662 150 M662 150 Q682 120 702 150 M702 150 Q722 120 742 150 M742 150 Q757 128 762 150" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+            <line x1="572" y1="186" x2="772" y2="186" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,4"/>
+            <line x1="622" y1="138" x2="622" y2="186" stroke="#f59e0b" stroke-width="2"/><line x1="662" y1="138" x2="662" y2="186" stroke="#f59e0b" stroke-width="2"/><line x1="702" y1="138" x2="702" y2="186" stroke="#f59e0b" stroke-width="2"/><line x1="742" y1="138" x2="742" y2="186" stroke="#f59e0b" stroke-width="2"/>
+            <text x="672" y="208" fill="#fca5a5" font-size="10" text-anchor="middle">Horizontal cut 3 mm apical</text>
+            <text x="672" y="222" fill="#fca5a5" font-size="10" text-anchor="middle">to gingival margin</text>''' +
+            _lines(672, 300, ["Vertical cuts separate teeth", "(fretsaw blade)", "Teeth reset in red wax", "Uses: test movements and", "extractions; motivation;", "tooth size - arch length"], size=10, step=16, anchor="middle") +
+            '</svg>')
+
+
+def _svg_ch11_advances():
+    parts = [_SVG_OPEN.format(w=820, h=430), '<rect width="820" height="430" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">CONVENTIONAL TOMOGRAPHY &amp; XERORADIOGRAPHY (OAS p156-158)</text>',
+             _panel(24, 48, 372, 364, "TOMOGRAPHY: MOVEMENT ABOUT A FULCRUM"),
+             '''<rect x="80" y="86" width="60" height="26" rx="5" fill="#4c1d95" stroke="#a78bfa"/><text x="110" y="104" fill="#f8fafc" font-size="10" text-anchor="middle">Tube</text>
+             <path d="M146 99 L206 99" stroke="#f59e0b" stroke-width="2"/><path d="M206 99 L196 93 L196 105 Z" fill="#f59e0b"/>
+             <rect x="230" y="330" width="90" height="14" fill="#10b981"/><text x="275" y="362" fill="#34d399" font-size="10" text-anchor="middle">Film</text>
+             <path d="M226 337 L166 337" stroke="#f59e0b" stroke-width="2"/><path d="M166 337 L176 331 L176 343 Z" fill="#f59e0b"/>
+             <line x1="110" y1="112" x2="275" y2="330" stroke="#64748b" stroke-dasharray="5,4"/>
+             <line x1="50" y1="221" x2="370" y2="221" stroke="#c4b5fd" stroke-width="2"/><circle cx="192" cy="221" r="6" fill="#a78bfa"/>
+             <text x="300" y="214" fill="#c4b5fd" font-size="10">Fulcrum layer: sharp</text>
+             <text x="300" y="180" fill="#94a3b8" font-size="10">Above: blurred</text><text x="300" y="268" fill="#94a3b8" font-size="10">Below: blurred</text>
+             <text x="210" y="390" fill="#cbd5e1" font-size="10" text-anchor="middle">Tube and film move in opposite directions in parallel planes</text>''',
+             _panel(424, 48, 372, 364, "XERORADIOGRAPHY (Carlson, 1937)")]
+    steps = ["Selenium on aluminium plate, charged", "Exposure: selective discharge", "Latent image (charge pattern)",
+             "Development: toner in processor", "Transfer to Xerox opaque paper", "Plate cleaned, reused up to 1000 times"]
+    for i, s in enumerate(steps):
+        y = 86 + i * 50
+        parts.append(f'<rect x="450" y="{y}" width="320" height="34" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.2"/>')
+        parts.append(f'<text x="610" y="{y + 22}" fill="#f8fafc" font-size="10.5" text-anchor="middle">{i + 1}. {s}</text>')
+        if i < 5:
+            parts.append(f'<path d="M610 {y + 34} L610 {y + 50}" stroke="#f59e0b" stroke-width="2"/>')
+    parts.append('<text x="610" y="398" fill="#fbbf24" font-size="10" text-anchor="middle">Edge enhancement; positive or negative image; no dark room</text></svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -308,6 +460,16 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch07_angle()
     if "occ_ch07_other_classifications" in ch_id:
         return _svg_ch07_other()
+    if "dx_ch11_diagnostic_aids_case_history" in ch_id:
+        return _svg_ch11_aids()
+    if "dx_ch11_extraoral_intraoral_examination" in ch_id:
+        return _svg_ch11_profile()
+    if "dx_ch11_functional_examination" in ch_id:
+        return _svg_ch11_functional()
+    if "dx_ch11_records_models_radiographs" in ch_id:
+        return _svg_ch11_records()
+    if "dx_ch11_recent_advances_diagnostic_aids" in ch_id:
+        return _svg_ch11_advances()
     return ""
 
 
@@ -331,6 +493,26 @@ LAYMAN_ANALOGIES = {
     "occ_ch07_other_classifications": {
         "title": "Three Walls of a Room and a Five-Point Survey",
         "analogy": "Simon measured the arches against three walls of a room - the floor-line Frankfort plane, the front-wall orbital plane and the mid-sagittal partition - and named each arch by whether it sat closer to or farther from each wall. Ackerman and Profitt replaced the single label with a five-point survey: alignment, profile, side-to-side, front-to-back and up-and-down."
+    },
+    "dx_ch11_diagnostic_aids_case_history": {
+        "title": "A Detective's Basic Kit and Specialist Lab",
+        "analogy": "Every case starts with the detective's basic kit - interview, look around, take casts and a few photos and films. Only some cases go to the specialist lab for cephalograms, muscle recordings or hormone tests. The interview (case history) often names the suspect before any lab report arrives."
+    },
+    "dx_ch11_extraoral_intraoral_examination": {
+        "title": "Reading a Building From the Street",
+        "analogy": "Before opening the door you read the facade: its overall shape (head and face type), whether the front is flat, bulging or hollow (profile), whether the floors are evenly stacked (facial thirds) and whether the porch roof slopes correctly (nasolabial angle). Then you step inside and check each room - tongue, palate, gums, frena and every tooth."
+    },
+    "dx_ch11_functional_examination": {
+        "title": "Watching the Machine Run, Not Just Parked",
+        "analogy": "A car can look perfect parked yet pull to one side when driven. The functional examination runs the machine: where the jaw idles (rest position and its 3 mm gap), which way it travels to close, how air flows, how the hinge sounds and opens, and how the tongue behaves in swallowing and speech."
+    },
+    "dx_ch11_records_models_radiographs": {
+        "title": "The Case File",
+        "analogy": "Models are a 3-D copy of the crime scene you can turn in your hands, a set-up is a rehearsal of the planned rearrangement, photographs record the outside, EMG listens to the muscles, and each radiograph is a different camera angle - close-up periapicals, a wide-angle panoramic and a fixed-tripod cephalogram for repeatable comparison."
+    },
+    "dx_ch11_recent_advances_diagnostic_aids": {
+        "title": "Upgrading the Camera",
+        "analogy": "Each advance fixes one limit of the plain film: xeroradiography sharpens the outlines, the Digi Graph measures without any X-rays, subtraction shows only what changed between two pictures, holography adds depth, photocephalometry overlays the face on the skull, and cineradiography turns the still picture into a movie of swallowing."
     },
 }
 
@@ -368,5 +550,40 @@ FLASHCARDS = {
         {"q": "Dewey Class I type 5?", "a": "Permanent molar drifted mesially due to early extraction of the second deciduous molar or second premolar (p95)."},
         {"q": "Lischer: torsiversion, axiversion, transversion?", "a": "Rotation around the long axis; abnormal axial inclination; transposition of two teeth (p95)."},
         {"q": "Five steps of the Ackerman-Profitt system?", "a": "Alignment, profile, type, class, bite depth (p97-98)."}
+    ],
+    "dx_ch11_diagnostic_aids_case_history": [
+        {"q": "Define orthodontic diagnosis (OAS).", "a": "It deals with recognition of the various characteristics of the malocclusion; it involves collection of pertinent data in a systematic manner to help in identifying the nature and cause of the problem (p133)."},
+        {"q": "Radiographs among the essential aids?", "a": "Periapical, bite wing and panoramic (p133)."},
+        {"q": "Why record sex?", "a": "Females usually precede males in onset of growth spurts, puberty and termination of growth (p134)."},
+        {"q": "Significance of forceps delivery?", "a": "TMJ injury that can manifest as marked mandibular growth retardation (p138)."},
+        {"q": "Sheldon's body types?", "a": "Ectomorphic (tall, thin), mesomorphic (average), endomorphic (short, obese) (p139)."}
+    ],
+    "dx_ch11_extraoral_intraoral_examination": [
+        {"q": "Two lines used for facial profile?", "a": "Forehead to soft tissue point A; point A to soft tissue pogonion (p140)."},
+        {"q": "Finger test result in skeletal Class II?", "a": "Index finger anterior to middle finger; hand points upwards (p142)."},
+        {"q": "FH and mandibular plane meet beyond the occiput?", "a": "Low angle case, horizontal growing face (p142)."},
+        {"q": "Normal nasolabial angle?", "a": "110 degrees (p144)."},
+        {"q": "Which ruga is in line with the canines?", "a": "The third rugae (p145)."}
+    ],
+    "dx_ch11_functional_examination": [
+        {"q": "Normal freeway space?", "a": "3 mm in the canine region (p146)."},
+        {"q": "Three methods to record rest position?", "a": "Phonetic, command and non-command (p146)."},
+        {"q": "Path of closure in Class II div 2?", "a": "Backward, from premature incisor contact (p147)."},
+        {"q": "Normal maximum inter-incisal opening?", "a": "40-45 mm (p147)."},
+        {"q": "Signs of persisting infantile swallow?", "a": "Tongue tip protrusion, perioral muscle contraction, no molar contact during swallowing (p148)."}
+    ],
+    "dx_ch11_records_models_radiographs": [
+        {"q": "Gnathostatic models?", "a": "Study models with the maxillary base trimmed to the Frankfort horizontal plane (p148)."},
+        {"q": "Diagnostic set-up: who and how?", "a": "H.D. Kesling; fretsaw, horizontal cut 3 mm apical to gingival margin, reset in red wax (p148, p150)."},
+        {"q": "Resting potential of muscle fibre?", "a": "85-90 mV, negative inside (p151)."},
+        {"q": "Preferred periapical technique and why?", "a": "Paralleling (right angle, long cone); reduces geometric distortion (p152)."},
+        {"q": "What does a panoramic film fail to show?", "a": "Inclination of anterior teeth (p155)."}
+    ],
+    "dx_ch11_recent_advances_diagnostic_aids": [
+        {"q": "Xeroradiography inventor and year?", "a": "Chester F. Carlson, 1937 (p156)."},
+        {"q": "Digi Graph principle?", "a": "Video imaging, computer technology and sonic digitizing; landmarks as X, Y, Z co-ordinates without radiation (p156-157)."},
+        {"q": "Two contraindications or limits of MRI?", "a": "Cardiac pacemaker; useless in bony lesions (p157)."},
+        {"q": "What does subtraction radiography remove?", "a": "Structured noise - all anatomic structures that have not changed between examinations (p159)."},
+        {"q": "Photocephalometry?", "a": "Thomas 1978; three radio-opaque markers; photographs superimposed on cephalometric tracings (p160)."}
     ],
 }
