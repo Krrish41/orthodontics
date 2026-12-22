@@ -3145,6 +3145,158 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "growth_ch02_definitions_factors_concepts": {
+        "title": "Scammon's Tissues Explorer (OAS p28)",
+        "types": [
+            {
+                "name": "Lymphoid",
+                "badge": "Almost 200%",
+                "hemodynamics": "Late Childhood Peak | Involutes by 18",
+                "summary": "Adaptation to protect children from infection."
+            },
+            {
+                "name": "Neural",
+                "badge": "Early",
+                "hemodynamics": "Almost Adult by 6-7 Years",
+                "summary": "Very little growth afterwards; facilitates intake of further knowledge."
+            },
+            {
+                "name": "General",
+                "badge": "S Shaped",
+                "hemodynamics": "Rapid to 2-3 | Slow 3-10 | Rapid to 18-20",
+                "summary": "Muscles, bones and other organs."
+            },
+            {
+                "name": "Genital",
+                "badge": "Late",
+                "hemodynamics": "Negligible Until Puberty",
+                "summary": "Grows rapidly at puberty to adult size, then ceases."
+            }
+        ]
+    },
+    "growth_ch02_methods_of_studying_growth": {
+        "title": "Growth Study Methods Explorer (OAS p29-32)",
+        "types": [
+            {
+                "name": "Longitudinal Study",
+                "badge": "Same Sample",
+                "hemodynamics": "Years or Decades | Expensive",
+                "summary": "Shows the specific developmental pattern of an individual."
+            },
+            {
+                "name": "Cross-Sectional Study",
+                "badge": "Different Samples",
+                "hemodynamics": "Short | Large Sample | Repeatable",
+                "summary": "Less expensive than longitudinal studies."
+            },
+            {
+                "name": "Vital Staining",
+                "badge": "Belchier",
+                "hemodynamics": "Alizarin | Tetracycline | Lead Acetate",
+                "summary": "Dyes incorporated in bone show site, direction, duration and amount of growth."
+            },
+            {
+                "name": "Implants",
+                "badge": "Bjork, 1969",
+                "hemodynamics": "Tantalum | 1.5 mm x 0.5 mm",
+                "summary": "Radiographic reference points for serial radiographs."
+            },
+            {
+                "name": "Radioisotopes",
+                "badge": "In Vivo Markers",
+                "hemodynamics": "Technetium | Calcium | Potassium",
+                "summary": "Detected later by the radioactivity they emit."
+            },
+            {
+                "name": "Natural Markers",
+                "badge": "Histological",
+                "hemodynamics": "Nutrient Canals | Arrest Lines | Trabeculae",
+                "summary": "Show deposition, resorption and remodeling on serial radiographs."
+            }
+        ]
+    },
+    "growth_ch02_bone_growth_osteogenesis": {
+        "title": "Bone Growth Explorer (OAS p32-34)",
+        "types": [
+            {
+                "name": "Cortical Drift",
+                "badge": "Surface",
+                "hemodynamics": "Deposition | Resorption",
+                "summary": "Growth movement towards the depositing surface."
+            },
+            {
+                "name": "Primary Displacement",
+                "badge": "Own Growth",
+                "hemodynamics": "Tuberosity | Forward and Downward",
+                "summary": "The bone is displaced as a result of its own growth."
+            },
+            {
+                "name": "Secondary Displacement",
+                "badge": "Adjacent Bone",
+                "hemodynamics": "Cranial Base | Forward and Downward",
+                "summary": "Displaced by growth and enlargement of an adjacent bone."
+            },
+            {
+                "name": "Endochondral Bone",
+                "badge": "Cartilage Model",
+                "hemodynamics": "Primary | Secondary Areolae",
+                "summary": "Cartilaginous model subsequently replaced by bone."
+            },
+            {
+                "name": "Intra-Membranous Bone",
+                "badge": "Fibrous Membrane",
+                "hemodynamics": "Collagen | Osteoid | Lamella",
+                "summary": "Bone is laid down directly in a fibrous membrane."
+            }
+        ]
+    },
+    "growth_ch02_theories_of_growth": {
+        "title": "Theories of Growth Explorer (OAS p34-38)",
+        "types": [
+            {
+                "name": "Genetic Theory",
+                "badge": "Earliest",
+                "hemodynamics": "Pre-planned",
+                "summary": "All growth is controlled by genetic influence."
+            },
+            {
+                "name": "Sutural Theory",
+                "badge": "Sicher",
+                "hemodynamics": "Paired Parallel Sutures",
+                "summary": "Sutures push the naso-maxillary complex forwards to pace the mandible."
+            },
+            {
+                "name": "Cartilaginous Theory",
+                "badge": "James Scott",
+                "hemodynamics": "Nasal Septum | Condyles",
+                "summary": "Cartilage and periosteum hold the growth control; sutures are secondary."
+            },
+            {
+                "name": "Functional Matrix",
+                "badge": "Melvin Moss",
+                "hemodynamics": "Periosteal | Capsular",
+                "summary": "Skeletal growth is a secondary response to non-skeletal tissues and spaces."
+            },
+            {
+                "name": "Multi-factorial Theory",
+                "badge": "van Limborgh, 1970",
+                "hemodynamics": "Five Factors | Six Points",
+                "summary": "Combines elements of the three popular theories."
+            },
+            {
+                "name": "Expanding V",
+                "badge": "Enlow",
+                "hemodynamics": "Inner Deposition | Outer Resorption",
+                "summary": "Growth towards the wide ends of the V."
+            },
+            {
+                "name": "Counterpart Principle",
+                "badge": "Enlow",
+                "hemodynamics": "Amount | Direction | Time",
+                "summary": "Balanced growth when part and counterpart enlarge to the same extent."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3686,6 +3838,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Classification of malocclusion, pin and tube, edgewise appliance.",
         "diagnosis": "Edward Hartley Angle.",
         "viva_pearl": "1855 - 1930; advocated arch expansion for most patients (p23)."
+    },
+    {
+        "id": "spot_ch02_scammon",
+        "title": "Graph With Four Curves of Percentage of Adult Size",
+        "clue": "One curve rises to almost 200% and then falls.",
+        "diagnosis": "Scammon's growth curve; the high curve is lymphoid tissue.",
+        "viva_pearl": "Neural tissue is almost adult by 6-7 years (p28)."
+    },
+    {
+        "id": "spot_ch02_implant",
+        "title": "Radiograph With Tiny Metal Pins in the Jaws",
+        "clue": "Pins at the symphysis, body, ramus and palate.",
+        "diagnosis": "Bjork's metallic implants.",
+        "viva_pearl": "Tantalum, 1.5 mm long and 0.5 mm in diameter (p31)."
+    },
+    {
+        "id": "spot_ch02_v",
+        "title": "V Shaped Bone With Plus Signs on Its Inner Side",
+        "clue": "Resorption marked on the outer side.",
+        "diagnosis": "Enlow's expanding V principle.",
+        "viva_pearl": "Growth is towards the wide ends of the V (p37)."
     },
 ]
 
@@ -4530,6 +4703,54 @@ COMPARISON_PAIRS = [
                 "Case",
                 "Remove certain teeth",
                 "Stability and facial esthetics"
+            ]
+        ]
+    },
+    {
+        "id": "comp_longitudinal_cross",
+        "title": "Longitudinal versus Cross-Sectional Studies (OAS p29)",
+        "table": [
+            [
+                "Longitudinal",
+                "Same sample, years or decades",
+                "Expensive; sample may reduce"
+            ],
+            [
+                "Cross sectional",
+                "Different samples, short",
+                "Large sample; repeatable"
+            ]
+        ]
+    },
+    {
+        "id": "comp_endochondral_membranous",
+        "title": "Endochondral versus Intra-Membranous Bone (OAS p33-34)",
+        "table": [
+            [
+                "Endochondral",
+                "Cartilaginous model",
+                "Primary and secondary areolae"
+            ],
+            [
+                "Intra-membranous",
+                "Fibrous membrane",
+                "Osteoid around collagen bundles"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periosteal_capsular",
+        "title": "Periosteal versus Capsular Matrix (OAS p36)",
+        "table": [
+            [
+                "Periosteal",
+                "Direct, active",
+                "Transformation by deposition and resorption"
+            ],
+            [
+                "Capsular",
+                "Indirect, passive",
+                "Translation by capsule expansion"
             ]
         ]
     },

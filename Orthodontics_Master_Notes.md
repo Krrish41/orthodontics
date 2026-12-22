@@ -5,96 +5,100 @@
 ## Curriculum Table of Contents
 1. [Introduction to Orthodontics: Definition, Sequelae of Malocclusion, Aims, Scope and Services](#intro_ch01_definition_aims_scope) - *Introduction*
 2. [Brief History of Orthodontics: Pioneers and Their Contributions](#intro_ch01_history_of_orthodontics) - *Introduction*
-3. [Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts](#occ_ch06_occlusion_terminology_curves_centric) - *Occlusion and Malocclusion*
-4. [Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion](#occ_ch06_eccentric_disclusion_andrews_keys) - *Occlusion and Malocclusion*
-5. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
-6. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
-7. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
-8. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
-9. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
-10. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
-11. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
-12. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
-13. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
-14. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
-15. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
-16. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
-17. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
-18. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
-19. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
-20. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
-21. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
-22. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
-23. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
-24. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
-25. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
-26. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
-27. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
-28. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
-29. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
-30. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
-31. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
-32. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
-33. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
-34. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
-35. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
-36. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
-37. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
-38. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
-39. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
-40. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
-41. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
-42. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
-43. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
-44. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
-45. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
-46. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
-47. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
-48. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
-49. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
-50. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
-51. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
-52. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
-53. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
-54. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
-55. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
-56. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
-57. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
-58. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
-59. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
-60. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
-61. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
-62. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
-63. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
-64. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
-65. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
-66. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
-67. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
-68. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
-69. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
-70. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
-71. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
-72. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
-73. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
-74. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
-75. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
-76. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
-77. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
-78. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
-79. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
-80. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
-81. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
-82. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
-83. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
-84. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
-85. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
-86. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
-87. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
-88. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
-89. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
-90. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
-91. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
-92. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+3. [Growth and Development: Definitions, Factors Affecting Growth and Concepts of Growth](#growth_ch02_definitions_factors_concepts) - *Growth and Development*
+4. [Methods of Gathering Growth Data and Methods of Studying Growth](#growth_ch02_methods_of_studying_growth) - *Growth and Development*
+5. [Bone Growth: Deposition and Resorption, Cortical Drift, Displacement and Osteogenesis](#growth_ch02_bone_growth_osteogenesis) - *Growth and Development*
+6. [Theories of Growth: Genetic, Sutural, Cartilaginous, Functional Matrix, van Limborgh and Enlow](#growth_ch02_theories_of_growth) - *Growth and Development*
+7. [Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts](#occ_ch06_occlusion_terminology_curves_centric) - *Occlusion and Malocclusion*
+8. [Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion](#occ_ch06_eccentric_disclusion_andrews_keys) - *Occlusion and Malocclusion*
+9. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
+10. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
+11. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
+12. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
+13. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
+14. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
+15. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
+16. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
+17. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
+18. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
+19. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
+20. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
+21. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
+22. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
+23. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
+24. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
+25. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
+26. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
+27. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
+28. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
+29. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
+30. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
+31. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
+32. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
+33. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
+34. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
+35. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
+36. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
+37. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
+38. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
+39. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
+40. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
+41. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
+42. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
+43. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
+44. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
+45. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
+46. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
+47. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
+48. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
+49. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
+50. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
+51. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
+52. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
+53. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
+54. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
+55. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
+56. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
+57. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
+58. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
+59. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
+60. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
+61. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
+62. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
+63. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
+64. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
+65. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
+66. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
+67. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
+68. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
+69. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
+70. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
+71. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
+72. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
+73. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
+74. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
+75. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
+76. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
+77. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
+78. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
+79. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
+80. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
+81. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
+82. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
+83. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
+84. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
+85. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
+86. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
+87. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
+88. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
+89. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
+90. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
+91. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
+92. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
+93. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
+94. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
+95. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
+96. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -379,6 +383,742 @@ Draw a time line: 1000 B.C., Celsus, Fauchard 1723, Baker 1893, Robin 1902, Ande
 - Who introduced the monobloc and for whom? (Answer: Pierre Robin in 1902, for patients with glossoptosis [p24].)
 - Who developed the activator? (Answer: Viggo Anderson in 1910 [p24].)
 - Who introduced the Straight Wire Appliance? (Answer: Lawrence Andrews in the early seventies [p24].)
+
+
+---
+
+<a id='growth_ch02_definitions_factors_concepts'></a>
+## Growth and Development: Definitions, Factors Affecting Growth and Concepts of Growth
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Six definitions of growth: Huxley, Krogman, Todd, Meridith, Moyers, Moss (OAS Reference, p25).
+- Development (Todd): progress towards maturity (p26).
+- Differentiation: change from a generalized cell or tissue to one that is more specialized; a change in quality or kind (p26).
+- Ten factors: heredity, nutrition, illness, race, socio-economic, family size and birth order, secular trends, climate and season, psychological, exercise (p26-27).
+- Catch-up growth: acceleration of growth when proper nutrition is provided (p26).
+- Growth spurts: just before birth; one year after birth; mixed dentition (boys 8-11, girls 7-9); pre-pubertal (boys 14-16, girls 11-13) (p27).
+- Scammon's four tissues: lymphoid, neural, general, genital (p28).
+- Lymphoid reaches almost 200% of adult size; neural almost adult by 6-7 years (p28).
+- Head as a share of body length: 50% at the third intra-uterine month, 30% at birth, 12% in the adult (p28).
+
+> [!TIP]
+> **Clinical Pearl:** Growth modification with functional and orthodontic appliances works best during growth spurts; surgery on the maxilla or mandible should wait until the spurts have ceased (OAS Reference, p27-28).
+
+> [!NOTE]
+> **Layman's Intuition — Four Shops on One Street:**
+> Scammon's tissues are four shops: the clinic (lymphoid) overstaffs during the epidemic of childhood and later lays people off; the school (neural) is built first and finished early; the grocery (general) grows in two bursts; the wedding hall (genital) stays shut until puberty.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Define growth and development. Discuss the factors affecting physical growth and the concepts of growth.
+* **Short Notes:** (a) Growth spurts; (b) Scammon's curve of growth; (c) Cephalo-caudal gradient of growth; (d) Rhythm of growth; (e) Factors affecting growth.
+* **Brief Answers:** (1) Moyers' definition of growth; (2) What is catch-up growth? (3) What are secular trends? (4) Define differentiation; (5) Which tissue reaches 200% of adult size?
+
+### Definitions of Growth *(OAS Reference, p25; read from the page image)*
+There is no universally accepted definition of growth.
+
+> **J.S. Huxley:** "The self multiplication of living substance."
+
+> **Krogman:** "Increase in size, change in proportion and progressive complexity."
+
+> **Todd:** "An increase in size."
+
+> **Meridith:** "Entire series of sequential anatomic and physiologic changes taking place from the beginning of prenatal life to senility."
+
+> **Moyers:** "Quantitative aspect of biologic development per unit of time."
+
+> **Moss:** "Change in any morphological parameter which is measurable."
+
+### Definitions of Development and Differentiation *(OAS Reference, p26)*
+> **Development (Todd):** "Development is progress towards maturity."
+
+> **Development (Moyers, as given in the book):** "Development refers to all the naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death."
+
+> **Differentiation:** "Differentiation is the change from a generalized cell or tissue to one that is more specialized."
+
+> **Growth spurt:** "This sudden increase in growth is termed 'growth spurt'." *(p27)*
+
+> **Differential growth:** "Different organs grow at different rates, to a different amount and at different times. This is termed differential growth." *(p28)*
+
+
+#### 2. Why the Orthodontist Studies Growth
+
+*(OAS Reference, p25-26)*
+
+* The practice of orthodontics has two basic requirements: first, an intimate knowledge of the **anatomy and growth of the head**; second, mastery of the **techniques for regulating tooth position**.
+* A number of treatment modalities can regulate the **growing dentition and the jaw bones**, so growth of the oro-facial region must be understood when planning them.
+* Growth is generally associated with an increase in size, yet some conditions involving **regression** are also considered to take place during growth, for example **atrophy of the thymus gland**.
+* **Development** covers the normal sequential events between **fertilization and death**.
+* **Differentiation** is a change in **quality or kind**.
+
+
+#### 3. Factors Affecting Physical Growth
+
+They affect the **rate, timing and character** of growth *(OAS Reference, p26-27)*.
+
+| Factor | Effect |
+| :--- | :--- |
+| **Heredity** | Considerable genetic influence on the **size of parts, rate and onset** of growth |
+| **Nutrition** | Malnutrition affects size of parts, body proportions, quality and texture of tissues and onset of growth events; reversible to a certain extent. If the effects are not too severe, growth accelerates when proper nutrition is provided: **catch-up growth** |
+| **Illness** | Usual minor childhood illness has little effect; **prolonged and debilitating** illness has a marked effect on all aspects |
+| **Race** | Some evidence of a role: in American blacks calcification and eruption of teeth occur almost **a year earlier** than in whites |
+| **Socio-economic factors** | Favourable conditions: earlier onset of growth events and larger size |
+| **Family size and birth order** | **First born** tend to weigh less at birth, have smaller stature but higher I.Q.; the smaller the family, the better the nutrition |
+| **Secular trends** | Size and maturation of a large population change with time: fifteen year old boys are about **5 inches taller** than the same age group 50 years back; possibly due to socio-economic conditions and food habits |
+| **Climatic and seasonal effects** | Season affects **adipose tissue** content and the **weight of new born** babies; climate has little direct effect on the rate |
+| **Psychological disturbances** | Stress inhibits **growth hormone** secretion; prolonged disturbance can markedly retard growth |
+| **Exercise** | Not associated with more favourable growth, but influences **motor skills** and **muscle mass** |
+
+
+#### 4. Normality, Rhythm of Growth and Growth Spurts
+
+### Concept of Normality *(OAS Reference, p27)*
+
+* **Normal** refers to that which is usually expected, is ordinarily seen or is typical. It refers to a **range**.
+* **Ideal** denotes the **central tendency** for the group. The two must not be equated.
+* Normality **changes with age**.
+
+### Rhythm of Growth *(p27)*
+
+> **Hooton:** "Human growth is not a steady and uniform process wherein all parts of the body enlarge at the same rate and the increments of one year are equal to that of the preceeding or succeeding year." *(spelling as printed)*
+
+The rhythm is most clearly seen in **stature or body height**.
+
+| Phase | Boys | Girls |
+| :--- | :--- | :--- |
+| **First wave** (most intense in the first two years) | Birth to 5th or 6th year | Birth to 5th or 6th year |
+| **Slower increase**, ends | About 10th to 12th year | No later than the 10th year |
+| **Adolescent acceleration**, completed | Through 16th or 18th year | Between 14th and 16th year |
+| **Final slow growth**, ends | About the 25th year | Between 18th and 20th years |
+
+### Growth Spurts *(p27; read from the page image)*
+
+The cause is believed to be the physiological alteration in **hormonal secretion**.
+
+| Spurt | Boys | Girls |
+| :--- | :--- | :--- |
+| **a. Just before birth** | Both sexes | Both sexes |
+| **b. One year after birth** | Both sexes | Both sexes |
+| **c. Mixed dentition growth spurt** | **8-11 years** | **7-9 years** |
+| **d. Pre-pubertal growth spurt** | **14-16 years** | **11-13 years** |
+
+**Clinical use:** functional and orthodontic appliances elicit a better response **during** the spurts; surgical correction of the maxilla and mandible should be done only **after cessation** of the spurts *(p27-28)*.
+
+
+#### 5. Differential Growth: Scammon's Curve
+
+Body tissues are of four types, each growing at different times and rates *(OAS Reference, p28, Fig 1)*.
+
+| Tissue | Pattern |
+| :--- | :--- |
+| **Lymphoid** | Proliferates rapidly in late childhood to almost **200% of adult size**, an adaptation to protect children from infection; by about **18 years** undergoes **involution** to adult size |
+| **Neural** | Grows very rapidly and almost reaches adult size by **6-7 years**; very little growth afterwards. Facilitates intake of further knowledge |
+| **General or visceral** (muscles, bones, other organs) | **S shaped curve**: rapid growth up to **2-3 years**, slow phase **3-10 years**, rapid phase after the tenth year ending by the **18-20th year** |
+| **Genital** (reproductive organs) | Negligible growth until **puberty**, then rapid growth to adult size, after which growth ceases |
+
+In Fig 1 the **maxillary** and **mandibular** curves lie between the neural and general curves, the maxillary being nearer the neural.
+
+
+#### 6. Differential Growth: Cephalo-Caudal Gradient
+
+There is an **axis of increased growth extending from head towards the feet**. Post-natal growth is more in regions **away from the hypophysis** *(OAS Reference, p28-29)*.
+
+| Stage | Head as a Share of Body Length |
+| :--- | :--- |
+| About the **third month** of intra-uterine life | About **50%** |
+| **Birth** | About **30%** |
+| **Adult** | About **12%** |
+
+* **Lower limbs** are rudimentary around the **2nd month** of intra-uterine life and form almost **50%** of the body length at adulthood.
+* The gradient is evident even **within the head and face**: at birth the cranium is proportionally larger than the face; post-natally the **face grows more** than the cranium.
+
+
+#### 7. Must-Draw Diagram: Scammon's Growth Curve
+
+Draw the axes (percentage of adult size against age: birth, 10 years, 20 years) with the lymphoid, neural, general and genital curves, and beside it three figures with the head at 50%, 30% and 12% of the body length. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Growth versus Development versus Differentiation (OAS Reference, p25-26)
+
+| Feature | Growth | Development | Differentiation |
+| --- | --- | --- | --- |
+| Meaning | Increase in size (Todd) | Progress towards maturity (Todd) | Generalized to more specialized cell or tissue |
+| Nature | Quantitative (Moyers) | Unidirectional changes from single cell to death (Moyers) | Change in quality or kind |
+
+
+##### Growth Timing in Boys versus Girls (OAS Reference, p27)
+
+| Feature | Boys | Girls |
+| --- | --- | --- |
+| Mixed dentition spurt | 8-11 years | 7-9 years |
+| Pre-pubertal spurt | 14-16 years | 11-13 years |
+| End of final slow growth | About 25th year | 18th to 20th year |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Scammon's growth curve with four tissues; cephalo-caudal change in body proportion.
+
+
+### High-Yield Viva Voce Pearls
+- Give Krogman's definition of growth. (Answer: Increase in size, change in proportion and progressive complexity [p25].)
+- Give Moyers' definition of growth. (Answer: Quantitative aspect of biologic development per unit of time [p25].)
+- Give Moss' definition of growth. (Answer: Change in any morphological parameter which is measurable [p25].)
+- Define development as per Todd. (Answer: Development is progress towards maturity [p26].)
+- What is differentiation? (Answer: The change from a generalized cell or tissue to one that is more specialized [p26].)
+- Which gland shows regression during growth? (Answer: The thymus gland [p26].)
+- What is catch-up growth? (Answer: Acceleration of the growth process when proper nutrition is provided after malnutrition that was not too severe [p26].)
+- What is a secular trend? (Answer: A change in size and maturation of a large population with time; fifteen year old boys are about 5 inches taller than 50 years back [p26].)
+- How does stress affect growth? (Answer: It inhibits growth hormone secretion [p27].)
+- How does normal differ from ideal? (Answer: Normal refers to a range, ideal to the central tendency of the group [p27].)
+- Define growth spurt. (Answer: A sudden increase in growth, believed to be due to physiological alteration in hormonal secretion [p27].)
+- Give the timings of growth spurts. (Answer: Just before birth; one year after birth; mixed dentition, boys 8-11 and girls 7-9 years; pre-pubertal, boys 14-16 and girls 11-13 years [p27].)
+- When should jaw surgery be done in relation to growth spurts? (Answer: Only after their cessation [p28].)
+- Name the four tissues of Scammon's curve. (Answer: Lymphoid, neural, general and genital [p28].)
+- Why does lymphoid tissue reach 200% of adult size? (Answer: As an adaptation to protect children from infection [p28].)
+- By what age is neural growth almost complete? (Answer: 6-7 years [p28].)
+- What is the cephalo-caudal gradient? (Answer: An axis of increased growth extending from head towards the feet [p28].)
+- Head as a share of body length at birth and in the adult? (Answer: About 30% and about 12% [p28].)
+
+
+---
+
+<a id='growth_ch02_methods_of_studying_growth'></a>
+## Methods of Gathering Growth Data and Methods of Studying Growth
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Growth studies: longitudinal, cross sectional, semi-longitudinal (OAS Reference, p29).
+- Types of data: opinion, observations, ratings and rankings, quantitative measurements (p29-30).
+- Quantitative data: direct, indirect, derived (p30).
+- Profitt: measurement approaches (living individuals) and experimental approaches (animal sacrificed) (p30).
+- Vital staining: Belchier, madder plant, alizarin (p30).
+- Dyes: Alizarin Red 5, Acid Alizarin Blue, Trypon Blue, tetracycline, lead acetate (p30).
+- Radioisotopes: Technetium-33, Calcium-45, Potassium-32, as printed (p31).
+- Implants: Bjork, 1969; tantalum, 1.5 mm long, 0.5 mm in diameter (p31).
+- Radiographic: cephalometry (Broadbent, 1931) and hand-wrist radiographs (p31-32).
+
+> [!TIP]
+> **Clinical Pearl:** Tetracycline appears in the list of vital stains because it is incorporated into forming bone (OAS Reference, p30). The same property is why it discolours developing teeth, which is an extra point, not in this chapter.
+
+> [!NOTE]
+> **Layman's Intuition — Following One Child or Photographing the Whole School:**
+> A longitudinal study photographs one child every birthday; a cross-sectional study photographs the whole school on one day. The first shows how that child grew, the second is quick but mixes different children.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the methods of studying growth and development.
+* **Short Notes:** (a) Longitudinal versus cross sectional studies; (b) Vital staining; (c) Implants in growth study; (d) Radioisotopes; (e) Types of growth data.
+* **Brief Answers:** (1) Who introduced implants? (2) Size and metal of implants; (3) Name four vital dyes; (4) What are natural markers? (5) What is derived data?
+
+
+#### 2. Methods of Gathering Growth Data
+
+*(OAS Reference, p29)*
+
+> **Longitudinal studies:** "In this type of study, the observation and measurements pertaining to growth are made on a person or a group of persons at regular intervals over a prolonged period of time." *(OAS Reference, p29)*
+
+> **Cross-sectional studies:** "Cross-sectional studies are carried out by observation and measurement made of different samples and studied at different periods." *(OAS Reference, p29)*
+
+| Type | Advantages | Disadvantages |
+| :--- | :--- | :--- |
+| **a. Longitudinal** (same sample, follow-up, long term) | Specific developmental pattern of an individual can be studied and compared; variation among individuals within the sample can be studied | Takes **years or decades**; needs laboratory research personnel and data storage for long, so **expensive**; **sample size may reduce** due to change of place or unforeseen events |
+| **b. Cross sectional** (different samples) | **Short duration**; less expensive; **large sample** possible; study can be **repeated** in case of any flaw | - |
+| **c. Semi-longitudinal** | Combines both methods to derive the advantages of both | - |
+
+
+#### 3. Types of Growth Data
+
+*(OAS Reference, p29-30)*
+
+| Type | Description |
+| :--- | :--- |
+| **Opinion** | The **crudest** means: a clever guess of an experienced person; not very scientific, to be avoided when better methods are available |
+| **Observations** | Useful for **all or none phenomena**: presence or absence of caries, of a Class II molar relation |
+| **Ratings and rankings** | Used when quantification is difficult. **Rating:** standard, conventionally accepted scales for classification. **Ranking:** arrangement of data in an orderly sequence based on the value |
+| **Quantitative measurements** | The scientific approach, based on accurate measurements: direct, indirect, derived |
+
+| Quantitative Data | Source |
+| :--- | :--- |
+| **1. Direct** | Measurements on living persons or cadavers with **scales, measuring tapes or calipers** |
+| **2. Indirect** | Images or reproductions: **photographs, radiographs, dental casts** |
+| **3. Derived** | Obtained by **comparing two measurements**, of different time frames or of two different samples |
+
+
+#### 4. Methods of Studying Growth: Approaches, Biometric Tests, Vital Staining and Radioisotopes
+
+**Profitt's two approaches** *(OAS Reference, p30)*
+
+| Approach | Meaning |
+| :--- | :--- |
+| **I. Measurement** | Carried out on living individuals; does not harm the animal |
+| **II. Experimental** | **Destructive**: the animal studied is **sacrificed**; usually not carried out on humans |
+
+### Biometric Tests *(p30; printed as "Bimetric tests")*
+Weight, height, skeletal maturation and ossification are measured and compared with **standards** based on the examination of large groups of healthy subjects.
+
+### Vital Staining *(p30)*
+* In **1936** (as printed) **Belchier** accidentally noted that bones of animals that had eaten **madder plants** were stained red. The dye, **alizarin**, was identified and used for bone research.
+* Dyes given to the experimental animal get incorporated in the bones. They show the manner in which bone is laid down, the **site** of growth, and its **direction, duration and amount**.
+* **Dyes:** a. Alizarin Red 5 (as printed); b. Acid Alizarin Blue; c. Trypon Blue; d. Tetracycline; e. Lead acetate.
+
+### Radioisotopes *(p30-31; read from the page image)*
+* Injected into tissue, they get incorporated in developing bone and act as **in vivo markers**, detected later by the radioactivity they emit.
+* a. **Technetium - 33**; b. **Calcium - 45**; c. **Potassium - 32** (numbers as printed).
+
+
+#### 5. Implants
+
+First introduced by **Bjork in 1969**. Small bits of **biologically inert alloys** are implanted into growing bone and serve as **radiographic reference points** for serial radiographic analysis *(OAS Reference, p31, Fig 2)*.
+
+* **Size:** around **1.5 mm in length and 0.5 mm in diameter**. **Metal:** **tantalum**.
+
+| Jaw | Sites |
+| :--- | :--- |
+| **Maxilla** | 1. **Hard palate behind the deciduous canines** (prior to eruption of maxillary permanent incisors). 2. **Below the anterior nasal spine** (after eruption of maxillary incisors). 3. Two implants on either side of the **zygomatic process** of maxilla. 4. **Border between hard palate and alveolar process** medial to the first molar |
+| **Mandible** | 1. Anterior aspect of **symphysis**, in the midline below the root tips. 2. Two pins on the **right side of the mandibular body**: one under the first premolar, the other below the second premolar or first molar. 3. One pin on the external aspect of the **right ramus** at the level of the occlusal surface of molars |
+
+
+#### 6. Radiographic Techniques, Natural Markers and Comparative Anatomy
+
+*(OAS Reference, p31-32)*
+
+| Method | Use |
+| :--- | :--- |
+| **Cephalometry** | Standardized radiographic technique of the cranio-facial region, introduced by **Broadbent in 1931**; serial radiographs show growth changes. Also aids diagnosis, treatment planning, evaluation of results and growth prediction (details in Chapter 12) |
+| **Hand-wrist X-rays** | Study the **biological or skeletal age**; the small spongy **carpal** bones have a definite schedule of appearance and ossification |
+| **Natural markers** | Histological features of normal bone: **nutrient canals, lines of arrested growth, prominent trabeculae**; with serial radiographs show deposition, resorption and remodeling |
+| **Comparative anatomy** | Basic principles of growth universal to all species can first be studied on **laboratory animals** |
+
+
+#### 7. Must-Draw Diagram: Implant Sites
+
+Draw the front of the maxilla, the palate and the right side of the mandible, and mark the implant sites of Bjork. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Longitudinal versus Cross-Sectional Studies (OAS Reference, p29)
+
+| Feature | Longitudinal | Cross Sectional |
+| --- | --- | --- |
+| Sample | Same sample followed up | Different samples |
+| Duration | Years or decades | Short |
+| Cost | Expensive | Less expensive |
+| Sample size | May reduce during the study | Large sample possible |
+| Individual pattern | Can be studied | Not listed as an advantage |
+| Repeating the study | May not be possible | Possible |
+
+
+##### Measurement versus Experimental Approaches (OAS Reference, p30)
+
+| Feature | Measurement | Experimental |
+| --- | --- | --- |
+| Subject | Living individuals | Animal, which is sacrificed |
+| Harm | None | Destructive |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Bjork's implant sites in the maxilla and mandible.
+
+
+### High-Yield Viva Voce Pearls
+- Name the three types of growth studies. (Answer: Longitudinal, cross sectional and semi-longitudinal [p29].)
+- Main advantage of a longitudinal study? (Answer: The specific developmental pattern of an individual can be studied, as the same subjects are followed [p29].)
+- Disadvantages of a longitudinal study? (Answer: Long duration, expense and reducing sample size [p29].)
+- Advantages of cross-sectional studies? (Answer: Short, less expensive, large sample, can be repeated [p29].)
+- Which is the crudest means of studying growth? (Answer: Opinion [p29].)
+- For what are observations useful? (Answer: All or none phenomena such as presence or absence of caries [p30].)
+- Rating versus ranking? (Answer: Rating uses standard accepted scales; ranking arranges data in an orderly sequence by value [p30].)
+- Name three types of quantitative data. (Answer: Direct, indirect and derived [p30].)
+- Give examples of indirect data. (Answer: Photographs, radiographs, dental casts [p30].)
+- Profitt's two approaches? (Answer: Measurement and experimental [p30].)
+- Who discovered vital staining and how? (Answer: Belchier, who noted red bones in animals that had eaten madder plants [p30].)
+- Name the vital dyes. (Answer: Alizarin Red 5, Acid Alizarin Blue, Trypon Blue, tetracycline, lead acetate [p30].)
+- Who introduced implants? (Answer: Bjork in 1969 [p31].)
+- Size and material of implants? (Answer: 1.5 mm long, 0.5 mm in diameter, tantalum [p31].)
+- Name the maxillary implant sites. (Answer: Hard palate behind the deciduous canines, below the anterior nasal spine, either side of the zygomatic process, and the border between hard palate and alveolar process medial to the first molar [p31].)
+- Who introduced cephalometry? (Answer: Broadbent in 1931 [p32].)
+- What do hand-wrist radiographs show? (Answer: Biological or skeletal age [p32].)
+- Name three natural markers. (Answer: Nutrient canals, lines of arrested growth and prominent trabeculae [p32].)
+
+
+---
+
+<a id='growth_ch02_bone_growth_osteogenesis'></a>
+## Bone Growth: Deposition and Resorption, Cortical Drift, Displacement and Osteogenesis
+**Category:** Growth and Development | **Standard:** Short Note Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Bone: a specialized, calcified tissue of mesodermal origin with 32 - 36% organic matter (OAS Reference, p32).
+- Bone deposition and resorption together = bone remodeling (p32).
+- Remodeling changes size, shape, proportion and relationship with adjacent structures (p33).
+- Cortical drift: growth movement towards the depositing surface (p33).
+- Displacement: movement of the whole bone as a unit; primary (own growth) or secondary (adjacent bone) (p33).
+- Osteogenesis: endochondral or intra-membranous (p33).
+- Endochondral: cartilage model, alkaline phosphatase, primary then secondary areolae (p33-34).
+- Intra-membranous: bone laid down directly in a fibrous membrane (p34).
+- Osteoblasts entrapped between two lamellae are osteocytes (p34).
+
+> [!TIP]
+> **Clinical Pearl:** Ask what moved: if only the surface moved, it is drift; if the whole bone moved, it is displacement; if the push came from a neighbouring bone, the displacement is secondary (OAS Reference, p33).
+
+> [!NOTE]
+> **Layman's Intuition — Moving a Wall or Moving the House:**
+> Cortical drift is bricks added on one side of a wall and removed from the other, so the wall creeps along. Displacement is the whole house being pushed: by its own extension (primary) or by the neighbour's extension (secondary).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the mechanisms of bone growth and add a note on osteogenesis.
+* **Short Notes:** (a) Cortical drift; (b) Primary and secondary displacement; (c) Endochondral bone formation; (d) Intra-membranous bone formation; (e) Bone remodeling.
+* **Brief Answers:** (1) Define cortical drift; (2) What is primary displacement? (3) What are primary areolae? (4) Role of alkaline phosphatase; (5) What are osteocytes?
+
+### Definitions *(OAS Reference)*
+> **Bone remodeling:** "The process of bone deposition and resorption together is called bone remodeling." *(OAS Reference, p32)*
+
+> **Cortical drift:** "A combination of bone deposition and resorption resulting in a growth movement towards the depositing surface is called cortical drift." *(OAS Reference, p33)*
+
+> **Displacement:** "It is the movement of the whole bone as a unit." *(OAS Reference, p33)*
+
+> **Primary displacement:** "If a bone gets displaced as a result of its own growth, it is called primary displacement." *(OAS Reference, p33)*
+
+> **Secondary displacement:** "If the bone gets displaced as a result of growth and enlargement of an adjacent bone, it is called secondary displacement." *(OAS Reference, p33)*
+
+> **Osteogenesis:** "The process of bone formation is called osteogenesis." *(OAS Reference, p33)*
+
+
+#### 2. Bone and Its Remodeling
+
+*(OAS Reference, p32-33)*
+
+* Bone is a specialized tissue of **mesodermal** origin that forms the structural framework of the body, supports it and gives attachment to the musculature.
+* Normal bone contains between **32 - 36% of organic matter**.
+* Shape and size change by two basic mechanisms: **bone deposition** and **bone resorption**.
+* **Changes produced:** a. change in **size**; b. change in **shape**; c. change in **proportion**; d. change in **relationship** of the bone with adjacent structures.
+
+
+#### 3. Cortical Drift
+
+Most bones grow by an interplay of deposition and resorption; the movement is **towards the depositing surface** *(OAS Reference, p33)*.
+
+| Balance | Effect on Thickness |
+| :--- | :--- |
+| Deposition and resorption **equal** on either side | Thickness remains **constant** |
+| **More** bone deposited on one side, **less** resorbed on the opposite side | Thickness **increases** |
+
+
+#### 4. Displacement
+
+*(OAS Reference, p33, Fig 4)*
+
+| Type | Cause | Example |
+| :--- | :--- | :--- |
+| **Primary** | The bone's **own growth** | Growth of the maxilla at the **tuberosity** pushes it against the cranial base, displacing it **forward and downward** |
+| **Secondary** | Growth and enlargement of an **adjacent bone** | Growth of the **cranial base** displaces the maxilla **forward and downward** |
+
+**Source note:** in the scanned copy a reader has swapped the A and B labels of Fig 4 by hand; the text calls primary displacement Fig 4.a and secondary Fig 4.b.
+
+
+#### 5. Osteogenesis
+
+### Endochondral Bone Formation *(OAS Reference, p33-34)*
+Bone formation is preceded by a **cartilaginous model**, which is subsequently replaced by bone.
+
+1. Mesenchymal cells become **condensed** at the site.
+2. Some differentiate into **chondroblasts** and lay down **hyaline cartilage**.
+3. The cartilage is surrounded by the **perichondrium**, highly vascular and containing osteogenic cells.
+4. The inter-cellular substance becomes **calcified** under the enzyme **alkaline phosphatase** secreted by the cartilage cells.
+5. Nutrition to the cartilage cells is cut off and they die, leaving empty spaces, the **primary areolae**.
+6. Blood vessels and osteogenic cells from the perichondrium invade the calcified matrix, which is eaten away to **bars or walls**; the large empty spaces between are the **secondary areolae**.
+7. The osteogenic cells become **osteoblasts** and arrange along these bars.
+8. Osteoblasts lay down **osteoid**, which calcifies to form a **lamella of bone**; another layer follows, and this goes on. The calcified cartilage matrix acts as a **support** for bone formation.
+
+### Intra-Membranous Bone Formation *(p34; read from the page image)*
+Not preceded by a cartilaginous model. "Instead bone is laid down directly in a fibrous membrane."
+
+1. Mesenchymal cells become **aggregated** at the site.
+2. Some lay down **bundles of collagen fiber**.
+3. Some enlarge, acquire a **basophilic cytoplasm** and form **osteoblasts**.
+4. Osteoblasts secrete a gelatinous matrix, **osteoid**, around the collagen fibers.
+5. They deposit **calcium salts** into the osteoid, converting it into a bone lamella.
+6. Osteoblasts move away from the lamellae and a new layer of osteoid is secreted, which also calcifies.
+7. Osteoblasts entrapped between two lamellae are called **osteocytes**.
+
+
+#### 6. Must-Draw Diagram: Drift, Displacement and Osteogenesis
+
+Draw a cortical plate moving towards its depositing surface, the maxilla displaced by its own growth and by the cranial base, and the two sequences of osteogenesis as a flow chart. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Endochondral versus Intra-Membranous Bone Formation (OAS Reference, p33-34)
+
+| Feature | Endochondral | Intra-Membranous |
+| --- | --- | --- |
+| Precursor | Cartilaginous model replaced by bone | Fibrous membrane, no cartilage |
+| First cells | Chondroblasts laying hyaline cartilage | Cells laying bundles of collagen fiber |
+| Special stages | Alkaline phosphatase, primary and secondary areolae | Osteoid around collagen fibers |
+| Final stage | Osteoid calcifies to lamellae on cartilage bars | Osteoid calcifies to lamellae; entrapped osteoblasts are osteocytes |
+
+
+##### Cortical Drift versus Displacement (OAS Reference, p33)
+
+| Feature | Cortical Drift | Displacement |
+| --- | --- | --- |
+| Movement | Towards the depositing surface | Whole bone as a unit |
+| Mechanism | Deposition and resorption | Own growth (primary) or an adjacent bone (secondary) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cortical drift; primary and secondary displacement of the maxilla; flow charts of endochondral and intra-membranous bone formation.
+
+
+### High-Yield Viva Voce Pearls
+- What is the origin of bone? (Answer: Mesodermal [p32].)
+- How much organic matter is in normal bone? (Answer: 32 - 36% [p32].)
+- Define bone remodeling. (Answer: The process of bone deposition and resorption together [p32].)
+- What changes can remodeling produce? (Answer: In size, shape, proportion and relationship with adjacent structures [p33].)
+- Define cortical drift. (Answer: A combination of deposition and resorption resulting in a growth movement towards the depositing surface [p33].)
+- When does the thickness of a bone stay constant? (Answer: When deposition and resorption on either side are equal [p33].)
+- Define displacement. (Answer: Movement of the whole bone as a unit [p33].)
+- Example of primary displacement? (Answer: Growth at the maxillary tuberosity pushing the maxilla forward and downward [p33].)
+- Example of secondary displacement? (Answer: Growth of the cranial base carrying the maxilla forward and downward [p33].)
+- Two types of osteogenesis? (Answer: Endochondral and intra-membranous [p33].)
+- Which enzyme calcifies the cartilage matrix? (Answer: Alkaline phosphatase, secreted by the cartilage cells [p34].)
+- What are primary areolae? (Answer: Empty spaces left by the death of cartilage cells [p34].)
+- What are secondary areolae? (Answer: Large empty spaces between bars of calcified matrix after invasion by vessels and osteogenic cells [p34].)
+- What is osteoid? (Answer: The gelatinous matrix secreted by osteoblasts [p34].)
+- What are osteocytes? (Answer: Osteoblasts entrapped between two lamellae [p34].)
+
+
+---
+
+<a id='growth_ch02_theories_of_growth'></a>
+## Theories of Growth: Genetic, Sutural, Cartilaginous, Functional Matrix, van Limborgh and Enlow
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Genetic theory: all growth is controlled by genetic influence and is pre-planned (OAS Reference, p34).
+- Sutural theory: Sicher (p34).
+- Cartilaginous theory: James Scott; nasal septal cartilage is the pacemaker for the naso-maxillary complex (p34-35).
+- Functional matrix: Melvin Moss, complementary to Van der Klaaus' functional cranial component (p35).
+- Functional cranial component = functional matrix + skeletal unit (p35).
+- Periosteal matrices act directly and actively: transformation. Capsular matrices act indirectly and passively: translation (p36).
+- van Limborgh, 1970: multi-factorial theory, five factors and six points (p36-37).
+- Enlow's expanding V: movement towards the wide ends of the V (p37).
+- Enlow's counterpart principle: balanced growth when part and counterpart enlarge to the same extent (p37).
+- Neurotrophism: neuro-epithelial, neuro-visceral, neuro-muscular (p38).
+
+> [!TIP]
+> **Clinical Pearl:** Transplantation is the test examiners like: a piece of suture does not continue to grow when transplanted, but epiphyseal plate and nasal septal cartilage do (OAS Reference, p34-35).
+
+> [!NOTE]
+> **Layman's Intuition — Balloon Inside a Jacket:**
+> In Moss' view the skull is the jacket and the brain is the balloon. The jacket does not decide to grow; it is carried outward as the balloon expands (capsular matrix), while its pockets are pulled into shape by whatever tugs on them (periosteal matrix).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Enumerate the theories of growth. Discuss in detail the functional matrix concept of Moss.
+* **Short Notes:** (a) Sutural theory; (b) Cartilaginous theory; (c) Functional matrix; (d) van Limborgh's theory; (e) Enlow's expanding V principle; (f) Enlow's counterpart principle; (g) Neurotrophism.
+* **Brief Answers:** (1) Who proposed the sutural theory? (2) Pacemaker for growth of the naso-maxillary complex; (3) Periosteal versus capsular matrix; (4) What is a micro-skeletal unit? (5) Name van Limborgh's five factors.
+
+### Definitions *(OAS Reference)*
+> **Functional matrix hypothesis (Moss):** "The functional matrix hypothesis claims that the origin, form, position, growth and maintenance of all skeletal tissues and organs are always secondary, compensatory and necessary responses to chronologically and morphologically prior events or processes that occur in specifically related non-skeletal tissues, organs or functioning spaces." *(OAS Reference, p35)*
+
+> **Skeletal unit:** "All skeletal tissues associated with a single function are called 'the skeletal unit'." *(OAS Reference, p35)*
+
+> **Macro-skeletal unit:** "When adjoining portions of a number of neighbouring bones are united to function as a single cranial component, we term this a 'macro-skeletal unit'." *(OAS Reference, p36)*
+
+> **Counterpart principle (Enlow):** "The counterpart principle of craniofacial growth states that the growth of any given facial or cranial part relates specifically to other structural and geometric counterparts in the face and cranium." *(OAS Reference, p37)*
+
+> **Neurotrophism:** "Neurotrophism is a non-impulse transmitting neural function that involves axoplasmic transport and provides for long term interaction between neurons and innervated tissues that homeostatically regulates the morphological, compositional and functional integrity of those tissues." *(OAS Reference, p38)*
+
+
+#### 2. Genetic and Sutural Theories
+
+**Genetic theory** *(OAS Reference, p34)*: all growth is controlled by **genetic influence** and is **pre-planned**. One of the earliest theories.
+
+**Sutural theory (Sicher)** *(p34)*: cranio-facial growth occurs at the **sutures**. Paired **parallel sutures** that attach facial areas to the skull and the cranial base region push the naso-maxillary complex **forwards** to pace its growth with that of the mandible. It also acknowledges the genetic influence.
+
+**Points against the sutural theory:**
+
+1. When an area of suture is **transplanted** to another location, the tissue does **not continue to grow**: sutures lack innate growth potential.
+2. Growth takes place in **untreated cases of cleft palate** even in the absence of sutures.
+3. **Microcephaly and hydrocephaly** raised doubts about the intrinsic genetic stimulus of sutures.
+
+
+#### 3. Cartilaginous Theory
+
+Put forward by **James Scott**. Intrinsic growth controlling factors are present in **cartilage and periosteum**, with sutures being only **secondary**. Cartilaginous sites throughout the skull are **primary centres of growth** *(OAS Reference, p34-35)*.
+
+* **Maxilla:** growth is attributed to the **nasal septal cartilage**, the **pacemaker** for growth of the entire naso-maxillary complex.
+* **Mandible:** considered as the **diaphysis of a long bone**, bent into a horse-shoe shape with the epiphysis removed, so that cartilage constituting half an epiphyseal plate is at the ends, represented by the **condyles**.
+
+**Points in favour:**
+
+1. In many bones **cartilage growth occurs, while bone merely replaces it**.
+2. Part of an **epiphyseal plate** transplanted to a different location continues to grow: innate growth potential of cartilage.
+3. **Nasal septal cartilage** also shows innate growth potential on transplantation.
+4. Removal of the nasal septal cartilage in **rabbits** demonstrated **retarded mid-face development**.
+
+
+#### 4. Functional Matrix Concept (Melvin Moss)
+
+It revitalized growth studies when the theories of Sicher and Scott were severely criticized. Moss introduced it **complimentary to the functional cranial component of Van der Klaaus**. It attempts to comprehend the relationship between **form and function** *(OAS Reference, p35)*.
+
+* **Functions** in the cranio-facial region: respiration, olfaction, vision, hearing, balance, chewing, digestion, swallowing, speech and neural integration.
+* Each is carried out by a **functional cranial component**: all the tissues, organs, spaces and skeletal parts necessary for that function. It is divided into **1. functional matrix** and **2. skeletal unit**.
+* All skeletal tissues originate, grow and function completely **embedded in their matrices**; changes in size, shape and spatial position of skeletal units are due to the activity of the related functional matrices.
+
+### The Skeletal Unit *(p35-36)*
+May be **bone, cartilage or tendinous tissue**.
+
+| Unit | Meaning | Examples |
+| :--- | :--- | :--- |
+| **Micro-skeletal unit** | One bone comprised of several contiguous skeletal units | **Mandible:** alveolar, angular, condylar, gonial, mental, coronoid, basal. **Maxilla:** orbital, pneumatic, palatal, basal |
+| **Macro-skeletal unit** | Adjoining portions of neighbouring bones function as a single cranial component | Entire **endocranial surface of the calvarium** |
+
+### The Functional Matrix *(p36)*
+Muscles, glands, nerves, vessels, fat, teeth and the functioning spaces.
+
+| Feature | Periosteal Matrices | Capsular Matrices |
+| :--- | :--- | :--- |
+| **Action on skeletal units** | **Direct and active** | **Indirect and passive** |
+| **Result** | Secondary compensatory **transformation** in size and or shape | Secondary compensatory **translation** in space |
+| **Mechanism** | **Bone deposition and resorption** | **Expansion of the capsule**; not by deposition and resorption |
+| **Examples** | Muscles, blood vessels, nerves, glands | **Neuro-cranial** and **oro-facial** capsules |
+
+### The Two Capsules *(p36)*
+Each capsule is an envelope that contains a series of functional cranial components sandwiched between **two covering layers**.
+
+| Feature | Neuro-Cranial Capsule | Oro-Facial Capsule |
+| :--- | :--- | :--- |
+| **Covers** | **Skin and dura mater** | **Skin and mucosa** |
+| **Capsular matrix protected** | **Brain, leptomeninges and C.S.F.** | **Oro-naso-pharyngeal spaces** |
+| **Notes** | Made up of skin, connective tissue, aponeurotic layer, loose connective tissue layer, periosteum, base of the skull and 2 layers of dura mater | Growth of the facial skull is influenced by the **volume and patency** of these spaces |
+
+
+#### 5. van Limborgh's Theory (1970)
+
+A **multi-factorial** theory. The three popular theories were not satisfactory, yet each contains elements of significance. He **supports Moss**, **acknowledges some aspects of Sicher**, and does **not rule out genetic involvement** *(OAS Reference, p36-37)*.
+
+**Five factors controlling growth**
+
+| Factor | Meaning |
+| :--- | :--- |
+| **1. Intrinsic genetic** | Genetic control of the **skeletal units themselves** |
+| **2. Local epigenetic** | Genetic control originating from **adjacent structures** such as brain, eyes |
+| **3. General epigenetic** | Genetic factors from **distant structures**: sex hormones, growth hormone |
+| **4. Local environmental** | Non-genetic factors from the local external environment: **habits, muscle force** |
+| **5. General environmental** | General non-genetic influences: **nutrition, oxygen** |
+
+**Six summary points** *(p37)*
+
+1. **Chondrocranial** growth is controlled mainly by the **intrinsic genetic** factors.
+2. **Desmocranial** growth is controlled by a **few intrinsic genetic** factors.
+3. The **cartilaginous parts** of the skull must be considered as **growth centres**.
+4. **Sutural** growth is controlled mainly by influences originating from the **skull cartilages** and other adjacent skull structures.
+5. **Periosteal** growth largely depends upon growth of **adjacent structures**.
+6. Sutural and periosteal growth are additionally governed by **local non-genetic environmental** influence.
+
+
+#### 6. Enlow's Principles
+
+### Expanding V Principle *(OAS Reference, p37-38, Fig 5)*
+* Many facial bones or parts of bone have a **V shaped pattern** of growth; movement and enlargement occur towards the **wide ends of the V** by differential deposition and selective resorption.
+* **Deposition** on the **inner side** of the wide end; **resorption** on the **outer surface**. Deposition also takes place at the **ends of the two arms**.
+* **Sites:** base of the mandible, ends of long bones, mandibular body, palate.
+
+### Counterpart Principle *(p37)*
+If each regional part and its counterpart enlarge to the **same extent, balanced growth** occurs. **Imbalance** arises from differences in: a. **amounts**; b. **directions**; c. **time** of growth between the counterparts.
+
+| Part | Counterpart |
+| :--- | :--- |
+| 1. Nasomaxillary complex | Anterior cranial fossa |
+| 2. Horizontal dimension of the pharyngeal space | Middle cranial fossa |
+| 3. Middle cranial fossa | Breadth of ramus |
+| 4. Maxillary arch | Mandibular arch |
+| 5. Bony maxilla | Corpus of mandible |
+| 6. Maxillary tuberosity | Lingual tuberosity |
+
+
+#### 7. Neurotrophic Process in Oro-Facial Growth
+
+The nature of neurotrophic substances and the process of their introduction into the target tissue are **unknown at present** *(OAS Reference, p38)*.
+
+| Type | Description |
+| :--- | :--- |
+| **1. Neuro-epithelial** | Epithelial mitosis and synthesis are controlled by substances released by the **nerve synapses**. If deficient: abnormal epithelial growth, oro-facial hypoplasia and malformation. **Example:** taste buds depend on intact innervation; when de-innervated they, and the nearby epithelial cells, become atrophic |
+| **2. Neuro-visceral** | **Salivary glands, fat tissue** and other organs are trophically regulated, at least in part |
+| **3. Neuro-muscular** | Embryonic myogenesis is independent of innervation; at about the **myoblast stage** innervation is established, without which further myogenesis usually cannot continue |
+
+
+#### 8. Must-Draw Diagram: Functional Matrix and Expanding V
+
+Draw the flow chart: functional cranial component, dividing into skeletal unit (micro, macro) and functional matrix (periosteal, capsular), and beside it the V of the mandible with deposition on the inner side and resorption on the outer side. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sutural versus Cartilaginous versus Functional Matrix Theory (OAS Reference, p34-36)
+
+| Feature | Sutural | Cartilaginous | Functional Matrix |
+| --- | --- | --- | --- |
+| Author | Sicher | James Scott | Melvin Moss |
+| Primary control | Sutures | Cartilage and periosteum | Non-skeletal tissues, organs, functioning spaces |
+| Sutures | Primary | Only secondary | Secondary, compensatory |
+| Maxilla | Paired parallel sutures push it forwards | Nasal septal cartilage is the pacemaker | Passive translation as the oro-facial capsule expands |
+
+
+##### Periosteal versus Capsular Matrix (OAS Reference, p36)
+
+| Feature | Periosteal | Capsular |
+| --- | --- | --- |
+| Action | Direct, active | Indirect, passive |
+| Change | Transformation: size and shape | Translation: position in space |
+| Deposition and resorption | Yes | No |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flow chart of Moss' functional cranial component; Enlow's expanding V.
+
+
+### High-Yield Viva Voce Pearls
+- State the genetic theory. (Answer: All growth is controlled by genetic influence and is pre-planned [p34].)
+- Who proposed the sutural theory? (Answer: Sicher [p34].)
+- Give three points against the sutural theory. (Answer: Transplanted sutures do not grow; growth occurs in untreated cleft palate without sutures; microcephaly and hydrocephaly raise doubts [p34].)
+- Who proposed the cartilaginous theory? (Answer: James Scott [p34].)
+- What is the pacemaker for growth of the naso-maxillary complex per Scott? (Answer: The nasal septal cartilage [p35].)
+- How does Scott view the mandible? (Answer: As the diaphysis of a long bone bent into a horse-shoe, with the condyles representing half an epiphyseal plate at each end [p35].)
+- What did the rabbit experiments show? (Answer: Removal of the nasal septal cartilage retarded mid-face development [p35].)
+- Who proposed the functional matrix concept and on whose work? (Answer: Melvin Moss, on Van der Klaaus' functional cranial component [p35].)
+- What is a functional cranial component? (Answer: All the tissues, organs, spaces and skeletal parts necessary to carry out a given function: functional matrix plus skeletal unit [p35].)
+- Name the micro-skeletal units of the mandible. (Answer: Alveolar, angular, condylar, gonial, mental, coronoid and basal [p35-36].)
+- Name the micro-skeletal units of the maxilla. (Answer: Orbital, pneumatic, palatal and basal [p36].)
+- Example of a macro-skeletal unit? (Answer: The entire endocranial surface of the calvarium [p36].)
+- Transformation versus translation? (Answer: Transformation is change in size and shape by periosteal matrices; translation is movement in space by capsular matrices [p36].)
+- What are the covers of the neuro-cranial and oro-facial capsules? (Answer: Skin and dura mater; skin and mucosa [p36].)
+- Name van Limborgh's five factors. (Answer: Intrinsic genetic, local epigenetic, general epigenetic, local environmental, general environmental [p36-37].)
+- What controls chondrocranial growth per van Limborgh? (Answer: Mainly intrinsic genetic factors [p37].)
+- State Enlow's V principle. (Answer: Bones with a V shaped pattern grow towards the wide ends of the V, with deposition on the inner side and resorption on the outer surface [p37].)
+- What is the counterpart of the breadth of the ramus? (Answer: The middle cranial fossa [p37].)
+- What is the counterpart of the maxillary tuberosity? (Answer: The lingual tuberosity [p37].)
+- Name the three types of neurotrophism. (Answer: Neuro-epithelial, neuro-visceral and neuro-muscular [p38].)
 
 
 ---
@@ -16693,7 +17433,25 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Monobloc / activator / function regulator | Robin 1902 / Anderson 1910 / Frankel 1969 - 1973 | p24 |
 
 
-#### 2. Master Classification Matrix (Chapter 6)
+#### 2. Growth: General Principles (Chapter 2)
+
+| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Growth (Krogman / Moyers) | Size, proportion, progressive complexity / quantitative aspect of biologic development per unit of time | p25 |
+| Development (Todd) | Progress towards maturity | p26 |
+| Growth spurts | Before birth; 1 year; boys 8-11, girls 7-9; boys 14-16, girls 11-13 | p27 |
+| Scammon | Lymphoid almost 200%; neural 6-7 years; general S shaped; genital at puberty | p28 |
+| Head share of body length | 50%, 30%, 12% | p28 |
+| Vital staining | Belchier, alizarin | p30 |
+| Implants | Bjork 1969; tantalum 1.5 x 0.5 mm | p31 |
+| Organic matter in bone | 32 - 36% | p32 |
+| Displacement | Primary: own growth; secondary: adjacent bone | p33 |
+| Theories | Sicher sutural; Scott cartilaginous; Moss functional matrix; van Limborgh 1970 | p34-36 |
+| Periosteal / capsular matrix | Transformation / translation | p36 |
+| Enlow | Expanding V; counterpart principle | p37 |
+
+
+#### 3. Master Classification Matrix (Chapter 6)
 
 | Grouping | Author / Source | Types | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
@@ -16705,7 +17463,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | **Six keys** | Andrews (1970s; Am J Orthod 1972) | Molar relation, angulation, inclination, no rotation, tight contacts, curve of Spee | 120 models; Spee not more than 1.5 mm |
 
 
-#### 3. Master Classification Matrix (Chapter 7)
+#### 4. Master Classification Matrix (Chapter 7)
 
 | Classification | Author | Classes / Categories | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
@@ -16718,7 +17476,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | **Ackerman-Profitt** | Ackerman and Profitt (1960 as printed) | Alignment, profile, type, class, bite depth | Venn diagram (p97) |
 
 
-#### 4. Class II Division 1 versus Division 2 (Table 1, p93)
+#### 5. Class II Division 1 versus Division 2 (Table 1, p93)
 
 | Feature | Division 1 | Division 2 |
 | :--- | :--- | :--- |
@@ -16733,7 +17491,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Malar process | Not prominent | Prominent |
 
 
-#### 5. High-Yield Numbers
+#### 6. High-Yield Numbers
 
 | Item | Value | Page |
 | :--- | :--- | :--- |
@@ -16750,7 +17508,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Drawbacks of Angle | 7 (a to g) | p93-94 |
 
 
-#### 6. Orthodontic Diagnosis (Chapter 11)
+#### 7. Orthodontic Diagnosis (Chapter 11)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16775,7 +17533,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Cineradiography | 240 frames per second | p160 |
 
 
-#### 7. Cephalometrics (Chapter 12)
+#### 8. Cephalometrics (Chapter 12)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16795,7 +17553,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |
 
 
-#### 8. Skeletal Maturity Indicators (Chapter 13)
+#### 9. Skeletal Maturity Indicators (Chapter 13)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16813,7 +17571,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |
 
 
-#### 9. Model Analysis (Chapter 14)
+#### 10. Model Analysis (Chapter 14)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16830,7 +17588,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |
 
 
-#### 10. Biology of Tooth Movement (Chapter 15)
+#### 11. Biology of Tooth Movement (Chapter 15)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16849,7 +17607,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |
 
 
-#### 11. Mechanics of Tooth Movement (Chapter 16)
+#### 12. Mechanics of Tooth Movement (Chapter 16)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16864,7 +17622,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |
 
 
-#### 12. Anchorage (Chapter 17)
+#### 13. Anchorage (Chapter 17)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16880,7 +17638,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |
 
 
-#### 13. Age Factor in Orthodontics (Chapter 18)
+#### 14. Age Factor in Orthodontics (Chapter 18)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16892,7 +17650,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |
 
 
-#### 14. Preventive Orthodontics (Chapter 19)
+#### 15. Preventive Orthodontics (Chapter 19)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16913,7 +17671,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |
 
 
-#### 15. Interceptive Orthodontics (Chapter 20)
+#### 16. Interceptive Orthodontics (Chapter 20)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16934,7 +17692,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |
 
 
-#### 16. Methods of Gaining Space (Chapter 21)
+#### 17. Methods of Gaining Space (Chapter 21)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16950,7 +17708,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |
 
 
-#### 17. Arch Expansion (Chapter 22)
+#### 18. Arch Expansion (Chapter 22)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16971,7 +17729,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |
 
 
-#### 18. Extractions (Chapter 23)
+#### 19. Extractions (Chapter 23)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16989,7 +17747,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |
 
 
-#### 19. Orthodontic Appliances: General Concepts (Chapter 24)
+#### 20. Orthodontic Appliances: General Concepts (Chapter 24)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17001,7 +17759,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |
 
 
-#### 20. Removable Appliances (Chapter 25)
+#### 21. Removable Appliances (Chapter 25)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17019,7 +17777,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |
 
 
-#### 21. Fixed Appliances (Chapter 26)
+#### 22. Fixed Appliances (Chapter 26)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17037,7 +17795,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |
 
 
-#### 22. Myofunctional Appliances (Chapter 27)
+#### 23. Myofunctional Appliances (Chapter 27)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17058,7 +17816,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |
 
 
-#### 23. Orthopaedic Appliances (Chapter 28)
+#### 24. Orthopaedic Appliances (Chapter 28)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17074,7 +17832,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |
 
 
-#### 24. Treatment Planning (Chapter 29)
+#### 25. Treatment Planning (Chapter 29)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17090,7 +17848,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |
 
 
-#### 25. Common Malocclusions (Chapter 30)
+#### 26. Common Malocclusions (Chapter 30)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17107,7 +17865,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |
 
 
-#### 26. Class II Malocclusion (Chapter 31)
+#### 27. Class II Malocclusion (Chapter 31)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17122,7 +17880,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |
 
 
-#### 27. Class III Malocclusion (Chapter 32)
+#### 28. Class III Malocclusion (Chapter 32)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17135,7 +17893,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgery | Le Fort I advancement; mandibular set back | p432 |
 
 
-#### 28. Open Bite (Chapter 33)
+#### 29. Open Bite (Chapter 33)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17150,7 +17908,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |
 
 
-#### 29. Crossbite (Chapter 34)
+#### 30. Crossbite (Chapter 34)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17166,7 +17924,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |
 
 
-#### 30. Deep Bite (Chapter 35)
+#### 31. Deep Bite (Chapter 35)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17180,7 +17938,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |
 
 
-#### 31. Cleft Lip and Palate (Chapter 36)
+#### 32. Cleft Lip and Palate (Chapter 36)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17197,7 +17955,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |
 
 
-#### 32. Surgical Orthodontics (Chapter 37)
+#### 33. Surgical Orthodontics (Chapter 37)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17213,7 +17971,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |
 
 
-#### 33. Retention and Relapse (Chapter 38)
+#### 34. Retention and Relapse (Chapter 38)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17229,7 +17987,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |
 
 
-#### 34. Lab Procedures (Chapter 39)
+#### 35. Lab Procedures (Chapter 39)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17246,7 +18004,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |
 
 
-#### 35. Genetics in Orthodontics (Chapter 40)
+#### 36. Genetics in Orthodontics (Chapter 40)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17262,7 +18020,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Commonest genetic study | Pedigree | p508 |
 
 
-#### 36. Computers in Orthodontics (Chapter 41)
+#### 37. Computers in Orthodontics (Chapter 41)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17277,7 +18035,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | NMR | No ionizing radiation, no dye, images through bone | p519 |
 
 
-#### 37. Adult Orthodontics (Chapter 42)
+#### 38. Adult Orthodontics (Chapter 42)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |

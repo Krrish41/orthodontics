@@ -3052,6 +3052,101 @@ def _svg_ch01_history():
     return "".join(parts)
 
 
+def _svg_ch02_scammon():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>',
+             _title(820, "SCAMMON'S GROWTH CURVE AND CEPHALO-CAUDAL GRADIENT (OAS p28-29)"), _panel(24, 48, 440, 412, "PERCENTAGE OF ADULT SIZE AGAINST AGE")]
+    parts.append('<path d="M84 90 L84 400 L444 400" fill="none" stroke="#94a3b8" stroke-width="1.8"/><path d="M84 250 L440 250" stroke="#475569" stroke-dasharray="4,4"/>')
+    parts.append(_lines(76, 104, ["200%"], anchor="end", size=10.4) + _lines(76, 254, ["100%"], anchor="end", size=10.4) + _lines(76, 404, ["0"], anchor="end", size=10.4))
+    parts.append(_lines(90, 420, ["Birth"], size=10.4) + _lines(260, 420, ["10 years"], anchor="middle", size=10.4) + _lines(424, 420, ["20 years"], anchor="middle", size=10.4))
+    for d, c in (("M84 400 C130 330 170 260 200 170 C222 100 262 92 290 150 C320 215 370 245 424 250", "#34d399"),
+                 ("M84 400 C104 300 134 254 210 250 L424 250", "#7dd3fc"),
+                 ("M84 400 C104 350 130 330 180 322 C250 316 290 310 320 290 C350 262 380 252 424 250", "#fbbf24"),
+                 ("M84 400 C110 388 180 384 270 382 C320 378 350 320 370 290 C385 262 400 252 424 250", "#fb7185")):
+        parts.append(f'<path d="{d}" fill="none" stroke="{c}" stroke-width="2.6"/>')
+    parts.append(_lines(150, 138, ["Lymphoid"], colour="#34d399", size=11.5) + _lines(108, 240, ["Neural"], colour="#7dd3fc", size=11.5) + _lines(190, 344, ["General (S shaped)"], colour="#fbbf24", size=11.5) + _lines(180, 374, ["Genital"], colour="#fb7185", size=11.5))
+    parts.append(_lines(244, 444, ["Lymphoid nears 200%, then involutes by about 18 years"], anchor="middle", size=10.6))
+    parts.append(_panel(476, 48, 320, 412, "HEAD AS A SHARE OF BODY LENGTH"))
+    for x, pct, t in ((530, 0.50, ["3rd month", "intra-uterine", "50%"]), (636, 0.30, ["Birth", "", "30%"]), (742, 0.12, ["Adult", "", "12%"])):
+        H, y0 = 220, 90
+        h = H * pct
+        parts.append(f'<ellipse cx="{x}" cy="{y0 + h / 2:.1f}" rx="{min(32, h * 0.4):.1f}" ry="{h / 2:.1f}" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.8"/>')
+        leg = {0.50: 0.18, 0.30: 0.33, 0.12: 0.50}[pct] * H
+        top, bot = y0 + h, y0 + H - leg
+        parts.append(f'<rect x="{x - 16}" y="{top:.1f}" width="32" height="{bot - top:.1f}" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/><path d="M{x - 9} {bot:.1f} L{x - 10} {y0 + H} M{x + 9} {bot:.1f} L{x + 10} {y0 + H}" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>')
+        parts.append(_lines(x, 336, t, anchor="middle", size=10.8))
+    parts.append(_arrow(560, 392, 712, 392) + _lines(636, 414, ["Growth increases from head towards the feet", "Adult lower limbs: almost 50% of body length"], anchor="middle", size=10.6))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch02_implants():
+    parts = [_SVG_OPEN.format(w=820, h=490), '<rect width="820" height="490" fill="#0b1329" rx="12"/>', _title(820, "METHODS OF STUDYING GROWTH: BJORK'S IMPLANT SITES (OAS p30-32)"),
+             _panel(24, 48, 252, 260, "MAXILLA, FRONT"), _panel(284, 48, 252, 260, "PALATE"), _panel(544, 48, 252, 260, "MANDIBLE, RIGHT SIDE")]
+    dot = lambda x, y, n: f'<circle cx="{x}" cy="{y}" r="8" fill="#fbbf24"/><text x="{x}" y="{y + 4}" fill="#0b1329" font-size="10.5" font-weight="700" text-anchor="middle">{n}</text>'
+    parts.append('<path d="M62 120 L112 108 Q128 88 150 88 Q172 88 188 108 L238 120 L226 160 L198 176 L196 214 L104 214 L102 176 L74 160 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/><path d="M150 112 L134 158 L166 158 Z" fill="#0b1329" stroke="#94a3b8"/>')
+    parts.append("".join(f'<rect x="{106 + k * 11}" y="214" width="10" height="16" rx="3" fill="#13223e" stroke="#94a3b8"/>' for k in range(8)))
+    parts.append(dot(150, 174, 2) + dot(88, 146, 3) + dot(212, 146, 3))
+    parts.append(_lines(150, 258, ["2. Below the anterior nasal spine", "3. Either side of the zygomatic process"], anchor="middle", size=10.4))
+    parts.append('<path d="M326 218 Q322 96 410 92 Q498 96 494 218 L470 218 Q474 120 410 118 Q346 120 350 218 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M350 218 Q346 120 410 118 Q474 120 470 218 Z" fill="#101a33" stroke="#64748b"/><path d="M410 122 L410 216" stroke="#64748b" stroke-dasharray="3,3"/>')
+    parts.append(dot(432, 134, 1) + dot(464, 180, 4))
+    parts.append(_lines(410, 246, ["1. Behind the deciduous canines", "4. Border of hard palate and alveolar", "process, medial to the first molar"], anchor="middle", size=10.4))
+    parts.append('<path d="M586 92 Q598 82 606 96 L618 132 L634 104 L648 104 L652 160 L758 160 Q772 172 764 198 Q758 218 736 218 L620 218 Q600 212 596 180 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/>')
+    parts.append("".join(f'<rect x="{654 + k * 13}" y="146" width="12" height="16" rx="3" fill="#13223e" stroke="#94a3b8"/>' for k in range(8)))
+    parts.append(dot(752, 196, 1) + dot(718, 204, 2) + dot(690, 204, 2) + dot(618, 158, 3))
+    parts.append(_lines(670, 246, ["1. Symphysis, midline, below root tips", "2. Two pins in the body, below premolars", "3. Ramus, at the occlusal level"], anchor="middle", size=10.4))
+    parts.append(_card(24, 322, 252, 148, "IMPLANTS", ["Bjork, 1969", "Tantalum", "1.5 mm long", "0.5 mm in diameter"], size=10.8, step=22))
+    parts.append(_card(284, 322, 252, 148, "VITAL DYES", ["Alizarin Red 5, Acid Alizarin Blue", "Trypon Blue, tetracycline", "Lead acetate", "Belchier: madder plant"], size=10.8, step=22))
+    parts.append(_card(544, 322, 252, 148, "OTHER METHODS", ["Biometric tests", "Radioisotopes: Tc, Ca, K", "Cephalometry; hand-wrist X-ray", "Natural markers", "Comparative anatomy"], size=10.8, step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch02_bone():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>', _title(820, "CORTICAL DRIFT, DISPLACEMENT AND OSTEOGENESIS (OAS p32-34)"),
+             _panel(24, 48, 252, 200, "CORTICAL DRIFT"), _panel(284, 48, 252, 200, "PRIMARY DISPLACEMENT"), _panel(544, 48, 252, 200, "SECONDARY DISPLACEMENT")]
+    parts.append('<rect x="104" y="92" width="50" height="104" fill="none" stroke="#64748b" stroke-dasharray="4,3"/><rect x="128" y="92" width="50" height="104" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/>')
+    for k in range(5):
+        y = 106 + k * 20
+        parts.append(_lines(188, y + 4, ["+"], colour="#34d399", size=15) + _lines(90, y + 4, ["-"], colour="#fb7185", size=16))
+    parts.append(_arrow(204, 142, 258, 142) + _lines(150, 218, ["Resorption (-) on one side, deposition (+)", "on the other: moves to the depositing side"], anchor="middle", size=10.2, step=16))
+    mx = '<path d="M{a} 120 L{b} 112 L{c} 132 L{d} 172 L{e} 178 L{a} 172 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/>'
+    parts.append('<path d="M312 104 Q340 88 372 98 L366 176 L352 176 L348 128 Z" fill="#2e1065" stroke="#a78bfa" stroke-width="1.6"/>' + mx.format(a=392, b=440, c=474, d=478, e=470))
+    parts.append("".join(_lines(377, 126 + k * 17, ["+"], colour="#34d399", size=15) for k in range(4)) + _arrow(484, 156, 520, 182) + _lines(410, 212, ["Own growth at the tuberosity", "Forward and downward"], anchor="middle", size=10.4, step=16))
+    parts.append('<path d="M566 104 Q600 86 640 98 L634 176 L620 176 L614 128 Z" fill="#2e1065" stroke="#a78bfa" stroke-width="1.6"/>' + "".join(_lines(586 + k * 16, 108 + (k % 2) * 6, ["+"], colour="#34d399", size=15) for k in range(3)) + mx.format(a=646, b=694, c=728, d=732, e=724))
+    parts.append(_arrow(738, 156, 776, 182) + _lines(670, 212, ["Growth of the cranial base pushes it", "Forward and downward"], anchor="middle", size=10.4, step=16))
+    for y, t, st in ((262, "ENDOCHONDRAL", (["Mesenchyme", "condenses"], ["Hyaline", "cartilage"], ["Matrix calcifies:", "alkaline", "phosphatase"], ["Cells die:", "primary areolae"], ["Vessels invade:", "secondary", "areolae"], ["Osteoblasts,", "osteoid,", "bone lamella"])),
+                     (390, "INTRA-MEMBRANOUS", (["Mesenchyme", "aggregates"], ["Collagen", "bundles"], ["Osteoblasts:", "basophilic", "cytoplasm"], ["Osteoid round", "the fibers"], ["Calcium salts:", "bone lamella"], ["Entrapped cells", "= osteocytes"]))):
+        parts.append(_panel(24, y, 772, 114, t))
+        for k, s in enumerate(st):
+            x = 38 + k * 126
+            parts.append(_flow_box(x, y + 38, 110, 60, s, size=10.4))
+            if k:
+                parts.append(_arrow(x - 16, y + 68, x - 1, y + 68))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch02_theories():
+    parts = [_SVG_OPEN.format(w=820, h=560), '<rect width="820" height="560" fill="#0b1329" rx="12"/>', _title(820, "THEORIES OF GROWTH: MOSS, ENLOW AND VAN LIMBORGH (OAS p34-38)"),
+             _panel(24, 48, 516, 300, "FUNCTIONAL MATRIX CONCEPT (MELVIN MOSS)"), _panel(552, 48, 244, 300, "ENLOW'S EXPANDING V")]
+    parts.append('<path d="M282 114 L282 128 L152 128 L152 142 M282 128 L412 128 L412 142 M152 174 L152 188 L94 188 L94 202 M152 188 L214 188 L214 202 M412 174 L412 188 L348 188 L348 202 M412 188 L472 188 L472 202" fill="none" stroke="#a78bfa" stroke-width="1.5"/>')
+    parts.append(_flow_box(172, 80, 220, 34, ["Functional cranial component"], fill="#4c1d95", size=11.5) + _flow_box(82, 142, 140, 32, ["Skeletal unit"], size=11.2) + _flow_box(342, 142, 140, 32, ["Functional matrix"], size=11.2))
+    parts.append(_flow_box(38, 202, 112, 72, ["MICRO", "Alveolar, condylar,", "angular, coronoid..."], size=10) + _flow_box(158, 202, 112, 72, ["MACRO", "Endocranial surface", "of the calvarium"], size=10))
+    parts.append(_flow_box(292, 202, 112, 72, ["PERIOSTEAL", "Direct, active", "Muscles, vessels"], size=10, stroke="#34d399") + _flow_box(414, 202, 114, 72, ["CAPSULAR", "Indirect, passive", "Two capsules"], size=10, stroke="#fbbf24"))
+    parts.append(_lines(348, 296, ["TRANSFORMATION", "Size and shape", "Deposition, resorption"], anchor="middle", size=10.2, step=16, colour="#34d399") + _lines(472, 296, ["TRANSLATION", "Position in space", "Capsule expands"], anchor="middle", size=10.2, step=16, colour="#fbbf24"))
+    parts.append(_lines(152, 300, ["Bone is secondary: it responds", "to non-skeletal tissues"], anchor="middle", size=10.4))
+    parts.append('<path d="M594 104 L674 280 L754 104 L728 104 L674 232 L620 104 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/>')
+    for k in range(4):
+        parts.append(_lines(634 + k * 9, 128 + k * 22, ["+"], colour="#34d399", size=15) + _lines(706 - k * 9, 128 + k * 22, ["+"], colour="#34d399", size=15))
+        parts.append(_lines(592 + k * 13, 150 + k * 28, ["-"], colour="#fb7185", size=16) + _lines(750 - k * 13, 150 + k * 28, ["-"], colour="#fb7185", size=16))
+    parts.append(_arrow(607, 100, 600, 78) + _arrow(741, 100, 748, 78) + _lines(674, 306, ["Inner side deposits (+), outer resorbs (-)", "Moves towards the wide ends"], anchor="middle", size=10.2, step=17))
+    parts.append(_card(24, 360, 250, 182, "SICHER AND SCOTT", ["SICHER: sutures are primary", "Against: transplanted suture stops;", "growth in cleft palate; hydrocephaly", "", "SCOTT: cartilage is primary", "Nasal septum is the pacemaker", "Condyles as epiphyseal plates"], size=10.3, step=19))
+    parts.append(_card(284, 360, 250, 182, "VAN LIMBORGH, 1970", ["1. Intrinsic genetic", "2. Local epigenetic (brain, eyes)", "3. General epigenetic (hormones)", "4. Local environmental (habits)", "5. General environmental (nutrition)"], size=10.5, step=25))
+    parts.append(_card(544, 360, 252, 182, "ENLOW'S COUNTERPARTS", ["Nasomaxilla: anterior cranial fossa", "Pharyngeal space: middle fossa", "Middle fossa: breadth of ramus", "Maxillary arch: mandibular arch", "Bony maxilla: corpus of mandible", "Tuberosity: lingual tuberosity"], size=10.4, step=22))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3236,6 +3331,14 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch01_triad()
     if "intro_ch01_history_of_orthodontics" in ch_id:
         return _svg_ch01_history()
+    if "growth_ch02_definitions_factors_concepts" in ch_id:
+        return _svg_ch02_scammon()
+    if "growth_ch02_methods_of_studying_growth" in ch_id:
+        return _svg_ch02_implants()
+    if "growth_ch02_bone_growth_osteogenesis" in ch_id:
+        return _svg_ch02_bone()
+    if "growth_ch02_theories_of_growth" in ch_id:
+        return _svg_ch02_theories()
     return ""
 
 
@@ -3603,6 +3706,22 @@ LAYMAN_ANALOGIES = {
     "intro_ch01_history_of_orthodontics": {
         "title": "The Crowded Bus",
         "analogy": "Angle met a crowded bus by making the bus bigger (arch expansion); Case asked a few passengers to get down (extraction). The argument over which is right shaped the whole speciality."
+    },
+    "growth_ch02_definitions_factors_concepts": {
+        "title": "Four Shops on One Street",
+        "analogy": "Scammon's tissues are four shops: the clinic (lymphoid) overstaffs during the epidemic of childhood and later lays people off; the school (neural) is built first and finished early; the grocery (general) grows in two bursts; the wedding hall (genital) stays shut until puberty."
+    },
+    "growth_ch02_methods_of_studying_growth": {
+        "title": "Following One Child or Photographing the Whole School",
+        "analogy": "A longitudinal study photographs one child every birthday; a cross-sectional study photographs the whole school on one day. The first shows how that child grew, the second is quick but mixes different children."
+    },
+    "growth_ch02_bone_growth_osteogenesis": {
+        "title": "Moving a Wall or Moving the House",
+        "analogy": "Cortical drift is bricks added on one side of a wall and removed from the other, so the wall creeps along. Displacement is the whole house being pushed: by its own extension (primary) or by the neighbour's extension (secondary)."
+    },
+    "growth_ch02_theories_of_growth": {
+        "title": "Balloon Inside a Jacket",
+        "analogy": "In Moss' view the skull is the jacket and the brain is the balloon. The jacket does not decide to grow; it is carried outward as the balloon expands (capsular matrix), while its pockets are pulled into shape by whatever tugs on them (periosteal matrix)."
     },
 }
 
@@ -4241,5 +4360,34 @@ FLASHCARDS = {
         {"q": "Cephalometric radiography?", "a": "Broadbent and Hofarath, 1931 (p23)."},
         {"q": "Acid etch technique?", "a": "Buonocore, 1955 (p23)."},
         {"q": "Monobloc?", "a": "Pierre Robin, 1902 (p24)."}
+    ],
+    "growth_ch02_definitions_factors_concepts": [
+        {"q": "Moyers' definition of growth?", "a": "Quantitative aspect of biologic development per unit of time (p25)."},
+        {"q": "Todd's definition of development?", "a": "Progress towards maturity (p26)."},
+        {"q": "Pre-pubertal spurt?", "a": "Boys 14-16, girls 11-13 years (p27)."},
+        {"q": "Tissue that reaches almost 200% of adult size?", "a": "Lymphoid (p28)."},
+        {"q": "Head share of body length: 3rd IU month, birth, adult?", "a": "50%, 30%, 12% (p28)."}
+    ],
+    "growth_ch02_methods_of_studying_growth": [
+        {"q": "Who introduced growth implants?", "a": "Bjork, 1969 (p31)."},
+        {"q": "Implant size and metal?", "a": "1.5 mm by 0.5 mm, tantalum (p31)."},
+        {"q": "Five vital dyes?", "a": "Alizarin Red 5, Acid Alizarin Blue, Trypon Blue, tetracycline, lead acetate (p30)."},
+        {"q": "Crudest growth data?", "a": "Opinion (p29)."},
+        {"q": "Natural markers?", "a": "Nutrient canals, lines of arrested growth, trabeculae (p32)."}
+    ],
+    "growth_ch02_bone_growth_osteogenesis": [
+        {"q": "Define cortical drift.", "a": "Growth movement towards the depositing surface (p33)."},
+        {"q": "Primary displacement?", "a": "Due to the bone's own growth (p33)."},
+        {"q": "Secondary displacement?", "a": "Due to growth of an adjacent bone (p33)."},
+        {"q": "Enzyme that calcifies cartilage matrix?", "a": "Alkaline phosphatase (p34)."},
+        {"q": "Osteocytes?", "a": "Osteoblasts entrapped between two lamellae (p34)."}
+    ],
+    "growth_ch02_theories_of_growth": [
+        {"q": "Sutural theory?", "a": "Sicher (p34)."},
+        {"q": "Cartilaginous theory?", "a": "James Scott; nasal septum as pacemaker (p34-35)."},
+        {"q": "Periosteal matrix produces?", "a": "Transformation (p36)."},
+        {"q": "Capsular matrix produces?", "a": "Translation (p36)."},
+        {"q": "van Limborgh's theory?", "a": "Multi-factorial, 1970 (p36)."},
+        {"q": "Counterpart of the nasomaxillary complex?", "a": "Anterior cranial fossa (p37)."}
     ],
 }
