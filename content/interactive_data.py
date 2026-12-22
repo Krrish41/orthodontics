@@ -1177,6 +1177,123 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "space_ch22_rme_indications_effects": {
+        "title": "Rapid Maxillary Expansion Explorer (OAS p265-273)",
+        "types": [
+            {
+                "name": "Anatomy",
+                "badge": "Mid-palatal Suture",
+                "hemodynamics": "Sphenoid | Zygomatic Buttress",
+                "summary": "Intermaxillary plus interpalatine sutures; start before ossification."
+            },
+            {
+                "name": "Indications",
+                "badge": "Posterior Crossbite",
+                "hemodynamics": "Class III | Cleft | Face Mask",
+                "summary": "Also nasal stenosis and other medical indications."
+            },
+            {
+                "name": "Contraindications",
+                "badge": "Ossified Suture",
+                "hemodynamics": "Single Tooth | Vertical Grower",
+                "summary": "Also asymmetry, poor co-operation, weak periodontium."
+            },
+            {
+                "name": "Suture Opening",
+                "badge": "Triangular",
+                "hemodynamics": "Up to 10 mm",
+                "summary": "Widest at the incisors and towards the oral cavity."
+            },
+            {
+                "name": "Teeth",
+                "badge": "Diastema",
+                "hemodynamics": "Half the Screw Opening",
+                "summary": "Closes in 3 to 5 months; posterior teeth tip buccally."
+            },
+            {
+                "name": "Nose and Mandible",
+                "badge": "45 - 60%",
+                "hemodynamics": "Down and Back Rotation",
+                "summary": "Nasal resistance falls; mandibular plane angle rises slightly."
+            }
+        ]
+    },
+    "space_ch22_rme_appliances_activation": {
+        "title": "Rapid Expander Explorer (OAS p269-274)",
+        "types": [
+            {
+                "name": "Derichsweiler",
+                "badge": "Tooth and Tissue",
+                "hemodynamics": "Wire Tags",
+                "summary": "Tags in a split acrylic plate with a central screw."
+            },
+            {
+                "name": "Hass",
+                "badge": "Tooth and Tissue",
+                "hemodynamics": "1.2 mm Wire",
+                "summary": "Buccal and lingual wires; acrylic stays off the rugae."
+            },
+            {
+                "name": "Isaacson",
+                "badge": "Tooth Borne",
+                "hemodynamics": "MINNE Expander",
+                "summary": "Coil spring compressed by a nut between lingual flanges."
+            },
+            {
+                "name": "Hyrax",
+                "badge": "Tooth Borne",
+                "hemodynamics": "Hygienic Rapid Expander",
+                "summary": "Heavy gauge wire arms soldered to the bands."
+            },
+            {
+                "name": "Bonded",
+                "badge": "Splints",
+                "hemodynamics": "Silver-copper | Acrylic",
+                "summary": "Bonded with glass ionomer or other adhesive after etching."
+            },
+            {
+                "name": "Activation",
+                "badge": "0.18 mm per Turn",
+                "hemodynamics": "Timms | Zimring and Isaacson",
+                "summary": "Retain not less than 3 - 6 months."
+            }
+        ]
+    },
+    "space_ch22_slow_expansion": {
+        "title": "Slow Expansion Explorer (OAS p274-276)",
+        "types": [
+            {
+                "name": "Principle",
+                "badge": "0.5-1 mm / Week",
+                "hemodynamics": "2-4 Pounds | 2-5 Months",
+                "summary": "More physiologic; lesser chance of relapse."
+            },
+            {
+                "name": "Jack Screw",
+                "badge": "Smaller Pitch",
+                "hemodynamics": "Removable Plate",
+                "summary": "Spread out activation schedule."
+            },
+            {
+                "name": "Coffin Spring",
+                "badge": "1.25 mm Omega",
+                "hemodynamics": "Removable",
+                "summary": "Pulled apart manually or with three prong pliers."
+            },
+            {
+                "name": "Quad Helix",
+                "badge": "0.038 inch",
+                "hemodynamics": "Four Helices",
+                "summary": "Expands the arch and rotates molars."
+            },
+            {
+                "name": "Fixed Mechanotherapy",
+                "badge": "Mild Expansion",
+                "hemodynamics": "Expanded Arch Wire | TPA",
+                "summary": "Quad helix may be added."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -1298,6 +1415,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "A disc abrasive on one side only is run between crowded lower incisors with a small space deficiency.",
         "diagnosis": "Proximal stripping (reproximation) with a safe sided carborundum disc.",
         "viva_pearl": "Only for 0 - 2.5 mm, not more than 50% of enamel, with fluoride afterwards (p257-258)."
+    },
+    {
+        "id": "spot_ch22_diastema",
+        "title": "Midline Gap Appearing During Screw Activation",
+        "clue": "Child wearing a banded palatal screw appliance develops a gap between the upper central incisors within days.",
+        "diagnosis": "Separation of the mid-palatal suture in rapid maxillary expansion.",
+        "viva_pearl": "About half the screw opening; closes in 3 to 5 months by trans-septal fibre traction (p268)."
+    },
+    {
+        "id": "spot_ch22_quad_helix",
+        "title": "Palatal Wire With Four Coils Soldered to Molar Bands",
+        "clue": "Fixed 0.038 inch palatal wire with two anterior and two posterior coils and long arms along the buccal teeth.",
+        "diagnosis": "Quad helix.",
+        "viva_pearl": "Slow expansion and molar rotation; can split the suture in the deciduous and early mixed dentition (p275)."
+    },
+    {
+        "id": "spot_ch22_hyrax",
+        "title": "Metal Screw With Wire Arms and No Acrylic",
+        "clue": "Midline screw joined by heavy wires to bands on the first premolars and first molars, palate uncovered.",
+        "diagnosis": "Hyrax expander (Hygienic Rapid Expander).",
+        "viva_pearl": "Tooth borne; one 90 degree turn gives 0.18 mm (p270, p272)."
     },
 ]
 
@@ -1449,6 +1587,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Extra-oral", "Head gear with face bow", "Intermittent, needs co-operation, prolonged treatment"],
             ["Intra-oral", "Sagittal, magnets, coil springs, pendulum", "Continuous effect; Nance button for anchorage"]
+        ]
+    },
+    {
+        "id": "comp_slow_rapid",
+        "title": "Slow versus Rapid Expansion (OAS p274)",
+        "table": [
+            ["Slow", "0.5-1 mm per week; 2-4 pounds; 2-5 months", "Mostly dental, any age, lesser chance of relapse"],
+            ["Rapid", "10-20 pounds; 1-2 weeks", "Skeletal, before fusion of the suture, more chance of relapse"]
+        ]
+    },
+    {
+        "id": "comp_coffin_quad",
+        "title": "Coffin Spring versus Quad Helix (OAS p274-275)",
+        "table": [
+            ["Coffin spring", "Omega shaped 1.25 mm wire in acrylic", "Removable"],
+            ["Quad helix", "0.038 inch wire with four helices", "Fixed to first molar bands; also rotates molars"]
         ]
     },
 ]

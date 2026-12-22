@@ -1318,6 +1318,113 @@ def _svg_ch21_distalization():
     return "".join(parts)
 
 
+def _svg_ch22_effects():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">RAPID MAXILLARY EXPANSION: TRIANGULAR SPLIT &amp; EFFECTS (OAS p267-268)</text>',
+             _panel(24, 48, 250, 280, "OCCLUSAL VIEW"), _panel(286, 48, 250, 280, "FRONTAL VIEW"), _panel(548, 48, 248, 280, "ANCHOR MOLARS")]
+    # occlusal: two halves rotated about the posterior end
+    for s in (-1, 1):
+        g = [f'<path d="M149 88 Q{149 + s * 84} 96 {149 + s * 92} 262 L149 262 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>']
+        for k in range(6):
+            import math
+            a = math.radians(10 + k * 15)
+            g.append(f'<circle cx="{149 + s * 76 * math.sin(a):.1f}" cy="{262 - 160 * math.cos(a):.1f}" r="{7 if k < 3 else 9}" fill="#0b1329" stroke="#94a3b8" stroke-width="1.3"/>')
+        parts.append(f'<g transform="rotate({s * 7} 149 262)">{"".join(g)}</g>')
+    parts.append('<path d="M149 262 L128 90 L170 90 Z" fill="#f59e0b" opacity="0.45"/>')
+    parts.append(_lines(149, 288, ["Widest at the incisors,", "narrow posteriorly"], size=10, step=16, anchor="middle"))
+    # frontal: halves pivot near the fronto-maxillary suture
+    for s in (-1, 1):
+        parts.append(f'<g transform="rotate({s * -7} 411 96)"><path d="M{411 + s * 4} 108 L{411 + s * 40} 100 L{411 + s * 62} 150 L{411 + s * 66} 218 L{411 + s * 50} 236 L{411 + s * 40} 212 Q{411 + s * 26} 196 {411 + s * 2} 194 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>'
+                     f'<rect x="{411 + s * 52 - 9}" y="234" width="18" height="26" rx="4" fill="#0b1329" stroke="#94a3b8" stroke-width="1.4"/></g>')
+    parts.append('<path d="M411 96 L396 212 L426 212 Z" fill="#f59e0b" opacity="0.45"/><circle cx="411" cy="92" r="5" fill="#f87171"/><text x="424" y="90" fill="#fca5a5" font-size="9">Fronto-maxillary suture</text>')
+    parts.append(_lines(411, 288, ["Widest towards the oral cavity,", "narrow at the nasal aspect"], size=10, step=16, anchor="middle"))
+    parts.append(_side_molar(576, 130, 50) + f'<g transform="rotate(16 728 170)">{_side_molar(702, 130, 50, colour="#f87171")}</g>')
+    parts.append('<path d="M634 166 L680 166" stroke="#f59e0b" stroke-width="2.5"/><path d="M678 160 L690 166 L678 172 Z" fill="#f59e0b"/>')
+    parts.append(_lines(601, 226, ["Before"], size=10, anchor="middle") + _lines(726, 226, ["Buccal tipping"], size=10, anchor="middle"))
+    parts.append(_lines(672, 262, ["Limited extrusion as well:", "mandible rotates down and back"], size=10, step=16, anchor="middle"))
+    parts.append(_panel(24, 342, 772, 112, "NUMBERS"))
+    parts.append(_lines(50, 386, ["Up to 10 mm; 0.2 to 0.5 mm per day", "Diastema = about half the screw opening", "Diastema closes in 3 to 5 months"], size=10.5, step=20))
+    parts.append(_lines(430, 386, ["Suture growth: girls to 16, boys to 18 years (Melsen)", "Ossification range 15 - 27 years", "Nasal air flow resistance reduced by 45 - 60%"], size=10.5, step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch22_expanders():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">FIXED RAPID EXPANDERS &amp; EXPANSION SCREW (OAS p269-272)</text>']
+    names = [("DERICHSWEILER", "Wire tags into split acrylic"), ("HASS", "1.2 mm wires + split acrylic"), ("ISAACSON", "MINNE coil spring, no acrylic"), ("HYRAX", "Screw with heavy wire arms")]
+    for i, (n, sub) in enumerate(names):
+        px = 24 + i * 196
+        cx = px + 92
+        parts.append(_panel(px, 48, 184, 232, n))
+        for s, k, x, y in _arch_teeth(cx, 236, 72, 138, True):
+            if k == 6:
+                continue
+            col = "#f59e0b" if k in (3, 5) else "#e2e8f0"
+            parts.append(f'<circle cx="{x}" cy="{y}" r="{7 if k < 3 else (8 if k < 5 else 11)}" fill="#13223e" stroke="{col}" stroke-width="1.6"/>')
+        x3, y3 = _tooth_xy(cx, 236, 72, 138, 1, 3)
+        x5, y5 = _tooth_xy(cx, 236, 72, 138, 1, 5)
+        d3, d5, ym = x3 - cx, x5 - cx, (y3 + y5) / 2
+        for s in (-1, 1):
+            a3, a5 = cx + s * (d3 - 9), cx + s * (d5 - 12)
+            if i in (0, 1):
+                parts.append(f'<path d="M{cx + s * 3} {ym - 14} L{cx + s * 36} {ym - 32} L{cx + s * 42} {ym + 32} L{cx + s * 3} {ym + 14} Z" fill="#f472b6" opacity="0.6"/>')
+            if i == 0:
+                parts.append(f'<path d="M{a3} {y3} L{cx + s * 32} {y3 + 8} M{a5} {y5} L{cx + s * 36} {y5 - 6}" stroke="#38bdf8" stroke-width="2.4"/>')
+            if i == 1:
+                parts.append(f'<path d="M{cx + s * 34} {y3 - 8} L{a3} {y3 - 4} L{a5} {y5 + 4} L{cx + s * 38} {y5 + 8}" fill="none" stroke="#38bdf8" stroke-width="2.2"/>'
+                             f'<path d="M{cx + s * (d3 + 10)} {y3} L{cx + s * (d5 + 13)} {y5}" stroke="#38bdf8" stroke-width="2.2"/>')
+            if i == 2:
+                parts.append(f'<path d="M{a3} {y3 - 4} L{a5} {y5 + 4}" stroke="#38bdf8" stroke-width="4"/>')
+            if i == 3:
+                parts.append(f'<path d="M{a3} {y3} L{cx + s * 14} {ym - 5} M{a5} {y5} L{cx + s * 14} {ym + 5}" stroke="#38bdf8" stroke-width="2.4"/>')
+        if i == 2:
+            half = (d3 + d5) / 2 - 12
+            n_z = 14
+            z = " ".join(f"L{cx - half + 2 * half * j / n_z:.1f} {ym + (6 if j % 2 else -6):.1f}" for j in range(1, n_z))
+            parts.append(f'<path d="M{cx - half:.1f} {ym} {z} L{cx + half:.1f} {ym}" fill="none" stroke="#f59e0b" stroke-width="2"/>')
+        else:
+            parts.append(f'<rect x="{cx - 14}" y="{ym - 9}" width="28" height="18" rx="3" fill="#cbd5e1"/><circle cx="{cx}" cy="{ym}" r="3" fill="#0b1329"/>')
+        parts.append(f'<text x="{cx}" y="268" fill="#cbd5e1" font-size="9.8" text-anchor="middle">{sub}</text>')
+    parts.append(_panel(24, 294, 300, 190, "EXPANSION SCREW"))
+    parts.append('<rect x="62" y="340" width="82" height="50" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><rect x="204" y="340" width="82" height="50" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>')
+    parts.append('<path d="M96 365 L252 365" stroke="#94a3b8" stroke-width="8" stroke-dasharray="3,2"/><circle cx="174" cy="365" r="22" fill="#334155" stroke="#f59e0b" stroke-width="2"/><circle cx="174" cy="354" r="3.5" fill="#0b1329"/><circle cx="174" cy="376" r="3.5" fill="#0b1329"/><circle cx="163" cy="365" r="3.5" fill="#0b1329"/><circle cx="185" cy="365" r="3.5" fill="#0b1329"/>')
+    parts.append(_lines(174, 420, ["Central bossing with four holes for the key", "One turn = 90 degrees = 0.18 mm", "Opposite threads: both halves move apart"], size=10, step=18, anchor="middle"))
+    parts.append(_panel(336, 294, 460, 190, "ACTIVATION &amp; RETENTION"))
+    parts.append(_lines(356, 340, ["Timms, up to 15 years: 90 degrees morning and evening", "Timms, over 15 years: 45 degrees 4 times a day", "Zimring and Isaacson, growing: 2 turns/day for 4 - 5 days, then 1/day",
+                                   "Adult: 2/day for 2 days, 1/day for 5 - 7 days, then alternate days", "Retain not less than 3 - 6 months (screw locked with cold cure acrylic)", "Key on a string round the wrist"], size=10.2, step=23))
+    parts.append('<text x="410" y="290" fill="#94a3b8" font-size="8.5" text-anchor="middle">Amber = banded first premolars and first molars</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch22_slow():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">COFFIN SPRING &amp; QUAD HELIX (OAS p274-275)</text>',
+             _panel(24, 48, 380, 300, "COFFIN SPRING (removable)"), _panel(416, 48, 380, 300, "QUAD HELIX (0.038 inch)")]
+    for cx in (214, 606):
+        parts.append(_upper_arch(cx, 312, skip=(6,)))
+    for s in (-1, 1):
+        parts.append(f'<path d="M{214 + s * 12} 170 L{214 + s * 60} 158 L{214 + s * 92} 196 L{214 + s * 92} 272 L{214 + s * 12} 286 Z" fill="#f472b6" opacity="0.5"/>')
+    parts.append('<path d="M160 214 Q160 172 184 172 Q204 176 196 214 Q184 268 214 270 Q244 268 232 214 Q224 176 244 172 Q268 172 268 214" fill="none" stroke="#38bdf8" stroke-width="3.2"/>')
+    parts.append(_lines(214, 322, ["Omega shaped 1.25 mm wire, ends in split acrylic"], size=10, anchor="middle"))
+    for s in (-1, 1):
+        x5, y5 = _tooth_xy(606, 312, 130, 220, s, 5)
+        x3, y3 = _tooth_xy(606, 312, 130, 220, s, 3)
+        x2, y2 = _tooth_xy(606, 312, 130, 220, s, 2)
+        parts.append(f'<circle cx="{606 + s * 44}" cy="176" r="9" fill="none" stroke="#38bdf8" stroke-width="2.6"/><circle cx="{606 + s * 52}" cy="278" r="9" fill="none" stroke="#38bdf8" stroke-width="2.6"/>')
+        parts.append(f'<path d="M{606 + s * 36} 180 L{606 + s * 44} 272" stroke="#38bdf8" stroke-width="2.6"/>')
+        parts.append(f'<path d="M{606 + s * 60} 282 L{x5 - s * 16} {y5} L{x3 - s * 14} {y3} L{x2 - s * 12} {y2 + 4}" fill="none" stroke="#fbbf24" stroke-width="2.6"/>')
+    parts.append('<path d="M562 168 Q606 150 650 168" fill="none" stroke="#38bdf8" stroke-width="2.6"/>')
+    parts.append('<text x="606" y="146" fill="#7dd3fc" font-size="9.8" text-anchor="middle">Anterior bridge</text><text x="606" y="226" fill="#7dd3fc" font-size="9.8" text-anchor="middle">Palatal</text><text x="606" y="239" fill="#7dd3fc" font-size="9.8" text-anchor="middle">bridges</text>')
+    parts.append(_lines(606, 322, ["Four helices; yellow = outer arms; amber = molar bands"], size=10, anchor="middle"))
+    parts.append(_panel(24, 360, 772, 94, "SLOW versus RAPID (p268, p274)"))
+    parts.append(_lines(60, 404, ["Slow: 0.5-1 mm per week  |  2-4 pounds  |  2-5 months  |  mostly dental  |  any age  |  lesser relapse",
+                                  "Rapid: 0.2 to 0.5 mm per day  |  10-20 pounds  |  1-2 weeks  |  skeletal  |  before suture fusion  |  more relapse"], size=10.5, step=24))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1394,6 +1501,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch21_stripping()
     if "space_ch21_molar_distalization" in ch_id:
         return _svg_ch21_distalization()
+    if "space_ch22_rme_indications_effects" in ch_id:
+        return _svg_ch22_effects()
+    if "space_ch22_rme_appliances_activation" in ch_id:
+        return _svg_ch22_expanders()
+    if "space_ch22_slow_expansion" in ch_id:
+        return _svg_ch22_slow()
     return ""
 
 
@@ -1545,6 +1658,18 @@ LAYMAN_ANALOGIES = {
     "space_ch21_molar_distalization": {
         "title": "Pushing a Cupboard Back With Your Feet Against the Wall",
         "analogy": "To push a heavy cupboard back you brace yourself against a wall, or you slide instead of the cupboard. The molar is the cupboard and the Nance button on the palate is the wall. Head gear braces outside the mouth, on the neck or skull, but only works while the patient is wearing it."
+    },
+    "space_ch22_rme_indications_effects": {
+        "title": "Opening a Book Lying on Its Spine",
+        "analogy": "The two halves of the palate are like the covers of a book joined at the back: push them apart and the gap is wide at the free edge and narrow at the hinge. That is why the split is widest between the incisors and towards the mouth. While the glue in the hinge is still soft the book opens easily; once it has set, a surgeon has to cut it."
+    },
+    "space_ch22_rme_appliances_activation": {
+        "title": "A Car Jack Between Two Walls",
+        "analogy": "The expansion screw is a small car jack set across the palate, and each quarter turn lifts it 0.18 mm. The appliances differ only in how the jack grips the walls: through acrylic pads and teeth, or through the teeth alone. Stop turning and remove the jack too soon, and the walls slide back, so it is locked in place for 3 to 6 months."
+    },
+    "space_ch22_slow_expansion": {
+        "title": "Stretching New Shoes",
+        "analogy": "A shoe stretched a little each evening keeps its new shape; one forced wide in a day springs back. Slow expansion is the nightly stretch: small force, many weeks, comfortable tissues and less relapse. The quad helix has four coils of extra wire, so like a longer spring it pushes gently over a longer distance."
     }
 }
 
@@ -1806,5 +1931,26 @@ FLASHCARDS = {
         {"q": "Sagittal appliance?", "a": "Split acrylic plate with a jack screw, one tooth at a time (p261-262)."},
         {"q": "Jones jig?", "a": "Open coil spring with a Nance button (p263)."},
         {"q": "Pendulum activation?", "a": "Open the helix and engage the ends in the palatal sleeves (p263)."}
+    ],
+    "space_ch22_rme_indications_effects": [
+        {"q": "Father of R.M.E.?", "a": "Emerson C. Angell, 1860 (p265)."},
+        {"q": "Melsen on suture growth?", "a": "Up to 16 years in girls, 18 years in boys (p266)."},
+        {"q": "Shape of opening?", "a": "Fan-shaped or triangular, widest at the incisors and oral side (p267)."},
+        {"q": "Reliable clinical sign of separation?", "a": "Midline diastema, about half the screw opening (p268)."},
+        {"q": "Nasal effect?", "a": "Air flow resistance reduced by 45 - 60% (p268)."}
+    ],
+    "space_ch22_rme_appliances_activation": [
+        {"q": "Tooth borne expanders?", "a": "Isaacson and Hyrax (p269)."},
+        {"q": "Tooth and tissue borne expanders?", "a": "Derichsweiler and Hass (p269)."},
+        {"q": "One turn of the screw?", "a": "90 degrees = 0.18 mm (p272)."},
+        {"q": "Timms' schedule?", "a": "Up to 15 years 90 degrees twice a day; over 15 years 45 degrees 4 times a day (p272)."},
+        {"q": "Retention?", "a": "Not less than 3 - 6 months (p273)."}
+    ],
+    "space_ch22_slow_expansion": [
+        {"q": "Slow expansion rate and force?", "a": "0.5-1 mm per week; 2-4 pounds (p274)."},
+        {"q": "Rapid expansion force and time?", "a": "10-20 pounds; 1-2 weeks (p274)."},
+        {"q": "Coffin spring wire?", "a": "Omega shaped, 1.25 mm (p274)."},
+        {"q": "Quad helix wire?", "a": "0.038 inch, soldered to first molar bands (p275)."},
+        {"q": "Parts of the quad helix?", "a": "Two anterior and two posterior helices, anterior bridge, palatal bridges, outer arms (p275)."}
     ],
 }

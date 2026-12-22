@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapter 21.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-22.
 """
 
 CHAPTERS = [
@@ -50,7 +50,9 @@ CHAPTERS = [
             "Which wire is used for palatal arch space maintainers? (Answer: 0.036 inch hard stainless steel [p242].)",
             "Give Dewel's sequence of serial extraction. (Answer: Deciduous canines, deciduous first molars, erupting first premolars [p249].)",
             "Minimum arch length deficiency for serial extraction? (Answer: Not less than 5 - 7 mm [p247].)",
-            "Maximum enamel removed in proximal stripping? (Answer: Not more than 50% of its thickness [p258].)"
+            "Maximum enamel removed in proximal stripping? (Answer: Not more than 50% of its thickness [p258].)",
+            "Linear movement for one 90 degree turn of an expansion screw? (Answer: 0.18 mm [p272].)",
+            "Force in slow versus rapid expansion? (Answer: 2-4 pounds versus 10-20 pounds [p274].)"
         ],
         "sections": [
             {
@@ -294,6 +296,26 @@ CHAPTERS = [
 | Extra-oral | Head gear, face bow; intermittent | p261 |
 | Intra-oral | Sagittal (one tooth), repelling magnets, open coil NiTi / Jones jig, pendulum | p261-263 |
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |"""
+            },
+            {
+                "title": "16. Arch Expansion (Chapter 22)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| R.M.E. history | Angell 1860 (1/4 inch in 14 days); Coffin 1877; Korkhaus and Hass 1950's | p265-266 |
+| Suture | Melsen: girls 16, boys 18 years; ossifies 15 - 27 years | p266 |
+| Buttress bones | Sphenoid and zygomatic | p266 |
+| Opening | Triangular: widest at incisors and oral side; pivot at fronto-maxillary suture | p267-268 |
+| Amount | Up to 10 mm; 0.2 to 0.5 mm per day | p268 |
+| Diastema | Half the screw opening; closes in 3 to 5 months | p268 |
+| Mandible / nose | Down and back rotation / resistance reduced 45 - 60% | p268 |
+| Appliances | Derichsweiler, Hass (tooth-tissue); Isaacson MINNE, Hyrax (tooth) | p269-270 |
+| Bonded | Cast cap: silver-copper; acrylic: PMMA | p272 |
+| Screw | 90 degrees = 0.18 mm; four holes | p272 |
+| Timms | Up to 15 y: 90 degrees twice daily; over 15 y: 45 degrees 4 times | p272 |
+| Zimring and Isaacson | Growing: 2/day for 4 - 5 days then 1/day; adult: 2/day x 2 days, 1/day x 5 - 7, then alternate days | p272 |
+| Retention | Not less than 3 - 6 months | p273 |
+| Slow expansion | 0.5-1 mm per week; 2-4 pounds; 2-5 months (rapid 10-20 pounds, 1-2 weeks) | p274 |
+| Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |"""
             }
         ],
         "comparisons": [],

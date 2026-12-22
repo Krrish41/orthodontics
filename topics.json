@@ -703,18 +703,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 17,
-    "readingTime": "17 min read",
+    "id": "rapid-maxillary-expansion-anatomy-indications-and-effects",
+    "title": "Rapid Maxillary Expansion: Anatomy, Indications and Effects",
+    "category": "Space Gaining",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 38,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-maxillary-expansion-anatomy-indications-and-effects",
+    "order": 38,
+    "tags": [
+      "Space Gaining",
+      "ortho",
+      "rapid-maxillary-expansion-anatomy-indications-and-effects"
+    ]
+  },
+  {
+    "id": "rapid-maxillary-expansion-appliances-activation-and-retention",
+    "title": "Rapid Maxillary Expansion: Appliances, Activation and Retention",
+    "category": "Space Gaining",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 39,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-maxillary-expansion-appliances-activation-and-retention",
+    "order": 39,
+    "tags": [
+      "Space Gaining",
+      "ortho",
+      "rapid-maxillary-expansion-appliances-activation-and-retention"
+    ]
+  },
+  {
+    "id": "slow-expansion-jack-screws-coffin-spring-and-quad-helix",
+    "title": "Slow Expansion: Jack Screws, Coffin Spring and Quad Helix",
+    "category": "Space Gaining",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 40,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/slow-expansion-jack-screws-coffin-spring-and-quad-helix",
+    "order": 40,
+    "tags": [
+      "Space Gaining",
+      "ortho",
+      "slow-expansion-jack-screws-coffin-spring-and-quad-helix"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 18,
+    "readingTime": "18 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 41,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 38,
+    "order": 41,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",
