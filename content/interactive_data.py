@@ -3892,6 +3892,70 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "occ_ch10_prevalence_hld_tpi": {
+        "title": "Malocclusion Index Explorer (OAS p127-130)",
+        "types": [
+            {
+                "name": "Prevalence in India",
+                "badge": "19.6% to 90%",
+                "hemodynamics": "Madras 1965 | Delhi 1968",
+                "summary": "Low incidence of variation in molar relation."
+            },
+            {
+                "name": "Ideal Index",
+                "badge": "Seven Requirements",
+                "hemodynamics": "Simple | Objective | Reproducible",
+                "summary": "Listed by Jamison and McMillan."
+            },
+            {
+                "name": "HLD Index",
+                "badge": "Draker, 1960",
+                "hemodynamics": "Seven Conditions | Boley Gauge",
+                "summary": "Permanent dentition only; 13 and over is a physical handicap."
+            },
+            {
+                "name": "Treatment Priority Index",
+                "badge": "Grainger, 1967",
+                "hemodynamics": "Ten Manifestations | Seven Syndromes",
+                "summary": "Low 0 - 2.5, middle 2.5 - 4.5, high above 4.5."
+            }
+        ]
+    },
+    "occ_ch10_summary_of_indices": {
+        "title": "Summary of Indices Explorer (OAS p130-132)",
+        "types": [
+            {
+                "name": "Malalignment Index",
+                "badge": "1959",
+                "hemodynamics": "Vankirk | Pennel",
+                "summary": "Displacement by 1.5 mm and rotation by 45 degrees."
+            },
+            {
+                "name": "Occlusal Feature Index",
+                "badge": "1961",
+                "hemodynamics": "Poulton | Aaronson",
+                "summary": "Lower crowding, interdigitation, overbite, overjet."
+            },
+            {
+                "name": "Malocclusion Severity Estimate",
+                "badge": "1960-61",
+                "hemodynamics": "Grainger",
+                "summary": "Seven measurements and six syndromes."
+            },
+            {
+                "name": "Occlusal Index",
+                "badge": "1966",
+                "hemodynamics": "Summers",
+                "summary": "Nine measurements, seven syndromes; separate forms for each dentition."
+            },
+            {
+                "name": "Assessment Record",
+                "badge": "1968",
+                "hemodynamics": "Salzmann",
+                "summary": "Intra-arch, interarch and six dento-facial deformities."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -4559,6 +4623,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "The patient cracks hard nuts with the front teeth.",
         "diagnosis": "Nut notch.",
         "viva_pearl": "Seen in certain countries of the Middle East (p125-126)."
+    },
+    {
+        "id": "spot_ch10_boley",
+        "title": "Sliding Gauge Scaled in Millimeters on a Study Model",
+        "clue": "Used to record overjet and labio-lingual spread.",
+        "diagnosis": "Boley gauge (HLD index).",
+        "viva_pearl": "A score of 13 (tentative) and over is a physical handicap (p128-129)."
     },
 ]
 
@@ -5690,6 +5761,43 @@ COMPARISON_PAIRS = [
                 "Fixed",
                 "Molar bands",
                 "Heavy gauge stainless steel wire"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hld_tpi",
+        "title": "HLD Index versus TPI (OAS p128-130)",
+        "table": [
+            [
+                "HLD index",
+                "Draker, 1960",
+                "13 and over: handicap"
+            ],
+            [
+                "TPI",
+                "Grainger, 1967",
+                "Above 4.5: high"
+            ]
+        ]
+    },
+    {
+        "id": "comp_weighted_indices",
+        "title": "Weighted Indices (OAS p131-132)",
+        "table": [
+            [
+                "Severity Estimate",
+                "Grainger, 1960-61",
+                "7 measurements"
+            ],
+            [
+                "Occlusal Index",
+                "Summers, 1966",
+                "9 measurements"
+            ],
+            [
+                "Priority Index",
+                "Grainger, 1967",
+                "11 measurements"
             ]
         ]
     },

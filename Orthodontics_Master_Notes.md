@@ -31,91 +31,93 @@
 26. [Tongue Thrust Habit: Etiology, Classification, Features and Management](#occ_ch09_tongue_thrust) - *Occlusion and Malocclusion*
 27. [Mouth Breathing Habit: Types, Adenoid Facies, Diagnosis and Management](#occ_ch09_mouth_breathing) - *Occlusion and Malocclusion*
 28. [Bruxism, Lip Biting and Nail Biting](#occ_ch09_bruxism_lip_nail_biting) - *Occlusion and Malocclusion*
-29. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
-30. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
-31. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
-32. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
-33. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
-34. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
-35. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
-36. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
-37. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
-38. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
-39. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
-40. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
-41. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
-42. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
-43. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
-44. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
-45. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
-46. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
-47. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
-48. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
-49. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
-50. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
-51. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
-52. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
-53. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
-54. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
-55. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
-56. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
-57. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
-58. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
-59. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
-60. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
-61. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
-62. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
-63. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
-64. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
-65. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
-66. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
-67. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
-68. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
-69. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
-70. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
-71. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
-72. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
-73. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
-74. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
-75. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
-76. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
-77. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
-78. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
-79. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
-80. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
-81. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
-82. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
-83. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
-84. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
-85. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
-86. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
-87. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
-88. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
-89. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
-90. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
-91. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
-92. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
-93. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
-94. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
-95. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
-96. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
-97. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
-98. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
-99. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
-100. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
-101. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
-102. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
-103. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
-104. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
-105. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
-106. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
-107. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
-108. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
-109. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
-110. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
-111. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
-112. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
-113. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+29. [Epidemiology of Malocclusion: Prevalence, Ideal Index, HLD Index and Treatment Priority Index](#occ_ch10_prevalence_hld_tpi) - *Occlusion and Malocclusion*
+30. [Summary of Various Indices of Occlusion](#occ_ch10_summary_of_indices) - *Occlusion and Malocclusion*
+31. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
+32. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
+33. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
+34. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
+35. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
+36. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
+37. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
+38. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
+39. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
+40. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
+41. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
+42. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
+43. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
+44. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
+45. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
+46. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
+47. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
+48. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
+49. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
+50. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
+51. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
+52. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
+53. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
+54. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
+55. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
+56. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
+57. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
+58. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
+59. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
+60. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
+61. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
+62. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
+63. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
+64. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
+65. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
+66. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
+67. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
+68. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
+69. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
+70. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
+71. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
+72. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
+73. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
+74. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
+75. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
+76. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
+77. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
+78. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
+79. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
+80. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
+81. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
+82. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
+83. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
+84. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
+85. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
+86. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
+87. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
+88. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
+89. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
+90. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
+91. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
+92. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
+93. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
+94. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
+95. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
+96. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
+97. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
+98. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
+99. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
+100. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
+101. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
+102. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
+103. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
+104. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
+105. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
+106. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
+107. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
+108. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
+109. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
+110. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
+111. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
+112. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
+113. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
+114. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
+115. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -5001,6 +5003,418 @@ Draw the lower lip trapped behind the maxillary incisors, attrition in bruxism a
 - Which appliance intercepts lip biting? (Answer: The lip bumper [p125].)
 - Does nail biting cause gross malocclusion? (Answer: No, only minor irregularities [p125].)
 - What is the nut notch? (Answer: Notch shaped wear of the anteriors from cracking hard nuts [p125-126].)
+
+
+---
+
+<a id='occ_ch10_prevalence_hld_tpi'></a>
+## Epidemiology of Malocclusion: Prevalence, Ideal Index, HLD Index and Treatment Priority Index
+**Category:** Occlusion and Malocclusion | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Prevalence is estimated to be higher in developed than in developing and under-developed countries (OAS Reference, p127).
+- India: 19.6% in Madras (Miglani et al, 1965) to 90% in Delhi (Sidhu, 1968) (p127).
+- Disto-occlusion and Class III are much less prevalent in India than in the USA (p127).
+- Russell defined an index; Jamison and McMillan listed seven requirements of an ideal one (p128).
+- HLD index: Harry L. Draker, 1960; permanent dentition only; measured with a Boley gauge (p128).
+- HLD score of 13 (tentative) and over constitutes a physical handicap (p129).
+- TPI: Grainger, 1967; ten manifestations, seven syndromes (p130).
+- TPI ranges: 0 - 2.5 low, 2.5 - 4.5 middle, above 4.5 high (p130).
+
+> [!TIP]
+> **Clinical Pearl:** In multiple anterior crowding measure every deviation, but enter only the most severe one on the HLD index: this gives the patient the benefit of the greatest deviation (OAS Reference, p129).
+
+> [!NOTE]
+> **Layman's Intuition — A Triage Desk:**
+> An index is a triage desk: it does not name the disease, it decides who is seen first. The HLD index asks only if the handicap has crossed the line of 13; the TPI sorts people into low, middle and high priority queues.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Discuss the epidemiology of malocclusion. Describe the indices used to measure it.
+* **Short Notes:** (a) HLD index; (b) Treatment Priority Index; (c) Requirements of an ideal orthodontic index; (d) Prevalence of malocclusion in India.
+* **Brief Answers:** (1) Define an index; (2) Who developed the HLD index? (3) What score is a physical handicap? (4) Give the TPI ranges; (5) What are the three planes used in the HLD index?
+
+### Definitions *(OAS Reference)*
+> **Index (Russell):** "a numerical value describing the relative status of a population on a graduated scale with definite upper and lower limits which is designed to permit and facilitate comparison with other populations classified by the same criteria and methods." *(OAS Reference, p128)*
+
+> **Open bite (HLD index):** "the absence of occlusal contact in the anterior region." *(OAS Reference, p129)*
+
+> **Cleft palate (HLD index):** "This condition is described as malocclusions resulting from serious structural deformities involving growth and development of the mandible and maxilla." *(OAS Reference, p129)*
+
+
+#### 2. Prevalence of Malocclusion
+
+*(OAS Reference, p127)*
+
+| Population | Finding |
+| :--- | :--- |
+| **Chinese children** (Peking University) | About **67.82%** |
+| **Nigeria** (survey of 1,028 children) | **84.0%** Class I; **1.7%** Class II |
+| **India, Madras** (Miglani D.C. et al, 1965) | **19.6%** |
+| **India, Delhi** (Sidhu S.S., 1968) | **90%** |
+| **Lebanese schoolchildren** | About **59.5%** |
+| **Arab urban children**, 13 to 15 years | Class I **85%**; Class II Division 1 **8.5%**; Class II Division 2 **1.7%**; Class III **1.3%** |
+| **Brazilian children** (Federal University of Rio de Janeiro) | **75.8%** |
+
+**Molar relation in Indians**
+
+* Low incidence of variation in molar relation, both mesial and distal.
+* **Disto-occlusion** is very low in contrast to **USA** (34% in Whites, 15% in Blacks) and **Europe** (29%).
+* **Class III** is much less prevalent compared to USA, Netherlands and Kenya.
+
+
+#### 3. Measurement of Malocclusion: The Difficulty
+
+*(OAS Reference, p128)*
+
+* Malocclusion and dento-facial deformity are a hazard to oral health and affect **dento-facial aesthetics, mandibular function or speech**.
+* Measurement as a public health problem is extremely difficult: most treatment is undertaken for **aesthetic reasons**, and the **psychological hazard** is hard to estimate.
+* Individual **perceptions** of a malocclusion problem differ widely, so **no generally accepted epidemiological index** has yet been devised.
+
+
+#### 4. Requirements of an Ideal Orthodontic Index
+
+Proposed by **Jamison H.D. and McMillan R.S.** *(OAS Reference, p128)*
+
+1. **Simple, accurate, reliable and reproducible.**
+2. **Objective**, yielding **quantitative data** that may be analyzed by current statistical methods.
+3. Able to differentiate between **handicapping and non-handicapping** malocclusions.
+4. Examination can be performed **quickly**, by examiners even **without special instruction** in orthodontic diagnosis.
+5. Lends itself to **modification** for collecting data other than prevalence, incidence and severity, e.g. frequency of malpositioning of individual teeth.
+6. Usable either on **patients or on study models**.
+7. Measures the **degree of handicap**, if any, and avoids classifying "malocclusion".
+
+
+#### 5. HLD Index: Introduction and Method
+
+**Handicapping Labio-Lingual Deviation Index**, by **Harry L. Draker, 1960** *(OAS Reference, p128)*
+
+* **Purpose:** to select subjects with severe or handicapping malocclusion and dento-facial anomalies.
+* Applicable only to the **permanent dentition**.
+* The **first orthodontic index** designed to meet the administrative needs of program planners.
+* **Basis:** three planes: **sagittal, Frankfort horizontal and orbital**.
+* **Instrument:** **Boley gauge** scaled in millimeters.
+* **Components:** seven. The main intention is to measure the presence or absence, and the degree, of the handicap.
+
+
+#### 6. HLD Index: The Seven Conditions
+
+*(OAS Reference, p129)*
+
+| Condition | How it is recorded |
+| :--- | :--- |
+| **1. Cleft palate** | Marked **X** |
+| **2. Traumatic deviations** | Loss of a premaxilla segment by burns or accident, osteomyelitis or other gross pathology; marked **X** |
+| **3. Overjet** | In **centric relationship**; a single protruding tooth or the whole arch; to the nearest millimeter |
+| **4. Overbite** | To the nearest millimeter; **reverse overbite** also measured |
+| **5. Mandibular protrusion** | From the labial of the lower incisor to the labial of the upper incisor; reverse overbite is shown under overbite |
+| **6. Open bite** | **Edge to edge**, in millimeters |
+| **7. Labio-lingual spread** | Total distance between the **most protruded** and the **lingually displaced** anterior; only the most severe measurement is entered |
+
+
+#### 7. HLD Index: Scores and Codes
+
+**Table 1, scoring** *(OAS Reference, p129)*
+
+| Condition observed | HLD score |
+| :--- | :--- |
+| 1. Cleft palate | score 15 |
+| 2. Severe traumatic deviations | score 15 |
+| 3. Overjet in mm | - |
+| 4. Overbite in mm | - |
+| 5. Mandibular protrusion in mm | x 5 |
+| 6. Open bite in mm | x 4 |
+| 7. Ectopic eruption, anteriors only, each tooth | x 3 |
+| 8. Anterior crowding: maxilla, mandible | - |
+| **Total** | - |
+
+* A score of **13 (tentative) and over** constitutes a **physical handicap**.
+* The index is a modification of an **earlier HLD index** (before the 1960s), which used weighting factors developed by trial and error and had **nine** component conditions.
+
+**Codes** *(p129-130)*
+
+| Code | Meaning |
+| :--- | :--- |
+| **O** | Condition absent |
+| **X** | Condition present |
+| **M** | Mixed dentition (to be indicated if present) |
+| **A** | Clinical approval |
+| **D** | Clinical disapproval |
+
+**Source note:** the text describes seven conditions ending in labio-lingual spread, while Table 1 as printed lists eight, with ectopic eruption and anterior crowding in its place. The text refers to a "Table II" for the earlier index, but the printed Table 2 is a summary of indices. Both versions are given here as printed.
+
+
+#### 8. Orthodontic Treatment Priority Index (TPI)
+
+Developed by **Grainger R.M. in 1967**, as a revision of his earlier **Malocclusion Severity Estimate** *(OAS Reference, p130)*. It quantifies oral inter-relationships in terms of **seven syndromes**.
+
+**Ten manifestations measured**
+
+1. Bimolar relationship
+2. Maxillary overjet
+3. Open bite
+4. Overbite
+5. Tooth displacement
+6. Congenitally missing teeth
+7. Unerupted central incisors
+8. Mandibular prognathism
+9. Mandibular retrognathism
+10. Posterior crossbite
+
+**Scale:** "0 to 3", "4 to 6" and "over 6".
+
+| Score range | Priority |
+| :--- | :--- |
+| **0 - 2.5** | Low |
+| **2.5 - 4.5** | Middle |
+| **Above 4.5** | High |
+
+* Gives a more consistent percentage of prevalence, relative to age.
+* **Uses:** guide for epidemiological surveys, instrument for **screening**, and national studies of the orthodontic needs of children.
+
+
+#### 9. Must-Draw Diagram: HLD Index and TPI
+
+Draw the HLD scoring chart and the TPI scale of low, middle and high ranges. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### HLD Index versus TPI (OAS Reference, p128-130)
+
+| Feature | HLD index | TPI |
+| --- | --- | --- |
+| Author, year | Harry L. Draker, 1960 | Grainger R.M., 1967 |
+| Components | Seven conditions | Ten manifestations, seven syndromes |
+| Cut off | 13 (tentative) and over: physical handicap | Above 4.5: high |
+| Use | Selecting severe or handicapping malocclusion | Epidemiological surveys and screening |
+
+
+##### Prevalence in India: Two Studies (OAS Reference, p127)
+
+| Feature | Madras | Delhi |
+| --- | --- | --- |
+| Author | Miglani D.C. et al | Sidhu S.S. |
+| Year | 1965 | 1968 |
+| Prevalence | 19.6% | 90% |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** HLD scoring chart; TPI scale with low, middle and high ranges.
+
+
+### High-Yield Viva Voce Pearls
+- Where is malocclusion more prevalent? (Answer: In developed countries, compared to developing and under-developed ones [p127].)
+- What is the reported range in India? (Answer: 19.6% in Madras to 90% in Delhi [p127].)
+- How does Class III prevalence in India compare? (Answer: Much less than in USA, Netherlands and Kenya [p127].)
+- Who defined an index? (Answer: Russell [p128].)
+- Who listed the requirements of an ideal orthodontic index? (Answer: Jamison and McMillan [p128].)
+- Why is there no generally accepted index? (Answer: Individual perceptions of what constitutes a malocclusion problem differ widely [p128].)
+- Who developed the HLD index and when? (Answer: Harry L. Draker in 1960 [p128].)
+- To which dentition does it apply? (Answer: Only the permanent dentition [p128].)
+- Which instrument is used? (Answer: A Boley gauge scaled in millimeters [p128].)
+- Name the three planes. (Answer: Sagittal, Frankfort horizontal and orbital [p128].)
+- What is the score for cleft palate? (Answer: 15 [p129].)
+- Which HLD score is a physical handicap? (Answer: 13 (tentative) and over [p129].)
+- How is open bite defined in this index? (Answer: The absence of occlusal contact in the anterior region [p129].)
+- Who developed the TPI? (Answer: Grainger R.M. in 1967 [p130].)
+- What are the TPI ranges? (Answer: 0 - 2.5 low, 2.5 - 4.5 middle and above 4.5 high [p130].)
+- From which index was the TPI developed? (Answer: The Malocclusion Severity Estimate [p130].)
+
+
+---
+
+<a id='occ_ch10_summary_of_indices'></a>
+## Summary of Various Indices of Occlusion
+**Category:** Occlusion and Malocclusion | **Standard:** Short Note Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Master and Frankel (1951): count of teeth displaced or rotated, all or none (OAS Reference, p130).
+- Malalignment Index, Vankirk and Pennel (1959): limits of 1.5 mm and 45 degrees (p130).
+- HLD Index: Draker (1960) (p130).
+- Occlusal Feature Index: Poulton and Aaronson (1961), four features (p130).
+- Malocclusion Severity Estimate: Grainger (1960-61), seven measurements, six syndromes (p131).
+- Occlusal Index: Summers (1966), nine measurements, seven syndromes, separate forms for each dentition (p131).
+- Treatment Priority Index: Grainger (1967), eleven measurements, seven syndromes (p131-132).
+- Handicapping Malocclusion Assessment Record: Salzmann (1968), three parts (p132).
+
+> [!TIP]
+> **Clinical Pearl:** In Salzmann's record the third part, the dento-facial deformities, can only be assessed on live patients, not on study models (the contrast with models is extra) (OAS Reference, p132).
+
+> [!NOTE]
+> **Layman's Intuition — Rulers That Grew Longer:**
+> The first index only counted crooked teeth. The next added a ruler (1.5 mm) and a protractor (45 degrees). Later ones added weights and grouped the findings into syndromes, until the last also looked at the patient's face and function.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Enumerate the indices of malocclusion and describe any two (with the previous topic).
+* **Short Notes:** (a) Occlusal Index of Summers; (b) Malalignment Index; (c) Handicapping Malocclusion Assessment Record; (d) Malocclusion Severity Estimate.
+* **Brief Answers:** (1) Features measured in the Occlusal Feature Index; (2) Limits used in the Malalignment Index; (3) Name the three parts of Salzmann's record; (4) Author and year of the Occlusal Index.
+
+**Note:** the source gives no separate definitions for these indices; Table 2 states what each one measures.
+
+
+#### 2. Early Indices, 1951 to 1961
+
+*(OAS Reference, p130, Table 2)*
+
+| Index | What is measured |
+| :--- | :--- |
+| **Master and Frankel (1951)** | Count the number of teeth displaced or rotated. Assessment is **qualitative (all or none)** |
+| **Malalignment Index**, Vankirk and Pennel (1959) | Tooth displacement and rotation, defined **quantitatively**: displacement < 1.5 mm or > 1.5 mm; rotation < 45 degrees or > 45 degrees |
+| **Handicapping Labio-Lingual Deviation Index**, Draker (1960) | Cleft palate (all or none), traumatic deviations (all or none), overjet, overbite, mandibular protrusion, anterior open bite and labio-lingual spread (tooth displacement), all in mm |
+| **Occlusal Feature Index**, Poulton and Aaronson (1961) | Lower anterior crowding, cuspal interdigitation, vertical overbite, horizontal overjet |
+
+
+#### 3. Malocclusion Severity Estimate: Grainger (1960-61)
+
+Occlusion features measured and scored according to defined criteria *(OAS Reference, p131)*.
+
+**Seven weighted and defined measurements**
+
+1. Overjet
+2. Overbite
+3. Anterior open bite
+4. Congenitally missing maxillary incisors
+5. First permanent molar relationship
+6. Posterior crossbite
+7. Tooth displacement (actual and potential)
+
+**Six malocclusion syndromes**
+
+1. Positive overjet and anterior open bite.
+2. Positive overjet, positive overbite, distal molar relationship and posterior crossbite with maxillary teeth **buccal** to mandibular teeth.
+3. Negative overjet, mesial molar relationship, and posterior crossbite with maxillary teeth **lingual** to mandibular teeth.
+4. Congenitally missing maxillary incisors.
+5. Tooth displacement.
+6. Potential tooth displacement.
+
+
+#### 4. Occlusal Index: Summers (1966)
+
+**Nine weighted and defined measurements** *(OAS Reference, p131)*
+
+1. Molar relation
+2. Overbite
+3. Overjet
+4. Posterior crossbite
+5. Posterior open bite
+6. Tooth displacement
+7. Midline relation
+8. Maxillary median diastema
+9. Congenitally missing maxillary incisors
+
+**Seven malocclusion syndromes**
+
+1. Overjet and open bite.
+2. Distal molar relation, overjet, overbite, posterior crossbite, midline diastema and midline deviation.
+3. Congenitally missing maxillary incisors.
+4. Tooth displacement (actual and potential).
+5. Posterior open bite.
+6. Mesial molar relation, overjet, overbite, posterior crossbite, midline diastema and midline deviation.
+7. Mesial molar relation, mixed dentition analysis (potential tooth displacement), and tooth displacement.
+
+**Different scoring schemes and forms** are used for the deciduous, mixed and permanent dentition.
+
+
+#### 5. Treatment Priority Index: Grainger (1967)
+
+**Eleven weighted and defined measurements** *(OAS Reference, p131-132)*
+
+1. Upper anterior segment overjet
+2. Lower anterior segment overjet
+3. Overbite of upper anterior lower anterior (as printed)
+4. Anterior open bite
+5. Congenital absence of incisors
+6. Distal molar relation
+7. Mesial molar relation
+8. Posterior crossbite (maxillary teeth **buccal** to normal)
+9. Posterior crossbite (maxillary teeth **lingual** to normal)
+10. Tooth displacement
+11. Gross anomalies
+
+**Seven malocclusion syndromes** *(p132)*
+
+1. Maxillary expansion syndrome
+2. Overbite
+3. Retrognathism
+4. Open bite
+5. Prognathism
+6. Maxillary collapse syndrome
+7. Congenitally missing incisors
+
+**Source note:** the text on p130 gives **10** manifestations for this index, and Table 2 gives **11** measurements. Both are kept.
+
+
+#### 6. Handicapping Malocclusion Assessment Record: Salzmann (1968)
+
+**Weighted measurements in three parts** *(OAS Reference, p132)*
+
+| Part | Contents |
+| :--- | :--- |
+| **1. Intra-arch deviation** | Missing teeth, crowding, rotation, spacing |
+| **2. Interarch deviation** | Overjet, overbite, crossbite, open bite, mesiodistal deviation |
+| **3. Six handicapping dento-facial deformities** | Listed below; can only be assessed on **live patients** |
+
+**The six deformities**
+
+1. Facial and oral clefts
+2. Lower lip palatal to maxillary incisors
+3. Occlusal interference
+4. Functional jaw limitation
+5. Facial asymmetry
+6. Speech impairment
+
+
+#### 7. Must-Draw Diagram: Timeline of Indices
+
+Draw a timeline from 1951 to 1968 with the author and index at each year. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Weighted Indices Compared (OAS Reference, p131-132)
+
+| Index | Author, year | Measurements | Syndromes |
+| --- | --- | --- | --- |
+| Malocclusion Severity Estimate | Grainger, 1960-61 | Seven | Six |
+| Occlusal Index | Summers, 1966 | Nine | Seven |
+| Treatment Priority Index | Grainger, 1967 | Eleven | Seven |
+
+
+##### Master and Frankel versus Malalignment Index (OAS Reference, p130)
+
+| Feature | Master and Frankel (1951) | Vankirk and Pennel (1959) |
+| --- | --- | --- |
+| Measures | Teeth displaced or rotated | Tooth displacement and rotation |
+| Method | Qualitative, all or none | Quantitative: 1.5 mm and 45 degrees |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Timeline of the indices of occlusion, 1951 to 1968.
+
+
+### High-Yield Viva Voce Pearls
+- Which is the earliest index in the summary? (Answer: Master and Frankel, 1951 [p130].)
+- How did it assess displacement? (Answer: Qualitatively, all or none [p130].)
+- Who gave the Malalignment Index? (Answer: Vankirk and Pennel in 1959 [p130].)
+- What limits does it use? (Answer: 1.5 mm for displacement and 45 degrees for rotation [p130].)
+- What does the Occlusal Feature Index measure? (Answer: Lower anterior crowding, cuspal interdigitation, vertical overbite and horizontal overjet [p130].)
+- Who gave the Occlusal Feature Index? (Answer: Poulton and Aaronson in 1961 [p130].)
+- Who gave the Malocclusion Severity Estimate? (Answer: Grainger, 1960-61 [p131].)
+- How many syndromes does it define? (Answer: Six [p131].)
+- Who gave the Occlusal Index? (Answer: Summers in 1966 [p131].)
+- What is special about its forms? (Answer: Different scoring schemes for the deciduous, mixed and permanent dentition [p131].)
+- How many measurements are listed for the Treatment Priority Index in Table 2? (Answer: Eleven; the text gives ten manifestations [p130-132].)
+- Who gave the Handicapping Malocclusion Assessment Record? (Answer: Salzmann in 1968 [p132].)
+- Name its three parts. (Answer: Intra-arch deviation, interarch deviation and six handicapping dento-facial deformities [p132].)
+- Which part needs a live patient? (Answer: The dento-facial deformities [p132].)
 
 
 ---
@@ -20416,7 +20830,23 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Lip biting | Lip bumper | p125 |
 
 
-#### 12. Orthodontic Diagnosis (Chapter 11)
+#### 12. Epidemiology of Malocclusion (Chapter 10)
+
+| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Prevalence in India | 19.6% Madras (1965) to 90% Delhi (1968) | p127 |
+| Disto-occlusion abroad | USA 34% Whites, 15% Blacks; Europe 29% | p127 |
+| Ideal index | Seven requirements, Jamison and McMillan | p128 |
+| HLD index | Draker, 1960; Boley gauge; permanent dentition only | p128 |
+| HLD scores | Cleft 15, trauma 15, mandibular protrusion x 5, open bite x 4, ectopic x 3 | p129 |
+| Physical handicap | 13 (tentative) and over | p129 |
+| TPI | Grainger, 1967; low 0 - 2.5, middle 2.5 - 4.5, high above 4.5 | p130 |
+| Malalignment Index | Vankirk and Pennel, 1959; 1.5 mm, 45 degrees | p130 |
+| Occlusal Index | Summers, 1966; nine measurements, seven syndromes | p131 |
+| Assessment Record | Salzmann, 1968; three parts | p132 |
+
+
+#### 13. Orthodontic Diagnosis (Chapter 11)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20441,7 +20871,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Cineradiography | 240 frames per second | p160 |
 
 
-#### 13. Cephalometrics (Chapter 12)
+#### 14. Cephalometrics (Chapter 12)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20461,7 +20891,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |
 
 
-#### 14. Skeletal Maturity Indicators (Chapter 13)
+#### 15. Skeletal Maturity Indicators (Chapter 13)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20479,7 +20909,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |
 
 
-#### 15. Model Analysis (Chapter 14)
+#### 16. Model Analysis (Chapter 14)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20496,7 +20926,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |
 
 
-#### 16. Biology of Tooth Movement (Chapter 15)
+#### 17. Biology of Tooth Movement (Chapter 15)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20515,7 +20945,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |
 
 
-#### 17. Mechanics of Tooth Movement (Chapter 16)
+#### 18. Mechanics of Tooth Movement (Chapter 16)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20530,7 +20960,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |
 
 
-#### 18. Anchorage (Chapter 17)
+#### 19. Anchorage (Chapter 17)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20546,7 +20976,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |
 
 
-#### 19. Age Factor in Orthodontics (Chapter 18)
+#### 20. Age Factor in Orthodontics (Chapter 18)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20558,7 +20988,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |
 
 
-#### 20. Preventive Orthodontics (Chapter 19)
+#### 21. Preventive Orthodontics (Chapter 19)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20579,7 +21009,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |
 
 
-#### 21. Interceptive Orthodontics (Chapter 20)
+#### 22. Interceptive Orthodontics (Chapter 20)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20600,7 +21030,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |
 
 
-#### 22. Methods of Gaining Space (Chapter 21)
+#### 23. Methods of Gaining Space (Chapter 21)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20616,7 +21046,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |
 
 
-#### 23. Arch Expansion (Chapter 22)
+#### 24. Arch Expansion (Chapter 22)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20637,7 +21067,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |
 
 
-#### 24. Extractions (Chapter 23)
+#### 25. Extractions (Chapter 23)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20655,7 +21085,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |
 
 
-#### 25. Orthodontic Appliances: General Concepts (Chapter 24)
+#### 26. Orthodontic Appliances: General Concepts (Chapter 24)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20667,7 +21097,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |
 
 
-#### 26. Removable Appliances (Chapter 25)
+#### 27. Removable Appliances (Chapter 25)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20685,7 +21115,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |
 
 
-#### 27. Fixed Appliances (Chapter 26)
+#### 28. Fixed Appliances (Chapter 26)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20703,7 +21133,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |
 
 
-#### 28. Myofunctional Appliances (Chapter 27)
+#### 29. Myofunctional Appliances (Chapter 27)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20724,7 +21154,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |
 
 
-#### 29. Orthopaedic Appliances (Chapter 28)
+#### 30. Orthopaedic Appliances (Chapter 28)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20740,7 +21170,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |
 
 
-#### 30. Treatment Planning (Chapter 29)
+#### 31. Treatment Planning (Chapter 29)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20756,7 +21186,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |
 
 
-#### 31. Common Malocclusions (Chapter 30)
+#### 32. Common Malocclusions (Chapter 30)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20773,7 +21203,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |
 
 
-#### 32. Class II Malocclusion (Chapter 31)
+#### 33. Class II Malocclusion (Chapter 31)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20788,7 +21218,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |
 
 
-#### 33. Class III Malocclusion (Chapter 32)
+#### 34. Class III Malocclusion (Chapter 32)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20801,7 +21231,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgery | Le Fort I advancement; mandibular set back | p432 |
 
 
-#### 34. Open Bite (Chapter 33)
+#### 35. Open Bite (Chapter 33)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20816,7 +21246,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |
 
 
-#### 35. Crossbite (Chapter 34)
+#### 36. Crossbite (Chapter 34)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20832,7 +21262,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |
 
 
-#### 36. Deep Bite (Chapter 35)
+#### 37. Deep Bite (Chapter 35)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20846,7 +21276,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |
 
 
-#### 37. Cleft Lip and Palate (Chapter 36)
+#### 38. Cleft Lip and Palate (Chapter 36)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20863,7 +21293,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |
 
 
-#### 38. Surgical Orthodontics (Chapter 37)
+#### 39. Surgical Orthodontics (Chapter 37)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20879,7 +21309,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |
 
 
-#### 39. Retention and Relapse (Chapter 38)
+#### 40. Retention and Relapse (Chapter 38)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20895,7 +21325,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |
 
 
-#### 40. Lab Procedures (Chapter 39)
+#### 41. Lab Procedures (Chapter 39)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20912,7 +21342,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |
 
 
-#### 41. Genetics in Orthodontics (Chapter 40)
+#### 42. Genetics in Orthodontics (Chapter 40)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20928,7 +21358,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Commonest genetic study | Pedigree | p508 |
 
 
-#### 42. Computers in Orthodontics (Chapter 41)
+#### 43. Computers in Orthodontics (Chapter 41)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20943,7 +21373,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | NMR | No ionizing radiation, no dye, images through bone | p519 |
 
 
-#### 43. Adult Orthodontics (Chapter 42)
+#### 44. Adult Orthodontics (Chapter 42)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |

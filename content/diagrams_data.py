@@ -3478,6 +3478,40 @@ def _svg_ch09_bruxism():
     return "".join(parts)
 
 
+def _svg_ch10_hld():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>', _title(820, "PREVALENCE, HLD INDEX AND TPI (OAS p127-130)"),
+             _panel(24, 48, 380, 290, "PREVALENCE OF MALOCCLUSION (%)"), _panel(416, 48, 380, 290, "HLD INDEX SCORING (DRAKER, 1960)")]
+    for i, (t, v) in enumerate((("Delhi, 1968", 90), ("Brazil", 75.8), ("China", 67.82), ("Lebanon", 59.5), ("Madras, 1965", 19.6))):
+        y = 90 + i * 44
+        parts.append(_lines(44, y + 17, [t], size=11) + f'<rect x="136" y="{y}" width="{v * 2.2:.1f}" height="25" rx="4" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.4"/>' + _lines(144 + v * 2.2, y + 17, [f"{v:g}"], size=11, colour="#fbbf24"))
+    parts.append(_lines(214, 324, ["Survey groups and methods differ between studies (extra)"], anchor="middle", size=10))
+    for i, (t, v) in enumerate((("Cleft palate", "15"), ("Severe traumatic deviations", "15"), ("Overjet", "mm"), ("Overbite", "mm"), ("Mandibular protrusion", "mm x 5"), ("Open bite", "mm x 4"), ("Ectopic eruption, each anterior tooth", "x 3"), ("Anterior crowding", "arch by arch"))):
+        y = 84 + i * 26
+        parts.append(f'<path d="M436 {y + 21} L776 {y + 21}" stroke="#334155" stroke-width="1"/>' + _lines(440, y + 15, [t], size=11) + _lines(772, y + 15, [v], size=11, colour="#fbbf24", anchor="end"))
+    parts.append(_lines(606, 320, ["13 (tentative) and over: physical handicap"], anchor="middle", size=11.4, colour="#34d399"))
+    parts.append(_panel(24, 350, 512, 154, "TPI SCORE RANGES (GRAINGER, 1967)"))
+    for x, w, t, r, col in ((52, 150, "LOW", "0 - 2.5", "#34d399"), (206, 140, "MIDDLE", "2.5 - 4.5", "#fbbf24"), (350, 158, "HIGH", "Above 4.5", "#fb7185")):
+        parts.append(f'<rect x="{x}" y="394" width="{w}" height="40" rx="6" fill="{col}" fill-opacity="0.22" stroke="{col}" stroke-width="1.8"/>' + _lines(x + w / 2, 419, [t], anchor="middle", size=12) + _lines(x + w / 2, 454, [r], anchor="middle", size=11.4, colour=col))
+    parts.append(_lines(280, 484, ["Ten manifestations, seven syndromes"], anchor="middle", size=10.8))
+    parts.append(_card(548, 350, 248, 154, "HLD CODES", ["O: absent    X: present", "M: mixed dentition", "A: clinical approval", "D: clinical disapproval"], size=11, step=26))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch10_timeline():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>', _title(820, "INDICES OF OCCLUSION, 1951 TO 1968 (OAS p130-132)"), _panel(24, 48, 772, 262, "TIMELINE (NOT TO SCALE)"), _arrow(40, 178, 786, 178, colour="#64748b")]
+    items = (("1951", ["Master and", "Frankel"]), ("1959", ["Malalignment", "Vankirk, Pennel"]), ("1960", ["HLD Index", "Draker"]), ("1960-61", ["Severity Estimate", "Grainger"]), ("1961", ["Occlusal Feature", "Poulton, Aaronson"]), ("1966", ["Occlusal Index", "Summers"]), ("1967", ["Treatment Priority", "Grainger"]), ("1968", ["Assessment Record", "Salzmann"]))
+    for i, (yr, t) in enumerate(items):
+        x = 94 + i * 90
+        up = i % 2 == 0
+        by = 92 if up else 218
+        parts.append(f'<circle cx="{x}" cy="178" r="6" fill="#8b5cf6"/><path d="M{x} {172 if up else 184} L{x} {150 if up else 218}" stroke="#a78bfa" stroke-width="1.4"/><rect x="{x - 59}" y="{by}" width="118" height="58" rx="8" fill="#13223e" stroke="#a78bfa" stroke-width="1.4"/>')
+        parts.append(_lines(x, by + 16, [yr], anchor="middle", size=11.4, colour="#fbbf24") + _lines(x, by + 33, t, anchor="middle", size=10.4, step=15))
+    parts.append(_card(24, 322, 250, 132, "MEASUREMENTS / SYNDROMES", ["Severity Estimate: 7 / 6", "Occlusal Index: 9 / 7", "Treatment Priority: 11 / 7"], size=11, step=27) + _card(286, 322, 250, 132, "MALALIGNMENT LIMITS", ["Displacement: 1.5 mm", "Rotation: 45 degrees"], size=11, step=30) + _card(548, 322, 248, 132, "SALZMANN: THREE PARTS", ["Intra-arch deviation", "Interarch deviation", "Six dento-facial deformities"], size=11, step=27))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3704,6 +3738,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch09_mouth()
     if "occ_ch09_bruxism_lip_nail_biting" in ch_id:
         return _svg_ch09_bruxism()
+    if "occ_ch10_prevalence_hld_tpi" in ch_id:
+        return _svg_ch10_hld()
+    if "occ_ch10_summary_of_indices" in ch_id:
+        return _svg_ch10_timeline()
     return ""
 
 
@@ -4155,6 +4193,14 @@ LAYMAN_ANALOGIES = {
     "occ_ch09_bruxism_lip_nail_biting": {
         "title": "Grinding a Pestle With No Spice",
         "analogy": "Bruxism is a pestle worked in an empty mortar: no food, only wear of the stone. A night guard is the cloth laid in between."
+    },
+    "occ_ch10_prevalence_hld_tpi": {
+        "title": "A Triage Desk",
+        "analogy": "An index is a triage desk: it does not name the disease, it decides who is seen first. The HLD index asks only if the handicap has crossed the line of 13; the TPI sorts people into low, middle and high priority queues."
+    },
+    "occ_ch10_summary_of_indices": {
+        "title": "Rulers That Grew Longer",
+        "analogy": "The first index only counted crooked teeth. The next added a ruler (1.5 mm) and a protractor (45 degrees). Later ones added weights and grouped the findings into syndromes, until the last also looked at the patient's face and function."
     },
 }
 
@@ -4947,5 +4993,20 @@ FLASHCARDS = {
         {"q": "Night guards act by?", "a": "Removing interference, preventing wear, breaking neuromuscular adaptation (p125)."},
         {"q": "Lip biting appliance?", "a": "Lip bumper (p125)."},
         {"q": "Nut notch?", "a": "Notched wear from cracking hard nuts (p125-126)."}
+    ],
+    "occ_ch10_prevalence_hld_tpi": [
+        {"q": "Prevalence in Madras and Delhi?", "a": "19.6% (1965) and 90% (1968) (p127)."},
+        {"q": "Index defined by?", "a": "Russell (p128)."},
+        {"q": "HLD index by?", "a": "Harry L. Draker, 1960 (p128)."},
+        {"q": "HLD instrument?", "a": "Boley gauge (p128)."},
+        {"q": "Physical handicap score?", "a": "13 (tentative) and over (p129)."},
+        {"q": "TPI high range?", "a": "Above 4.5 (p130)."}
+    ],
+    "occ_ch10_summary_of_indices": [
+        {"q": "Master and Frankel?", "a": "1951; count of displaced or rotated teeth (p130)."},
+        {"q": "Malalignment Index limits?", "a": "1.5 mm and 45 degrees (p130)."},
+        {"q": "Occlusal Index?", "a": "Summers, 1966 (p131)."},
+        {"q": "Syndromes in the Severity Estimate?", "a": "Six (p131)."},
+        {"q": "Part of Salzmann's record needing live patients?", "a": "Six dento-facial deformities (p132)."}
     ],
 }
