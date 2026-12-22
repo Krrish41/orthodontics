@@ -14,96 +14,99 @@
 9. [Prenatal Development of the Mandible and Meckel's Cartilage](#growth_ch03_prenatal_mandible) - *Growth and Development*
 10. [Post-Natal Growth of the Maxilla: Displacement, Sutures and Surface Remodeling](#growth_ch03_postnatal_maxilla) - *Growth and Development*
 11. [Post-Natal Growth of the Mandible: Ramus, Body, Condyle, Coronoid, Chin and Lingual Tuberosity](#growth_ch03_postnatal_mandible) - *Growth and Development*
-12. [Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts](#occ_ch06_occlusion_terminology_curves_centric) - *Occlusion and Malocclusion*
-13. [Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion](#occ_ch06_eccentric_disclusion_andrews_keys) - *Occlusion and Malocclusion*
-14. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
-15. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
-16. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
-17. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
-18. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
-19. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
-20. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
-21. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
-22. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
-23. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
-24. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
-25. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
-26. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
-27. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
-28. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
-29. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
-30. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
-31. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
-32. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
-33. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
-34. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
-35. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
-36. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
-37. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
-38. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
-39. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
-40. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
-41. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
-42. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
-43. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
-44. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
-45. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
-46. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
-47. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
-48. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
-49. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
-50. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
-51. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
-52. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
-53. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
-54. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
-55. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
-56. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
-57. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
-58. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
-59. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
-60. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
-61. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
-62. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
-63. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
-64. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
-65. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
-66. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
-67. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
-68. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
-69. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
-70. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
-71. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
-72. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
-73. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
-74. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
-75. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
-76. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
-77. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
-78. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
-79. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
-80. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
-81. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
-82. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
-83. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
-84. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
-85. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
-86. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
-87. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
-88. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
-89. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
-90. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
-91. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
-92. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
-93. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
-94. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
-95. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
-96. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
-97. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
-98. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
-99. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
-100. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
-101. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+12. [Development of Teeth and the Pre-Dental Period: Dental Lamina, Bud, Cap, Bell and Gum Pads](#growth_ch04_tooth_development_gum_pads) - *Growth and Development*
+13. [Deciduous and Permanent Dentition Periods: Spacing, Eruption Sequence and Chronology](#growth_ch04_deciduous_permanent_chronology) - *Growth and Development*
+14. [The Mixed Dentition Period: Terminal Planes, Incisal Liability, Leeway Space and Ugly Duckling Stage](#growth_ch04_mixed_dentition) - *Growth and Development*
+15. [Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts](#occ_ch06_occlusion_terminology_curves_centric) - *Occlusion and Malocclusion*
+16. [Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion](#occ_ch06_eccentric_disclusion_andrews_keys) - *Occlusion and Malocclusion*
+17. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
+18. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
+19. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
+20. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
+21. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
+22. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
+23. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
+24. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
+25. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
+26. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
+27. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
+28. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
+29. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
+30. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
+31. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
+32. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
+33. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
+34. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
+35. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
+36. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
+37. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
+38. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
+39. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
+40. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
+41. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
+42. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
+43. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
+44. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
+45. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
+46. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
+47. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
+48. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
+49. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
+50. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
+51. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
+52. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
+53. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
+54. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
+55. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
+56. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
+57. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
+58. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
+59. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
+60. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
+61. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
+62. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
+63. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
+64. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
+65. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
+66. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
+67. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
+68. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
+69. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
+70. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
+71. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
+72. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
+73. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
+74. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
+75. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
+76. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
+77. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
+78. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
+79. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
+80. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
+81. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
+82. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
+83. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
+84. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
+85. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
+86. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
+87. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
+88. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
+89. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
+90. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
+91. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
+92. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
+93. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
+94. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
+95. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
+96. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
+97. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
+98. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
+99. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
+100. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
+101. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
+102. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
+103. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
+104. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -1842,6 +1845,505 @@ Draw the mandible in side view with plus signs on the posterior border of the ra
 - When does condylar growth cease? (Answer: Around 20 years [p54].)
 - Which principle does the coronoid process follow? (Answer: The enlarging V principle, with deposition on the lingual side [p54].)
 - Which three directions does the lingual side of the coronoid face? (Answer: Posteriorly, superiorly and medially [p54].)
+
+
+---
+
+<a id='growth_ch04_tooth_development_gum_pads'></a>
+## Development of Teeth and the Pre-Dental Period: Dental Lamina, Bud, Cap, Bell and Gum Pads
+**Category:** Growth and Development | **Standard:** Short Note Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Dental lamina: around the 6th week, from proliferation of the oral ectoderm (OAS Reference, p55).
+- All teeth originate from the dental lamina: deciduous directly, permanent molars from distal proliferation, successors from a lingual extension (p55).
+- Stages by shape of the enamel organ: bud, cap, bell (p55).
+- Dental papilla gives dentin and pulp; dental sac gives cementum and periodontal ligament (p56).
+- Stratum intermedium is believed essential for enamel formation (p56).
+- Hertwig's epithelial root sheath molds the root (p57).
+- Four periods: pre-dental, deciduous, mixed, permanent (p57).
+- Gum pads: ten segments; lateral sulcus lies between canine and first deciduous molar segments (p58).
+- Infantile open bite is normal and helps in suckling (p58).
+
+> [!TIP]
+> **Clinical Pearl:** The lateral sulcus is the earliest clue to inter-arch relationship: the mandibular lateral sulcus is normally more distal than the maxillary (OAS Reference, p58).
+
+> [!NOTE]
+> **Layman's Intuition — Making a Bell on a String:**
+> The enamel organ hangs from the dental lamina like a clapperless bell on a string: first a knob (bud), then a dented knob (cap), then a proper bell. Whatever fills the bell (papilla) becomes dentin and pulp; the wrapping around it (sac) becomes cementum and ligament.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the development of occlusion from birth to the permanent dentition (with the next two topics).
+* **Short Notes:** (a) Gum pads; (b) Bell stage; (c) Dental lamina; (d) Natal and neonatal teeth; (e) Hertwig's epithelial root sheath.
+* **Brief Answers:** (1) What is the lateral sulcus? (2) What is infantile open bite? (3) What does the dental sac form? (4) Define natal teeth; (5) Name the periods of occlusal development.
+
+### Definitions *(OAS Reference)*
+> **Gum pads:** "The alveolar processes at the time of birth are known as gum pads." *(OAS Reference, p58)*
+
+> **Pre-dental period:** "This is the period after birth during which the neonate does not have any teeth." *(OAS Reference, p58)*
+
+> **Natal teeth:** "Such teeth that are present at the time of birth are called natal teeth." *(OAS Reference, p59)*
+
+> **Neonatal teeth:** "Teeth that erupt during the first month of age are called neonatal teeth." *(OAS Reference, p59)*
+
+
+#### 2. Dental Lamina
+
+*(OAS Reference, p55, Fig 1)*
+
+* The embryonic oral cavity is lined by stratified squamous epithelium, the **oral ectoderm**.
+* Around the **6th week**, the **infero-lateral border of the maxillary arch** and the **supero-lateral border of the mandibular arch** show localized proliferation, forming a **horse-shoe shaped band**, the **dental lamina**.
+
+| Teeth | Origin |
+| :--- | :--- |
+| **Deciduous teeth** | Direct proliferation of the dental lamina |
+| **Permanent molars** | Its **distal** proliferation |
+| **Permanent successors** | Its **lingual** extension |
+
+* Knob-like ectodermal growths into the mesenchyma each represent a future deciduous tooth: the **enamel organ**, which passes through the **bud, cap and bell** stages.
+
+
+#### 3. Bud, Cap and Bell Stages
+
+*(OAS Reference, p56-57, Fig 2)*
+
+| Stage | Features |
+| :--- | :--- |
+| **Bud** (initial) | Peripheral **low columnar** cells, central **polygonal** cells. Mesenchyme condenses as the **dental papilla** below the enamel organ and the **dental sac** around the bud and papilla; both not well defined yet |
+| **Cap** | Shallow invagination on the under surface. **Outer enamel epithelium:** cuboidal, on the convexity. **Inner enamel epithelium:** tall columnar, in the concavity. Central cells gain inter-cellular fluid: **stellate reticulum**. Papilla and sac are pronounced |
+| **Bell** | Uneven growth. Inner enamel epithelium becomes **ameloblasts**, which lay down enamel, and influences the papilla. **Stratum intermedium**, a few layers of flat squamous cells, is essential for enamel formation. Star shaped reticulum cells expand, then **collapse** as enamel starts, bringing outer and inner epithelium closer. Outer epithelium flattens to low cuboidal, folded, rich in **capillaries** for nutrition |
+
+**In the bell stage also** *(p56)*
+
+* Peripheral papilla cells become **odontoblasts** (cuboidal, later columnar) and produce **dentin** before the inner epithelium produces enamel.
+* Dental sac fibres are **circular**, like a capsule; they form the periodontal fibres.
+* The junction between inner enamel epithelium and odontoblasts outlines the future **dentino-enamel junction**.
+
+| Tissue | Forms |
+| :--- | :--- |
+| **Dental papilla** | Dentin and pulp |
+| **Dental sac** | Cementum and periodontal ligament |
+
+
+#### 4. Root Formation
+
+Begins after dentin and enamel formation reaches the future **cemento-enamel junction**. The outer and inner enamel epithelium join to form a sheath that molds the shape of the root: **Hertwig's epithelial root sheath** *(OAS Reference, p57)*.
+
+
+#### 5. Periods of Occlusal Development
+
+*(OAS Reference, p57)*
+
+1. **Pre-dental** period
+2. **Deciduous** dentition period
+3. **Mixed** dentition period
+4. **Permanent** dentition period
+
+
+#### 6. Pre-Dental Period: Gum Pads
+
+Usually lasts for **6 months** after birth *(OAS Reference, p58, Fig 3-4)*.
+
+* **Appearance:** pink, firm, horse-shoe shaped, covered by a dense layer of **fibrous periosteum**.
+* **Two portions:** **labio-buccal** and **lingual**.
+
+| Groove | Position | Significance |
+| :--- | :--- | :--- |
+| **Dental groove** | Between the labio-buccal and lingual portions | Separates the two parts |
+| **Transverse grooves** | Across the pad | Divide it into **ten segments**, each with one developing deciduous tooth sac |
+| **Gingival groove** | Between the pad and the palate or floor of the mouth | Outer limit of the pad |
+| **Lateral sulcus** | Transverse groove between the **canine and first deciduous molar** segments | Judges the **inter-arch relationship** very early; the mandibular one is normally **more distal** |
+
+**Relationship of the pads**
+
+* The upper pad is **wider and longer**, so there is a **complete overjet all around** when they are approximated.
+* Contact occurs in the **first molar region**; a space exists anteriorly. This **infantile open bite** is normal and helps in **suckling**.
+
+
+#### 7. Status of Dentition at Birth
+
+*(OAS Reference, p59)*
+
+* The gum pads are not wide enough at birth, so the developing incisors are **crowded in their crypts**; rapid growth in the **first year** lets them erupt in good alignment.
+* **Natal and neonatal teeth** are mostly in the **mandibular incisor region** and show a **familial tendency**.
+
+
+#### 8. Must-Draw Diagram: Stages of Tooth Development and Gum Pads
+
+Draw the bud, cap and bell stages with labels, and the upper gum pad with its dental, gingival and transverse grooves and the lateral sulcus. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Natal versus Neonatal Teeth (OAS Reference, p59)
+
+| Feature | Natal | Neonatal |
+| --- | --- | --- |
+| Time | Present at birth | Erupt during the first month of age |
+| Site | Mostly mandibular incisor region | Mostly mandibular incisor region |
+| Tendency | Familial | Familial |
+
+
+##### Upper versus Lower Gum Pad (OAS Reference, p58)
+
+| Feature | Upper | Lower |
+| --- | --- | --- |
+| Size | Wider and longer | Narrower and shorter |
+| Lateral sulcus | More mesial | More distal |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Bud, cap and bell stages; gum pad with its grooves and lateral sulcus.
+
+
+### High-Yield Viva Voce Pearls
+- When does the dental lamina appear? (Answer: Around the 6th week of intra-uterine life [p55].)
+- From where do permanent molars develop? (Answer: From the distal proliferation of the dental lamina [p55].)
+- From where do successor teeth develop? (Answer: From a lingual extension of the dental lamina [p55].)
+- On what basis are the stages named? (Answer: The shape of the enamel organ [p55].)
+- What does the dental papilla form? (Answer: Dentin and pulp [p56].)
+- What does the dental sac form? (Answer: Cementum and periodontal ligament [p56].)
+- In which stage does the stellate reticulum appear? (Answer: The cap stage [p56].)
+- What is the stratum intermedium? (Answer: Flat squamous cells between the inner enamel epithelium and stellate reticulum, essential for enamel formation [p56].)
+- What molds the root? (Answer: Hertwig's epithelial root sheath [p57].)
+- Define gum pads. (Answer: The alveolar processes at the time of birth [p58].)
+- How many segments has a gum pad? (Answer: Ten [p58].)
+- What is the lateral sulcus? (Answer: The transverse groove between the canine and first deciduous molar segments [p58].)
+- Is an anterior open bite in the newborn normal? (Answer: Yes, infantile open bite is normal and helps in suckling [p58].)
+- Define natal teeth. (Answer: Teeth present at the time of birth [p59].)
+- Where are natal and neonatal teeth usually found? (Answer: In the mandibular incisor region [p59].)
+
+
+---
+
+<a id='growth_ch04_deciduous_permanent_chronology'></a>
+## Deciduous and Permanent Dentition Periods: Spacing, Eruption Sequence and Chronology
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Primary tooth buds initiate in the first six weeks of intra-uterine life (OAS Reference, p59).
+- Primary eruption starts at about 6 months and ends by 2 1/2 - 3 1/2 years (p59).
+- Deciduous sequence: A - B - D - C - E (p59).
+- Variation of 3 months from the mean is normal (p59).
+- Physiological or developmental spaces are important; their absence indicates later crowding (p59).
+- Primate, simian or anthropoid spaces: mesial to maxillary canines, distal to mandibular canines (p59).
+- Early deep bite reduces by eruption of deciduous molars, attrition of incisors and forward mandibular growth (p60).
+- Only the cusps of the first permanent molars form before birth (p66).
+- Maxillary sequence: 6-1-2-4-3-5-7 or 6-1-2-3-4-5-7; mandibular 6-1-2-3-4-5-7 or 6-1-2-4-3-5-7 (p66).
+
+> [!TIP]
+> **Clinical Pearl:** Spaces between milk teeth are good news; a child with closed deciduous contacts may have crowding when the larger permanent teeth erupt (OAS Reference, p59).
+
+> [!NOTE]
+> **Layman's Intuition — Seats Reserved for Bigger Guests:**
+> The gaps between milk teeth are empty seats kept for larger guests. If the row is already packed with small children, the adults who arrive later must squeeze in crookedly.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the deciduous dentition period and the features of normal deciduous occlusion.
+* **Short Notes:** (a) Primate spaces; (b) Physiological spaces; (c) Eruption sequence; (d) Chronology of the permanent dentition; (e) Deep bite of the deciduous dentition.
+* **Brief Answers:** (1) First deciduous tooth to erupt; (2) Sequence of deciduous eruption; (3) Location of primate spaces; (4) When is the deciduous dentition complete? (5) Eruption age of the maxillary canine.
+
+### Definitions *(OAS Reference)*
+> **Physiological spaces:** "Spacing usually exists between the deciduous teeth. These spaces are called physiological spaces or developmental spaces." *(OAS Reference, p59)*
+
+> **Terminal plane:** "The mesio-distal relation between the distal surfaces of the upper and lower second deciduous molars is called the terminal plane." *(OAS Reference, p60)*
+
+
+#### 2. Deciduous Dentition: Eruption
+
+*(OAS Reference, p59)*
+
+* Initiation of primary tooth buds: **first six weeks** of intra-uterine life.
+* Eruption begins at about **6 months** and is completed by **2 1/2 - 3 1/2 years**, when the second deciduous molars come into occlusion.
+* **First to erupt:** mandibular central incisors, around **6-7 months**.
+* **Sequence:** **A - B - D - C - E**. Timing is highly variable; **3 months** either way from the mean is accepted as normal.
+* Usually established by **3 years**; between **3 - 6 years** the arch is relatively **stable**.
+
+
+#### 3. Spacing in the Deciduous Dentition
+
+*(OAS Reference, p59, Fig 5-6)*
+
+| Space | Position | Significance |
+| :--- | :--- | :--- |
+| **Physiological or developmental** | Between the deciduous teeth | Important for normal development of the permanent dentition; **absence** indicates crowding may occur |
+| **Primate, simian or anthropoid** | **Mesial to the maxillary canines**, **distal to the mandibular canines** | Seen commonly in primates; help in placement of the **canine cusps** of the opposing arch |
+
+
+#### 4. Flush Terminal Plane and Deep Bite
+
+* **Flush terminal plane** is a normal feature: the distal surfaces of the upper and lower second deciduous molars are in the **same vertical plane** *(OAS Reference, p60)*. The three types are in the next topic.
+* **Deep bite** may occur initially: deciduous incisors are **more upright** than their successors, and the lower incisal edges often contact the **cingulum area** of the maxillary incisors. It is reduced by:
+
+1. **Eruption of deciduous molars**.
+2. **Attrition of incisors**.
+3. **Forward movement of the mandible** due to growth.
+
+
+#### 5. Chronology of the Primary Dentition (Table 1)
+
+*(OAS Reference, p63; read from the page image. The column headings are printed out of line in the book and are given here in the order of Table 2.)*
+
+| Tooth | Hard Tissue Begins (in utero) | Enamel at Birth | Enamel Completed | Eruption | Root Completed |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Maxillary central incisor** | 4 mos | Five sixths | 1 1/2 mos | **7 1/2 mos** | 1 1/2 yrs |
+| **Maxillary lateral incisor** | 4 1/2 mos | Two thirds | 2 1/2 mos | **9 mos** | 2 yrs |
+| **Maxillary cuspid** | 5 mos | One third | 9 mos | **18 mos** | 3 1/4 yrs |
+| **Maxillary first molar** | 5 mos | Cusps united | 6 mos | **14 mos** | 2 1/2 yrs |
+| **Maxillary second molar** | 6 mos | Cusp tips still isolated | 11 mos | **24 mos** | 3 yrs |
+| **Mandibular central incisor** | 4 1/2 mos | Three fifths | 2 1/2 mos | **6 mos** | 1 1/2 yrs |
+| **Mandibular lateral incisor** | 4 1/2 mos | Three fifths | 3 mos | **7 mos** | 1 1/2 yrs |
+| **Mandibular cuspid** | 5 mos | One third | 9 mos | **16 mos** | 3 1/4 yrs |
+| **Mandibular first molar** | 5 mos | Cusps united | 5 1/2 mos | **12 mos** | 2 1/4 yrs |
+| **Mandibular second molar** | 6 mos | Cusp tips still isolated | 10 mos | **20 mos** | 3 yrs |
+
+
+#### 6. The Permanent Dentition Period
+
+*(OAS Reference, p66)*
+
+* Forms within the jaws soon **after birth**, except the **cusps of the first permanent molars**, which form before birth.
+* **Permanent incisors** develop **lingual or palatal** to the deciduous incisors and move **labially** as they erupt.
+* **Premolars** develop below the **diverging roots** of the deciduous molars.
+
+| Arch | Frequently Seen Sequences |
+| :--- | :--- |
+| **Maxillary** | 6-1-2-4-3-5-7 or 6-1-2-3-4-5-7 |
+| **Mandibular** | 6-1-2-3-4-5-7 or 6-1-2-4-3-5-7 |
+
+
+#### 7. Chronology of the Permanent Dentition (Table 2)
+
+*(OAS Reference, p64; read from the page image. Enamel at birth: only the first molars, "sometimes a trace".)*
+
+| Tooth | Hard Tissue Begins | Enamel Completed | Eruption | Root Completed |
+| :--- | :--- | :--- | :--- | :--- |
+| **Maxillary central incisor** | 3-4 mos | 4-5 yrs | **7-8 yrs** | 10 yrs |
+| **Maxillary lateral incisor** | 10-12 mos | 4-5 yrs | **8-9 yrs** | 11 yrs |
+| **Maxillary cuspid** | 4-5 mos | 6-7 yrs | **11-12 yrs** | 13-15 yrs |
+| **Maxillary first bicuspid** | 1 1/2 - 1 3/4 yrs | 5-6 yrs | **10-11 yrs** | 12-13 yrs |
+| **Maxillary second bicuspid** | 2 - 2 1/4 yrs | 6-7 yrs | **10-12 yrs** | 12-14 yrs |
+| **Maxillary first molar** | At birth | 2 1/2 - 3 yrs | **6-7 yrs** | 9-10 yrs |
+| **Maxillary second molar** | 2 1/2 - 3 yrs | 7-8 yrs | **12-13 yrs** | 14-16 yrs |
+| **Mandibular central incisor** | 3-4 mos | 4-5 yrs | **6-7 yrs** | 9 yrs |
+| **Mandibular lateral incisor** | 3-4 mos | 4-5 yrs | **7-8 yrs** | 10 yrs |
+| **Mandibular cuspid** | 4-5 mos | 6-7 yrs | **9-10 yrs** | 12-14 yrs |
+| **Mandibular first bicuspid** | 1 3/4 - 2 yrs | 5-6 yrs | **10-12 yrs** | 12-13 yrs |
+| **Mandibular second bicuspid** | 2 1/4 - 2 1/2 yrs | 6-7 yrs | **11-12 yrs** | 13-14 yrs |
+| **Mandibular first molar** | At birth | 2 1/2 - 3 yrs | **6-7 yrs** | 9-10 yrs |
+| **Mandibular second molar** | 2 1/2 - 3 yrs | 7-8 yrs | **11-13 yrs** | 14-15 yrs |
+
+
+#### 8. Must-Draw Diagram: Primate Spaces and Eruption Time Line
+
+Draw the deciduous teeth in occlusion with the primate spaces marked mesial to the upper canine and distal to the lower canine, and a time line of deciduous eruption. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Deciduous versus Permanent Incisors (OAS Reference, p60-62)
+
+| Feature | Deciduous | Permanent |
+| --- | --- | --- |
+| Inclination | More upright | More labially inclined |
+| Size | Smaller | Considerably larger |
+| Arch perimeter | Smaller | Increased by the labial inclination |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Primate spaces in occlusion; time line of deciduous eruption.
+
+
+### High-Yield Viva Voce Pearls
+- When does primary eruption begin and end? (Answer: At about 6 months, completed by 2 1/2 - 3 1/2 years [p59].)
+- Which is the first deciduous tooth to erupt? (Answer: The mandibular central incisor [p59].)
+- What is the sequence of deciduous eruption? (Answer: A - B - D - C - E [p59].)
+- What variation in eruption time is normal? (Answer: 3 months from the mean age [p59].)
+- What does absence of spaces in the primary dentition indicate? (Answer: Crowding may occur when the larger permanent teeth erupt [p59].)
+- Where are the primate spaces? (Answer: Mesial to the maxillary canines and distal to the mandibular canines [p59].)
+- Other names for primate spaces? (Answer: Simian or anthropoid spaces [p59].)
+- What is the function of primate spaces? (Answer: They help in placement of the canine cusps of the opposing arch [p59].)
+- Three factors that reduce the deciduous deep bite? (Answer: Eruption of deciduous molars, attrition of incisors, forward growth of the mandible [p60].)
+- Eruption of the deciduous maxillary canine? (Answer: 18 months [p63].)
+- Which part of the permanent dentition forms before birth? (Answer: The cusps of the first permanent molars [p66].)
+- Where do permanent incisors develop? (Answer: Lingual or palatal to the deciduous incisors [p66].)
+- Eruption of the maxillary permanent canine? (Answer: 11-12 years [p64].)
+- Eruption of the mandibular permanent canine? (Answer: 9-10 years [p64].)
+- Give a common maxillary permanent sequence. (Answer: 6-1-2-4-3-5-7 or 6-1-2-3-4-5-7 [p66].)
+
+
+---
+
+<a id='growth_ch04_mixed_dentition'></a>
+## The Mixed Dentition Period: Terminal Planes, Incisal Liability, Leeway Space and Ugly Duckling Stage
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Begins at about 6 years with eruption of the first permanent molars (OAS Reference, p60).
+- Three phases: first transitional, inter-transitional, second transitional (p60).
+- Terminal planes: flush, mesial step, distal step (p61-62).
+- Flush to Class I needs 3 - 5 mm relative forward movement of the lower molar (p61).
+- Early shift uses the primate space; late shift uses the leeway space (p61).
+- Incisal liability: about 7 mm maxillary, about 5 mm mandibular (p62).
+- Overcome by interdental spaces, increased inter-canine width, changed incisor inclination (p62).
+- Leeway space of Nance: maxillary 1.8 mm (0.9 each side), mandibular 3.4 mm (1.7 each side) (p66).
+- Ugly duckling stage: 8 - 9 years, described by Broadbent, self correcting (p66).
+
+> [!TIP]
+> **Clinical Pearl:** Do not rush to close a midline diastema at 8 - 9 years: in the ugly duckling stage it usually corrects by itself when the canines erupt (OAS Reference, p66).
+
+> [!NOTE]
+> **Layman's Intuition — Loose Change After Shopping:**
+> Leeway space is loose change: the larger deciduous canine and molars are sold, the smaller premolars and canine are bought, and the few millimetres left over are spent by the lower molar to walk forward into Class I.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the mixed dentition period. Add a note on the terminal planes and their effect on the permanent molar relation.
+* **Short Notes:** (a) Leeway space of Nance; (b) Incisal liability; (c) Ugly duckling stage; (d) Terminal planes; (e) Early and late mesial shift.
+* **Brief Answers:** (1) Values of leeway space; (2) Values of incisal liability; (3) Who described the ugly duckling stage? (4) What does a mesial step lead to? (5) What is late shift?
+
+### Definitions *(OAS Reference)*
+> **Incisal liability:** "This difference between the amount of space needed for the accomodation of the incisors and the amount of space available for this is called incisal liability." *(OAS Reference, p62; spelling as printed)*
+
+> **Leeway space of Nance:** "The combined mesio-distal width of the permanent canines and premolars is usually less than that of the deciduous canines and molars. The surplus space is called leeway space of Nance." *(OAS Reference, p66)*
+
+> **Terminal plane:** "The mesio-distal relation between the distal surfaces of the upper and lower second deciduous molars is called the terminal plane." *(OAS Reference, p60)*
+
+
+#### 2. Phases of the Mixed Dentition
+
+Begins at approximately **6 years** with the eruption of the first permanent molars; deciduous teeth and some permanent teeth are present together *(OAS Reference, p60-66)*.
+
+| Phase | Characterized by |
+| :--- | :--- |
+| **1. First transitional** | Emergence of the **first permanent molars** and exchange of the **incisors** |
+| **2. Inter-transitional** | Deciduous molars and canines stand between the permanent incisors and first molars; relatively **stable**, no change occurs |
+| **3. Second transitional** | Replacement of deciduous **molars and canines** by premolars and permanent cuspids |
+
+
+#### 3. Terminal Planes and the First Permanent Molars
+
+The **mandibular first molar** is the first permanent tooth to erupt, at around **6 years**. First molars are guided by the **distal surface of the second deciduous molars** *(OAS Reference, p61-62, Fig 7)*.
+
+| Terminal Plane | Lower Second Deciduous Molar | Permanent Molar Relation |
+| :--- | :--- | :--- |
+| **A. Flush or vertical** | Distal surfaces in **one vertical plane**; normal feature | Flush or **end on**, changing to **Class I** |
+| **B. Mesial step** | Distal surface **more mesial** than the upper; mostly due to early forward growth of the mandible | Directly **Class I**; if forward growth persists, **Class III** |
+| **C. Distal step** | Distal surface **more distal** than the upper | May be **Class II** |
+
+
+#### 4. Early Shift and Late Shift
+
+To change from end on to Class I the lower molar must move forward by about **3 - 5 mm** relative to the upper, using the **physiologic spaces and leeway space** in the lower arch and **differential forward growth of the mandible** *(OAS Reference, p61, Fig 8)*.
+
+| Feature | Early Shift | Late Shift |
+| :--- | :--- | :--- |
+| **Time** | Early mixed dentition | Late mixed dentition |
+| **Space used** | **Primate space** | **Leeway space** |
+| **Mechanism** | Eruptive force of the first permanent molar pushes the deciduous molars forward | In children who lack primate space; first molars drift mesially when the **deciduous second molars exfoliate** |
+
+
+#### 5. Exchange of Incisors: Incisal Liability
+
+The mandibular central incisors are usually the first to erupt. Permanent incisors are considerably larger than the deciduous *(OAS Reference, p62)*.
+
+| Arch | Incisal Liability |
+| :--- | :--- |
+| **Maxillary** | About **7 mm** |
+| **Mandibular** | About **5 mm** |
+
+**Overcome by**
+
+1. **Utilization of interdental spaces** seen in the primary dentition.
+2. **Increase in inter-canine width** of both arches during the exchange.
+3. **Change in incisor inclination:** permanent incisors erupt more **labially inclined**, increasing the arch perimeter.
+
+
+#### 6. Inter-Transitional Period
+
+The arches consist of sets of deciduous and permanent teeth, with the deciduous molars and canines between the permanent incisors and first molars. It is relatively **stable** and no change occurs *(OAS Reference, p62-66)*.
+
+
+#### 7. Second Transitional Period: Leeway Space of Nance
+
+*(OAS Reference, p66, Fig 9; read from the page image)*
+
+| Arch | Total | Each Side |
+| :--- | :--- | :--- |
+| **Maxillary** | **1.8 mm** | 0.9 mm |
+| **Mandibular** | **3.4 mm** | 1.7 mm |
+
+Used for **mesial drift of the mandibular molars** to establish a **Class I** molar relation.
+
+
+#### 8. The Ugly Duckling Stage
+
+A **transient or self correcting malocclusion** of the maxillary incisor region between **8 - 9 years**, described by **Broadbent** *(OAS Reference, p65-66, Fig 10)*.
+
+1. Developing permanent **canines** displace the roots of the **lateral incisors mesially**.
+2. Force is transmitted to the roots of the **central incisors**, which also move mesially.
+3. The **crowns diverge distally**, causing a **midline spacing**.
+4. When the canines erupt, pressure is transferred from the **roots to the coronal area** of the incisors and the condition usually corrects by itself.
+
+Parents are often apprehensive during this stage and consult the dentist.
+
+
+#### 9. Must-Draw Diagram: Terminal Planes and Ugly Duckling Stage
+
+Draw the three terminal planes with a vertical line at the distal surface of the second deciduous molars, the leeway space measurements, and the maxillary incisors diverging with the canine crowns against the lateral roots. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Flush versus Mesial Step versus Distal Step (OAS Reference, p61-62)
+
+| Feature | Flush | Mesial Step | Distal Step |
+| --- | --- | --- | --- |
+| Lower second deciduous molar | Same vertical plane | More mesial | More distal |
+| Permanent molars | End on, then Class I | Class I or Class III | Class II |
+
+
+##### Leeway Space versus Incisal Liability (OAS Reference, p62-66)
+
+| Feature | Leeway Space | Incisal Liability |
+| --- | --- | --- |
+| Meaning | Surplus space | Shortage of space |
+| Teeth | Canines and premolars | Incisors |
+| Maxillary | 1.8 mm | About 7 mm |
+| Mandibular | 3.4 mm | About 5 mm |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three terminal planes; leeway space; ugly duckling stage.
+
+
+### High-Yield Viva Voce Pearls
+- When does the mixed dentition begin? (Answer: At approximately 6 years, with eruption of the first permanent molars [p60].)
+- Name its three phases. (Answer: First transitional, inter-transitional and second transitional [p60].)
+- What is the terminal plane? (Answer: The mesio-distal relation between the distal surfaces of the upper and lower second deciduous molars [p60].)
+- Name the three terminal planes. (Answer: Flush, mesial step and distal step [p61-62].)
+- What does a mesial step lead to? (Answer: Class I, or Class III if forward mandibular growth persists [p61-62].)
+- What does a distal step lead to? (Answer: Class II molar relation [p62].)
+- How far must the lower molar move from flush to Class I? (Answer: About 3 - 5 mm relative to the upper molar [p61].)
+- What is early shift? (Answer: Forward movement of molars in the early mixed dentition by closing the primate space [p61].)
+- What is late shift? (Answer: Mesial drift of the first permanent molars using the leeway space after the deciduous second molars exfoliate [p61].)
+- Define incisal liability with values. (Answer: The difference between space needed and available for the incisors; about 7 mm maxillary and 5 mm mandibular [p62].)
+- How is incisal liability overcome? (Answer: Interdental spaces, increase in inter-canine width, change in incisor inclination [p62].)
+- What is the leeway space of Nance? (Answer: The surplus when canines and premolars replace the deciduous canines and molars [p66].)
+- Values of leeway space? (Answer: 1.8 mm maxillary, 3.4 mm mandibular [p66].)
+- Who described the ugly duckling stage and at what age? (Answer: Broadbent, 8 - 9 years [p66].)
+- Why does the ugly duckling stage correct itself? (Answer: When the canines erupt the pressure is transferred from the roots to the coronal area of the incisors [p66].)
+- Which phase of the mixed dentition is stable? (Answer: The inter-transitional period [p62-66].)
 
 
 ---
@@ -18192,7 +18694,24 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Condylar growth | Peak 12 1/2 - 14 years, ends around 20 | p54 |
 
 
-#### 4. Master Classification Matrix (Chapter 6)
+#### 4. Development of Dentition and Occlusion (Chapter 4)
+
+| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Dental lamina | 6th week of intra-uterine life | p55 |
+| Papilla / sac | Dentin and pulp / cementum and periodontal ligament | p56 |
+| Gum pads | Ten segments; lateral sulcus between canine and first molar | p58 |
+| Deciduous sequence | A - B - D - C - E; complete by 2 1/2 - 3 1/2 years | p59 |
+| Primate spaces | Mesial to upper canine, distal to lower canine | p59 |
+| Terminal planes | Flush: Class I; mesial step: Class I or III; distal step: Class II | p61-62 |
+| Flush to Class I | 3 - 5 mm | p61 |
+| Incisal liability | Upper about 7 mm, lower about 5 mm | p62 |
+| Leeway space of Nance | Upper 1.8 mm, lower 3.4 mm | p66 |
+| Ugly duckling stage | 8 - 9 years, Broadbent | p66 |
+| Permanent sequence | Upper 6-1-2-4-3-5-7; lower 6-1-2-3-4-5-7 (both variants seen) | p66 |
+
+
+#### 5. Master Classification Matrix (Chapter 6)
 
 | Grouping | Author / Source | Types | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
@@ -18204,7 +18723,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | **Six keys** | Andrews (1970s; Am J Orthod 1972) | Molar relation, angulation, inclination, no rotation, tight contacts, curve of Spee | 120 models; Spee not more than 1.5 mm |
 
 
-#### 5. Master Classification Matrix (Chapter 7)
+#### 6. Master Classification Matrix (Chapter 7)
 
 | Classification | Author | Classes / Categories | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
@@ -18217,7 +18736,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | **Ackerman-Profitt** | Ackerman and Profitt (1960 as printed) | Alignment, profile, type, class, bite depth | Venn diagram (p97) |
 
 
-#### 6. Class II Division 1 versus Division 2 (Table 1, p93)
+#### 7. Class II Division 1 versus Division 2 (Table 1, p93)
 
 | Feature | Division 1 | Division 2 |
 | :--- | :--- | :--- |
@@ -18232,7 +18751,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Malar process | Not prominent | Prominent |
 
 
-#### 7. High-Yield Numbers
+#### 8. High-Yield Numbers
 
 | Item | Value | Page |
 | :--- | :--- | :--- |
@@ -18249,7 +18768,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Drawbacks of Angle | 7 (a to g) | p93-94 |
 
 
-#### 8. Orthodontic Diagnosis (Chapter 11)
+#### 9. Orthodontic Diagnosis (Chapter 11)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18274,7 +18793,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Cineradiography | 240 frames per second | p160 |
 
 
-#### 9. Cephalometrics (Chapter 12)
+#### 10. Cephalometrics (Chapter 12)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18294,7 +18813,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |
 
 
-#### 10. Skeletal Maturity Indicators (Chapter 13)
+#### 11. Skeletal Maturity Indicators (Chapter 13)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18312,7 +18831,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |
 
 
-#### 11. Model Analysis (Chapter 14)
+#### 12. Model Analysis (Chapter 14)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18329,7 +18848,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |
 
 
-#### 12. Biology of Tooth Movement (Chapter 15)
+#### 13. Biology of Tooth Movement (Chapter 15)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18348,7 +18867,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |
 
 
-#### 13. Mechanics of Tooth Movement (Chapter 16)
+#### 14. Mechanics of Tooth Movement (Chapter 16)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18363,7 +18882,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |
 
 
-#### 14. Anchorage (Chapter 17)
+#### 15. Anchorage (Chapter 17)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18379,7 +18898,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |
 
 
-#### 15. Age Factor in Orthodontics (Chapter 18)
+#### 16. Age Factor in Orthodontics (Chapter 18)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18391,7 +18910,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |
 
 
-#### 16. Preventive Orthodontics (Chapter 19)
+#### 17. Preventive Orthodontics (Chapter 19)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18412,7 +18931,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |
 
 
-#### 17. Interceptive Orthodontics (Chapter 20)
+#### 18. Interceptive Orthodontics (Chapter 20)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18433,7 +18952,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |
 
 
-#### 18. Methods of Gaining Space (Chapter 21)
+#### 19. Methods of Gaining Space (Chapter 21)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18449,7 +18968,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |
 
 
-#### 19. Arch Expansion (Chapter 22)
+#### 20. Arch Expansion (Chapter 22)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18470,7 +18989,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |
 
 
-#### 20. Extractions (Chapter 23)
+#### 21. Extractions (Chapter 23)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18488,7 +19007,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |
 
 
-#### 21. Orthodontic Appliances: General Concepts (Chapter 24)
+#### 22. Orthodontic Appliances: General Concepts (Chapter 24)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18500,7 +19019,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |
 
 
-#### 22. Removable Appliances (Chapter 25)
+#### 23. Removable Appliances (Chapter 25)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18518,7 +19037,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |
 
 
-#### 23. Fixed Appliances (Chapter 26)
+#### 24. Fixed Appliances (Chapter 26)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18536,7 +19055,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |
 
 
-#### 24. Myofunctional Appliances (Chapter 27)
+#### 25. Myofunctional Appliances (Chapter 27)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18557,7 +19076,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |
 
 
-#### 25. Orthopaedic Appliances (Chapter 28)
+#### 26. Orthopaedic Appliances (Chapter 28)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18573,7 +19092,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |
 
 
-#### 26. Treatment Planning (Chapter 29)
+#### 27. Treatment Planning (Chapter 29)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18589,7 +19108,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |
 
 
-#### 27. Common Malocclusions (Chapter 30)
+#### 28. Common Malocclusions (Chapter 30)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18606,7 +19125,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |
 
 
-#### 28. Class II Malocclusion (Chapter 31)
+#### 29. Class II Malocclusion (Chapter 31)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18621,7 +19140,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |
 
 
-#### 29. Class III Malocclusion (Chapter 32)
+#### 30. Class III Malocclusion (Chapter 32)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18634,7 +19153,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgery | Le Fort I advancement; mandibular set back | p432 |
 
 
-#### 30. Open Bite (Chapter 33)
+#### 31. Open Bite (Chapter 33)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18649,7 +19168,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |
 
 
-#### 31. Crossbite (Chapter 34)
+#### 32. Crossbite (Chapter 34)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18665,7 +19184,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |
 
 
-#### 32. Deep Bite (Chapter 35)
+#### 33. Deep Bite (Chapter 35)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18679,7 +19198,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |
 
 
-#### 33. Cleft Lip and Palate (Chapter 36)
+#### 34. Cleft Lip and Palate (Chapter 36)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18696,7 +19215,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |
 
 
-#### 34. Surgical Orthodontics (Chapter 37)
+#### 35. Surgical Orthodontics (Chapter 37)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18712,7 +19231,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |
 
 
-#### 35. Retention and Relapse (Chapter 38)
+#### 36. Retention and Relapse (Chapter 38)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18728,7 +19247,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |
 
 
-#### 36. Lab Procedures (Chapter 39)
+#### 37. Lab Procedures (Chapter 39)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18745,7 +19264,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |
 
 
-#### 37. Genetics in Orthodontics (Chapter 40)
+#### 38. Genetics in Orthodontics (Chapter 40)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18761,7 +19280,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Commonest genetic study | Pedigree | p508 |
 
 
-#### 38. Computers in Orthodontics (Chapter 41)
+#### 39. Computers in Orthodontics (Chapter 41)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18776,7 +19295,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | NMR | No ionizing radiation, no dye, images through bone | p519 |
 
 
-#### 39. Adult Orthodontics (Chapter 42)
+#### 40. Adult Orthodontics (Chapter 42)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |

@@ -3241,6 +3241,74 @@ def _svg_ch03_mandible():
     return "".join(parts)
 
 
+def _svg_ch04_gumpads():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>', _title(820, "TOOTH DEVELOPMENT AND GUM PADS (OAS p55-59)"),
+             _panel(24, 48, 480, 230, "ENAMEL ORGAN: BUD, CAP, BELL"), _panel(516, 48, 280, 300, "UPPER GUM PAD")]
+    for x in (104, 254, 412):
+        parts.append(f'<path d="M{x - 58} 88 L{x + 58} 88" stroke="#e2e8f0" stroke-width="4"/>')
+    parts.append('<path d="M98 90 L98 116 Q80 128 88 150 Q104 168 120 150 Q128 128 110 116 L110 90 Z" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/><path d="M82 172 Q104 160 126 172 Q120 190 104 190 Q88 190 82 172 Z" fill="#7f1d1d" stroke="#fb7185"/>')
+    parts.append('<path d="M248 90 L248 112 Q206 118 208 170 Q218 176 226 166 Q234 146 254 146 Q274 146 282 166 Q290 176 300 170 Q302 118 260 112 L260 90 Z" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/><path d="M230 172 Q236 152 254 152 Q272 152 278 172 Q268 186 254 186 Q240 186 230 172 Z" fill="#7f1d1d" stroke="#fb7185"/>')
+    parts.append('<path d="M406 90 L406 108 Q352 114 350 196 L366 196 Q368 140 412 138 Q456 140 458 196 L474 196 Q472 114 418 108 L418 90 Z" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/><path d="M370 196 Q372 144 412 142 Q452 144 454 196 Z" fill="#7f1d1d" stroke="#fb7185"/><path d="M340 200 Q336 104 402 100 M422 100 Q488 104 484 200" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3"/>')
+    parts.append(_lines(104, 216, ["BUD", "Low columnar rim,", "polygonal centre"], anchor="middle", size=10.4, step=16) + _lines(254, 216, ["CAP", "Outer, inner epithelium", "Stellate reticulum"], anchor="middle", size=10.4, step=16) + _lines(412, 216, ["BELL", "Ameloblasts, odontoblasts", "Stratum intermedium"], anchor="middle", size=10.4, step=16))
+    parts.append('<path d="M560 262 Q548 92 656 88 Q764 92 752 262 L706 262 Q712 150 656 146 Q600 150 606 262 Z" fill="#7f1d1d" fill-opacity="0.6" stroke="#fb7185" stroke-width="1.8"/><path d="M584 262 Q574 122 656 118 Q738 122 728 262" fill="none" stroke="#e2e8f0" stroke-width="1.6" stroke-dasharray="4,3"/><path d="M656 88 L656 146" stroke="#94a3b8" stroke-width="1.5"/>')
+    parts.append('<path d="M612 98 L634 150 M700 98 L678 150 M582 126 L618 164 M730 126 L694 164 M558 200 L606 208 M754 200 L706 208" stroke="#94a3b8" stroke-width="1.5"/><path d="M566 162 L611 182 M746 162 L701 182" stroke="#fbbf24" stroke-width="3.4"/>')
+    parts.append(_lines(656, 206, ["Palate"], anchor="middle", size=10.6) + _lines(656, 286, ["Yellow: lateral sulcus, canine to first molar", "Dashed: dental groove", "Inner edge: gingival groove", "Five segments on each side = ten"], anchor="middle", size=10.4, step=16))
+    parts.append(_card(24, 290, 236, 172, "WHAT EACH PART FORMS", ["Enamel organ: enamel", "Dental papilla: dentin and pulp", "Dental sac: cementum and", "periodontal ligament", "Root sheath: shape of the root"], size=10.8, step=23) + _card(268, 290, 236, 172, "DENTAL LAMINA, 6TH WEEK", ["Direct: deciduous teeth", "Distal growth: permanent molars", "Lingual extension: successors", "", "Red: dental papilla"], size=10.8, step=23))
+    parts.append(_card(516, 360, 280, 102, "RELATION AT BIRTH", ["Upper pad overlaps all around", "Contact only in the first molar region", "Infantile open bite helps suckling"], size=10.6, step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch04_deciduous():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>', _title(820, "DECIDUOUS DENTITION: PRIMATE SPACES AND ERUPTION (OAS p59-63)"), _panel(24, 48, 772, 190, "DECIDUOUS TEETH IN OCCLUSION, SIDE VIEW (FRONT TO THE RIGHT)")]
+    up = ((250, 66, "E"), (320, 56, "D"), (380, 40, "C"), (442, 32, "B"), (478, 40, "A"))
+    lo = ((250, 68, "E"), (322, 52, "D"), (398, 36, "C"), (438, 30, "B"), (472, 30, "A"))
+    for teeth, y, s in ((up, 92, 1), (lo, 150, -1)):
+        for x, w, n in teeth:
+            if s == 1:
+                d = f"M{x} {y} Q{x + w / 2} {y - 8} {x + w} {y} L{x + w - 3} {y + 42} Q{x + w / 2} {y + 54} {x + 3} {y + 42} Z"
+            else:
+                d = f"M{x + 3} {y + 8} Q{x + w / 2} {y - 4} {x + w - 3} {y + 8} L{x + w} {y + 50} Q{x + w / 2} {y + 58} {x} {y + 50} Z"
+            parts.append(f'<path d="{d}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><text x="{x + w / 2}" y="{y + (26 if s == 1 else 36)}" fill="#cbd5e1" font-size="12" text-anchor="middle">{n}</text>')
+    parts.append(_arrow(431, 78, 431, 104, colour="#fbbf24") + _arrow(386, 222, 386, 196, colour="#fbbf24"))
+    parts.append(_lines(590, 104, ["Upper primate space:", "MESIAL to the canine"], anchor="middle", size=11, colour="#fbbf24") + _lines(140, 180, ["Lower primate space:", "DISTAL to the canine"], anchor="middle", size=11, colour="#fbbf24") + '<path d="M250 84 L250 214" stroke="#34d399" stroke-width="2" stroke-dasharray="5,3"/>' + _lines(140, 104, ["Flush terminal plane"], anchor="middle", size=11, colour="#34d399"))
+    parts.append(_panel(24, 250, 772, 120, "AVERAGE ERUPTION IN MONTHS") + _arrow(70, 316, 780, 316, colour="#64748b"))
+    X = lambda m: 70 + (m - 5) * 35
+    for m, t in ((7.5, "A"), (9, "B"), (14, "D"), (18, "C"), (24, "E")):
+        parts.append(f'<circle cx="{X(m)}" cy="316" r="5" fill="#8b5cf6"/>' + _lines(X(m), 300, [f"{t} {m:g}"], anchor="middle", size=11))
+    for m, t in ((6, "A"), (7, "B"), (12, "D"), (16, "C"), (20, "E")):
+        parts.append(f'<circle cx="{X(m)}" cy="316" r="5" fill="#34d399"/>' + _lines(X(m), 338, [f"{t} {m:g}"], anchor="middle", size=11, colour="#34d399"))
+    parts.append(_lines(410, 360, ["Above the line: maxillary. Below: mandibular (green). Sequence A - B - D - C - E"], anchor="middle", size=10.6))
+    parts.append(_card(24, 382, 380, 72, "PERMANENT SEQUENCE, UPPER", ["6-1-2-4-3-5-7 or 6-1-2-3-4-5-7"], size=11.5) + _card(416, 382, 380, 72, "PERMANENT SEQUENCE, LOWER", ["6-1-2-3-4-5-7 or 6-1-2-4-3-5-7"], size=11.5))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch04_mixed():
+    parts = [_SVG_OPEN.format(w=820, h=510), '<rect width="820" height="510" fill="#0b1329" rx="12"/>', _title(820, "MIXED DENTITION: TERMINAL PLANES, LEEWAY SPACE, UGLY DUCKLING (OAS p60-66)")]
+    for i, (t, dx, cap) in enumerate((("FLUSH TERMINAL PLANE", 0, ["End on, then Class I", "after a 3-5 mm shift"]), ("MESIAL STEP", 18, ["Class I; Class III if the", "mandible keeps growing forward"]), ("DISTAL STEP", -18, ["Permanent molars may", "be in Class II"]))):
+        x = 24 + i * 260
+        parts.append(_panel(x, 48, 252, 196, t))
+        bx = x + 98
+        for y, off, up in ((86, 0, True), (134, dx, False)):
+            for k, (w, n) in enumerate(((52, "E"), (42, "D"))):
+                tx = bx + off + k * 54
+                d = f"M{tx} {y} L{tx + w} {y} L{tx + w - 3} {y + 36} Q{tx + w / 2} {y + 46} {tx + 3} {y + 36} Z" if up else f"M{tx + 3} {y + 8} Q{tx + w / 2} {y - 2} {tx + w - 3} {y + 8} L{tx + w} {y + 44} L{tx} {y + 44} Z"
+                parts.append(f'<path d="{d}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><text x="{tx + w / 2}" y="{y + 26}" fill="#cbd5e1" font-size="12" text-anchor="middle">{n}</text>')
+        parts.append(f'<path d="M{bx} 78 L{bx} 130" stroke="#fbbf24" stroke-width="2.6"/><path d="M{bx + dx} 132 L{bx + dx} 184" stroke="#34d399" stroke-width="2.6"/>' + _lines(x + 48, 108, ["Upper"], anchor="middle", size=10, colour="#fbbf24") + _lines(x + 48, 164, ["Lower"], anchor="middle", size=10, colour="#34d399") + _lines(x + 233, 140, ["Front"], anchor="middle", size=10))
+        parts.append(_lines(x + 126, 210, cap, anchor="middle", size=10.6))
+    parts.append(_panel(24, 256, 380, 236, "UGLY DUCKLING STAGE, 8-9 YEARS (BROADBENT)"))
+    tooth = '<g transform="translate({x},{y}) rotate({r})"><path d="M-14 0 L14 0 Q18 -22 9 -32 L3 -78 Q0 -84 -3 -78 L-9 -32 Q-18 -22 -14 0 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/></g>'
+    parts.append(tooth.format(x=184, y=406, r=12) + tooth.format(x=240, y=406, r=-12) + tooth.format(x=140, y=402, r=16) + tooth.format(x=284, y=402, r=-16))
+    parts.append('<path d="M126 322 Q132 296 146 300 Q158 312 148 334 Q138 346 128 340 Z M298 322 Q292 296 278 300 Q266 312 276 334 Q286 346 296 340 Z" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/>')
+    parts.append(_arrow(104, 324, 124, 324, colour="#fbbf24") + _arrow(320, 324, 300, 324, colour="#fbbf24") + _lines(70, 316, ["Canine"], anchor="middle", size=10.4) + _lines(356, 316, ["Canine"], anchor="middle", size=10.4))
+    parts.append(_lines(212, 432, ["Canines push the lateral roots mesially", "Crowns diverge distally: midline spacing", "Self correcting when the canines erupt"], anchor="middle", size=10.6, step=18))
+    parts.append(_card(416, 256, 186, 112, "LEEWAY SPACE", ["Upper 1.8 mm", "(0.9 each side)", "Lower 3.4 mm", "(1.7 each side)"], size=11, step=18) + _card(610, 256, 186, 112, "INCISAL LIABILITY", ["Upper about 7 mm", "Lower about 5 mm"], size=11, step=26))
+    parts.append(_card(416, 380, 186, 112, "EARLY SHIFT", ["Early mixed dentition", "Uses the primate space"], size=10.8, step=26) + _card(610, 380, 186, 112, "LATE SHIFT", ["Late mixed dentition", "Uses the leeway space"], size=10.8, step=26))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3443,6 +3511,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch03_maxilla()
     if "growth_ch03_postnatal_mandible" in ch_id:
         return _svg_ch03_mandible()
+    if "growth_ch04_tooth_development_gum_pads" in ch_id:
+        return _svg_ch04_gumpads()
+    if "growth_ch04_deciduous_permanent_chronology" in ch_id:
+        return _svg_ch04_deciduous()
+    if "growth_ch04_mixed_dentition" in ch_id:
+        return _svg_ch04_mixed()
     return ""
 
 
@@ -3846,6 +3920,18 @@ LAYMAN_ANALOGIES = {
     "growth_ch03_postnatal_mandible": {
         "title": "The Escalator and the Follower",
         "analogy": "Old view: the condyle pushes the mandible like a jack against the skull base. Present view: the soft tissues carry the mandible away and the condyle grows after it, like a person walking to keep hold of a moving handrail."
+    },
+    "growth_ch04_tooth_development_gum_pads": {
+        "title": "Making a Bell on a String",
+        "analogy": "The enamel organ hangs from the dental lamina like a clapperless bell on a string: first a knob (bud), then a dented knob (cap), then a proper bell. Whatever fills the bell (papilla) becomes dentin and pulp; the wrapping around it (sac) becomes cementum and ligament."
+    },
+    "growth_ch04_deciduous_permanent_chronology": {
+        "title": "Seats Reserved for Bigger Guests",
+        "analogy": "The gaps between milk teeth are empty seats kept for larger guests. If the row is already packed with small children, the adults who arrive later must squeeze in crookedly."
+    },
+    "growth_ch04_mixed_dentition": {
+        "title": "Loose Change After Shopping",
+        "analogy": "Leeway space is loose change: the larger deciduous canine and molars are sold, the smaller premolars and canine are bought, and the few millimetres left over are spent by the lower molar to walk forward into Class I."
     },
 }
 
@@ -4548,5 +4634,27 @@ FLASHCARDS = {
         {"q": "Condylar growth peak?", "a": "12 1/2 - 14 years (p54)."},
         {"q": "Point B?", "a": "Deepest point of the concavity above the mental protuberance (p53)."},
         {"q": "Coronoid growth principle?", "a": "Enlarging V (p54)."}
+    ],
+    "growth_ch04_tooth_development_gum_pads": [
+        {"q": "Dental lamina appears?", "a": "Around the 6th week (p55)."},
+        {"q": "Dental sac forms?", "a": "Cementum and periodontal ligament (p56)."},
+        {"q": "Lateral sulcus?", "a": "Between the canine and first deciduous molar segments (p58)."},
+        {"q": "Segments in a gum pad?", "a": "Ten (p58)."},
+        {"q": "Neonatal teeth?", "a": "Erupt during the first month of age (p59)."}
+    ],
+    "growth_ch04_deciduous_permanent_chronology": [
+        {"q": "Deciduous eruption sequence?", "a": "A - B - D - C - E (p59)."},
+        {"q": "Primate spaces?", "a": "Mesial to upper canines, distal to lower canines (p59)."},
+        {"q": "First deciduous tooth?", "a": "Mandibular central incisor (p59)."},
+        {"q": "Upper permanent canine erupts?", "a": "11-12 years (p64)."},
+        {"q": "What reduces deciduous deep bite?", "a": "Molar eruption, incisor attrition, forward mandibular growth (p60)."}
+    ],
+    "growth_ch04_mixed_dentition": [
+        {"q": "Leeway space values?", "a": "Upper 1.8 mm, lower 3.4 mm (p66)."},
+        {"q": "Incisal liability values?", "a": "Upper about 7 mm, lower about 5 mm (p62)."},
+        {"q": "Distal step leads to?", "a": "Class II (p62)."},
+        {"q": "Early shift uses?", "a": "Primate space (p61)."},
+        {"q": "Late shift uses?", "a": "Leeway space (p61)."},
+        {"q": "Ugly duckling stage?", "a": "8 - 9 years, Broadbent (p66)."}
     ],
 }

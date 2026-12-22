@@ -3472,6 +3472,111 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "growth_ch04_tooth_development_gum_pads": {
+        "title": "Stages of Tooth Development Explorer (OAS p55-58)",
+        "types": [
+            {
+                "name": "Bud Stage",
+                "badge": "Initial",
+                "hemodynamics": "Low Columnar | Polygonal Cells",
+                "summary": "Dental papilla and dental sac condense but are not well defined."
+            },
+            {
+                "name": "Cap Stage",
+                "badge": "Invagination",
+                "hemodynamics": "Outer | Inner Enamel Epithelium",
+                "summary": "Central cells form the stellate reticulum."
+            },
+            {
+                "name": "Bell Stage",
+                "badge": "Differentiation",
+                "hemodynamics": "Ameloblasts | Odontoblasts",
+                "summary": "Stratum intermedium appears; dentino-enamel junction is outlined."
+            },
+            {
+                "name": "Root Formation",
+                "badge": "Hertwig's Sheath",
+                "hemodynamics": "Outer and Inner Epithelium Join",
+                "summary": "Starts when dentin and enamel reach the future cemento-enamel junction."
+            },
+            {
+                "name": "Gum Pads",
+                "badge": "At Birth",
+                "hemodynamics": "Ten Segments | Lateral Sulcus",
+                "summary": "Complete overjet all around with an anterior infantile open bite."
+            }
+        ]
+    },
+    "growth_ch04_deciduous_permanent_chronology": {
+        "title": "Deciduous Dentition Explorer (OAS p59-60)",
+        "types": [
+            {
+                "name": "Physiological Spaces",
+                "badge": "Developmental",
+                "hemodynamics": "Between Deciduous Teeth",
+                "summary": "Their absence indicates that crowding may occur later."
+            },
+            {
+                "name": "Primate Spaces",
+                "badge": "Simian | Anthropoid",
+                "hemodynamics": "Mesial to Upper C | Distal to Lower C",
+                "summary": "Help in placement of the opposing canine cusps."
+            },
+            {
+                "name": "Flush Terminal Plane",
+                "badge": "Normal",
+                "hemodynamics": "Same Vertical Plane",
+                "summary": "Distal surfaces of the second deciduous molars coincide."
+            },
+            {
+                "name": "Deep Bite",
+                "badge": "Transient",
+                "hemodynamics": "Upright Incisors",
+                "summary": "Reduced by molar eruption, attrition and forward mandibular growth."
+            }
+        ]
+    },
+    "growth_ch04_mixed_dentition": {
+        "title": "Mixed Dentition Explorer (OAS p60-66)",
+        "types": [
+            {
+                "name": "Flush Terminal Plane",
+                "badge": "End On",
+                "hemodynamics": "3 - 5 mm Shift to Class I",
+                "summary": "Needs spaces in the lower arch and differential mandibular growth."
+            },
+            {
+                "name": "Mesial Step",
+                "badge": "Class I or III",
+                "hemodynamics": "Early Forward Mandibular Growth",
+                "summary": "Becomes Class III if forward growth persists."
+            },
+            {
+                "name": "Distal Step",
+                "badge": "Class II",
+                "hemodynamics": "Lower Second Molar More Distal",
+                "summary": "Erupting permanent molars may be in Class II."
+            },
+            {
+                "name": "Incisal Liability",
+                "badge": "7 mm | 5 mm",
+                "hemodynamics": "Spaces | Inter-canine Width | Inclination",
+                "summary": "Difference between space needed and available for the incisors."
+            },
+            {
+                "name": "Leeway Space of Nance",
+                "badge": "1.8 mm | 3.4 mm",
+                "hemodynamics": "Canines and Premolars",
+                "summary": "Greater in the mandibular arch; used by the lower molars."
+            },
+            {
+                "name": "Ugly Duckling Stage",
+                "badge": "8 - 9 Years",
+                "hemodynamics": "Broadbent | Self Correcting",
+                "summary": "Erupting canines displace the incisor roots mesially."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -4055,6 +4160,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Bone is forming on its lateral side.",
         "diagnosis": "Meckel's cartilage.",
         "viva_pearl": "Persists as malleus, incus and ligaments (p46)."
+    },
+    {
+        "id": "spot_ch04_gumpad",
+        "title": "Toothless Horse-Shoe Ridge of a Newborn",
+        "clue": "Pink, firm, crossed by grooves.",
+        "diagnosis": "Gum pad.",
+        "viva_pearl": "The groove between canine and first molar segments is the lateral sulcus (p58)."
+    },
+    {
+        "id": "spot_ch04_primate",
+        "title": "Deciduous Teeth With a Gap Mesial to the Upper Canine",
+        "clue": "A matching gap is distal to the lower canine.",
+        "diagnosis": "Primate spaces.",
+        "viva_pearl": "Also called simian or anthropoid spaces (p59)."
+    },
+    {
+        "id": "spot_ch04_ugly",
+        "title": "Child of 8 - 9 Years With Diverging Upper Incisors",
+        "clue": "Midline spacing, canines unerupted.",
+        "diagnosis": "Ugly duckling stage.",
+        "viva_pearl": "Self correcting; described by Broadbent (p66)."
     },
 ]
 
@@ -4995,6 +5121,59 @@ COMPARISON_PAIRS = [
                 "Mandible",
                 "6th week",
                 "One centre for each half"
+            ]
+        ]
+    },
+    {
+        "id": "comp_terminal_planes",
+        "title": "Terminal Planes (OAS p61-62)",
+        "table": [
+            [
+                "Flush",
+                "Same vertical plane",
+                "End on, then Class I"
+            ],
+            [
+                "Mesial step",
+                "Lower more mesial",
+                "Class I or Class III"
+            ],
+            [
+                "Distal step",
+                "Lower more distal",
+                "Class II"
+            ]
+        ]
+    },
+    {
+        "id": "comp_early_late_shift",
+        "title": "Early versus Late Shift (OAS p61)",
+        "table": [
+            [
+                "Early shift",
+                "Primate space",
+                "Early mixed dentition"
+            ],
+            [
+                "Late shift",
+                "Leeway space",
+                "Late mixed dentition"
+            ]
+        ]
+    },
+    {
+        "id": "comp_leeway_liability",
+        "title": "Leeway Space versus Incisal Liability (OAS p62-66)",
+        "table": [
+            [
+                "Leeway space",
+                "Surplus",
+                "1.8 mm upper, 3.4 mm lower"
+            ],
+            [
+                "Incisal liability",
+                "Shortage",
+                "About 7 mm upper, 5 mm lower"
             ]
         ]
     },
