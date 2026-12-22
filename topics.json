@@ -1653,18 +1653,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 37,
-    "readingTime": "37 min read",
+    "id": "adult-orthodontics-scope-indications-and-diagnosis",
+    "title": "Adult Orthodontics: Scope, Indications and Diagnosis",
+    "category": "Miscellaneous",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 88,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/adult-orthodontics-scope-indications-and-diagnosis",
+    "order": 88,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "adult-orthodontics-scope-indications-and-diagnosis"
+    ]
+  },
+  {
+    "id": "adult-orthodontics-biomechanics-treatment-and-retention",
+    "title": "Adult Orthodontics: Biomechanics, Treatment and Retention",
+    "category": "Miscellaneous",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 89,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/adult-orthodontics-biomechanics-treatment-and-retention",
+    "order": 89,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "adult-orthodontics-biomechanics-treatment-and-retention"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 38,
+    "readingTime": "38 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 90,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 88,
+    "order": 90,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

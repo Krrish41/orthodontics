@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapters 39-41.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapters 39-42.
 """
 
 CHAPTERS = [
@@ -605,6 +605,22 @@ CHAPTERS = [
 | PorDios | Denmark; double digitization; multilingual | p518 |
 | Digi Graph | Dolphin, USA; sonic probe, no radiation, 14 analyses | p518 |
 | NMR | No ionizing radiation, no dye, images through bone | p519 |"""
+            },
+            {
+                "title": "36. Adult Orthodontics (Chapter 42)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Adult | Fully grown: most males 18 or 19, most females 16 | p521 |
+| Increase, 1970 to 1990 | 800% | p521 |
+| AAO survey, over 21 years | Over 4% to almost 7%; nearly 11% expected | p521 |
+| Basic difference from a child | No growth, only tooth movement | p523 |
+| Indications / contraindications | Ravins / Barrer | p523-524 |
+| Centre of resistance | Six-tenths of the distance between apex and alveolar crest; moves apically with bone loss | p524 |
+| Movements | Intrusion difficult, extrusion least difficult, rotation relapses most | p524 |
+| Forces | Lower than in children; initial forces lower still | p525 |
+| Profitt's areas | Comprehensive, adjunctive, surgical | p526 |
+| Adjunctive procedures | Uprighting, forced eruption, alignment | p527 |
+| Comprehensive treatment | More than six months | p527 |"""
             }
         ],
         "comparisons": [],

@@ -3017,6 +3017,64 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "misc_ch42_adult_scope_diagnosis": {
+        "title": "Adult Patient Explorer (OAS p521-526)",
+        "types": [
+            {
+                "name": "Young Adult",
+                "badge": "Comprehensive",
+                "hemodynamics": "Missed Treatment as a Youth",
+                "summary": "Now financially independent and seeking comprehensive treatment."
+            },
+            {
+                "name": "Older Adult",
+                "badge": "Adjunctive",
+                "hemodynamics": "Other Dental Problems",
+                "summary": "Needs tooth movement so that disease control and restoration of missing teeth become easier."
+            },
+            {
+                "name": "Diagnosis",
+                "badge": "Extra Films",
+                "hemodynamics": "Periapical | Occlusal | TMJ",
+                "summary": "Looks for dormant pathosis, buried roots, impactions, periodontal breakdown and atrophic changes."
+            },
+            {
+                "name": "Contraindicated",
+                "badge": "Barrer",
+                "hemodynamics": "Skeletal | Disease | Bone Loss",
+                "summary": "Also an unsatisfactory result, poor stability prognosis and lack of motivation."
+            }
+        ]
+    },
+    "misc_ch42_adult_treatment": {
+        "title": "Adult Treatment Explorer (OAS p526-528)",
+        "types": [
+            {
+                "name": "Adjunctive",
+                "badge": "Limited Goals",
+                "hemodynamics": "Part of the Arch | Short Time",
+                "summary": "Uprighting, forced eruption and alignment to help other dental procedures."
+            },
+            {
+                "name": "Comprehensive",
+                "badge": "Over Six Months",
+                "hemodynamics": "Low Force | Periodontal Care",
+                "summary": "Similar to adolescents, with esthetic, comfortable and simple appliances."
+            },
+            {
+                "name": "Surgical",
+                "badge": "Team Approach",
+                "hemodynamics": "Maxilla | Mandible | Both",
+                "summary": "Orthognathic surgery with orthodontic therapy, since adults no longer grow."
+            },
+            {
+                "name": "Retention",
+                "badge": "Planned Early",
+                "hemodynamics": "Removable | Operative | Fixed",
+                "summary": "Long term fixed retainers when lip, tongue or cheek activity is abnormal."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3537,6 +3595,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Emits a sound and records X, Y and Z co-ordinates; no radiograph is taken.",
         "diagnosis": "Digi Graph (sonic digitizing).",
         "viva_pearl": "Dolphin Imaging Systems; 14 analyses (p518)."
+    },
+    {
+        "id": "spot_ch42_bone_loss",
+        "title": "Single Rooted Tooth With Reduced Alveolar Bone and a Low Centre of Resistance",
+        "clue": "The same force on the crown now has a longer distance to the centre of resistance.",
+        "diagnosis": "Apical shift of the centre of resistance in a periodontally compromised adult tooth.",
+        "viva_pearl": "Reduce the force and increase the moment to force ratio (p524-525)."
     },
 ]
 
@@ -4312,6 +4377,38 @@ COMPARISON_PAIRS = [
                 "Digi Graph",
                 "Dolphin, USA",
                 "Sonic probe, no radiograph"
+            ]
+        ]
+    },
+    {
+        "id": "comp_adult_child",
+        "title": "Adult versus Child Patient (OAS p523)",
+        "table": [
+            [
+                "Adult",
+                "Tooth movement only",
+                "Need is symptom related, detected by the patient"
+            ],
+            [
+                "Child",
+                "Tooth movement plus growth",
+                "Need is based on signs detected by parents or practitioner"
+            ]
+        ]
+    },
+    {
+        "id": "comp_adjunctive_comprehensive",
+        "title": "Adjunctive versus Comprehensive Treatment (OAS p526-527)",
+        "table": [
+            [
+                "Adjunctive",
+                "Limited goals, short time",
+                "Portion of the arch"
+            ],
+            [
+                "Comprehensive",
+                "More than six months",
+                "Similar to treatment in adolescents"
             ]
         ]
     },

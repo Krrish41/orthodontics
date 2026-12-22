@@ -2974,6 +2974,49 @@ def _svg_ch41_ceph():
     return "".join(parts)
 
 
+def _svg_ch42_scope():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "THE ADULT ORTHODONTIC PATIENT (OAS p521-526)")]
+    parts.append(_flow_box(24, 48, 372, 44, ["ADULT: no growth, tooth movement only", "Need: symptoms, detected by the patient"], fill="#2e1065", colour="#ddd6fe"))
+    parts.append(_flow_box(424, 48, 372, 44, ["CHILD: tooth movement plus growth", "Need: signs, detected by parents or practitioner"]))
+    parts.append(_card(24, 106, 372, 156, "INDICATIONS (RAVINS)", ["1. Better tooth-periodontal tissue relationship", "2. Improved plane of occlusion", "3. Space balanced for prosthetic replacement", "4. Normal tooth-to-tooth contact", "5. Co-ordination with muscles and TMJ", "6. Aesthetic desires"], step=20, stroke="#34d399", colour="#6ee7b7"))
+    parts.append(_card(424, 106, 372, 156, "CONTRAINDICATIONS (BARRER)", ["1. Severe skeletal discrepancies", "2. Advanced local or systemic disease", "3. Excessive alveolar bone loss", "4. Result not perceived as satisfactory", "5. Poor stability prognosis", "6. Lack of motivation"], step=20, stroke="#fb7185", colour="#fda4af"))
+    parts.append(_card(24, 276, 252, 124, "THE ADULT TOOTH", ["More wear facets", "Shorter cusps", "Shallower fossae", "Fillings, crowns, bridges"], step=20))
+    parts.append(_card(284, 276, 252, 124, "ROUTINE EXTRA FILMS", ["Periapical", "Occlusal", "TMJ", "(with panorogram, cephalogram)"], step=20))
+    parts.append(_card(544, 276, 252, 124, "ADDITIONAL PROCEDURES", ["Full TMJ series of X-rays", "Muscle examination", "Stress evaluation", "Diet evaluation"], step=20))
+    parts.append('<text x="410" y="424" fill="#c4b5fd" font-size="12" font-weight="700" text-anchor="middle">PERIODONTAL CARE</text>')
+    for i, t in enumerate((["BEFORE", "Eliminate disease;", "consult the periodontist"], ["DURING", "Re-evaluation and", "constant therapy"], ["AFTER", "Periodontal care; long-term,", "often fixed, retention"])):
+        parts.append(_flow_box(24 + i * 272, 436, 228, 64, t))
+        if i < 2:
+            parts.append(_arrow(254 + i * 272, 468, 293 + i * 272, 468))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch42_resistance():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "BONE LOSS AND THE CENTRE OF RESISTANCE (OAS p524)"),
+             _panel(24, 48, 378, 296, "NORMAL BONE SUPPORT"), _panel(418, 48, 378, 296, "REDUCED BONE SUPPORT")]
+    for cx, crest, note in ((190, 172, ["Shorter distance:", "smaller tipping", "moment"]), (584, 230, ["Longer distance:", "greater tipping", "moment"])):
+        cr = 310 - 0.6 * (310 - crest)
+        parts.append(f'<path d="M{cx - 84} {crest} L{cx + 84} {crest} L{cx + 84} 330 L{cx - 84} 330 Z" fill="#334155"/>')
+        parts.append(f'<path d="M{cx - 31} {crest} L{cx - 14} 306 Q{cx} 322 {cx + 14} 306 L{cx + 31} {crest} Z" fill="#0f766e"/>')
+        parts.append(f'<path d="M{cx - 26} 150 L{cx - 10} 302 Q{cx} 314 {cx + 10} 302 L{cx + 26} 150 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+        parts.append(f'<path d="M{cx - 26} 150 Q{cx - 36} 112 {cx - 22} 88 Q{cx} 78 {cx + 22} 88 Q{cx + 36} 112 {cx + 26} 150 Q{cx} 160 {cx - 26} 150 Z" fill="#1e293b" stroke="#e2e8f0" stroke-width="1.6"/>')
+        parts.append(_arrow(cx - 110, 118, cx - 33, 118, colour="#fb7185", width=3) + _lines(cx - 78, 106, ["Force"], colour="#fda4af", anchor="middle"))
+        parts.append(f'<circle cx="{cx}" cy="{cr:.0f}" r="6" fill="#fbbf24"/>')
+        parts.append(f'<path d="M{cx + 36} 118 L{cx + 108} 118 M{cx + 8} {cr:.0f} L{cx + 108} {cr:.0f}" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>')
+        parts.append(_arrow(cx + 100, (118 + cr) / 2, cx + 100, 120, colour="#34d399") + _arrow(cx + 100, (118 + cr) / 2, cx + 100, cr - 1, colour="#34d399"))
+        parts.append(_lines(cx + 110, 146, note, colour="#6ee7b7", size=10))
+        parts.append(_lines(cx + 112, cr + 4, ["Centre of", "resistance"], colour="#fde68a", size=10, step=13))
+        parts.append(_lines(cx - 90, crest + 4, ["Crest"], size=10, anchor="end"))
+    parts.append(_card(24, 356, 252, 148, "BONE LOSS LEADS TO", ["Smaller PDL area", "More pressure for the same force", "Centre of resistance moves apically", "Greater tipping moment"], step=22))
+    parts.append(_card(284, 356, 252, 148, "SO IN ADULTS", ["Lower forces than in children", "Initial forces lower still", "Higher moment to force ratio", "Light continuous intrusive force", "with marginal bone loss"], step=22))
+    parts.append(_card(544, 356, 252, 148, "PROFITT'S THREE AREAS", ["Comprehensive: over six months", "Adjunctive: limited goals", "(uprighting, forced eruption,", "alignment)", "Surgical: orthognathic surgery"], step=22))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3150,6 +3193,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch41_system()
     if "misc_ch41_computerized_cephalometrics" in ch_id:
         return _svg_ch41_ceph()
+    if "misc_ch42_adult_scope_diagnosis" in ch_id:
+        return _svg_ch42_scope()
+    if "misc_ch42_adult_treatment" in ch_id:
+        return _svg_ch42_resistance()
     return ""
 
 
@@ -3501,6 +3548,14 @@ LAYMAN_ANALOGIES = {
     "misc_ch41_computerized_cephalometrics": {
         "title": "Finding Points by Sound",
         "analogy": "A radiograph photographs the landmarks. The Digi Graph finds them the way you find a friend in the dark: the probe calls out from the skin, the microphones hear it and work out where the call came from."
+    },
+    "misc_ch42_adult_scope_diagnosis": {
+        "title": "Renovating an Old House",
+        "analogy": "Treating a child is like building a house: it is still growing and the plan can guide it. Treating an adult is like renovating: the walls are fixed, there are old repairs everywhere, and you check the foundations (the periodontium) before you move anything."
+    },
+    "misc_ch42_adult_treatment": {
+        "title": "A Post in Shallow Soil",
+        "analogy": "Push the top of a post set deep in soil and it hardly tips. Wash away half the soil and the same push tips it easily, because the pivot is now further down. Bone loss does this to a tooth, so push more gently and control the tipping."
     },
 }
 
@@ -4110,5 +4165,19 @@ FLASHCARDS = {
         {"q": "Non-radiographic system?", "a": "Digi Graph (p518)."},
         {"q": "System with double digitization?", "a": "PorDios (p518)."},
         {"q": "Why is NMR safer?", "a": "No ionizing radiation and no dye injection (p519)."}
+    ],
+    "misc_ch42_adult_scope_diagnosis": [
+        {"q": "Who is an adult?", "a": "One who is fully grown: most males of 18 or 19, most females of 16 (p521)."},
+        {"q": "Increase from 1970 to 1990?", "a": "800% (p521)."},
+        {"q": "Basic difference from a child?", "a": "No growth potential, only tooth movement (p523)."},
+        {"q": "Six contraindications (Barrer)?", "a": "Severe skeletal discrepancy, advanced disease, excessive bone loss, unsatisfactory result, poor stability prognosis, lack of motivation (p524)."},
+        {"q": "Routine extra films?", "a": "Periapical, occlusal and TMJ (p525)."}
+    ],
+    "misc_ch42_adult_treatment": [
+        {"q": "Effect of bone loss on the centre of resistance?", "a": "It moves apically (p524)."},
+        {"q": "Least difficult movement?", "a": "Extrusion (p524)."},
+        {"q": "Highest relapse factor?", "a": "Rotation (p524)."},
+        {"q": "Profitt's three areas?", "a": "Comprehensive, adjunctive, surgical (p526)."},
+        {"q": "Adjunctive procedures?", "a": "Uprighting, forced eruption, alignment (p527)."}
     ],
 }
