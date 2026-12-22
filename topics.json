@@ -456,18 +456,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 10,
-    "readingTime": "10 min read",
+    "id": "basic-mechanics-force-stress-and-strain-couple-centre-of-resistance-moment-and-centre-of-rotation",
+    "title": "Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation",
+    "category": "Biomechanics",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 25,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/basic-mechanics-force-stress-and-strain-couple-centre-of-resistance-moment-and-centre-of-rotation",
+    "order": 25,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "basic-mechanics-force-stress-and-strain-couple-centre-of-resistance-moment-and-centre-of-rotation"
+    ]
+  },
+  {
+    "id": "types-of-tooth-movement-and-types-of-orthodontic-force",
+    "title": "Types of Tooth Movement and Types of Orthodontic Force",
+    "category": "Biomechanics",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 26,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/types-of-tooth-movement-and-types-of-orthodontic-force",
+    "order": 26,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "types-of-tooth-movement-and-types-of-orthodontic-force"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 27,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 25,
+    "order": 27,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

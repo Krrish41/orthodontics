@@ -698,6 +698,76 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "biomech_ch16_force_couple_resistance_moment": {
+        "title": "Force System Explorer (OAS p213-216)",
+        "types": [
+            {
+                "name": "Force",
+                "badge": "Vector, grams",
+                "hemodynamics": "Magnitude | Direction | Point",
+                "summary": "A push or a pull that changes or tends to change a body's state of rest or motion."
+            },
+            {
+                "name": "Couple",
+                "badge": "Pure Rotation",
+                "hemodynamics": "Equal, Opposite, Non-collinear",
+                "summary": "Clinically used to correct rotations."
+            },
+            {
+                "name": "Centre of Resistance",
+                "badge": "1/3-1/2 of Root",
+                "hemodynamics": "Multi-root: 1-2 mm Below Furcation",
+                "summary": "Moves apically with longer roots, coronally with higher alveolar crest."
+            },
+            {
+                "name": "Moment",
+                "badge": "gm mm",
+                "hemodynamics": "Force x Perpendicular Distance",
+                "summary": "100 g at 10 mm = 1000 gm mm."
+            },
+            {
+                "name": "Centre of Rotation",
+                "badge": "Variable",
+                "hemodynamics": "Apex | Infinity | Incisal Edge",
+                "summary": "Controlled tipping at apex; translation at infinity; torquing at incisal edge."
+            }
+        ]
+    },
+    "biomech_ch16_types_tooth_movement_force": {
+        "title": "Tooth Movement and Force Type Explorer (OAS p216-220)",
+        "types": [
+            {
+                "name": "Pure Translation",
+                "badge": "Force via CRes",
+                "hemodynamics": "Intrusion | Extrusion | Bodily",
+                "summary": "All points move an equal distance in the same direction."
+            },
+            {
+                "name": "Pure Rotation",
+                "badge": "CRot = CRes",
+                "hemodynamics": "Transverse | Long-axis",
+                "summary": "Produced by a couple; tipping and torquing are transverse rotations."
+            },
+            {
+                "name": "Continuous Force",
+                "badge": "Light Wire",
+                "hemodynamics": "Flexible, Low Activation",
+                "summary": "Decreases little between visits; direct resorption."
+            },
+            {
+                "name": "Intermittent Force",
+                "badge": "Removable Plate",
+                "hemodynamics": "Stiff, Activation x2",
+                "summary": "Decays to zero before next visit; undermining resorption then repair."
+            },
+            {
+                "name": "Interrupted Force",
+                "badge": "200-300 g",
+                "hemodynamics": "10-14 Hours a Day",
+                "summary": "Night-time extra-oral appliance; heavy, no decay, adequate rest."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -848,6 +918,14 @@ COMPARISON_PAIRS = [
         "table": [
             ["Frontal (direct)", "Physiologic / light force; vital PDL", "Alveolar plate immediately adjacent to the ligament"],
             ["Undermining (rearward)", "Extreme force; hyalinized PDL", "Marrow spaces and plate below, behind and above the hyalinized zone"]
+        ]
+    },
+    {
+        "id": "comp_controlled_uncontrolled_tipping",
+        "title": "Controlled versus Uncontrolled Tipping (OAS p217)",
+        "table": [
+            ["Controlled tipping", "Centre of rotation at the apex", "Lingual crown movement, minimal labial root movement"],
+            ["Uncontrolled tipping", "Centre of rotation apical to and close to centre of resistance", "Crown and root move in opposite directions"]
         ]
     },
 ]

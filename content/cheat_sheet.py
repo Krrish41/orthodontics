@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapter 15.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-16.
 """
 
 CHAPTERS = [
@@ -194,6 +194,20 @@ CHAPTERS = [
 | New bone | Osteoid, bundle bone, lamellated bone | p208 |
 | Osteoclast | 12 or more nuclei; ruffled border; Cathepsin B-1 | p210 |
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |"""
+            },
+            {
+                "title": "10. Mechanics of Tooth Movement (Chapter 16)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Force | Vector: magnitude, direction, point of application; grams | p213-214 |
+| Stress / strain | Force per unit area / internal distortion per unit area | p214 |
+| Couple | Equal, opposite, parallel, non-collinear; pure rotation | p214 |
+| Centre of resistance | Single root: 1/3-1/2 of root apical to crest; multi-root: 1-2 mm apical to furcation | p214 |
+| Moment | Force x perpendicular distance; gram millimetres; 100 g x 10 mm = 1000 gm mm | p215 |
+| Centre of rotation | Controlled tipping: apex; translation: infinity; torquing: incisal edge; intrusion / extrusion: outside tooth | p216 |
+| Movements | Tipping, bodily, intrusion, extrusion, torquing, uprighting (and rotation) | p216-217 |
+| Scientific | Pure translation, pure rotation (transverse, long-axis), generalized rotation | p217-219 |
+| Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |"""
             }
         ],
         "comparisons": [],

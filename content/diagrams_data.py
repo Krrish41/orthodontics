@@ -793,8 +793,9 @@ def _svg_ch15_pressure_tension():
              '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">HISTOLOGY OF TOOTH MOVEMENT: MILD FORCE (OAS p201-203)</text>',
              _panel(24, 48, 420, 384, "PRESSURE AND TENSION SIDES"),
              _root_socket(234, 110, h=220, pdl_left=4, pdl_right=20)]
-    parts.append('<path d="M70 150 L150 150" stroke="#f59e0b" stroke-width="3"/><path d="M150 150 L140 144 L140 156 Z" fill="#f59e0b"/>')
-    parts.append('<text x="64" y="140" fill="#fbbf24" font-size="10.5">Orthodontic force</text>')
+    parts.append('<path d="M410 150 L330 150" stroke="#f59e0b" stroke-width="3"/><path d="M322 150 L334 144 L334 156 Z" fill="#f59e0b"/>')
+    parts.append('<text x="424" y="140" fill="#fbbf24" font-size="10.5" text-anchor="end">Orthodontic force</text>')
+    parts.append('<text x="150" y="330" fill="#fca5a5" font-size="9.5" text-anchor="middle">Pressure</text><text x="300" y="330" fill="#6ee7b7" font-size="9.5" text-anchor="middle">Tension</text>')
     for yy in (190, 230, 270):
         parts.append(f'<path d="M{176} {yy} q-6 6 0 12" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="170" cy="{yy + 6}" r="3" fill="#f87171"/>')
         parts.append(f'<circle cx="{300}" cy="{yy + 6}" r="3.5" fill="#34d399"/>')
@@ -824,7 +825,7 @@ def _svg_ch15_phases():
     parts.append(f'<path d="M{ox} {oy} Q110 280 190 288 L350 284 Q400 270 470 190" fill="none" stroke="#f59e0b" stroke-width="3"/>')
     for lx, lab in ((130, "Initial phase"), (270, "Lag phase"), (410, "Post lag phase")):
         parts.append(f'<text x="{lx}" y="402" fill="#cbd5e1" font-size="10.5" text-anchor="middle">{lab}</text>')
-    parts.append(f'<text x="40" y="240" fill="#94a3b8" font-size="10" text-anchor="middle" transform="rotate(-90 40 240)">Tooth movement</text>')
+    parts.append(f'<text x="38" y="320" fill="#94a3b8" font-size="10" text-anchor="middle" transform="rotate(-90 38 320)">Tooth movement</text>')
     parts.append(_lines(80, 120, ["0.4-0.9 mm in", "about 1 week"], colour="#fbbf24", size=9.5, step=13))
     parts.append(_lines(200, 120, ["Undermining resorption", "2-3 weeks (up to 10)"], colour="#fca5a5", size=9.5, step=13))
     parts.append(_lines(360, 120, ["Frontal resorption", "direct, rapid"], colour="#6ee7b7", size=9.5, step=13))
@@ -848,7 +849,8 @@ def _svg_ch15_theories():
     for i, t in enumerate(titles):
         parts.append(_panel(24 + i * 262, 48, 248, 364, t))
     parts.append(_root_socket(148, 110, h=170, pdl_left=4, pdl_right=18))
-    parts.append('<path d="M50 150 L100 150" stroke="#f59e0b" stroke-width="3"/><path d="M106 150 L96 144 L96 156 Z" fill="#f59e0b"/>')
+    parts.append('<path d="M262 150 L212 150" stroke="#f59e0b" stroke-width="3"/><path d="M206 150 L216 144 L216 156 Z" fill="#f59e0b"/>')
+    parts.append('<text x="92" y="318" fill="#fca5a5" font-size="9.5" text-anchor="middle">Pressure</text><text x="200" y="318" fill="#6ee7b7" font-size="9.5" text-anchor="middle">Tension</text>')
     parts.append(_lines(40, 340, ["Pressure side: resorption", "Tension side: deposition", "Oppenheim 1911 first studied"], size=10, step=16))
     cx = 410
     parts.append(f'<rect x="{cx - 70}" y="90" width="40" height="200" fill="#334155" rx="6"/><rect x="{cx - 30}" y="90" width="20" height="200" fill="#0f766e" opacity="0.55"/><rect x="{cx - 10}" y="90" width="70" height="200" fill="#13223e" stroke="#e2e8f0" rx="10"/>')
@@ -891,6 +893,80 @@ def _svg_ch15_biochem():
         if n:
             parts.append(f'<line x1="668" y1="{y + 34}" x2="668" y2="{y + 70}" stroke="#34d399" stroke-width="2"/><text x="676" y="{y + 56}" fill="#6ee7b7" font-size="9">{n}</text>')
     parts.append(_lines(668, 436, ["Osteoid -> bundle -> lamellated bone"], size=9.5, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _incisor(x, y, ang=0, colour="#e2e8f0", dash=False, cx=None, cy=None):
+    """Upper incisor outline, crown down, root up; rotated ang degrees about (cx, cy)."""
+    cx = x if cx is None else cx
+    cy = y if cy is None else cy
+    d = ' stroke-dasharray="4,3"' if dash else ''
+    return (f'<g transform="rotate({ang} {cx} {cy})"><path d="M{x - 6} {y - 110} Q{x} {y - 118} {x + 6} {y - 110} L{x + 16} {y - 20} '
+            f'L{x + 22} {y + 30} Q{x + 4} {y + 44} {x - 14} {y + 34} L{x - 16} {y - 20} Z" fill="none" stroke="{colour}" stroke-width="1.8"{d}/></g>')
+
+
+def _svg_ch16_mechanics():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">COUPLE, CENTRE OF RESISTANCE &amp; MOMENT (OAS p214-215)</text>',
+             _panel(24, 48, 250, 384, "1. COUPLE (Fig 1)")]
+    parts.append('<rect x="54" y="210" width="190" height="34" fill="#13223e" stroke="#e2e8f0" rx="4"/><circle cx="149" cy="227" r="5" fill="#f87171"/>')
+    parts.append('<path d="M209 140 L209 205" stroke="#f59e0b" stroke-width="3"/><path d="M203 196 L209 208 L215 196 Z" fill="#f59e0b"/><text x="209" y="132" fill="#fbbf24" font-size="10.5" text-anchor="middle">50 g</text>')
+    parts.append('<path d="M89 314 L89 249" stroke="#f59e0b" stroke-width="3"/><path d="M83 258 L89 246 L95 258 Z" fill="#f59e0b"/><text x="89" y="330" fill="#fbbf24" font-size="10.5" text-anchor="middle">50 g</text>')
+    parts.append('<text x="179" y="200" fill="#94a3b8" font-size="9.5" text-anchor="middle">10 mm</text><text x="119" y="262" fill="#94a3b8" font-size="9.5" text-anchor="middle">10 mm</text>')
+    parts.append(_lines(149, 370, ["Equal, opposite, parallel,", "non-collinear = PURE ROTATION", "Used to correct rotations"], size=9.8, step=15, anchor="middle"))
+    parts.append(_panel(286, 48, 250, 384, "2. CENTRE OF RESISTANCE (Fig 2)"))
+    parts.append(_incisor(350, 220) + '<circle cx="349" cy="160" r="6" fill="#f87171"/>')
+    parts.append('<line x1="318" y1="200" x2="384" y2="200" stroke="#475569" stroke-dasharray="3,3"/><text x="351" y="290" fill="#94a3b8" font-size="9" text-anchor="middle">alveolar crest dashed</text>')
+    parts.append('<path d="M436 120 L446 200 L460 200 L470 140 L480 200 L494 200 L504 120 M430 200 Q470 270 510 200" fill="none" stroke="#e2e8f0" stroke-width="1.8"/><circle cx="470" cy="190" r="6" fill="#f87171"/>')
+    parts.append(_lines(411, 330, ["Single root: 1/3 to 1/2 of root", "apical to alveolar crest", "Multi-root: 1-2 mm apical to furcation",
+                                   "Longer root: more apical", "Higher crest: more coronal"], size=9.6, step=15, anchor="middle"))
+    parts.append(_panel(548, 48, 248, 384, "3. MOMENT (Fig 4)"))
+    parts.append(_incisor(640, 230, ang=-20) + '<circle cx="660" cy="170" r="6" fill="#f87171"/>')
+    parts.append('<path d="M760 250 L690 250" stroke="#f59e0b" stroke-width="3"/><path d="M698 244 L686 250 L698 256 Z" fill="#f59e0b"/><text x="740" y="242" fill="#fbbf24" font-size="10">100 g</text>')
+    parts.append('<line x1="752" y1="172" x2="752" y2="248" stroke="#38bdf8" stroke-dasharray="3,3"/><text x="760" y="214" fill="#7dd3fc" font-size="9.5">10 mm</text>')
+    parts.append(_lines(672, 340, ["M = F x perpendicular distance", "100 g x 10 mm = 1000 gm mm", "Unit: gram millimetres"], size=9.8, step=15, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch16_movements():
+    parts = [_SVG_OPEN.format(w=820, h=494), '<rect width="820" height="494" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">TYPES OF TOOTH MOVEMENT &amp; TYPES OF FORCE (OAS p216-220)</text>',
+             _panel(24, 48, 500, 428, "TOOTH MOVEMENTS (red dot = centre of rotation)")]
+    cells = [("Uncontrolled tipping", 15, "cr"), ("Controlled tipping", 12, "apex"), ("Translation", 0, "inf"),
+             ("Torquing", -15, "edge"), ("Intrusion", 0, "up"), ("Extrusion", 0, "down")]
+    for i, (lab, ang, mode) in enumerate(cells):
+        x = 104 + (i % 3) * 160
+        y = 205 + (i // 3) * 192
+        if mode == "cr":
+            pivot = (x, y - 60)
+        elif mode == "apex":
+            pivot = (x, y - 116)
+        elif mode == "edge":
+            pivot = (x + 4, y + 40)
+        else:
+            pivot = (x, y)
+        parts.append(_incisor(x, y))
+        if mode == "inf":
+            parts.append(_incisor(x - 24, y, dash=True, colour="#f87171"))
+        elif mode == "up":
+            parts.append(_incisor(x, y - 18, dash=True, colour="#f87171"))
+        elif mode == "down":
+            parts.append(_incisor(x, y + 18, dash=True, colour="#f87171"))
+        else:
+            parts.append(_incisor(x, y, ang=ang, dash=True, colour="#f87171", cx=pivot[0], cy=pivot[1]))
+            parts.append(f'<circle cx="{pivot[0]}" cy="{pivot[1]}" r="4.5" fill="#f87171"/>')
+        parts.append(f'<text x="{x}" y="{y + 66}" fill="#cbd5e1" font-size="10.5" text-anchor="middle" stroke="#101a33" stroke-width="4" paint-order="stroke">{lab}</text>')
+    parts.append(_panel(540, 48, 256, 428, "FORCE vs DURATION (Fig 7)"))
+    ox, oy = 572, 330
+    parts.append(f'<line x1="{ox}" y1="{oy}" x2="776" y2="{oy}" stroke="#94a3b8"/><line x1="{ox}" y1="{oy}" x2="{ox}" y2="90" stroke="#94a3b8"/>')
+    parts.append(f'<text x="674" y="{oy + 18}" fill="#94a3b8" font-size="10" text-anchor="middle">Duration</text><text x="560" y="210" fill="#94a3b8" font-size="10" text-anchor="middle" transform="rotate(-90 560 210)">Force</text>')
+    parts.append(f'<path d="M{ox} 120 L620 120 M632 120 L680 120 M692 120 L730 120 M742 120 L770 120" stroke="#f59e0b" stroke-width="2.5"/><text x="672" y="110" fill="#fbbf24" font-size="9.5" text-anchor="middle">Interrupted</text>')
+    parts.append(f'<path d="M{ox} 190 Q620 220 770 226" fill="none" stroke="#34d399" stroke-width="2.5"/><text x="730" y="216" fill="#6ee7b7" font-size="9.5" text-anchor="middle">Continuous</text>')
+    parts.append(f'<path d="M{ox + 4} 122 Q600 280 700 {oy}" fill="none" stroke="#f472b6" stroke-width="2.5"/><text x="660" y="290" fill="#f9a8d4" font-size="9.5" text-anchor="middle">Intermittent</text>')
+    parts.append(_lines(560, 372, ["Continuous: light wire appliance", "Intermittent: removable active plate", "Interrupted: night extra-oral,",
+                                   "  200-300 g, 10-14 h a day"], size=9.5, step=15))
     parts.append('</svg>')
     return "".join(parts)
 
@@ -945,6 +1021,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch15_theories()
     if "biomech_ch15_bone_deposition_resorption_biochemistry" in ch_id:
         return _svg_ch15_biochem()
+    if "biomech_ch16_force_couple_resistance_moment" in ch_id:
+        return _svg_ch16_mechanics()
+    if "biomech_ch16_types_tooth_movement_force" in ch_id:
+        return _svg_ch16_movements()
     return ""
 
 
@@ -1044,6 +1124,14 @@ LAYMAN_ANALOGIES = {
     "biomech_ch15_bone_deposition_resorption_biochemistry": {
         "title": "A Message Relay to the Building Crew",
         "analogy": "The force is a phone call. The first messengers (PTH, prostaglandins, neurotransmitters) carry it to the door of the cell, the second messengers (cAMP, cGMP, calcium) pass it inside, and the cell sends out two crews: demolition (osteoclasts with acid and Cathepsin) on one side and builders (osteoblasts laying osteoid that hardens into bundle and then lamellar bone) on the other."
+    },
+    "biomech_ch16_force_couple_resistance_moment": {
+        "title": "A Fence Post in the Ground",
+        "analogy": "A fence post set in soil has a balance point below ground - its centre of resistance. Push exactly through that point and the whole post slides; push at the top and it tilts, and the higher you push or the harder, the bigger the twisting effect (the moment). Two hands pushing opposite ways on either side simply spin it on the spot - that is a couple. A longer post or deeper soil moves the balance point."
+    },
+    "biomech_ch16_types_tooth_movement_force": {
+        "title": "Swinging a Door, Sliding a Drawer, and Three Ways of Pushing",
+        "analogy": "Tipping is a door swinging on a hinge - the hinge at the root tip (controlled) or near the middle (uncontrolled); translation is a drawer sliding straight out; intrusion and extrusion push the drawer in or pull it up. As for pushing: a gentle steady lean (continuous), a hard shove that fades away (intermittent), or a firm push only at certain hours each night (interrupted)."
     },
 }
 
@@ -1214,5 +1302,19 @@ FLASHCARDS = {
         {"q": "Matrix-degrading enzyme?", "a": "Cathepsin B-1 (p210)."},
         {"q": "Second messengers?", "a": "Cyclic AMP, cyclic GMP, calcium (p210)."},
         {"q": "Alternative pathway?", "a": "Tissue injury releases hydrolytic enzymes activating collagenase (p210, p212)."}
+    ],
+    "biomech_ch16_force_couple_resistance_moment": [
+        {"q": "Define couple and its effect.", "a": "Two equal, opposite, parallel non-collinear forces; pure rotation (p214)."},
+        {"q": "Centre of resistance of a single-rooted tooth?", "a": "Between one third and one half of the root, apical to the alveolar crest (p214)."},
+        {"q": "Centre of resistance of a multi-rooted tooth?", "a": "Between the roots, 1-2 mm apical to the furcation (p214)."},
+        {"q": "Moment formula and unit?", "a": "Force x perpendicular distance from centre of resistance; gram millimetres (p215)."},
+        {"q": "Centre of rotation in translation?", "a": "At infinity (p216)."}
+    ],
+    "biomech_ch16_types_tooth_movement_force": [
+        {"q": "Controlled versus uncontrolled tipping?", "a": "Centre of rotation at apex versus apical to and very close to the centre of resistance (p217)."},
+        {"q": "Define torquing.", "a": "Reverse tipping with lingual movement of the root (p217)."},
+        {"q": "Two types of pure rotation?", "a": "Transverse (long axis changes) and long-axis (angulation unchanged) (p217)."},
+        {"q": "Intermittent force example and activation?", "a": "Removable active plates; activation twice the expected soft-tissue deformation (p219-220)."},
+        {"q": "Interrupted force pattern?", "a": "200-300 gms for 10-14 hours a day, e.g. night-time extra-oral appliance (p220)."}
     ],
 }
