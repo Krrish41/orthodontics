@@ -585,6 +585,103 @@ def _svg_ch12_tweed_wits():
             '</svg>')
 
 
+def _phalanx_stage(x, y, stage, colour="#e2e8f0"):
+    """Epiphysis over diaphysis: 1 equal width, 2 capping, 3 fusion."""
+    dia = f'<rect x="{x}" y="{y + 26}" width="30" height="60" rx="6" fill="#13223e" stroke="{colour}" stroke-width="1.5"/>'
+    if stage == 1:
+        epi = f'<rect x="{x}" y="{y + 8}" width="30" height="12" rx="4" fill="#4c1d95" stroke="#a78bfa"/>'
+    elif stage == 2:
+        epi = f'<path d="M{x - 4} {y + 30} Q{x - 4} {y + 8} {x + 15} {y + 8} Q{x + 34} {y + 8} {x + 34} {y + 30} L{x + 28} {y + 24} L{x + 2} {y + 24} Z" fill="#4c1d95" stroke="#a78bfa"/>'
+    else:
+        epi = f'<rect x="{x}" y="{y + 10}" width="30" height="18" rx="4" fill="#13223e" stroke="{colour}" stroke-width="1.5"/>'
+        dia = f'<rect x="{x}" y="{y + 10}" width="30" height="76" rx="6" fill="#13223e" stroke="{colour}" stroke-width="1.5"/>'
+    return dia + epi
+
+
+def _svg_ch13_hand_wrist():
+    parts = [_SVG_OPEN.format(w=820, h=440), '<rect width="820" height="440" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">HAND-WRIST BONES &amp; PHALANGEAL OSSIFICATION STAGES (OAS p180-182)</text>',
+             _panel(24, 48, 470, 374, "HAND-WRIST (schematic, palm view)")]
+    # forearm
+    parts.append('<rect x="170" y="350" width="50" height="60" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/><text x="195" y="384" fill="#94a3b8" font-size="9.5" text-anchor="middle">Radius</text>')
+    parts.append('<rect x="290" y="355" width="40" height="55" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/><text x="310" y="386" fill="#94a3b8" font-size="9.5" text-anchor="middle">Ulna</text>')
+    prox = ["Scaph", "Lunate", "Triq", "Pisi"]
+    dist = ["Trapz", "Trapd", "Capit", "Ham"]
+    for i, n in enumerate(prox):
+        parts.append(f'<rect x="{168 + i * 42}" y="306" width="38" height="34" rx="8" fill="#13223e" stroke="#38bdf8" stroke-width="1.3"/><text x="{187 + i * 42}" y="327" fill="#7dd3fc" font-size="8.5" text-anchor="middle">{n}</text>')
+    for i, n in enumerate(dist):
+        parts.append(f'<rect x="{168 + i * 42}" y="266" width="38" height="34" rx="8" fill="#13223e" stroke="#10b981" stroke-width="1.3"/><text x="{187 + i * 42}" y="287" fill="#34d399" font-size="8.5" text-anchor="middle">{n}</text>')
+    # metacarpals and fingers
+    for i in range(5):
+        x = 120 + i * 52 if i else 110
+        top = 200 if i else 225
+        parts.append(f'<rect x="{x + 50}" y="{top}" width="18" height="{262 - top}" rx="6" fill="#13223e" stroke="#e2e8f0"/>')
+        segs = 2 if i == 0 else 3
+        y = top - 6
+        for s in range(segs):
+            h = 26 - s * 5
+            y -= h + 4
+            parts.append(f'<rect x="{x + 51}" y="{y}" width="16" height="{h}" rx="5" fill="#13223e" stroke="#cbd5e1"/>')
+    parts.append('<circle cx="176" cy="232" r="6" fill="#f59e0b"/><text x="96" y="236" fill="#fbbf24" font-size="9.5">Sesamoid</text>')
+    parts.append(_panel(510, 48, 286, 374, "PHALANX: 3 STAGES (Fig 2)"))
+    for i, lab in enumerate(["1 Equal", "2 Capping", "3 Fusion"]):
+        x = 540 + i * 88
+        parts.append(_phalanx_stage(x, 100, i + 1))
+        parts.append(f'<text x="{x + 15}" y="212" fill="#c4b5fd" font-size="10" text-anchor="middle">{lab}</text>')
+    parts.append(_lines(528, 246, ["Proximal carpals (blue):", "  scaphoid, lunate, triquetral, pisiform", "Distal carpals (green):",
+                                   "  trapezium, trapezoid, capitate, hamate", "Each carpal: one primary centre",
+                                   "Metacarpals 1-5, thumb to little finger", "1st metacarpal: secondary centre proximal",
+                                   "Phalanges: 3 per finger, thumb 2", "Epiphysis caps diaphysis like a cap"], size=9.8, step=19))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch13_growth_curve():
+    parts = [_SVG_OPEN.format(w=820, h=440), '<rect width="820" height="440" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">BJORK, GRAVE &amp; BROWN STAGES ON THE PUBERTAL SPURT (OAS p182-185)</text>',
+             _panel(24, 48, 520, 374, "GROWTH VELOCITY (schematic, not to scale)"),
+             '<line x1="60" y1="380" x2="520" y2="380" stroke="#64748b"/><line x1="60" y1="380" x2="60" y2="80" stroke="#64748b"/>',
+             '<text x="290" y="406" fill="#94a3b8" font-size="9.5" text-anchor="middle">Age</text>',
+             '<text x="48" y="230" fill="#94a3b8" font-size="9.5" text-anchor="middle" transform="rotate(-90 48 230)">Velocity</text>',
+             '<path d="M60 300 Q150 320 200 300 Q260 270 300 120 Q330 90 360 200 Q400 330 520 360" fill="none" stroke="#a78bfa" stroke-width="2.5"/>']
+    marks = [(110, 312, "1", "3 yr before peak"), (250, 260, "4", "onset: sesamoid"), (305, 112, "5", "peak: capping"),
+             (370, 230, "6", "end of spurt"), (500, 356, "9", "radius fused")]
+    for x, y, s, t in marks:
+        parts.append(f'<circle cx="{x}" cy="{y}" r="6" fill="#f59e0b"/><text x="{x}" y="{y - 12}" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">{s}</text>')
+        parts.append(f'<text x="{x}" y="{y + 20}" fill="#cbd5e1" font-size="9" text-anchor="middle">{t}</text>')
+    parts.append(_panel(560, 48, 236, 374, "AGES (M / F, Schopf)"))
+    parts.append(_lines(576, 92, ["1  10.6 / 8.1  PP2 equal", "2  12.0 / 8.1  MP3 equal", "3  12.6 / 9.6  hamate, pisiform,", "      radius equal",
+                                  "4  13.0 / 10.6  ulnar sesamoid", "5  14.0 / 1.0 (as printed)", "      MP3, PP1, radius cap",
+                                  "6  15.0 / 13.0  DP3 union", "7  15.9 / 13.3  PP5 union", "8  15.9 / 13.9  MP3 fusion",
+                                  "9  18.5 / 16.0  radius fusion", "Fishman: 11 SMIs, 1982", "Singer: 6 stages, 1980"], size=9.6, step=22))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch13_cvmi():
+    parts = [_SVG_OPEN.format(w=820, h=400), '<rect width="820" height="400" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">CERVICAL VERTEBRAE MATURATION: HASSEL AND FARMAN (OAS p189-191)</text>']
+    names = ["Initiation", "Acceleration", "Transition", "Deceleration", "Maturation", "Completion"]
+    growth = ["80-100%", "65-85%", "25-65%", "10-25%", "5-10%", "little/none"]
+    conc = [(0, 0, 0), (4, 4, 0), (7, 7, 3), (7, 7, 7), (10, 10, 10), (13, 13, 13)]
+    for i in range(6):
+        x = 30 + i * 130
+        parts.append(_panel(x, 48, 120, 334, names[i]))
+        c2, c3, c4 = conc[i]
+        # C2 lower border
+        parts.append(f'<path d="M{x + 25} 90 L{x + 95} 90 L{x + 95} 130 Q{x + 60} {130 - c2} {x + 25} 130 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+        parts.append(f'<text x="{x + 60}" y="116" fill="#94a3b8" font-size="9" text-anchor="middle">C2</text>')
+        for j, (yy, cc) in enumerate([(150, c3), (230, c4)]):
+            h = [34, 44, 52, 58, 62, 68][i]
+            front = h - [14, 6, 0, 0, 0, 0][i]
+            parts.append(f'<path d="M{x + 25} {yy + h - front} L{x + 95} {yy} L{x + 95} {yy + h} Q{x + 60} {yy + h - cc} {x + 25} {yy + h} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+            parts.append(f'<text x="{x + 60}" y="{yy + h / 2 + 8}" fill="#94a3b8" font-size="9" text-anchor="middle">C{3 + j}</text>')
+        parts.append(f'<text x="{x + 60}" y="330" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">{growth[i]}</text>')
+        parts.append(f'<text x="{x + 60}" y="348" fill="#94a3b8" font-size="8.5" text-anchor="middle">growth expected</text>')
+    parts.append('<text x="410" y="394" fill="#c4b5fd" font-size="9.5" text-anchor="middle">Bodies: wedge, rectangular, square, taller; lower-border concavities appear C2, then C3, then C4 (schematic)</text></svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -615,6 +712,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch12_downs()
     if "dx_ch12_steiner_tweed_wits" in ch_id:
         return _svg_ch12_tweed_wits()
+    if "dx_ch13_maturity_hand_wrist_anatomy" in ch_id:
+        return _svg_ch13_hand_wrist()
+    if "dx_ch13_hand_wrist_methods" in ch_id:
+        return _svg_ch13_growth_curve()
+    if "dx_ch13_cervical_vertebrae_tooth_mineralization" in ch_id:
+        return _svg_ch13_cvmi()
     return ""
 
 
@@ -674,6 +777,18 @@ LAYMAN_ANALOGIES = {
     "dx_ch12_steiner_tweed_wits": {
         "title": "Three Rulers for One Question",
         "analogy": "Steiner measures from a fixed lamp post at nasion; but if that post is itself set too far forward or back the readings mislead, so Wits drops two plumb lines onto the bite plane instead and simply asks which lands further forward. Tweed builds a triangle on the floor (FH), the jaw base and the lower incisor, and asks whether the incisor stands upright enough for a stable result."
+    },
+    "dx_ch13_maturity_hand_wrist_anatomy": {
+        "title": "A Birth Certificate Versus a Body Clock",
+        "analogy": "The date of birth is a calendar; the skeleton keeps its own clock. The hand-wrist is a clock face crowded with small bones whose hands - each epiphysis growing equal, then capping, then fusing - move in a set order, so reading them tells how far through growth a child really is."
+    },
+    "dx_ch13_hand_wrist_methods": {
+        "title": "Milestones Along a Mountain Road",
+        "analogy": "The pubertal spurt is a climb to a summit and down again. Bjork's nine stages are milestones on that road: the sesamoid appearing is the sign that the climb has begun, the caps forming over the finger bones say you are at the summit, and the radius fusing says the road has ended. Singer, Fishman and Hagg simply post their own milestones on the same road."
+    },
+    "dx_ch13_cervical_vertebrae_tooth_mineralization": {
+        "title": "Bricks That Change Shape",
+        "analogy": "The neck vertebrae are like bricks that start as wedges, become rectangles and end as squares, while their bottom edges, flat at first, are scooped out one brick at a time from the top down. Count how many bricks are scooped and how square they are, and you know how much growing is left."
     },
 }
 
@@ -774,5 +889,26 @@ FLASHCARDS = {
         {"q": "Steiner S line?", "a": "Soft tissue chin to the middle of the 'S' of the lower border of the nose; lips should touch it (p175)."},
         {"q": "Tweed norms?", "a": "FMPA 25 (16-35), IMPA 90 (85-95), FMIA 65 (60-75) deg (p176)."},
         {"q": "Wits norm?", "a": "Males BO 1 mm ahead of AO; females coincide; Class II positive, Class III negative (p178)."}
+    ],
+    "dx_ch13_maturity_hand_wrist_anatomy": [
+        {"q": "Basis of skeletal age assessment?", "a": "Ossification centres appear and mature at different times in a predictable sequence (p179)."},
+        {"q": "Carpal rows?", "a": "Proximal: scaphoid, lunate, triquetral, pisiform; distal: trapezium, trapezoid, capitate, hamate (p180)."},
+        {"q": "Three phalangeal stages?", "a": "Epiphysis equals diaphysis; epiphysis caps diaphysis; fusion (p180)."},
+        {"q": "Hand-wrist film before orthognathic surgery?", "a": "When surgery is undertaken between 16-20 years, to assess growth status (p182)."},
+        {"q": "Sesamoid bone?", "a": "Small nodular bone embedded in tendons in the region of the thumb (p182)."}
+    ],
+    "dx_ch13_hand_wrist_methods": [
+        {"q": "Bjork stage 4?", "a": "Ulnar sesamoid mineralization and increased hamular ossification; beginning of the pubertal spurt (p182)."},
+        {"q": "Bjork stage 5?", "a": "Capping in MP3, thumb proximal phalanx and radius; heralds the peak (p185)."},
+        {"q": "Bjork stage 9?", "a": "Radius fusion; end of skeletal growth; 18.5 y males, 16.0 y females (p185)."},
+        {"q": "Fishman: year, number, sites?", "a": "1982; 11 SMIs; thumb, third finger, fifth finger, radius (p186)."},
+        {"q": "Hagg and Taranger sites?", "a": "Ulnar sesamoid (S), MP3, DP3 and radius (R) on annual films 6-18 years (p186)."}
+    ],
+    "dx_ch13_cervical_vertebrae_tooth_mineralization": [
+        {"q": "Who described cervical vertebrae maturation?", "a": "Hassel and Farman (p189)."},
+        {"q": "Six stages?", "a": "Initiation, acceleration, transition, deceleration, maturation, completion (p189-191)."},
+        {"q": "Growth expected at transition?", "a": "25% to 65%, acceleration towards peak height velocity (p189)."},
+        {"q": "Order in which concavities appear?", "a": "C2, then C3, then C4 (p189)."},
+        {"q": "Tooth used by Chertkow?", "a": "Lower canine (p192)."}
     ],
 }

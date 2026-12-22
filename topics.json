@@ -266,18 +266,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
+    "id": "skeletal-maturity-indicators-importance-methods-hand-wrist-radiographs-and-anatomy",
+    "title": "Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy",
+    "category": "Diagnosis",
     "readMinutes": 6,
     "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 15,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/skeletal-maturity-indicators-importance-methods-hand-wrist-radiographs-and-anatomy",
+    "order": 15,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "skeletal-maturity-indicators-importance-methods-hand-wrist-radiographs-and-anatomy"
+    ]
+  },
+  {
+    "id": "hand-wrist-methods-greulich-and-pyle-bjork-grave-and-brown-singer-fishman-hagg-and-taranger",
+    "title": "Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger",
+    "category": "Diagnosis",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 16,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/hand-wrist-methods-greulich-and-pyle-bjork-grave-and-brown-singer-fishman-hagg-and-taranger",
+    "order": 16,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "hand-wrist-methods-greulich-and-pyle-bjork-grave-and-brown-singer-fishman-hagg-and-taranger"
+    ]
+  },
+  {
+    "id": "cervical-vertebrae-maturation-hassel-and-farman-and-tooth-mineralization-as-maturity-indicators",
+    "title": "Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators",
+    "category": "Diagnosis",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 17,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/cervical-vertebrae-maturation-hassel-and-farman-and-tooth-mineralization-as-maturity-indicators",
+    "order": 17,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "cervical-vertebrae-maturation-hassel-and-farman-and-tooth-mineralization-as-maturity-indicators"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 18,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 15,
+    "order": 18,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

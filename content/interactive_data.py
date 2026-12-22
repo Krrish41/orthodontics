@@ -408,6 +408,93 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "dx_ch13_maturity_hand_wrist_anatomy": {
+        "title": "Hand-Wrist Anatomy Explorer (OAS p179-182)",
+        "types": [
+            {
+                "name": "Forearm Bones",
+                "badge": "Radius and Ulna",
+                "hemodynamics": "Radial and Ulnar Styloid",
+                "summary": "Distal ends of radius and ulna; the radius epiphysis is staged in Bjork, Fishman and Hagg methods."
+            },
+            {
+                "name": "Carpals",
+                "badge": "8 Bones, 2 Rows",
+                "hemodynamics": "Pisiform | Hook of Hamate",
+                "summary": "Proximal: scaphoid, lunate, triquetral, pisiform; distal: trapezium, trapezoid, capitate, hamate; one primary centre each."
+            },
+            {
+                "name": "Metacarpals and Phalanges",
+                "badge": "5 + 14",
+                "hemodynamics": "Equal | Capping | Fusion",
+                "summary": "First metacarpal has its secondary centre proximally; thumb has two phalanges; phalanges ossify in three stages."
+            },
+            {
+                "name": "Sesamoid",
+                "badge": "Thumb",
+                "hemodynamics": "Onset of Pubertal Spurt",
+                "summary": "Small nodular bone in tendons at the thumb; ulnar sesamoid mineralization marks Bjork stage 4."
+            }
+        ]
+    },
+    "dx_ch13_hand_wrist_methods": {
+        "title": "Hand-Wrist Methods Explorer (OAS p182-189)",
+        "types": [
+            {
+                "name": "Greulich and Pyle",
+                "badge": "Atlas",
+                "hemodynamics": "Overall Match by Age and Sex",
+                "summary": "Each atlas photograph represents a skeletal age; the patient's film is matched on an overall basis."
+            },
+            {
+                "name": "Bjork, Grave and Brown",
+                "badge": "9 Stages (Schopf 1978 ages)",
+                "hemodynamics": "4 Onset | 5 Peak | 6 End | 9 Growth Ends",
+                "summary": "Stage 1 about three years before peak; stage 5 capping in MP3, thumb proximal phalanx and radius."
+            },
+            {
+                "name": "Singer and Fishman",
+                "badge": "6 Stages | 11 SMIs",
+                "hemodynamics": "1980 | 1982",
+                "summary": "Singer stage 2 prepubertal suits Class II correction; Fishman uses thumb, third and fifth fingers and radius."
+            },
+            {
+                "name": "Hagg and Taranger",
+                "badge": "S, MP3, DP3, R",
+                "hemodynamics": "Annual Films 6-18 Years",
+                "summary": "Sesamoid at onset of PHV; DP3-I at end of PHV in all; R-IJ and R-J never before end of PHV."
+            }
+        ]
+    },
+    "dx_ch13_cervical_vertebrae_tooth_mineralization": {
+        "title": "Cervical Vertebrae Stages Explorer (OAS p189-192)",
+        "types": [
+            {
+                "name": "Initiation and Acceleration",
+                "badge": "80-100% | 65-85%",
+                "hemodynamics": "Flat Borders | C2-C3 Concavities",
+                "summary": "Wedge shaped bodies become nearly rectangular as concavities start in C2 and C3."
+            },
+            {
+                "name": "Transition",
+                "badge": "25-65%",
+                "hemodynamics": "Towards Peak Height Velocity",
+                "summary": "Distinct concavities in C2 and C3, beginning in C4; rectangular bodies."
+            },
+            {
+                "name": "Deceleration and Maturation",
+                "badge": "10-25% | 5-10%",
+                "hemodynamics": "Concavities in C2, C3, C4",
+                "summary": "Bodies of C3 and C4 become square; concavities more accentuated."
+            },
+            {
+                "name": "Completion and Teeth",
+                "badge": "Little or None",
+                "hemodynamics": "Chertkow Lower Canine",
+                "summary": "Deep concavities, square or tall bodies; tooth mineralization methods by Chertkow and by Demirjian, Goldstein and Tanner."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -459,6 +546,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Perpendiculars from points A and B meet the occlusal plane through the overlapping premolar and molar cusps with BO lying behind AO.",
         "diagnosis": "Positive Wits reading: skeletal Class II tendency.",
         "viva_pearl": "Normal: males BO 1 mm ahead of AO, females coincide (p178)."
+    },
+    {
+        "id": "spot_ch13_ulnar_sesamoid",
+        "title": "First Mineralization of the Ulnar Sesamoid of the Thumb",
+        "clue": "Hand-wrist film showing initial mineralization of the ulnar sesamoid with increased ossification of the hamular process of the hamate.",
+        "diagnosis": "Bjork, Grave and Brown stage 4: beginning of the pubertal growth spurt.",
+        "viva_pearl": "Ages (Schopf): males 13.0 y, females 10.6 y (p182)."
     },
 ]
 

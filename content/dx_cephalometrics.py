@@ -204,9 +204,9 @@ Cephalometrics makes use of certain landmarks or points on the skull which are u
 2. By tissue: **hard tissue** and **soft tissue** landmarks.
 
 ### Requirements of a Cephalometric Landmark *(OAS Reference, p163, p165)*
-a. It should be easily seen in a radiograph.
-b. It should be uniform in outline and should be reproducible.
-c. The landmarks should permit valid quantitative measurements of lines and angles projected from them.
+* a. It should be easily seen in a radiograph.
+* b. It should be uniform in outline and should be reproducible.
+* c. The landmarks should permit valid quantitative measurements of lines and angles projected from them.
 
 ### Fig 3 Key (Lateral Cephalometric Landmarks) *(p165)*
 N - Nasion, S - Sella, O - Orbitale, ANS - Anterior nasal spine, PNS - Posterior nasal spine, A - Point A, B - Point B, Pog - Pogonion, Gn - Gnathion, Me - Menton, Go - Gonion, Ba - Basion, Bo - Bolton's point, Ar - Articulare, P - Porion, PTM - Ptm point."""
@@ -527,9 +527,9 @@ According to Steiner the lips in a well balanced face should **touch** a line ex
             {
                 "title": "4. Tweed Analysis: The Diagnostic Triangle",
                 "content": """The Tweed analysis makes use of **three planes** that form a **diagnostic triangle** *(OAS Reference, p175-176, Fig 7)*:
-a. Frankfort horizontal plane
-b. Mandibular plane
-c. Long axis of lower incisor
+* a. Frankfort horizontal plane
+* b. Mandibular plane
+* c. Long axis of lower incisor
 
 **Objectives:** determination of the **position of the lower incisor** and evaluation of **prognosis** of a case *(p176)*.
 

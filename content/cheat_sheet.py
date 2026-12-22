@@ -39,7 +39,9 @@ CHAPTERS = [
             "Who proposed the diagnostic set-up? (Answer: H.D. Kesling [p148].)",
             "Give Steiner's SNA, SNB and ANB norms. (Answer: 82, 80 and 2 degrees [p172].)",
             "Give the Tweed triangle norms. (Answer: FMPA 25, IMPA 90, FMIA 65 degrees [p176].)",
-            "What is the cephalostat source to mid-sagittal plane distance? (Answer: 5 feet, 152.4 cm [p163].)"
+            "What is the cephalostat source to mid-sagittal plane distance? (Answer: 5 feet, 152.4 cm [p163].)",
+            "Which Bjork stage heralds the pubertal peak? (Answer: Stage 5 - capping in MP3, thumb proximal phalanx and radius [p185].)",
+            "Fishman SMI 4? (Answer: Appearance of the adductor sesamoid of the thumb [p186].)"
         ],
         "sections": [
             {
@@ -137,6 +139,23 @@ CHAPTERS = [
 | Tweed | FMPA 25 (16-35); IMPA 90 (85-95); FMIA 65 (60-75) | p176 |
 | Wits | Males BO 1 mm ahead of AO; females coincide; Class II positive, Class III negative | p178 |
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |"""
+            },
+            {
+                "title": "7. Skeletal Maturity Indicators (Chapter 13)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Methods | Hand-wrist (most widely accepted), cervical vertebrae, tooth development | p179-180 |
+| Hand-wrist methods | Greulich and Pyle; Bjork, Grave and Brown; Fishman; Hagg and Taranger; also Singer | p180, p185 |
+| Hand-wrist film before orthognathic surgery | 16-20 years | p182 |
+| Carpals | Proximal: scaphoid, lunate, triquetral, pisiform; distal: trapezium, trapezoid, capitate, hamate | p180 |
+| Phalangeal stages | Equal, capping, fusion | p180 |
+| Bjork | 9 stages; ages by Schopf 1978; stage 4 onset, 5 peak, 6 end of spurt, 9 end of growth (18.5 M / 16.0 F) | p182-185 |
+| Singer | 1980; 6 stages; stage 2 prepubertal best for Class II | p185 |
+| Fishman | 1982; 11 SMIs; SMI 4 adductor sesamoid; SMI 11 radius fusion | p186 |
+| Fishman SMI 11 age | Female 16.07; male 17.37 years | p187 |
+| Hagg and Taranger | Annual films 6-18 years; S, MP3, DP3, R | p186-189 |
+| Hassel and Farman | 6 stages: initiation 80-100%, acceleration 65-85%, transition 25-65%, deceleration 10-25%, maturation 5-10%, completion | p189-191 |
+| Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |"""
             }
         ],
         "comparisons": [],
