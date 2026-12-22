@@ -2708,6 +2708,88 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "surg_ch38_retention_relapse": {
+        "title": "Causes of Relapse Explorer (OAS p479-481)",
+        "types": [
+            {
+                "name": "Stretched Fibres",
+                "badge": "4 and 40 Weeks",
+                "hemodynamics": "Principal Fast | Gingival Sluggish",
+                "summary": "Full-time retention for 4-5 months, then a reduced basis for a further 7-8 months."
+            },
+            {
+                "name": "Continued Growth",
+                "badge": "Skeletal Cases",
+                "hemodynamics": "Class II | Class III | Open and Deep Bite",
+                "summary": "The original pattern resurfaces if treatment ends before growth. Retain until active growth is completed."
+            },
+            {
+                "name": "Bone Adaptation",
+                "badge": "Osteoid",
+                "hemodynamics": "Lightly Calcified Bone",
+                "summary": "Trabeculae lie parallel to the force during treatment and revert to perpendicular during retention."
+            },
+            {
+                "name": "Muscle Imbalance",
+                "badge": "Musculature School",
+                "hemodynamics": "Harmonize Muscles",
+                "summary": "Imbalance at the end of therapy can make the malocclusion reappear."
+            },
+            {
+                "name": "Persistent Etiology",
+                "badge": "Theorem 2",
+                "hemodynamics": "Thumb Sucking | Tongue Thrust",
+                "summary": "Identify the cause at diagnosis and eliminate it."
+            },
+            {
+                "name": "Unstable Occlusion and Third Molars",
+                "badge": "18-21 Years",
+                "hemodynamics": "Slide Not Over 1.5-2 mm",
+                "summary": "Good intercuspation gives stability; erupting third molars are believed to cause late anterior crowding."
+            }
+        ]
+    },
+    "surg_ch38_retainers": {
+        "title": "Retainer Explorer (OAS p484-488)",
+        "types": [
+            {
+                "name": "Hawley's",
+                "badge": "1920",
+                "hemodynamics": "Removable | Most Frequently Used",
+                "summary": "Molar clasps and a short labial bow from canine to canine with adjustment loops."
+            },
+            {
+                "name": "Begg",
+                "badge": "Wrap-Around",
+                "hemodynamics": "No Cross-Over Wire",
+                "summary": "Labial wire curves around the last erupted molar into the palatal acrylic."
+            },
+            {
+                "name": "Spring Aligner",
+                "badge": "Active Retainer",
+                "hemodynamics": "Lower Anterior Rotations",
+                "summary": "Labial and lingual wire segments in clear acrylic; made on a wax set up when active."
+            },
+            {
+                "name": "Kesling Positioner",
+                "badge": "1945",
+                "hemodynamics": "Thermoplastic Rubber",
+                "summary": "Covers both arches. Speech difficulty and risk of TMJ problems."
+            },
+            {
+                "name": "Bonded Lingual",
+                "badge": "Fixed",
+                "hemodynamics": "Steel or Blue Elgiloy",
+                "summary": "Wire follows the anterior curvature and is bonded on the canines."
+            },
+            {
+                "name": "Band and Spur",
+                "badge": "Single Tooth",
+                "hemodynamics": "Rotation | Displacement",
+                "summary": "Spurs soldered to a band overlap the adjacent teeth."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3165,6 +3247,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Segments moved to the desired position before the operation.",
         "diagnosis": "Mock surgery.",
         "viva_pearl": "Also used to prepare the occlusal splint (p478)."
+    },
+    {
+        "id": "spot_ch38_hawley",
+        "title": "Palatal Acrylic With Molar Clasps and a Short Labial Bow",
+        "clue": "Bow runs from canine to canine with adjustment loops.",
+        "diagnosis": "Hawley's retainer.",
+        "viva_pearl": "Charles Hawley, 1920; most frequently used retainer (p484)."
+    },
+    {
+        "id": "spot_ch38_begg",
+        "title": "Retainer Wire That Curves Around the Last Molar",
+        "clue": "No wire crosses between the canine and premolar.",
+        "diagnosis": "Begg wrap-around retainer.",
+        "viva_pearl": "Eliminates the risk of space opening up (p485)."
+    },
+    {
+        "id": "spot_ch38_positioner",
+        "title": "Rubber Like Appliance Covering Both Arches",
+        "clue": "Spans the inter-occlusal space and part of the gingiva.",
+        "diagnosis": "Kesling tooth positioner.",
+        "viva_pearl": "1945; speech difficulty and TMJ risk (p486)."
     },
 ]
 
@@ -3796,6 +3899,38 @@ COMPARISON_PAIRS = [
                 "Post-surgical",
                 "Occlusal detailing, root paralleling",
                 "4-6 months"
+            ]
+        ]
+    },
+    {
+        "id": "comp_principal_gingival",
+        "title": "Principal versus Gingival Fibres (OAS p480)",
+        "table": [
+            [
+                "Principal",
+                "About 4 weeks",
+                "4-5 months full-time retention"
+            ],
+            [
+                "Supra-alveolar gingival",
+                "As much as 40 weeks",
+                "Further 7-8 months, reduced basis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hawley_begg",
+        "title": "Hawley's versus Begg Retainer (OAS p484-485)",
+        "table": [
+            [
+                "Hawley's",
+                "Short bow, canine to canine",
+                "Cross-over wires"
+            ],
+            [
+                "Begg",
+                "Wire to the last erupted molar",
+                "No cross-over wire"
             ]
         ]
     },

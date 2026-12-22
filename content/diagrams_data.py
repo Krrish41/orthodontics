@@ -2691,6 +2691,79 @@ def _svg_ch37_orthognathic():
     return "".join(parts)
 
 
+def _svg_ch38_relapse():
+    import math
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "RETENTION AND RELAPSE (OAS p479-484)"), _panel(24, 48, 378, 270, "SIX DESTABILIZING FACTORS")]
+    cx, cy = 213, 192
+    names = (("Persistent", "etiology"), ("Erupting", "third molar"), ("Stretched", "fibres"), ("Muscle", "imbalance"), ("Continued", "growth"), ("Unstable", "occlusion"))
+    for k, nm in enumerate(names):
+        a = math.radians(-90 + 60 * k)
+        x, y = cx + 128 * math.cos(a), cy + 88 * math.sin(a)
+        parts.append(f'<line x1="{cx + 42 * math.cos(a):.1f}" y1="{cy + 30 * math.sin(a):.1f}" x2="{x:.1f}" y2="{y:.1f}" stroke="#8b5cf6" stroke-width="1.6"/>')
+        parts.append(_flow_box(round(x - 48, 1), round(y - 18, 1), 96, 36, list(nm)))
+    parts.append(f'<circle cx="{cx}" cy="{cy}" r="36" fill="#2e1065" stroke="#a78bfa" stroke-width="1.8"/><text x="{cx}" y="{cy + 4}" fill="#ddd6fe" font-size="12" font-weight="700" text-anchor="middle">RELAPSE</text>')
+    parts.append(_panel(418, 48, 378, 270, "FIBRES AND RETENTION TIME"))
+    x0, u = 440, 6.0
+    parts.append(f'<rect x="{x0}" y="96" width="{4 * u}" height="20" rx="4" fill="#34d399"/><text x="{x0 + 4 * u + 8}" y="110" fill="#cbd5e1" font-size="10.6">Principal fibres: about 4 weeks</text>')
+    parts.append(f'<rect x="{x0}" y="130" width="{40 * u}" height="20" rx="4" fill="#f59e0b"/><text x="{x0 + 20 * u}" y="144" fill="#0b1329" font-size="10.6" font-weight="700" text-anchor="middle">Gingival fibres: up to 40 weeks</text>')
+    parts.append(f'<path d="M{x0} 162 L{x0 + 330} 162" stroke="#64748b" stroke-width="1.2"/>' + "".join(f'<path d="M{x0 + w * u} 158 L{x0 + w * u} 166" stroke="#64748b" stroke-width="1.2"/><text x="{x0 + w * u}" y="178" fill="#94a3b8" font-size="9.6" text-anchor="middle">{w}</text>' for w in (0, 10, 20, 30, 40, 50)) + f'<text x="{x0 + 330}" y="178" fill="#94a3b8" font-size="9.6" text-anchor="middle">weeks</text>')
+    parts.append(_flow_box(440, 198, 130, 44, ["Full-time retention", "4-5 months"], stroke="#34d399") + _arrow(572, 220, 594, 220) + _flow_box(596, 198, 178, 44, ["Reduced basis for a", "further 7-8 months"], stroke="#f59e0b"))
+    parts.append(_lines(607, 270, ["Skeletal cases: retain until active growth is completed", "Slide from centric: not more than 1.5-2 mm"], anchor="middle", size=10.6, step=18))
+    parts.append(_panel(24, 330, 252, 174, "RALEIGH WILLIAMS KEYS"))
+    for k, (dx, r) in enumerate(((-54, 14), (-26, 9), (-8, 3), (10, -3), (28, -9), (56, -14))):
+        w = 15 if k in (0, 5) else 11
+        x = 150 + dx
+        parts.append(f'<path d="M{x - w / 2} 372 L{x + w / 2} 372 L{x + w / 2 - 1} 396 L{x} 440 L{x - w / 2 + 1} 396 Z" fill="#13223e" stroke="{"#fbbf24" if k in (0, 5) else "#e2e8f0"}" stroke-width="1.4" transform="rotate({r} {x} 384)"/>')
+    parts.append(_lines(150, 460, ["Roots diverge; canine apex distal to crown", "Incisal edge on the A-P line or 1 mm ahead", "Slenderize as needed"], anchor="middle", size=9.8, step=14))
+    parts.append(_card(284, 330, 252, 174, "SCHOOLS", ["Occlusion: Kingsley", "Apical base: Lundstrom,", "McCauley, Nance", "Mandibular incisor: Grieves, Tweed", "Musculature: Rojers", "", "Theorems: Riedel 9, Moyers 10th"], step=19))
+    parts.append(_card(544, 330, 252, 174, "TYPES OF RETENTION", ["NONE: anterior crossbite,", "serial extraction", "SHORT TERM: deep bite,", "extraction cases, Class I spacing", "PERMANENT: midline diastema,", "severe rotation, expansion without", "good occlusion, cleft arches"], step=19))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _ret_arch(cx, top, n=5):
+    """Upper arch in occlusal view: teeth on a parabola, returns (svg, points by side)."""
+    out, pts = [], {}
+    pos = ((9, 2, 15, 11), (25, 8, 14, 11), (39, 20, 13, 13), (49, 38, 14, 13), (56, 56, 15, 14), (62, 78, 20, 20), (65, 101, 20, 20))
+    for s in (1, -1):
+        for k, (dx, dy, w, h) in enumerate(pos):
+            x, y = cx + s * dx, top + dy
+            pts[(s, k + 1)] = (x, y)
+            out.append(f'<ellipse cx="{x}" cy="{y}" rx="{w / 2}" ry="{h / 2}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+    return "".join(out), pts
+
+
+def _svg_ch38_retainers():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "RETAINERS (OAS p484-490)")]
+    wire = 'fill="none" stroke="#f59e0b" stroke-width="2.4"'
+    for i, t in enumerate(("HAWLEY'S (1920)", "BEGG WRAP-AROUND", "CANINE TO CANINE", "BAND AND SPUR")):
+        x = 24 + i * 196
+        c = x + 92
+        parts.append(_panel(x, 48, 184, 236, t))
+        svg, p = _ret_arch(c, 92)
+        if i < 2:
+            parts.append(f'<path d="M{c - 52} 196 L{c - 42} 134 Q{c - 28} 106 {c} 102 Q{c + 28} 106 {c + 42} 134 L{c + 52} 196 Q{c} 172 {c - 52} 196 Z" fill="#2e1065" stroke="#a78bfa" stroke-width="1.4"/>')
+        parts.append(svg)
+        if i == 0:
+            parts.append(f'<path d="M{c - 38} 124 L{c - 52} 118 Q{c - 58} 104 {c - 47} 104 Q{c - 28} 84 {c} 83 Q{c + 28} 84 {c + 47} 104 Q{c + 58} 104 {c + 52} 118 L{c + 38} 124" {wire}/>')
+            parts.append("".join(f'<path d="M{c + s * 50} 160 L{c + s * 76} 160 L{c + s * 76} 181 L{c + s * 50} 181" {wire}/>' for s in (1, -1)))
+        elif i == 1:
+            parts.append(f'<path d="M{c - 46} 196 Q{c - 64} 214 {c - 79} 196 L{c - 74} 160 Q{c - 64} 118 {c - 48} 104 Q{c - 28} 84 {c} 83 Q{c + 28} 84 {c + 48} 104 Q{c + 64} 118 {c + 74} 160 L{c + 79} 196 Q{c + 64} 214 {c + 46} 196" {wire}/>')
+        elif i == 2:
+            parts.append(f'<path d="M{c - 31} 118 Q{c - 20} 106 {c} 102 Q{c + 20} 106 {c + 31} 118" {wire}/>' + "".join(f'<circle cx="{c + s * 32}" cy="117" r="4.5" fill="#34d399"/>' for s in (1, -1)))
+        else:
+            tx, ty = p[(1, 2)]
+            parts.append(f'<ellipse cx="{tx}" cy="{ty}" rx="9" ry="7.5" fill="none" stroke="#fbbf24" stroke-width="2.6"/><path d="M{tx + 2} {ty - 8} L{tx + 18} {ty + 3}" stroke="#fb7185" stroke-width="3"/><path d="M{tx - 3} {ty + 7} L{tx - 19} {ty + 1}" stroke="#fb7185" stroke-width="3"/>')
+        parts.append(_lines(c, 230, [["Molar clasps; short labial bow", "from canine to canine", "Cross-over wire behind the canine"], ["Wire curves around the last", "erupted molar into the acrylic", "No cross-over wire"], ["Bonded: steel or blue Elgiloy", "Banded: thick wire soldered", "to canine bands"], ["One moved tooth is banded", "Spurs overlap the neighbours:", "one labial, one lingual (rotation)"]][i], anchor="middle", size=9.8, step=16))
+    parts.append(_card(24, 298, 252, 206, "GOOD RETAINER (GRABER)", ["1. Retains all moved teeth", "2. Permits functional forces", "3. Self-cleansing", "4. Inconspicuous", "", "Remove-and-reinsert: removable", "Bonded or banded: fixed"], step=22))
+    parts.append(_card(284, 298, 252, 206, "OTHER REMOVABLE TYPES", ["Spring aligner: lower rotations", "Wrap around: weak periodontium", "Kesling positioner (1945):", "speech and TMJ problems", "Invisible: thin sheet, Biostar", "", "Bow soldered to Adam's clasp:", "no space opens"], step=20))
+    parts.append(_card(544, 298, 252, 206, "RETAINING EACH MALOCCLUSION", ["CLASS II: headgear, activator, bionator", "CLASS III: chin cap, reverse activator,", "FR 3, Class III bionator", "DEEP BITE: upper plate touching the", "lower anteriors", "OPEN BITE: high pull headgear", "or posterior bite blocks"], step=22))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2849,6 +2922,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch37_minor()
     if "surg_ch37_orthognathic_surgery" in ch_id:
         return _svg_ch37_orthognathic()
+    if "surg_ch38_retention_relapse" in ch_id:
+        return _svg_ch38_relapse()
+    if "surg_ch38_retainers" in ch_id:
+        return _svg_ch38_retainers()
     return ""
 
 
@@ -3164,6 +3241,14 @@ LAYMAN_ANALOGIES = {
     "surg_ch37_orthognathic_surgery": {
         "title": "Moving the Shelf, Not the Books",
         "analogy": "When the shelves (jaws) are fixed at the wrong level, sliding the books (teeth) only hides the fault. First stand the books upright on their own shelf (decompensation), rehearse the move on a model (mock surgery), then cut and refix the shelf itself and tidy the books at the end."
+    },
+    "surg_ch38_retention_relapse": {
+        "title": "The Stretched Rubber Band",
+        "analogy": "A moved tooth is a peg pulled across a board with rubber bands still tied to it. Some bands (principal fibres) are retied in about four weeks, others (gingival fibres) may need forty. Let go of the peg too soon and it springs back; hold it until every band has been retied and it stays."
+    },
+    "surg_ch38_retainers": {
+        "title": "The Plaster Cast After the Fracture",
+        "analogy": "A retainer does no moving. Like a cast on a set bone, it only holds the position while the tissues heal around it. A removable retainer is a splint you can take off to wash; a bonded wire is a cast that stays on."
     },
 }
 
@@ -3712,5 +3797,19 @@ FLASHCARDS = {
         {"q": "Duration of intermaxillary fixation?", "a": "6-8 weeks (p478)."},
         {"q": "Vertical maxillary excess?", "a": "Le Fort I osteotomy with impaction (p475)."},
         {"q": "Mandibular retrognathism?", "a": "Sagittal split osteotomy with advancement (p475)."}
+    ],
+    "surg_ch38_retention_relapse": [
+        {"q": "Define relapse.", "a": "The loss of any correction achieved by orthodontic treatment (p479)."},
+        {"q": "Reorganization of principal and gingival fibres?", "a": "About 4 weeks and as much as 40 weeks (p480)."},
+        {"q": "Author of the nine theorems? The tenth?", "a": "Riedel; Moyers (p481)."},
+        {"q": "Raleigh Williams' first key?", "a": "Lower incisal edge on the A-P line or 1 mm in front of it (p483)."},
+        {"q": "Four conditions with no retention?", "a": "Anterior crossbite, serial extraction, high canines in Class I extraction cases, posterior crossbite with steep cusps (p483)."}
+    ],
+    "surg_ch38_retainers": [
+        {"q": "Hawley's appliance: year?", "a": "1920 (p484)."},
+        {"q": "Begg retainer: chief advantage?", "a": "No cross-over wire between canine and premolar (p485)."},
+        {"q": "Kesling positioner: drawbacks?", "a": "Difficulty in speech and TMJ problems (p486)."},
+        {"q": "Retainer for a single derotated tooth?", "a": "Band and spur retainer (p488)."},
+        {"q": "Retention of a mild Class III?", "a": "Reverse activator, FR 3 or Class III bionator (p490)."}
     ],
 }

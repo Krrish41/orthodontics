@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapter 37.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38.
 """
 
 CHAPTERS = [
@@ -545,6 +545,21 @@ CHAPTERS = [
 | Intermaxillary fixation / post-surgical phase | 6-8 weeks / 4-6 months | p478 |
 | Mandibular prognathism / retrognathism | Sagittal split set back or sub condylar / sagittal split advancement | p475 |
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |"""
+            },
+            {
+                "title": "32. Retention and Relapse (Chapter 38)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Schools | Occlusion (Kingsley); apical base (Lundstrom, McCauley, Nance); mandibular incisor (Grieves, Tweed); musculature (Rojers) | p480 |
+| Principal / gingival fibres | About 4 weeks / as much as 40 weeks | p480 |
+| Retention time | 4-5 months full-time, then 7-8 months reduced | p480 |
+| Slide from centric | Not more than 1.5-2 mm | p481 |
+| Theorems | Riedel nine, Moyers the tenth | p481 |
+| Raleigh Williams | 6 keys; lower incisal edge on the A-P line or 1 mm in front | p483 |
+| No retention | Anterior crossbite, serial extraction, high canines in Class I extraction, posterior crossbite with steep cusps | p483 |
+| Permanent retention | Diastema, severe rotation, expansion without good occlusion, cleft arches | p484 |
+| Hawley / Kesling positioner | 1920 / 1945 | p484, p486 |
+| Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |"""
             }
         ],
         "comparisons": [],
