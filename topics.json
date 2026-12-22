@@ -1615,18 +1615,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 36,
-    "readingTime": "36 min read",
+    "id": "computers-in-orthodontics-components-and-applications",
+    "title": "Computers in Orthodontics: Components and Applications",
+    "category": "Miscellaneous",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 86,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/computers-in-orthodontics-components-and-applications",
+    "order": 86,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "computers-in-orthodontics-components-and-applications"
+    ]
+  },
+  {
+    "id": "computerized-cephalometrics-computer-aided-diagnosis-and-imaging",
+    "title": "Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging",
+    "category": "Miscellaneous",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 87,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/computerized-cephalometrics-computer-aided-diagnosis-and-imaging",
+    "order": 87,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "computerized-cephalometrics-computer-aided-diagnosis-and-imaging"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 37,
+    "readingTime": "37 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 88,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 86,
+    "order": 88,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

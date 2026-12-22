@@ -2959,6 +2959,64 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "misc_ch41_computers_applications": {
+        "title": "Uses of Computers Explorer (OAS p512-517)",
+        "types": [
+            {
+                "name": "Administrative",
+                "badge": "Runs the Clinic",
+                "hemodynamics": "Appointments | Billing | Inventory",
+                "summary": "Accounting, correspondence, insurance claims, referral information and missed appointment follow up."
+            },
+            {
+                "name": "Clinical",
+                "badge": "Treats the Patient",
+                "hemodynamics": "Records | Cephalometrics | Growth Prediction",
+                "summary": "Evaluation and planning, motivation, imaging, CAD and CAM appliance design."
+            },
+            {
+                "name": "Other",
+                "badge": "Teaches",
+                "hemodynamics": "Education | Research | Presentations",
+                "summary": "Survey data base, literature review and entertainment."
+            },
+            {
+                "name": "E.D.P.R.",
+                "badge": "Digital Record",
+                "hemodynamics": "Retrieve | Duplicate | Transmit",
+                "summary": "Electronic dental patient record replacing bulky paper records."
+            }
+        ]
+    },
+    "misc_ch41_computerized_cephalometrics": {
+        "title": "Cephalometric Systems Explorer (OAS p517-519)",
+        "types": [
+            {
+                "name": "JOE",
+                "badge": "RMO",
+                "hemodynamics": "Lateral or Frontal Tracings",
+                "summary": "Ricketts, Jarabak, Steiner, Sassouni and Grummons analyses with a visual normal and a problem list."
+            },
+            {
+                "name": "PorDios",
+                "badge": "Denmark",
+                "hemodynamics": "Digitizer | Video | Scanner",
+                "summary": "Adjustable norms, eight languages and double digitization."
+            },
+            {
+                "name": "Digi Graph",
+                "badge": "Dolphin, USA",
+                "hemodynamics": "Sonic Probe | No Radiation",
+                "summary": "Records X, Y and Z co-ordinates from the skin; 14 analyses."
+            },
+            {
+                "name": "NMR",
+                "badge": "Imaging",
+                "hemodynamics": "Magnetic Field | Radio Waves",
+                "summary": "No ionizing radiation or dye; images through bone."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3472,6 +3530,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Affected members are followed through the generations.",
         "diagnosis": "Pedigree study.",
         "viva_pearl": "The most common of genetic studies (p508)."
+    },
+    {
+        "id": "spot_ch41_digigraph",
+        "title": "Probe Touched to the Skin of the Face With a Microphone Array",
+        "clue": "Emits a sound and records X, Y and Z co-ordinates; no radiograph is taken.",
+        "diagnosis": "Digi Graph (sonic digitizing).",
+        "viva_pearl": "Dolphin Imaging Systems; 14 analyses (p518)."
     },
 ]
 
@@ -4215,6 +4280,38 @@ COMPARISON_PAIRS = [
                 "Dizygotic",
                 "Two ova, two sperms",
                 "Like siblings"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hardware_software",
+        "title": "Hardware versus Software (OAS p510)",
+        "table": [
+            [
+                "Hardware",
+                "Seen and touched",
+                "Performs physical functions"
+            ],
+            [
+                "Software",
+                "Unseen instructions",
+                "Makes the equipment work"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pordios_digigraph",
+        "title": "PorDios versus Digi Graph (OAS p518)",
+        "table": [
+            [
+                "PorDios",
+                "Denmark",
+                "X-ray digitized by digitizer, video or scanner"
+            ],
+            [
+                "Digi Graph",
+                "Dolphin, USA",
+                "Sonic probe, no radiograph"
             ]
         ]
     },

@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapters 39-40.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapters 39-41.
 """
 
 CHAPTERS = [
@@ -591,6 +591,20 @@ CHAPTERS = [
 | Kussel, 1836 | Malocclusion can be inherited | p507 |
 | Butler's field theory | Variability greater distally; lateral more than central incisor | p507 |
 | Commonest genetic study | Pedigree | p508 |"""
+            },
+            {
+                "title": "35. Computers in Orthodontics (Chapter 41)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Characteristics | Speed, accuracy and reliability, memory, integrity, versatility | p510 |
+| CPU | Arithmetic logic unit, registers, control section, internal bus | p510 |
+| Uses | Administrative, clinical, other | p512-513 |
+| E.D.P.R. | Electronic dental patient record | p513 |
+| Computerized cephalometry | 10% of the manual time | p517 |
+| JOE | Rocky Mountain Orthodontics, first in the 1960's | p517 |
+| PorDios | Denmark; double digitization; multilingual | p518 |
+| Digi Graph | Dolphin, USA; sonic probe, no radiation, 14 analyses | p518 |
+| NMR | No ionizing radiation, no dye, images through bone | p519 |"""
             }
         ],
         "comparisons": [],

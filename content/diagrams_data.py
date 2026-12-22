@@ -2935,6 +2935,45 @@ def _svg_ch40_ortho():
     return "".join(parts)
 
 
+def _svg_ch41_system():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "COMPONENTS AND USES OF A COMPUTER (OAS p510-513)")]
+    parts.append('<path d="M24 48 L204 48 L204 158 L796 158 L796 204 L204 204 L204 314 L24 314 Z" fill="#2e1065" stroke="#a78bfa" stroke-width="1.8"/>')
+    parts.append('<text x="114" y="70" fill="#ddd6fe" font-size="12.5" font-weight="700" text-anchor="middle">CPU: THE BRAIN</text><text x="500" y="186" fill="#ddd6fe" font-size="14" font-weight="700" text-anchor="middle">BUS SYSTEM</text>')
+    for i, t in enumerate((["Arithmetic logic unit", "calculations and logic"], ["Registers", "store and keep track"], ["Control section", "regulates operations"])):
+        parts.append(_flow_box(38, 84 + i * 74, 152, 58, t))
+    for x, y, t, rows in ((218, 48, "INTERNAL MEMORY", ["RAM: Random Access Memory", "ROM: Read Only Memory"]), (512, 48, "EXTERNAL MEMORY", ["Hard disk, floppy disk", "CD-ROM, magnetic tape"]), (218, 226, "INPUT DEVICES", ["Keyboard (principal)", "Mouse, scanner, light pen"]), (512, 226, "OUTPUT DEVICES", ["Monitor (visual display unit)", "Printers"])):
+        parts.append(_card(x, y, 284, 88, t, rows, step=18))
+    parts.append(_arrow(360, 137, 360, 157) + _arrow(654, 146, 654, 157) + _arrow(654, 146, 654, 137) + _arrow(360, 225, 360, 205) + _arrow(654, 205, 654, 225))
+    parts.append(_card(24, 328, 252, 176, "ADMINISTRATIVE", ["Appointments, recalls, missed visits", "Billing, accounting", "Correspondence, word processing", "Inventory, supply orders", "Insurance claims", "Referral information"], step=22))
+    parts.append(_card(284, 328, 252, 176, "CLINICAL", ["Patient records, evaluation", "Patient motivation", "CAD, CAM appliance design", "Computerized imaging", "Cephalometrics, growth prediction", "Diagnosis and treatment planning"], step=22))
+    parts.append(_card(544, 328, 252, 176, "OTHER", ["Survey data base", "Continuing education", "Review of literature", "Research", "Case presentations", "Entertainment"], step=22))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch41_ceph():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>',
+             _title(820, "COMPUTERIZED CEPHALOMETRICS AND NMR (OAS p517-519)"), _panel(24, 48, 772, 176, "DIGI GRAPH: SONIC DIGITIZING, NO RADIOGRAPH")]
+    parts.append('<g transform="translate(24,84)"><path d="M62 4 Q100 4 104 34 L118 58 Q120 64 108 66 Q116 72 112 78 Q116 84 110 88 Q114 104 96 108 L70 106 L66 124" fill="none" stroke="#e2e8f0" stroke-width="2"/><circle cx="106" cy="34" r="4" fill="#fb7185"/><circle cx="118" cy="60" r="4" fill="#fb7185"/><circle cx="111" cy="98" r="4" fill="#fb7185"/><path d="M124 57 L172 40" stroke="#7dd3fc" stroke-width="5" stroke-linecap="round"/></g>')
+    parts.append('<path d="M206 114 Q216 124 206 136 M216 106 Q232 124 216 144 M226 98 Q248 124 226 152" fill="none" stroke="#34d399" stroke-width="2"/>')
+    parts.append(_lines(150, 214, ["Probe touches the skin landmark"], anchor="middle", size=10))
+    parts.append(_arrow(246, 126, 270, 126) + _flow_box(274, 100, 116, 52, ["Microphone", "records the sound"]) + _arrow(391, 126, 415, 126) + _flow_box(419, 100, 116, 52, ["X, Y and Z", "co-ordinates"]) + _arrow(536, 126, 560, 126) + _flow_box(564, 92, 210, 68, ["Monitor: 14 analyses, tracing,", "superimposition, visual", "treatment objectives"], fill="#2e1065", colour="#ddd6fe"))
+    parts.append(_lines(524, 188, ["Norms adjusted for age, sex, race and head size. Work station 5' x 3' x 7'"], anchor="middle", size=10.4))
+    parts.append(_panel(24, 236, 772, 92, "NMR: HOW THE IMAGE IS MADE"))
+    steps = (["Large magnetic", "field"], ["Nuclei", "align"], ["Radio waves", "on"], ["Waves off:", "nuclei relax"], ["Signals", "re-emitted"], ["Computer", "image"])
+    for i, t in enumerate(steps):
+        x = 40 + i * 126
+        parts.append(_flow_box(x, 270, 104, 44, t))
+        if i < 5:
+            parts.append(_arrow(x + 105, 292, x + 124, 292))
+    parts.append(_card(24, 340, 252, 124, "JOE (RMO)", ["Lateral or frontal tracings", "Ricketts, Jarabak, Steiner,", "Sassouni, Grummons", "Visual normal; problem list"], step=20))
+    parts.append(_card(284, 340, 252, 124, "PORDIOS (DENMARK)", ["Digitizer, video or scanner", "Norms changed for ethnic groups", "Eight languages", "Double digitization: less error"], step=20))
+    parts.append(_card(544, 340, 252, 124, "WHY COMPUTERIZE?", ["10% of the manual time", "Easy storage and retrieval", "Joined to office management", "Combined with other records"], step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3107,6 +3146,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch40_basis()
     if "misc_ch40_genetics_in_orthodontics" in ch_id:
         return _svg_ch40_ortho()
+    if "misc_ch41_computers_applications" in ch_id:
+        return _svg_ch41_system()
+    if "misc_ch41_computerized_cephalometrics" in ch_id:
+        return _svg_ch41_ceph()
     return ""
 
 
@@ -3450,6 +3493,14 @@ LAYMAN_ANALOGIES = {
     "misc_ch40_genetics_in_orthodontics": {
         "title": "The Last Runner in Each Team",
         "analogy": "In Butler's theory every group of teeth is a relay team. The first runner (central incisor, first molar) follows the plan closely; the farther back in the team, the less exact the instructions, so the last members vary most. The first molar is an extra example, not in the source."
+    },
+    "misc_ch41_computers_applications": {
+        "title": "The Clinic's Tireless Assistant",
+        "analogy": "Think of an assistant who never tires. The keyboard is the ear, the CPU is the brain, RAM is the notepad in hand, the hard disk is the filing cabinet and the printer is the voice. The assistant follows instructions perfectly but has no judgement: the thinking stays with you."
+    },
+    "misc_ch41_computerized_cephalometrics": {
+        "title": "Finding Points by Sound",
+        "analogy": "A radiograph photographs the landmarks. The Digi Graph finds them the way you find a friend in the dark: the probe calls out from the skin, the microphones hear it and work out where the call came from."
     },
 }
 
@@ -4046,5 +4097,18 @@ FLASHCARDS = {
         {"q": "Commonest genetic study?", "a": "Pedigree study (p508)."},
         {"q": "Kussel, 1836?", "a": "Skeletal and dental malocclusion can be transmitted from one generation to another (p507)."},
         {"q": "Monozygotic twins?", "a": "From a single fertilized ovum; identical genes (p507-508)."}
+    ],
+    "misc_ch41_computers_applications": [
+        {"q": "Data versus information?", "a": "Raw facts versus data placed into a meaningful context (p509)."},
+        {"q": "Parts of the CPU?", "a": "Arithmetic logic unit, registers, control section, internal bus (p510)."},
+        {"q": "Three groups of uses?", "a": "Administrative, clinical, other (p512)."},
+        {"q": "E.D.P.R.?", "a": "Electronic dental patient record (p513)."}
+    ],
+    "misc_ch41_computerized_cephalometrics": [
+        {"q": "Time saved by computerized cephalometry?", "a": "Done in 10% of the manual time (p517)."},
+        {"q": "First company in the field?", "a": "Rocky Mountain Orthodontics, 1960's (p517)."},
+        {"q": "Non-radiographic system?", "a": "Digi Graph (p518)."},
+        {"q": "System with double digitization?", "a": "PorDios (p518)."},
+        {"q": "Why is NMR safer?", "a": "No ionizing radiation and no dye injection (p519)."}
     ],
 }
