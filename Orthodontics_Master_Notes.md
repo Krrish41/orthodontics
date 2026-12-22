@@ -9,96 +9,101 @@
 4. [Methods of Gathering Growth Data and Methods of Studying Growth](#growth_ch02_methods_of_studying_growth) - *Growth and Development*
 5. [Bone Growth: Deposition and Resorption, Cortical Drift, Displacement and Osteogenesis](#growth_ch02_bone_growth_osteogenesis) - *Growth and Development*
 6. [Theories of Growth: Genetic, Sutural, Cartilaginous, Functional Matrix, van Limborgh and Enlow](#growth_ch02_theories_of_growth) - *Growth and Development*
-7. [Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts](#occ_ch06_occlusion_terminology_curves_centric) - *Occlusion and Malocclusion*
-8. [Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion](#occ_ch06_eccentric_disclusion_andrews_keys) - *Occlusion and Malocclusion*
-9. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
-10. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
-11. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
-12. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
-13. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
-14. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
-15. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
-16. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
-17. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
-18. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
-19. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
-20. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
-21. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
-22. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
-23. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
-24. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
-25. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
-26. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
-27. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
-28. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
-29. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
-30. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
-31. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
-32. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
-33. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
-34. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
-35. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
-36. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
-37. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
-38. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
-39. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
-40. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
-41. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
-42. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
-43. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
-44. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
-45. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
-46. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
-47. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
-48. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
-49. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
-50. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
-51. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
-52. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
-53. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
-54. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
-55. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
-56. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
-57. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
-58. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
-59. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
-60. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
-61. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
-62. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
-63. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
-64. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
-65. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
-66. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
-67. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
-68. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
-69. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
-70. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
-71. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
-72. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
-73. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
-74. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
-75. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
-76. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
-77. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
-78. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
-79. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
-80. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
-81. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
-82. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
-83. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
-84. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
-85. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
-86. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
-87. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
-88. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
-89. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
-90. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
-91. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
-92. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
-93. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
-94. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
-95. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
-96. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+7. [Growth of the Cranial Base: Prenatal Development, Ossification and Post-Natal Growth](#growth_ch03_cranial_base) - *Growth and Development*
+8. [Prenatal Development of the Face, Maxilla, Palate and Maxillary Sinus](#growth_ch03_prenatal_maxilla_palate) - *Growth and Development*
+9. [Prenatal Development of the Mandible and Meckel's Cartilage](#growth_ch03_prenatal_mandible) - *Growth and Development*
+10. [Post-Natal Growth of the Maxilla: Displacement, Sutures and Surface Remodeling](#growth_ch03_postnatal_maxilla) - *Growth and Development*
+11. [Post-Natal Growth of the Mandible: Ramus, Body, Condyle, Coronoid, Chin and Lingual Tuberosity](#growth_ch03_postnatal_mandible) - *Growth and Development*
+12. [Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts](#occ_ch06_occlusion_terminology_curves_centric) - *Occlusion and Malocclusion*
+13. [Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion](#occ_ch06_eccentric_disclusion_andrews_keys) - *Occlusion and Malocclusion*
+14. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
+15. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
+16. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
+17. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
+18. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
+19. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
+20. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
+21. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
+22. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
+23. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
+24. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
+25. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
+26. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
+27. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
+28. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
+29. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
+30. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
+31. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
+32. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
+33. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
+34. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
+35. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
+36. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
+37. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
+38. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
+39. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
+40. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
+41. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
+42. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
+43. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
+44. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
+45. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
+46. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
+47. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
+48. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
+49. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
+50. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
+51. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
+52. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
+53. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
+54. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
+55. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
+56. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
+57. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
+58. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
+59. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
+60. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
+61. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
+62. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
+63. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
+64. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
+65. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
+66. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
+67. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
+68. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
+69. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
+70. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
+71. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
+72. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
+73. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
+74. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
+75. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
+76. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
+77. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
+78. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
+79. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
+80. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
+81. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
+82. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
+83. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
+84. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
+85. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
+86. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
+87. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
+88. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
+89. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
+90. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
+91. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
+92. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
+93. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
+94. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
+95. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
+96. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
+97. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
+98. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
+99. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
+100. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
+101. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -827,7 +832,7 @@ Most bones grow by an interplay of deposition and resorption; the movement is **
 | **Primary** | The bone's **own growth** | Growth of the maxilla at the **tuberosity** pushes it against the cranial base, displacing it **forward and downward** |
 | **Secondary** | Growth and enlargement of an **adjacent bone** | Growth of the **cranial base** displaces the maxilla **forward and downward** |
 
-**Source note:** in the scanned copy a reader has swapped the A and B labels of Fig 4 by hand; the text calls primary displacement Fig 4.a and secondary Fig 4.b.
+**Source note:** the text calls primary displacement Fig 4.a and secondary Fig 4.b, but the two drawings appear in the reverse order to Fig 9 of Chapter 3 (p50); a reader has corrected the labels by hand in the scanned copy.
 
 
 #### 5. Osteogenesis
@@ -1119,6 +1124,724 @@ Draw the flow chart: functional cranial component, dividing into skeletal unit (
 - What is the counterpart of the breadth of the ramus? (Answer: The middle cranial fossa [p37].)
 - What is the counterpart of the maxillary tuberosity? (Answer: The lingual tuberosity [p37].)
 - Name the three types of neurotrophism. (Answer: Neuro-epithelial, neuro-visceral and neuro-muscular [p38].)
+
+
+---
+
+<a id='growth_ch03_cranial_base'></a>
+## Growth of the Cranial Base: Prenatal Development, Ossification and Post-Natal Growth
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Pre-natal height increases almost 5000 times, post-natal only threefold (OAS Reference, p39).
+- Periods: ovum (two weeks), embryo (14th to 56th day), fetus (56th day to birth) (p39).
+- Chondrification starts from around the fortieth day in 4 regions: parachordal, hypophyseal, nasal, otic (p40).
+- Occipital bone: seven centres; temporal 11; ethmoid three; sphenoid at least 15 (p41).
+- Flexion of the cranial base is about 65 degrees at the 10th intra-uterine week (p42).
+- 10th to 40th week: anterior cranial base grows 7 times, posterior five fold (p42).
+- Post-natal growth: cortical drift and remodeling, synchondroses, sutures (p47).
+- Spheno-occipital synchondrosis: principal growth cartilage, active up to 12-15 years, fused by 20 (p48).
+- Adult size: 55-60% at birth, 94% by 4-7 years, 98% by 8-13 years (p49).
+
+> [!TIP]
+> **Clinical Pearl:** The cranial base is relatively stable, so the cranial vault and facial skeleton can be compared against it (OAS Reference, p42). The spheno-occipital synchondrosis is pressure adapted, whereas sutures are tension adapted (p48).
+
+> [!NOTE]
+> **Layman's Intuition — The Zipper Under the Brain:**
+> The spheno-occipital synchondrosis works like a loading dock between two railway wagons: planks are added on both sides of the dock, so the wagons move apart and each also becomes longer. Under the heavy brain only cartilage can keep working, because it tolerates pressure.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the prenatal and post-natal growth of the cranial base.
+* **Short Notes:** (a) Spheno-occipital synchondrosis; (b) Flexure of the cranial base; (c) Synchondroses of the cranial base; (d) Chondro-cranial ossification; (e) Periods of pre-natal life.
+* **Brief Answers:** (1) What is the ectomenix? (2) Name the four regions of chondrification; (3) Age of fusion of the spheno-occipital synchondrosis; (4) What is a synchondrosis? (5) Percentage of adult cranial base size at birth.
+
+### Terms *(OAS Reference)*
+> **Synchondroses:** "However certain bands of cartilage remain at the junction of various bones. These areas are called Synchondroses." *(OAS Reference, p48)*
+
+> **Spheno-occipital synchondrosis:** "It is the cartilaginous junction between the sphenoid and the occipital bones." *(OAS Reference, p48)*
+
+> **Remodeling:** "Remodeling refers to a process where bone deposition and resorption occur so as to bring about change in size, shape and relationship of the bone." *(OAS Reference, p47)*
+
+
+#### 2. Periods of Pre-Natal Life
+
+Pre-natal height increases by almost **5000 times**, against a **threefold** increase post-natally *(OAS Reference, p39)*.
+
+| Period | Duration | Events |
+| :--- | :--- | :--- |
+| **1. Ovum** | About **two weeks** from fertilization | Cleavage of the ovum and its attachment to the intra-uterine wall |
+| **2. Embryo** | **14th to 56th day** | Major part of the development of the facial and cranial region |
+| **3. Fetus** | **56th day till birth** | Accelerated growth of cranio-facial structures, with change in proportion |
+
+
+#### 3. Prenatal Growth: The Cartilaginous Cranial Base
+
+*(OAS Reference, p39-41, Fig 1)*
+
+* **Earliest evidence:** post or late somitic period (**4th - 8th week**). Mesenchyme from the **primitive streak, neural crest and occipital sclerotomes** condenses around the brain as a capsule, the **ectomenix or ectomeningeal capsule**. Its **basal portion** gives the future cranial base.
+* Skull formation depends on the brain, cranial nerves and eyes, so it is seen comparatively **late**.
+* From around the **fortieth day** the capsule is slowly converted into cartilage: **chondrification**, the onset of cranial base formation.
+
+| Region | Development |
+| :--- | :--- |
+| **a. Parachordal** | Centres around the cranial end of the **notochord** |
+| **b. Hypophyseal** | Hypophyseal pouch gives the **anterior lobe of the pituitary**. (i) Two **hypophyseal or post sphenoid** cartilages fuse: **posterior part of the body of sphenoid**. (ii) Two **presphenoid or trabecular** cartilages fuse: **anterior part of the body of sphenoid**; anteriorly the vertical **mesethmoid** cartilage gives the perpendicular plate of ethmoid and crista galli. (iii) Lateral centres: **lesser wing (orbito-sphenoid)** and **greater wing (ali-sphenoid)** |
+| **c. Nasal** | Capsule around the nasal sense organ chondrifies: cartilages of the **nostrils**, which fuse with the cranial base |
+| **d. Otic** | Capsule around the **vestibulo-cochlear** organs chondrifies, later ossifies: **mastoid and petrous** portions of the temporal bone |
+
+The separate centres fuse into a single, irregular and greatly **perforated** cranial base; early nerves and vessels leave **foramina**. The ossifying chondro-cranium meets the ossifying **desmocranium (cranial vault)** to form the **neurocranium**.
+
+
+#### 4. Chondro-Cranial Ossification
+
+Both **endochondral and intramembranous** *(OAS Reference, p41-42; read from the page image)*.
+
+| Bone | Part | Type | Centres and Time |
+| :--- | :--- | :--- | :--- |
+| **Occipital** (7 centres: 2 intramembranous, 5 endochondral) | (i) Supranuchal squamous | Intramembranous | One pair, **8th week** |
+| - | (ii) Infranuchal squamous | Endochondral | Two, **10th week** |
+| - | (iii) Basilar: anterior occipital condyles, anterior boundary of foramen magnum | Endochondral | Single median, **11th week** |
+| - | (iv) Lateral boundary of foramen magnum, posterior condyles | Endochondral | A pair, **12th week** |
+| **Temporal** (11 centres) | (i) Squamous | Intramembranous | Single, **8th week** |
+| - | (ii) Tympanic ring | Intramembranous | Four, **12th week** |
+| - | (iii) Petrous | Endochondral | Four, **5th month** |
+| - | (iv) Styloid process | Endochondral | Two |
+| **Ethmoid** (3 centres) | (i) Median floor of the anterior cranial fossa | Endochondral only | One central |
+| - | (ii) Nasal capsule | Endochondral only | Two lateral |
+| **Sphenoid** (at least 15 centres) | (i) Lesser wing | Endochondral | Orbitosphenoid cartilage |
+| - | (ii) Greater wing and lateral pterygoid plate | Intramembranous; part of the greater wing endochondral | Two, in the alisphenoid cartilage |
+| - | (iii) Medial pterygoid plate | Endochondral | Secondary cartilage in the hamular process |
+| - | (iv) Anterior part of body | Endochondral | Five (two paired, one midline), pre-sphenoid cartilage |
+| - | (v) Posterior part of body | Endochondral | Four, post-sphenoid cartilage |
+
+
+#### 5. Significance, Flexure and Uneven Growth
+
+**Significance** *(OAS Reference, p42)*
+
+* **Junction** between the cranial vault and the facial skeleton, shared by both.
+* **Relatively stable** compared with vault and face, so it is a **basis for comparison**; stability also maintains the early relationship of blood vessels and nerves with the brain.
+* In the newborn the base is small compared with the vault, which extends beyond it laterally and posteriorly.
+
+**Flexure** *(p42, Fig 2)*
+
+* In the embryonic and early fetal period the base flexes between the **pituitary fossa and the spheno-occipital junction**; the face is tucked under the cranium, with a corresponding flexure of the brain stem.
+* Spinal cord and foramen magnum, first directed **backwards**, become directed **downwards**: an adaptation to **erect posture**.
+* It increases **neurocranial capacity**, and makes facial displacement predominantly **downward rather than forward**.
+* Flexion is about **65 degrees** at the **10th week**; it flattens a bit by birth.
+
+**Uneven growth** *(p42)*
+
+* Follows the ventral surface of the overlying **brain**.
+* Between the **10th and 40th weeks** the **anterior** base increases **7 times** in length and width, the **posterior** only **five fold**.
+
+
+#### 6. Post-Natal Growth: Remodeling and Synchondroses
+
+The maxilla is attached by sutures and the mandible at the TMJ, so cranial base growth affects the placement of both. Three processes: **a. extensive cortical drift and remodeling; b. elongation at synchondroses; c. sutural growth** *(OAS Reference, p47-49)*.
+
+### a. Cortical Drift and Remodeling *(p47, Fig 7)*
+* **Elevated ridges and bony partitions: deposition**. Predominant part of the **floor: resorption**, which increases intracranial space.
+* **Foramina drift** by deposition and resorption to keep their relationship with the growing brain.
+
+### b. Synchondroses *(p48-49)*
+Bands of **primary cartilage** left at the junction of cranial base bones.
+
+| Synchondrosis | Closure |
+| :--- | :--- |
+| **Spheno-occipital** | Active up to **12-15 years**; closure on an average at **13-15 years**; fused in the midline by **20 years** |
+| **Spheno-ethmoid** | Believed to ossify by **5-25 years** |
+| **Inter-sphenoid** | Believed to ossify **at birth** |
+| **Intra-occipital** | Ossifies by **3-5 years** |
+
+### Spheno-Occipital Synchondrosis *(p48-49, Fig 8)*
+* **Principal growth cartilage** of the cranial base in childhood and its **most important growth site**.
+* **Pressure or compression adapted** growth, as the weight of the brain and face bears on it; sutures are **tension adapted**.
+* **Structure:** like **2 epiphyseal plates back to back**, separated by a common zone of **reserve cartilage**.
+* **Effect:** endochondral growth moves the sphenoid and occipital bones apart, with new endochondral bone in the **medullary** region and cortical bone in the **endosteal and periosteal** regions; both bones increase in **length and width**.
+* **Direction:** **upwards**; it carries the anterior part of the cranium bodily **forwards**.
+
+
+#### 7. Sutural Growth and Timing
+
+**Sutures** *(OAS Reference, p49)*: a. spheno-frontal; b. fronto-temporal; c. spheno-ethmoid; d. fronto-ethmoid; e. fronto-zygomatic. As the brain enlarges, bone forms at **either end of the suture**.
+
+| Age | Share of Adult Size |
+| :--- | :--- |
+| **Birth** | **55-60%** |
+| **4-7 years** | **94%** |
+| **8-13 years** | **98%** |
+
+
+#### 8. Must-Draw Diagram: Cranial Base
+
+Draw the cartilages of the cranial base from above, the change in direction of the foramen magnum with flexure, and the spheno-occipital synchondrosis as two epiphyseal plates back to back. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Synchondrosis versus Suture (OAS Reference, p48-49)
+
+| Feature | Spheno-Occipital Synchondrosis | Suture |
+| --- | --- | --- |
+| Tissue | Primary cartilage | Sutural attachment between bones |
+| Adapted to | Pressure or compression | Tension |
+| Bone formation | Endochondral | At either end of the suture as the brain enlarges |
+
+
+##### Anterior versus Posterior Cranial Base, 10th to 40th Week (OAS Reference, p42)
+
+| Feature | Anterior | Posterior |
+| --- | --- | --- |
+| Increase | 7 times | Five fold |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cartilages of the cranial base; flexure with foramen magnum; spheno-occipital synchondrosis.
+
+
+### High-Yield Viva Voce Pearls
+- By how much does height increase pre-natally? (Answer: Almost 5000 times [p39].)
+- What is the period of the embryo? (Answer: From the fourteenth to the fifty sixth day of intra-uterine life [p39].)
+- What is the ectomenix? (Answer: The mesenchymal capsule around the developing brain; its basal portion gives the cranial base [p40].)
+- When does chondrification of the cranial base begin? (Answer: Around the fortieth day [p40].)
+- Name the four regions of chondrification. (Answer: Parachordal, hypophyseal, nasal and otic [p40].)
+- What do the presphenoid cartilages form? (Answer: The anterior part of the body of sphenoid [p40].)
+- How many ossification centres has the occipital bone? (Answer: Seven: two intramembranous and five endochondral [p41].)
+- Which cranial base bone shows only endochondral ossification? (Answer: Ethmoid, from three centres [p41].)
+- How many centres has the temporal bone? (Answer: 11 [p41].)
+- What is the flexion of the cranial base at the 10th week? (Answer: About 65 degrees [p42].)
+- Consequences of flexure? (Answer: Foramen magnum faces downwards, neurocranial capacity increases, and the face is displaced downwards rather than forwards [p42].)
+- Three processes of post-natal cranial base growth? (Answer: Cortical drift and remodeling, elongation at synchondroses, sutural growth [p47].)
+- What is a synchondrosis? (Answer: A band of cartilage remaining at the junction of cranial base bones [p48].)
+- Name the four synchondroses. (Answer: Spheno-occipital, spheno-ethmoid, inter-sphenoid, intra-occipital [p48].)
+- Which is the most important growth site of the cranial base? (Answer: The spheno-occipital synchondrosis [p48].)
+- Structure of a synchondrosis? (Answer: Two epiphyseal plates back to back with a common zone of reserve cartilage [p48-49].)
+- When does the inter-sphenoid synchondrosis ossify? (Answer: At birth [p49].)
+- How much of adult size has the cranial base attained at birth? (Answer: 55-60% [p49].)
+
+
+---
+
+<a id='growth_ch03_prenatal_maxilla_palate'></a>
+## Prenatal Development of the Face, Maxilla, Palate and Maxillary Sinus
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Stomodeum: primitive mouth; its floor is the buccopharyngeal membrane (OAS Reference, p42).
+- Fronto-nasal process overlaps the stomodeum from above; maxillary processes from the sides; mandibular processes from below (p44).
+- Nasal placodes sink to nasal pits, dividing the fronto-nasal process into medial and lateral nasal processes (p44).
+- Palate: maxillary process, palatal shelves, fronto-nasal process (p44).
+- Fronto-nasal process gives the premaxillary region; palatal shelves give the rest (p44).
+- Seventh week: shelves turn from vertical to horizontal, within hours (p44).
+- 8 1/2 weeks: shelves in close approximation (p45).
+- Palate ossifies from the 8th week, intramembranous; mid-palatal suture ossifies by 12-14 years (p45).
+- Maxillary sinus: around the 3rd month (p45).
+
+> [!TIP]
+> **Clinical Pearl:** The palatal shelves start vertical because the tongue lies between them. If they do not elevate and fuse, the result is a cleft palate, which is covered in Chapter 36; that link is an extra, not stated on these pages.
+
+> [!NOTE]
+> **Layman's Intuition — Two Garage Doors and a Parked Car:**
+> The palatal shelves are two garage doors hanging down beside a parked car, the tongue. When the car drives out as the jaw opens a little, the doors swing up to the horizontal within hours and lock together.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the prenatal development of the maxilla and palate.
+* **Short Notes:** (a) Development of palate; (b) Elevation of palatal shelves; (c) Fronto-nasal process; (d) Development of maxillary sinus; (e) Ossification of palate.
+* **Brief Answers:** (1) What is the stomodeum? (2) What are nasal placodes? (3) What forms the premaxillary region? (4) When does the mid-palatal suture ossify? (5) Name the first branchial arch.
+
+
+#### 2. Development of the Face and Maxilla
+
+*(OAS Reference, p42-44, Fig 3)*
+
+1. **Fourth week:** a prominent bulge on the ventral aspect of the embryo corresponds to the developing brain; the shallow depression below it is the **stomodeum**, the primitive mouth. Its floor is the **buccopharyngeal membrane**, separating it from the **foregut**.
+2. **Five branchial arches** form in the future head and neck around the 4th week, giving muscles, connective tissue, vasculature, skeletal and neural components. The first is the **mandibular arch**.
+3. Mesoderm over the forebrain proliferates as a downward projection, the **fronto-nasal process**, overlapping the upper part of the stomodeum.
+4. The mandibular arches form the **lateral walls** of the stomodeum. Each gives a bud from its dorsal end, the **maxillary process**, which grows **ventro-medio-cranial** to the main part, now called the **mandibular process**.
+5. The stomodeum is now overlapped **above** by the frontal process, **below** by the mandibular process and on **either side** by the maxillary processes.
+6. Bilateral ectodermal thickenings, the **nasal placodes**, sink to form the **nasal pits**, dividing the fronto-nasal process into the **medial** and **lateral nasal processes**.
+7. The two **mandibular processes** fuse to form the **lower lip and lower jaw**.
+8. As the maxillary process grows, the fronto-nasal process becomes narrow and the nasal pits come closer. "The line of fusion of the maxillary process and the medial nasal process corresponds to the naso-lacrimal duct" *(p44, as printed)*.
+
+
+#### 3. Development of the Palate
+
+**Contributions:** a. maxillary process; b. palatal shelves given off by the maxillary process; c. fronto-nasal process *(OAS Reference, p44)*.
+
+| Source | Part Formed |
+| :--- | :--- |
+| **Fronto-nasal process** | **Premaxillary region** |
+| **Palatal shelves** | **Rest of the palate** |
+
+* The **tongue** prevents union of the shelves, so at first they grow **vertically downwards** towards the floor of the mouth (Fig 4).
+* During the **seventh week** they change from **vertical to horizontal**, believed to take place **within hours**.
+
+**Reasons given for the transformation** *(p44-45)*
+
+1. Alteration in **biochemical and physical consistency** of the connective tissue of the shelves.
+2. Alteration in **vasculature and blood supply**.
+3. Appearance of an **intrinsic shelf force**.
+4. Rapid **differential mitotic activity**.
+5. **Muscular movements**.
+6. **Withdrawal of the embryonic face from the heart prominence**: slight jaw opening, withdrawal of the tongue from between the shelves, which aids their elevation.
+
+**Fusion** *(p45)*
+
+* By **8 1/2 weeks** the shelves are in close approximation. The covering **epithelium degenerates** and the connective tissues intermingle.
+* First contact is in the **central region of the secondary palate**, posterior to the premaxilla; closure proceeds **both anteriorly and posteriorly**.
+* The mesial edges fuse with the lower end of the **nasal septum**, separating the nasal cavities from each other and from the oral cavity.
+
+
+#### 4. Ossification of the Palate
+
+*(OAS Reference, p45)*
+
+* From the **8th week** of intra-uterine life; **intramembranous**; from a **single centre derived from the maxilla**.
+* The most posterior part does **not ossify** and forms the **soft palate**.
+* The **mid-palatal suture** ossifies by **12-14 years**.
+
+
+#### 5. Development of the Maxillary Sinus
+
+Forms around the **3rd month** of intra-uterine life by expansion of the **nasal mucous membrane** into the maxillary bone; later enlarges by **resorption of the internal wall** of the maxilla *(OAS Reference, p45)*.
+
+
+#### 6. Must-Draw Diagram: Facial Processes and Palatal Shelves
+
+Draw the embryonic face with the fronto-nasal, medial and lateral nasal, maxillary and mandibular processes around the stomodeum, and coronal sections showing the shelves vertical beside the tongue and then horizontal and fused with the nasal septum. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Palatal Shelves Before and After the Seventh Week (OAS Reference, p44-45)
+
+| Feature | Before | After |
+| --- | --- | --- |
+| Position | Vertical | Horizontal |
+| Tongue | Between the shelves | Withdrawn from between them |
+| Union | Prevented | Close approximation by 8 1/2 weeks, then fusion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Facial processes around the stomodeum; palatal shelves vertical and horizontal in coronal section.
+
+
+### High-Yield Viva Voce Pearls
+- What is the stomodeum? (Answer: The shallow depression corresponding to the primitive mouth [p42].)
+- What separates the stomodeum from the foregut? (Answer: The buccopharyngeal membrane [p42].)
+- What is the first branchial arch called? (Answer: The mandibular arch [p42-44].)
+- What gives off the maxillary process? (Answer: The dorsal end of the mandibular arch [p44].)
+- What are nasal placodes? (Answer: Bilateral localized ectodermal thickenings over the fronto-nasal process that sink to form the nasal pits [p44].)
+- Into what do the nasal pits divide the fronto-nasal process? (Answer: Medial and lateral nasal processes [p44].)
+- What forms the lower lip and lower jaw? (Answer: Fusion of the two mandibular processes [p44].)
+- What contributes to the palate? (Answer: Maxillary process, palatal shelves and fronto-nasal process [p44].)
+- What does the fronto-nasal process give in the palate? (Answer: The premaxillary region [p44].)
+- When do the shelves become horizontal? (Answer: During the seventh week of intra-uterine life [p44].)
+- Give four reasons for shelf elevation. (Answer: Altered connective tissue consistency, altered blood supply, intrinsic shelf force, differential mitotic activity; also muscular movements and withdrawal of the face from the heart prominence [p44-45].)
+- Where do the shelves first contact? (Answer: In the central region of the secondary palate, posterior to the premaxilla [p45].)
+- Type of ossification of the palate? (Answer: Intramembranous, from the 8th week [p45].)
+- When does the mid-palatal suture ossify? (Answer: By 12-14 years [p45].)
+- When and how does the maxillary sinus form? (Answer: Around the 3rd intra-uterine month, by expansion of the nasal mucous membrane into the maxilla [p45].)
+
+
+---
+
+<a id='growth_ch03_prenatal_mandible'></a>
+## Prenatal Development of the Mandible and Meckel's Cartilage
+**Category:** Growth and Development | **Standard:** Short Note Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Six pharyngeal arches at first; the fifth usually disappears, leaving five separated by four branchial grooves (OAS Reference, p45).
+- Each arch: cartilage rod, branchiomere, vascular component, neural element (p45).
+- Meckel's cartilage: first branchial arch, 41st - 45th day, a template for the mandible (p45-46).
+- Remnants: mental ossicles, incus and malleus, spine of sphenoid, anterior ligament of malleus, spheno-mandibular ligament (p46).
+- First structure in the lower jaw primordium: mandibular division of the trigeminal nerve (p46).
+- One ossification centre for each half, 6th week, at the bifurcation of the inferior alveolar nerve (p46).
+- Endochondral bone in only 3 areas: condylar process, coronoid process, mental region (p46).
+- Condylar cartilage: 5th week condensation, cone by 10th, ossifies by 14th, fuses by about 4 months (p46).
+
+> [!TIP]
+> **Clinical Pearl:** Meckel's cartilage guides the mandible but does not become it: the bone forms in a membrane lateral to the cartilage (OAS Reference, p46).
+
+> [!NOTE]
+> **Layman's Intuition — Scaffolding Beside a Wall:**
+> Meckel's cartilage is scaffolding: the mandible is built alongside it, on its outer side, and most of the scaffold is then removed. The few pieces kept are used elsewhere, such as the malleus and incus.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the prenatal development of the mandible.
+* **Short Notes:** (a) Meckel's cartilage; (b) Condylar cartilage; (c) Remnants of Meckel's cartilage; (d) Endochondral ossification in the mandible; (e) Pharyngeal arches.
+* **Brief Answers:** (1) From which arch is Meckel's cartilage derived? (2) First structure in the lower jaw primordium; (3) Where and when does the mandible begin to ossify? (4) Name the three endochondral areas; (5) Fate of the coronoid cartilage.
+
+
+#### 2. Pharyngeal Arches and the Mandibular Process
+
+*(OAS Reference, p45)*
+
+* **4th week:** the developing brain and the pericardium form two ventral bulges separated by the **stomodeum**, whose floor is the bucco-pharyngeal membrane.
+* Pharyngeal arches are laid down on the lateral and ventral aspects of the cranialmost **foregut**: initially **six**, but the **fifth** usually disappears, leaving **five**, separated by **four branchial grooves**. First: **mandibular arch**; second: **hyoid arch**; the others have no specific names.
+
+**Contents of each arch**
+
+1. A central **cartilage rod** forming the skeleton of the arch.
+2. A muscular component, the **branchiomere**.
+3. A **vascular** component.
+4. A **neural** element.
+
+The mandibular arch forms the lateral wall of the stomodeum and gives off the **maxillary process**; the main part becomes the **mandibular process**. Both sides fuse in the midline to form the lower border of the stomodeum: the **lower lip and lower jaw**.
+
+
+#### 3. Meckel's Cartilage
+
+*(OAS Reference, p45-46, Fig 5; list read from the page image)*
+
+* Derived from the **first branchial arch** around the **41st - 45th day** of intra-uterine life.
+* Extends from the cartilaginous **otic capsule** to the **midline or symphysis**; provides a **template** for guiding the growth of the mandible.
+* A major portion disappears; the remaining part develops into:
+
+1. The **mental ossicles**
+2. **Incus and malleus**
+3. **Spine of sphenoid** bone
+4. **Anterior ligament of malleus**
+5. **Spheno-mandibular ligament** (from the lingula of the mandible to the sphenoid bone)
+
+
+#### 4. Intramembranous Ossification of the Body and Ramus
+
+*(OAS Reference, p46)*
+
+1. First structure in the primordium of the lower jaw: the **mandibular division of the trigeminal nerve**, followed by mesenchymal condensation forming the first branchial arch.
+2. **Neurotrophic factors** from the nerve induce osteogenesis.
+3. A **single ossification centre for each half** arises in the **6th week**, at the bifurcation of the **inferior alveolar nerve into mental and incisive branches**.
+4. The ossifying membrane lies **lateral to Meckel's cartilage** and its neuro-vascular bundle.
+5. Ossification spreads **below and around** the inferior alveolar nerve and its incisive branch, and **upwards** to form a **trough for the tooth buds**.
+6. Spread dorsally and ventrally forms the **body and ramus**.
+7. Meckel's cartilage is surrounded and invaded by bone. Ossification **stops at the future lingula**, from where the cartilage continues into the **middle ear** as malleus and incus.
+
+
+#### 5. Endochondral Bone Formation: Three Areas Only
+
+*(OAS Reference, p46-47, Fig 6)*
+
+| Area | Development |
+| :--- | :--- |
+| **1. Condylar process** | **5th week:** mesenchymal condensation above the ventral part of the mandible. **10th week:** **cone-shaped cartilage**. **14th week:** starts ossifying. Migrates inferiorly and fuses with the ramus by about **4 months**. Much is replaced by bone by the middle of fetal life, but the **upper end persists into adulthood** as growth cartilage and articular cartilage |
+| **2. Coronoid process** | Secondary accessory cartilages by about **10-14 weeks**, believed to grow in response to the **temporalis** muscle; incorporated into the ramus and **disappear before birth** |
+| **3. Mental region** | One or two small cartilages on either side of the symphysis ossify in the **7th month** to form **mental ossicles**, incorporated when the symphysis ossifies completely during the **first year** of post-natal life |
+
+
+#### 6. Must-Draw Diagram: Meckel's Cartilage and Condylar Cartilage
+
+Draw Meckel's cartilage from the otic capsule to the symphysis with the inferior alveolar nerve and the ossification centre lateral to it, and the four stages of the condylar cartilage joining the ramus. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intramembranous versus Endochondral Parts of the Mandible (OAS Reference, p46-47)
+
+| Feature | Intramembranous | Endochondral |
+| --- | --- | --- |
+| Parts | Body and ramus | Condylar process, coronoid process, mental region |
+| Start | 6th week, one centre for each half | Condensation 5th week (condyle), 10-14 weeks (coronoid), 7th month ossification (mental) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Meckel's cartilage with the inferior alveolar nerve and ossification centre; stages of the condylar cartilage.
+
+
+### High-Yield Viva Voce Pearls
+- How many pharyngeal arches form initially? (Answer: Six; the fifth usually disappears [p45].)
+- What are the contents of an arch? (Answer: Cartilage rod, branchiomere, vascular component and neural element [p45].)
+- Name the second arch. (Answer: The hyoid arch [p45].)
+- From what is Meckel's cartilage derived? (Answer: The first branchial arch, around the 41st - 45th day [p45-46].)
+- What is the extent of Meckel's cartilage? (Answer: From the cartilaginous otic capsule to the midline or symphysis [p46].)
+- What are the remnants of Meckel's cartilage? (Answer: Mental ossicles, incus and malleus, spine of sphenoid, anterior ligament of malleus, spheno-mandibular ligament [p46].)
+- First structure to develop in the lower jaw primordium? (Answer: The mandibular division of the trigeminal nerve [p46].)
+- Where does the mandible start to ossify? (Answer: At the bifurcation of the inferior alveolar nerve into mental and incisive branches, in the 6th week [p46].)
+- On which side of Meckel's cartilage is the ossifying membrane? (Answer: Lateral [p46].)
+- Where does ossification stop? (Answer: At the site of the future mandibular lingula [p46].)
+- Name the three endochondral areas of the mandible. (Answer: Condylar process, coronoid process and mental region [p46].)
+- What is the shape of the condylar cartilage? (Answer: Cone-shaped, by about the 10th week [p46].)
+- When does the condylar cartilage fuse with the ramus? (Answer: By about 4 months [p46].)
+- Which muscle influences the coronoid cartilage? (Answer: The temporalis [p46].)
+- When does the symphysis ossify completely? (Answer: During the first year of post-natal life [p47].)
+
+
+---
+
+<a id='growth_ch03_postnatal_maxilla'></a>
+## Post-Natal Growth of the Maxilla: Displacement, Sutures and Surface Remodeling
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Three mechanisms: displacement, growth at sutures, surface remodeling (OAS Reference, p49).
+- Secondary displacement: downward and forward as the cranial base grows; important in the primary dentition years (p49).
+- Primary displacement: forward, by posterior growth of the maxillary tuberosity (p49).
+- Five sutures: fronto-nasal, fronto-maxillary, zygomatico-temporal, zygomatico-maxillary, pterygo-palatine (p49-50).
+- Sutures are oblique and more or less parallel, allowing downward and forward repositioning (p50).
+- Bone formation at sutures is tension related (p50).
+- Tuberosity deposition lengthens the arch for the erupting molars (p50).
+- Nasal floor resorbs, palatal side deposits: net downward shift (p50).
+- Ten remodeling changes are listed (p50-51).
+
+> [!TIP]
+> **Clinical Pearl:** The amount of forward primary displacement of the maxilla equals the amount of posterior lengthening at the tuberosity (OAS Reference, p49).
+
+> [!NOTE]
+> **Layman's Intuition — A Drawer Pulled Out:**
+> The parallel sutures are like the runners of a drawer. The soft tissue pulls the drawer (maxilla) downward and forward, a gap opens along the runners and new bone fills it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the post-natal growth of the maxilla (naso-maxillary complex).
+* **Short Notes:** (a) Displacement of the maxilla; (b) Sutures of the maxilla; (c) Surface remodeling of the naso-maxillary complex; (d) Role of the maxillary tuberosity.
+* **Brief Answers:** (1) Name the sutures attaching the maxilla; (2) Why are they parallel? (3) How does the palate descend? (4) How does the face widen? (5) How does the antrum enlarge?
+
+
+#### 2. Displacement
+
+*(OAS Reference, p49, Fig 9)*
+
+| Type | Mechanism | Direction | Note |
+| :--- | :--- | :--- | :--- |
+| **Secondary or passive** | Growth of the **cranial base**; the complex is moved anteriorly as the **middle cranial fossa** grows | **Downward and forward** | Important during the **primary dentition** years; less important as cranial base growth slows |
+| **Primary** | Growth of the **maxillary tuberosity** in a **posterior** direction | **Forward** | Forward displacement **equals** posterior lengthening; the bone is displaced by its own enlargement |
+
+
+#### 3. Growth at Sutures
+
+The maxilla is connected to the cranium and cranial base by *(OAS Reference, p49-50)*:
+
+1. **Fronto-nasal** suture
+2. **Fronto-maxillary** suture
+3. **Zygomatico-temporal** suture
+4. **Zygomatico-maxillary** suture
+5. **Pterygo-palatine** suture
+
+* All are **oblique and more or less parallel** to each other, allowing downward and forward repositioning.
+* Growth of the surrounding **soft tissue** carries the maxilla downwards and forward; **space opens** at the sutures; new bone forms on **either side**. This is **tension related** bone formation.
+
+
+#### 4. Surface Remodeling
+
+Brings about a. increase in **size**; b. change in **shape**; c. change in **functional relationship** *(OAS Reference, p50-51, Fig 10)*.
+
+| Site | Change | Result |
+| :--- | :--- | :--- |
+| **1. Orbital rim** | Resorption on the **lateral surface** of the rim; compensatory deposition on the medial rim and the external surface of the lateral rim | Lateral movement of the **eye ball** |
+| **2. Floor of the orbit** | Surface **deposition** | Growth **superiorly, laterally and anteriorly** |
+| **3. Maxillary tuberosity** | **Deposition** along the posterior margin | Lengthens the dental arch and antero-posterior dimension; accommodates **erupting molars** |
+| **4. Lateral wall of the nose** | **Resorption** | Larger **nasal cavity** |
+| **5. Floor of the nasal cavity** | **Resorption**, with deposition on the **palatal side** | Net **downward shift**; increased maxillary height |
+| **6. Zygomatic bone** | Resorption **anterior**, deposition **posterior** | Moves **posteriorly** |
+| **7. Zygomatic arch** | Deposition **lateral**, resorption **medial** | Face enlarges in **width** |
+| **8. Anterior nasal spine** | **Deposition**; resorption from the periosteal surface of the labial cortex, with deposition on its endosteal surface and on the periosteal surface of the lingual cortex | Increased prominence of the spine |
+| **9. Alveolar margins** | **Deposition** as the teeth erupt | Increased maxillary height and **palatal depth** |
+| **10. Maxillary sinus** | **Resorption** of the entire wall **except the mesial** wall | Larger **antrum** |
+
+The palate shows the **V pattern** of growth (Fig 10.D).
+
+
+#### 5. Must-Draw Diagram: Growth of the Maxilla
+
+Draw the maxilla against the cranial base with the parallel sutures and the arrow of downward and forward movement, plus signs at the tuberosity, and the palate descending with resorption above and deposition below. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Secondary Displacement of the Maxilla (OAS Reference, p49)
+
+| Feature | Primary | Secondary |
+| --- | --- | --- |
+| Cause | Posterior growth of the maxillary tuberosity | Growth of the cranial base |
+| Enlargement of the maxilla itself | Directly involved | Not directly involved |
+| Direction | Forward | Downward and forward |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Maxilla with parallel sutures and downward forward displacement; remodeling of the palate and nasal floor.
+
+
+### High-Yield Viva Voce Pearls
+- Three mechanisms of post-natal maxillary growth? (Answer: Displacement, growth at sutures and surface remodeling [p49].)
+- What causes secondary displacement of the maxilla? (Answer: Growth of the cranial base [p49].)
+- When is passive displacement most important? (Answer: During the primary dentition years [p49].)
+- What causes primary displacement? (Answer: Growth of the maxillary tuberosity in a posterior direction [p49].)
+- Name the sutures connecting the maxilla. (Answer: Fronto-nasal, fronto-maxillary, zygomatico-temporal, zygomatico-maxillary, pterygo-palatine [p49-50].)
+- What is special about these sutures? (Answer: They are oblique and more or less parallel, allowing downward and forward repositioning [p50].)
+- Is bone formation at sutures tension or pressure related? (Answer: Tension related [p50].)
+- How is space gained for maxillary molars? (Answer: By deposition along the posterior margin of the tuberosity [p50].)
+- How does the nasal cavity enlarge? (Answer: By resorption on the lateral wall of the nose [p50].)
+- How does the palate move down? (Answer: Resorption on the nasal floor with deposition on the palatal side [p50].)
+- In which direction does the zygomatic bone move? (Answer: Posteriorly [p50].)
+- How does the face widen? (Answer: Deposition on the lateral surface of the zygomatic arch and resorption on its medial surface [p50-51].)
+- What increases palatal depth? (Answer: Deposition at the alveolar margins as teeth erupt [p51].)
+- Which wall of the sinus does not resorb? (Answer: The mesial wall [p51].)
+
+
+---
+
+<a id='growth_ch03_postnatal_mandible'></a>
+## Post-Natal Growth of the Mandible: Ramus, Body, Condyle, Coronoid, Chin and Lingual Tuberosity
+**Category:** Growth and Development | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- The mandible shows the largest post-natal growth of the facial bones and the largest variability in morphology (OAS Reference, p51).
+- Ramus: resorption anterior, deposition posterior; drifts posteriorly (p51-52).
+- Body lengthens as former ramal bone becomes its posterior part (p52-53).
+- Lingual tuberosity: equivalent of the maxillary tuberosity; the boundary between ramus and body (p53).
+- Alveolar process depends on tooth buds and resorbs after extraction (p53).
+- Chin: a specific human characteristic; the concavity above it holds point B (p53).
+- Condyle: earlier view, cartilage pushes; present view, carry away phenomenon (p54).
+- Condylar growth peaks at 12 1/2 - 14 years and ceases around 20 (p54).
+- Coronoid follows the enlarging V principle, with a propeller-like twist (p54).
+
+> [!TIP]
+> **Clinical Pearl:** Space for the lower permanent molars comes from resorption of the anterior border of the ramus (OAS Reference, p52-53).
+
+> [!NOTE]
+> **Layman's Intuition — The Escalator and the Follower:**
+> Old view: the condyle pushes the mandible like a jack against the skull base. Present view: the soft tissues carry the mandible away and the condyle grows after it, like a person walking to keep hold of a moving handrail.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the post-natal growth of the mandible. Discuss the role of the condyle.
+* **Short Notes:** (a) Remodeling of the ramus; (b) Role of the condyle in mandibular growth; (c) Lingual tuberosity; (d) Growth of the chin; (e) Coronoid process and the V principle.
+* **Brief Answers:** (1) What is the carry away phenomenon? (2) What is point B? (3) How is space made for the lower third molar? (4) When does condylar growth peak? (5) What is the lingual fossa?
+
+### Term
+> **Carry away phenomenon:** "It is now believed that the growth of soft tissues including the muscles and connective tissues carries the mandible forwards away from the cranial base (carry away phenomenon)." *(OAS Reference, p54)*
+
+
+#### 2. Skeletal Sub-Units, Ramus and Body
+
+**Sub-units** *(OAS Reference, p51)*: the **basal bone or body** forms one unit, to which are attached the alveolar process, coronoid process, condylar process, angular process, ramus, lingual tuberosity and chin.
+
+### Ramus *(p51-52, Fig 11)*
+**Resorption** on the **anterior** part, **deposition** on the **posterior** region: the ramus **drifts posteriorly**.
+
+**Functions of remodeling of the ramus**
+
+1. To accommodate the increasing mass of **masticatory muscles** inserted into it.
+2. To accommodate the enlarged breadth of the **pharyngeal space**.
+3. To facilitate **lengthening of the mandibular body**, which accommodates the erupting molars.
+
+### Corpus or Body *(p52-53)*
+Displacement of the ramus converts **former ramal bone into the posterior part of the body**, so the body lengthens; the space gained by resorption of the anterior border accommodates the erupting **permanent molars**.
+
+Fig 11.D also shows **bone resorption leading to formation of the antigonial notch** on the lower border.
+
+
+#### 3. Angle, Lingual Tuberosity, Alveolar Process and Chin
+
+*(OAS Reference, p53; the angle read from the page image)*
+
+### Angle of the Mandible
+
+| Side | Resorption | Deposition |
+| :--- | :--- | :--- |
+| **Lingual** | Posterio-inferior aspect | Antero-superior aspect |
+| **Buccal** | Anterio-superior part | Postero-superior part (as printed) |
+
+**Result:** **flaring** of the angle as age advances.
+
+### Lingual Tuberosity
+* Direct equivalent of the **maxillary tuberosity**: a major site of growth for the lower bony arch; the **boundary between ramus and body**.
+* Moves posteriorly by deposition on its **posteriorly facing surface**; protrudes lingually and lies well towards the midline of the ramus.
+* A large **resorption field** just below it produces the **lingual fossa**; together with deposition on the medial surface of the tuberosity this accentuates its prominence.
+
+### Alveolar Process
+* Develops in response to **tooth buds**; increases in height by deposition at the margins as teeth erupt.
+* Adds to the height and thickness of the body, particularly as a **ledge lingual to the ramus** to accommodate the **3rd molars**.
+* **Fails to develop** in the absence of teeth and **resorbs** after extraction.
+
+### Chin
+* A **specific human characteristic**, fully developed in recent man only; under-developed in infancy.
+* Influenced by **sexual and specific genetic factors**; more prominent in **males**.
+* **Mental protuberance:** deposition during childhood, accentuated by resorption in the alveolar region above it. The deepest point of this concavity is **point B** in cephalometrics.
+
+
+#### 4. Condyle and Coronoid Process
+
+### Condyle *(OAS Reference, p54, Fig 12)*
+An important **growth site**. The head is covered by a thin layer of **condylar cartilage**, an adaptation to withstand **compression** at the joint.
+
+| School of Thought | Mechanism |
+| :--- | :--- |
+| **a. Earlier belief** | Bone deposition at the surface of the condylar cartilage; the condyle grows towards and **pushes against the cranial base**, displacing the entire mandible **forwards and downwards** |
+| **b. Present belief** | Growth of **soft tissues** carries the mandible forwards away from the cranial base (**carry away phenomenon**); bone growth follows **secondarily** at the condyle to maintain constant contact |
+
+**Timing:** growth rate increases at puberty, peak between **12 1/2 - 14 years**; ceases around **20 years**.
+
+### Coronoid Process *(p54)*
+* Follows the **enlarging V principle**: deposition on the **lingual (medial)** surfaces of the left and right processes; the vertical dimension also increases.
+* From the occlusal aspect, lingual deposition brings about a **posterior** growth movement in the V pattern.
+* It has a **propeller-like twist**: its lingual side faces **posteriorly, superiorly and medially** all at once.
+
+
+#### 5. Must-Draw Diagram: Remodeling of the Mandible
+
+Draw the mandible in side view with plus signs on the posterior border of the ramus, condyle, lower border and alveolar margin, minus signs on the anterior border of the ramus and above the chin, and beside it the two views of condylar growth. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Two Views on the Role of the Condyle (OAS Reference, p54)
+
+| Feature | Earlier View | Present View |
+| --- | --- | --- |
+| Driving force | Growth of the condylar cartilage | Growth of soft tissues |
+| Condyle | Pushes against the cranial base | Fills in secondarily to maintain contact |
+| Name | - | Carry away phenomenon |
+
+
+##### Maxillary versus Lingual Tuberosity (OAS Reference, p49-53)
+
+| Feature | Maxillary Tuberosity | Lingual Tuberosity |
+| --- | --- | --- |
+| Growth | Deposition on the posterior margin | Deposition on the posteriorly facing surface |
+| Effect | Lengthens the maxillary arch | Major growth site for the lower bony arch |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Deposition and resorption on the mandible in side view; push and carry away views of condylar growth.
+
+
+### High-Yield Viva Voce Pearls
+- Which facial bone grows most post-natally? (Answer: The mandible [p51].)
+- How does the ramus move? (Answer: Posteriorly, by anterior resorption and posterior deposition [p51-52].)
+- Functions of ramus remodeling? (Answer: To accommodate masticatory muscles and the pharyngeal space, and to lengthen the body for the erupting molars [p52].)
+- How does the mandibular body lengthen? (Answer: Former ramal bone is converted into the posterior part of the body [p52].)
+- What happens to the angle with age? (Answer: It flares [p53].)
+- What is the lingual tuberosity? (Answer: The direct equivalent of the maxillary tuberosity, forming the boundary between ramus and body [p53].)
+- What is the lingual fossa? (Answer: The depression produced by the resorption field below the lingual tuberosity [p53].)
+- On what does the alveolar process depend? (Answer: On the presence of tooth buds; it resorbs after extraction [p53].)
+- Why is the chin special? (Answer: It is a specific human characteristic, found fully developed in recent man only [p53].)
+- What is point B? (Answer: The deepest point in the concavity above the mental protuberance [p53].)
+- What is the carry away phenomenon? (Answer: Growth of soft tissues carries the mandible forwards away from the cranial base, and the condyle grows secondarily [p54].)
+- Why is there condylar cartilage? (Answer: To withstand the compression at the joint [p54].)
+- When is condylar growth at its peak? (Answer: Between 12 1/2 and 14 years [p54].)
+- When does condylar growth cease? (Answer: Around 20 years [p54].)
+- Which principle does the coronoid process follow? (Answer: The enlarging V principle, with deposition on the lingual side [p54].)
+- Which three directions does the lingual side of the coronoid face? (Answer: Posteriorly, superiorly and medially [p54].)
 
 
 ---
@@ -17451,7 +18174,25 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Enlow | Expanding V; counterpart principle | p37 |
 
 
-#### 3. Master Classification Matrix (Chapter 6)
+#### 3. Growth of the Cranial and Facial Region (Chapter 3)
+
+| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Ovum / embryo / fetus | 2 weeks / 14th-56th day / 56th day to birth | p39 |
+| Chondrification of the cranial base | Fortieth day; parachordal, hypophyseal, nasal, otic | p40 |
+| Ossification centres | Occipital 7, temporal 11, ethmoid 3, sphenoid at least 15 | p41 |
+| Flexure | 65 degrees at the 10th week | p42 |
+| Palatal shelves | Horizontal in the 7th week; together by 8 1/2 weeks | p44-45 |
+| Mid-palatal suture | Ossifies by 12-14 years | p45 |
+| Meckel's cartilage | First arch, 41st-45th day | p45 |
+| Mandibular ossification | 6th week, at the mental and incisive bifurcation | p46 |
+| Spheno-occipital synchondrosis | Active to 12-15, closes 13-15, fused by 20 years | p48-49 |
+| Cranial base size | Birth 55-60%, 4-7 years 94%, 8-13 years 98% | p49 |
+| Maxillary sutures | Five, oblique and parallel | p49-50 |
+| Condylar growth | Peak 12 1/2 - 14 years, ends around 20 | p54 |
+
+
+#### 4. Master Classification Matrix (Chapter 6)
 
 | Grouping | Author / Source | Types | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
@@ -17463,7 +18204,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | **Six keys** | Andrews (1970s; Am J Orthod 1972) | Molar relation, angulation, inclination, no rotation, tight contacts, curve of Spee | 120 models; Spee not more than 1.5 mm |
 
 
-#### 4. Master Classification Matrix (Chapter 7)
+#### 5. Master Classification Matrix (Chapter 7)
 
 | Classification | Author | Classes / Categories | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
@@ -17476,7 +18217,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | **Ackerman-Profitt** | Ackerman and Profitt (1960 as printed) | Alignment, profile, type, class, bite depth | Venn diagram (p97) |
 
 
-#### 5. Class II Division 1 versus Division 2 (Table 1, p93)
+#### 6. Class II Division 1 versus Division 2 (Table 1, p93)
 
 | Feature | Division 1 | Division 2 |
 | :--- | :--- | :--- |
@@ -17491,7 +18232,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Malar process | Not prominent | Prominent |
 
 
-#### 6. High-Yield Numbers
+#### 7. High-Yield Numbers
 
 | Item | Value | Page |
 | :--- | :--- | :--- |
@@ -17508,7 +18249,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Drawbacks of Angle | 7 (a to g) | p93-94 |
 
 
-#### 7. Orthodontic Diagnosis (Chapter 11)
+#### 8. Orthodontic Diagnosis (Chapter 11)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17533,7 +18274,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Cineradiography | 240 frames per second | p160 |
 
 
-#### 8. Cephalometrics (Chapter 12)
+#### 9. Cephalometrics (Chapter 12)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17553,7 +18294,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |
 
 
-#### 9. Skeletal Maturity Indicators (Chapter 13)
+#### 10. Skeletal Maturity Indicators (Chapter 13)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17571,7 +18312,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |
 
 
-#### 10. Model Analysis (Chapter 14)
+#### 11. Model Analysis (Chapter 14)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17588,7 +18329,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |
 
 
-#### 11. Biology of Tooth Movement (Chapter 15)
+#### 12. Biology of Tooth Movement (Chapter 15)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17607,7 +18348,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |
 
 
-#### 12. Mechanics of Tooth Movement (Chapter 16)
+#### 13. Mechanics of Tooth Movement (Chapter 16)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17622,7 +18363,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |
 
 
-#### 13. Anchorage (Chapter 17)
+#### 14. Anchorage (Chapter 17)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17638,7 +18379,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |
 
 
-#### 14. Age Factor in Orthodontics (Chapter 18)
+#### 15. Age Factor in Orthodontics (Chapter 18)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17650,7 +18391,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |
 
 
-#### 15. Preventive Orthodontics (Chapter 19)
+#### 16. Preventive Orthodontics (Chapter 19)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17671,7 +18412,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |
 
 
-#### 16. Interceptive Orthodontics (Chapter 20)
+#### 17. Interceptive Orthodontics (Chapter 20)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17692,7 +18433,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |
 
 
-#### 17. Methods of Gaining Space (Chapter 21)
+#### 18. Methods of Gaining Space (Chapter 21)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17708,7 +18449,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |
 
 
-#### 18. Arch Expansion (Chapter 22)
+#### 19. Arch Expansion (Chapter 22)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17729,7 +18470,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |
 
 
-#### 19. Extractions (Chapter 23)
+#### 20. Extractions (Chapter 23)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17747,7 +18488,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |
 
 
-#### 20. Orthodontic Appliances: General Concepts (Chapter 24)
+#### 21. Orthodontic Appliances: General Concepts (Chapter 24)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17759,7 +18500,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |
 
 
-#### 21. Removable Appliances (Chapter 25)
+#### 22. Removable Appliances (Chapter 25)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17777,7 +18518,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |
 
 
-#### 22. Fixed Appliances (Chapter 26)
+#### 23. Fixed Appliances (Chapter 26)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17795,7 +18536,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |
 
 
-#### 23. Myofunctional Appliances (Chapter 27)
+#### 24. Myofunctional Appliances (Chapter 27)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17816,7 +18557,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |
 
 
-#### 24. Orthopaedic Appliances (Chapter 28)
+#### 25. Orthopaedic Appliances (Chapter 28)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17832,7 +18573,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |
 
 
-#### 25. Treatment Planning (Chapter 29)
+#### 26. Treatment Planning (Chapter 29)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17848,7 +18589,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |
 
 
-#### 26. Common Malocclusions (Chapter 30)
+#### 27. Common Malocclusions (Chapter 30)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17865,7 +18606,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |
 
 
-#### 27. Class II Malocclusion (Chapter 31)
+#### 28. Class II Malocclusion (Chapter 31)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17880,7 +18621,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |
 
 
-#### 28. Class III Malocclusion (Chapter 32)
+#### 29. Class III Malocclusion (Chapter 32)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17893,7 +18634,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgery | Le Fort I advancement; mandibular set back | p432 |
 
 
-#### 29. Open Bite (Chapter 33)
+#### 30. Open Bite (Chapter 33)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17908,7 +18649,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |
 
 
-#### 30. Crossbite (Chapter 34)
+#### 31. Crossbite (Chapter 34)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17924,7 +18665,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |
 
 
-#### 31. Deep Bite (Chapter 35)
+#### 32. Deep Bite (Chapter 35)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17938,7 +18679,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |
 
 
-#### 32. Cleft Lip and Palate (Chapter 36)
+#### 33. Cleft Lip and Palate (Chapter 36)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17955,7 +18696,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |
 
 
-#### 33. Surgical Orthodontics (Chapter 37)
+#### 34. Surgical Orthodontics (Chapter 37)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17971,7 +18712,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |
 
 
-#### 34. Retention and Relapse (Chapter 38)
+#### 35. Retention and Relapse (Chapter 38)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -17987,7 +18728,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |
 
 
-#### 35. Lab Procedures (Chapter 39)
+#### 36. Lab Procedures (Chapter 39)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18004,7 +18745,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |
 
 
-#### 36. Genetics in Orthodontics (Chapter 40)
+#### 37. Genetics in Orthodontics (Chapter 40)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18020,7 +18761,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Commonest genetic study | Pedigree | p508 |
 
 
-#### 37. Computers in Orthodontics (Chapter 41)
+#### 38. Computers in Orthodontics (Chapter 41)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -18035,7 +18776,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | NMR | No ionizing radiation, no dye, images through bone | p519 |
 
 
-#### 38. Adult Orthodontics (Chapter 42)
+#### 39. Adult Orthodontics (Chapter 42)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |

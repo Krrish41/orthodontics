@@ -3147,6 +3147,100 @@ def _svg_ch02_theories():
     return "".join(parts)
 
 
+def _pm(points, sign, size=15):
+    """Deposition (+, green) or resorption (-, red) marks at a list of points."""
+    return "".join(_lines(x, y, [sign], colour="#34d399" if sign == "+" else "#fb7185", size=size, anchor="middle") for x, y in points)
+
+
+def _svg_ch03_base():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>', _title(820, "CRANIAL BASE: CARTILAGES, FLEXURE AND SYNCHONDROSIS (OAS p40-49)"),
+             _panel(24, 48, 300, 300, "CARTILAGES, FROM ABOVE"), _panel(334, 48, 200, 300, "FLEXURE"), _panel(544, 48, 252, 300, "SPHENO-OCCIPITAL SYNCHONDROSIS")]
+    parts.append('<ellipse cx="174" cy="196" rx="100" ry="118" fill="#0b1329" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>')
+    parts.append('<g fill="#4c1d95" stroke="#a78bfa" stroke-width="1.5"><rect x="158" y="90" width="13" height="28" rx="5"/><rect x="177" y="90" width="13" height="28" rx="5"/><rect x="158" y="124" width="13" height="18" rx="4"/><rect x="177" y="124" width="13" height="18" rx="4"/><ellipse cx="136" cy="134" rx="14" ry="6"/><ellipse cx="212" cy="134" rx="14" ry="6"/><ellipse cx="124" cy="164" rx="15" ry="8"/><ellipse cx="224" cy="164" rx="15" ry="8"/><rect x="152" y="152" width="16" height="16" rx="3"/><rect x="180" y="152" width="16" height="16" rx="3"/><path d="M156 178 L192 178 L190 224 L158 224 Z"/><ellipse cx="116" cy="222" rx="22" ry="15"/><ellipse cx="232" cy="222" rx="22" ry="15"/></g><circle cx="174" cy="252" r="20" fill="#0b1329" stroke="#e2e8f0" stroke-width="1.5"/>')
+    for x, y, n in ((164, 108, 1), (164, 137, 2), (136, 138, 3), (174, 206, 4), (116, 226, 5), (124, 168, 6), (160, 164, 7)):
+        parts.append(f'<text x="{x}" y="{y}" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">{n}</text>')
+    parts.append(_lines(174, 330, ["1 Nasal  2 Presphenoid  3 Orbito-sphenoid"], anchor="middle", size=10) + _lines(174, 342, ["4 Parachordal  5 Otic  6 Ali-sphenoid  7 Post-sphenoid"], anchor="middle", size=9.4))
+    parts.append('<path d="M374 150 Q370 94 430 90 Q492 92 492 150 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/><ellipse cx="490" cy="140" rx="5" ry="10" fill="#fbbf24"/>' + _arrow(496, 140, 524, 140))
+    parts.append('<path d="M374 262 Q370 202 430 198 Q496 202 492 262 Q488 284 468 290 L446 262 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/><ellipse cx="478" cy="286" rx="11" ry="5" fill="#fbbf24"/>' + _arrow(478, 292, 478, 316))
+    parts.append(_lines(420, 172, ["Early: directed backwards"], anchor="middle", size=10.2) + _lines(400, 304, ["Flexed: downwards", "65 degrees, 10th week"], anchor="middle", size=10.2, step=15))
+    parts.append('<rect x="562" y="118" width="78" height="62" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><rect x="700" y="118" width="78" height="62" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><rect x="640" y="118" width="24" height="62" fill="#4c1d95"/><rect x="664" y="118" width="12" height="62" fill="#fbbf24"/><rect x="676" y="118" width="24" height="62" fill="#4c1d95"/>')
+    parts.append(_lines(601, 152, ["Sphenoid"], anchor="middle", size=11) + _lines(739, 152, ["Occipital"], anchor="middle", size=11) + _arrow(626, 100, 576, 100) + _arrow(714, 100, 764, 100))
+    parts.append(_lines(670, 206, ["Two epiphyseal plates back to back", "Yellow: common reserve cartilage", "Pressure adapted growth", "Active up to 12-15 years", "Closure on average 13-15 years", "Fused by 20 years"], anchor="middle", size=10.8, step=22))
+    parts.append(_card(24, 362, 250, 140, "OTHER SYNCHONDROSES", ["Inter-sphenoid: at birth", "Intra-occipital: 3-5 years", "Spheno-ethmoid: 5-25 years"], size=11, step=26))
+    parts.append(_card(284, 362, 250, 140, "SHARE OF ADULT SIZE", ["Birth: 55-60%", "4-7 years: 94%", "8-13 years: 98%"], size=11, step=26))
+    parts.append(_card(544, 362, 252, 140, "POST-NATAL REMODELING", ["Ridges: deposition", "Floor: resorption", "Foramina drift with the brain"], size=11, step=26))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch03_palate():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>', _title(820, "DEVELOPMENT OF THE FACE AND PALATE (OAS p42-45)"),
+             _panel(24, 48, 300, 290, "FACIAL PROCESSES"), _panel(334, 48, 226, 290, "BEFORE: SHELVES VERTICAL"), _panel(570, 48, 226, 290, "7TH WEEK: HORIZONTAL")]
+    parts.append('<path d="M104 176 Q96 84 174 82 Q252 84 244 176 Q212 150 174 158 Q136 150 104 176 Z" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/>')
+    parts.append("".join(f'<circle cx="{x}" cy="168" r="17" fill="#13223e" stroke="#fbbf24" stroke-width="5"/><circle cx="{x}" cy="168" r="6" fill="#0b1329"/>' for x in (146, 202)))
+    parts.append('<path d="M96 182 Q88 224 132 224 Q150 212 138 196 Q118 192 96 182 Z M252 182 Q260 224 216 224 Q198 212 210 196 Q230 192 252 182 Z" fill="#13223e" stroke="#34d399" stroke-width="2"/><path d="M100 232 Q110 280 174 282 Q238 280 248 232 Q212 244 174 244 Q136 244 100 232 Z" fill="#13223e" stroke="#7dd3fc" stroke-width="2"/><ellipse cx="174" cy="222" rx="28" ry="14" fill="#020617" stroke="#e2e8f0"/><path d="M174 268 L174 281" stroke="#7dd3fc" stroke-dasharray="3,3"/>')
+    parts.append(_lines(174, 118, ["Fronto-nasal"], anchor="middle", size=11) + _lines(174, 226, ["Stomodeum"], anchor="middle", size=9) + _lines(62, 212, ["Maxillary"], anchor="middle", size=10.4, colour="#34d399") + _lines(174, 262, ["Mandibular"], anchor="middle", size=10.4, colour="#7dd3fc") + _lines(174, 306, ["Yellow rings: medial and lateral nasal", "processes around the nasal pits"], anchor="middle", size=10.2, step=15, colour="#fbbf24"))
+    head = '<path d="M{a} 100 Q{b} 84 {c} 100 L{c} 236 Q{b} 268 {a} 236 Z" fill="#0f1b36" stroke="#e2e8f0" stroke-width="1.7"/><path d="M{b} 92 L{b} {n}" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>'
+    parts.append(head.format(a=374, b=447, c=520, n=164) + '<path d="M374 140 L404 146 L410 226 L396 228 L388 172 L374 170 Z M520 140 L490 146 L484 226 L498 228 L506 172 L520 170 Z" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/><path d="M420 240 Q414 176 447 172 Q480 176 474 240 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="1.6"/>')
+    parts.append(head.format(a=610, b=683, c=756, n=156) + '<path d="M610 144 L678 154 L678 168 L610 172 Z M756 144 L688 154 L688 168 L756 172 Z" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/><path d="M640 242 Q636 206 683 202 Q730 206 726 242 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="1.6"/>')
+    parts.append(_lines(447, 212, ["Tongue"], anchor="middle", size=10.4) + _lines(683, 228, ["Tongue"], anchor="middle", size=10.4) + _lines(447, 288, ["Tongue between the shelves", "Yellow: nasal septum"], anchor="middle", size=10.6) + _lines(683, 288, ["Tongue withdrawn", "Close together by 8 1/2 weeks"], anchor="middle", size=10.6))
+    parts.append(_card(24, 352, 250, 100, "CONTRIBUTIONS TO THE PALATE", ["Fronto-nasal: premaxillary region", "Palatal shelves: rest of the palate"], size=10.8, step=24) + _card(284, 352, 250, 100, "FUSION", ["Starts behind the premaxilla", "Closes anteriorly and posteriorly"], size=10.8, step=24) + _card(544, 352, 252, 100, "OSSIFICATION", ["8th week, intramembranous", "Mid-palatal suture: 12-14 years"], size=10.8, step=24))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch03_meckel():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>', _title(820, "PRENATAL MANDIBLE: MECKEL'S AND CONDYLAR CARTILAGES (OAS p45-47)"),
+             _panel(24, 48, 470, 270, "MECKEL'S CARTILAGE, SIDE VIEW"), _panel(506, 48, 290, 270, "CONDYLAR CARTILAGE")]
+    parts.append('<path d="M96 118 Q180 150 260 210 Q340 258 440 262" fill="none" stroke="#a78bfa" stroke-width="16" stroke-linecap="round"/><path d="M108 94 Q200 126 282 186 Q300 200 314 206 Q380 230 440 236 M314 206 L340 184" fill="none" stroke="#fbbf24" stroke-width="3"/><path d="M262 246 Q320 292 408 288 Q384 262 330 246 Q296 230 276 214 Z" fill="#94a3b8" fill-opacity="0.45" stroke="#e2e8f0" stroke-width="1.5"/><circle cx="314" cy="240" r="8" fill="#34d399"/><circle cx="92" cy="114" r="17" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+    parts.append(_lines(68, 156, ["Otic capsule end:", "malleus and incus"], size=10.4, step=14) + _lines(196, 108, ["Inferior alveolar nerve"], size=10.6, colour="#fbbf24") + _lines(346, 180, ["Mental branch"], size=10.4, colour="#fbbf24") + _lines(410, 222, ["Incisive branch"], anchor="middle", size=10.4, colour="#fbbf24"))
+    parts.append(_lines(440, 290, ["Symphysis"], anchor="middle", size=10.4) + _lines(66, 236, ["Green: ossification centre,", "6th week, one for each half", "Grey: membrane bone lateral", "to the cartilage"], size=10.4, step=16))
+    stages = ((566, "5th week", '<circle cx="0" cy="-34" r="8" fill="#a78bfa"/><path d="M-26 20 Q-20 -6 10 -14 Q26 -6 14 14 Q-6 34 -26 20 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>'),
+              (650, "10th-14th week", '<path d="M8 -36 Q26 -38 24 -18 L16 6 Q8 0 6 -14 Z" fill="#a78bfa"/><path d="M-30 24 Q-24 0 -10 -10 L4 -18 L24 4 Q22 26 0 36 Q-22 40 -30 24 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>'),
+              (738, "By 4 months", '<path d="M-34 28 L-18 4 L-20 -26 L-8 -34 L4 -22 L18 -34 L28 -14 L26 14 L6 36 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M12 -32 Q26 -42 32 -22 L26 -14 Z" fill="#a78bfa"/>'))
+    for x, t, g in stages:
+        parts.append(f'<g transform="translate({x},150)">{g}</g>' + _lines(x, 212, [t], anchor="middle", size=10.4))
+    parts.append(_lines(651, 246, ["Separate at first, then fuses with the ramus", "Upper end persists: growth and", "articular cartilage"], anchor="middle", size=10.6, step=18))
+    parts.append(_card(24, 332, 250, 130, "REMNANTS OF MECKEL'S", ["Mental ossicles; incus, malleus", "Spine of sphenoid", "Anterior ligament of malleus", "Spheno-mandibular ligament"], size=10.6, step=21))
+    parts.append(_card(284, 332, 250, 130, "INTRAMEMBRANOUS", ["Body and ramus", "Stops at the future lingula", "Trough formed for tooth buds"], size=10.8, step=24))
+    parts.append(_card(544, 332, 252, 130, "ENDOCHONDRAL: 3 AREAS", ["Condylar process", "Coronoid process: gone before birth", "Mental region: 7th month"], size=10.8, step=24))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch03_maxilla():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>', _title(820, "POST-NATAL GROWTH OF THE MAXILLA (OAS p49-51)"),
+             _panel(24, 48, 380, 290, "SUTURES AND DISPLACEMENT"), _panel(416, 48, 380, 290, "SURFACE REMODELING, FRONT VIEW")]
+    parts.append('<path d="M50 120 Q110 76 196 92 L190 122 Q160 128 150 150 L144 216 L128 216 L124 160 Z" fill="#2e1065" stroke="#a78bfa" stroke-width="1.6"/><path d="M170 138 L214 112 L262 118 L292 150 L286 176 L304 196 L298 226 L166 226 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>')
+    parts.append("".join(f'<rect x="{174 + k * 15}" y="226" width="14" height="16" rx="4" fill="#13223e" stroke="#94a3b8"/>' for k in range(8)))
+    parts.append("".join(f'<path d="M{a} {b} L{a + 20} {b + 24}" stroke="#fbbf24" stroke-width="3"/>' for a, b in ((204, 96), (238, 98), (152, 128), (156, 164), (150, 200))))
+    parts.append(_pm(((158, 186), (160, 202), (160, 220)), "+") + _arrow(312, 214, 356, 256))
+    parts.append(_lines(330, 130, ["Yellow: five oblique,", "parallel sutures"], anchor="middle", size=10.4, step=15, colour="#fbbf24") + _lines(344, 278, ["Downward, forward"], anchor="middle", size=10.4, colour="#34d399") + _lines(150, 268, ["+ Tuberosity: primary displacement"], anchor="middle", size=10.4) + _lines(214, 304, ["Cranial base growth: secondary displacement,", "important in the primary dentition years"], anchor="middle", size=10.4, step=16))
+    parts.append('<circle cx="520" cy="128" r="32" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/><circle cx="692" cy="128" r="32" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/><path d="M574 116 Q606 96 638 116 L650 208 L562 208 Z" fill="#0b1329" stroke="#e2e8f0" stroke-width="1.7"/><path d="M606 108 L606 206" stroke="#64748b" stroke-width="2"/><path d="M500 180 L544 172 L548 216 L506 220 Z M712 180 L668 172 L664 216 L706 220 Z" fill="#0b1329" stroke="#94a3b8" stroke-width="1.5"/><path d="M536 262 L556 222 L656 222 L676 262" fill="none" stroke="#e2e8f0" stroke-width="2"/>')
+    parts.append(_pm(((520, 156), (506, 153), (534, 153), (692, 156), (678, 153), (706, 153)), "+") + _pm(((580, 150), (576, 180), (632, 150), (637, 180), (586, 204), (624, 204), (512, 196), (536, 192), (700, 196), (676, 192)), "-") + _pm(((580, 240), (606, 240), (632, 240)), "+"))
+    parts.append(_lines(606, 288, ["Nasal floor and walls resorb; palatal side deposits", "Orbital floor deposits; sinus walls resorb"], anchor="middle", size=10.6) + _arrow(606, 246, 606, 270))
+    parts.append(_card(24, 352, 250, 110, "SUTURES", ["Fronto-nasal, fronto-maxillary", "Zygomatico-temporal and -maxillary", "Pterygo-palatine"], size=10.8, step=21) + _card(284, 352, 250, 110, "ZYGOMA", ["Bone moves posteriorly", "Arch: lateral deposition,", "medial resorption: wider face"], size=10.8, step=21) + _card(544, 352, 252, 110, "KEY", ["+ deposition, - resorption", "Alveolar deposition: height, palatal depth", "Sinus: mesial wall does not resorb"], size=10.6, step=21))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch03_mandible():
+    man = '<path d="M60 40 Q72 26 86 40 L92 62 L108 78 L126 46 L142 48 L146 108 L268 108 Q288 122 280 146 Q286 168 262 178 L98 178 Q64 172 62 138 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.9"/>'
+    parts = [_SVG_OPEN.format(w=820, h=490), '<rect width="820" height="490" fill="#0b1329" rx="12"/>', _title(820, "POST-NATAL GROWTH OF THE MANDIBLE (OAS p51-54)"),
+             _panel(24, 48, 400, 290, "REMODELING: + DEPOSITION, - RESORPTION"), _panel(436, 48, 360, 290, "ROLE OF THE CONDYLE")]
+    parts.append(f'<g transform="translate(56,64) scale(1.05)">{man}</g>')
+    parts.append("".join(f'<rect x="{214 + k * 16}" y="162" width="15" height="16" rx="4" fill="#13223e" stroke="#94a3b8"/>' for k in range(8)))
+    parts.append(_pm(((108, 124), (108, 150), (108, 176), (110, 204), (120, 232), (134, 96), (170, 264), (210, 264), (250, 264), (290, 264), (362, 240)), "+") + _pm(((222, 128), (222, 144), (220, 160), (358, 194), (362, 206)), "-"))
+    parts.append(_arrow(96, 160, 56, 160) + _lines(62, 146, ["Ramus"], anchor="middle", size=10.2) + _lines(262, 138, ["Space for molars"], size=10.4, colour="#fb7185") + _lines(384, 214, ["Point B"], anchor="middle", size=10) + _lines(224, 296, ["Former ramal bone becomes the back of the body", "Coronoid: lingual deposition, V principle"], anchor="middle", size=10.6))
+    parts.append(f'<g transform="translate(470,92) scale(0.46)">{man}</g><g transform="translate(470,210) scale(0.46)">{man}</g>')
+    parts.append('<path d="M480 92 Q500 82 524 92" fill="none" stroke="#a78bfa" stroke-width="4"/><path d="M480 206 Q500 196 524 206" fill="none" stroke="#a78bfa" stroke-width="4"/>' + _arrow(503, 112, 503, 95, colour="#fbbf24") + _arrow(604, 160, 632, 180) + _arrow(604, 278, 632, 298))
+    parts.append(_lines(716, 112, ["EARLIER VIEW", "Condylar cartilage", "pushes against the", "cranial base"], anchor="middle", size=10.6) + _lines(716, 230, ["PRESENT VIEW", "Soft tissues carry the", "mandible away; condyle", "fills in secondarily"], anchor="middle", size=10.6))
+    parts.append(_pm(((497, 226), (510, 224)), "+", 13) + _lines(616, 324, ["Peak 12 1/2 - 14 years; ceases around 20"], anchor="middle", size=10.6, colour="#fbbf24"))
+    parts.append(_card(24, 352, 250, 118, "LINGUAL TUBEROSITY", ["Equivalent of maxillary tuberosity", "Boundary of ramus and body", "Lingual fossa lies below it"], size=10.8, step=23) + _card(284, 352, 250, 118, "ALVEOLAR PROCESS", ["Develops with tooth buds", "Ledge for the 3rd molars", "Resorbs after extraction"], size=10.8, step=23) + _card(544, 352, 252, 118, "CHIN AND ANGLE", ["Chin: specific human characteristic", "More prominent in males", "Angle flares with age"], size=10.8, step=23))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3339,6 +3433,16 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch02_bone()
     if "growth_ch02_theories_of_growth" in ch_id:
         return _svg_ch02_theories()
+    if "growth_ch03_cranial_base" in ch_id:
+        return _svg_ch03_base()
+    if "growth_ch03_prenatal_maxilla_palate" in ch_id:
+        return _svg_ch03_palate()
+    if "growth_ch03_prenatal_mandible" in ch_id:
+        return _svg_ch03_meckel()
+    if "growth_ch03_postnatal_maxilla" in ch_id:
+        return _svg_ch03_maxilla()
+    if "growth_ch03_postnatal_mandible" in ch_id:
+        return _svg_ch03_mandible()
     return ""
 
 
@@ -3722,6 +3826,26 @@ LAYMAN_ANALOGIES = {
     "growth_ch02_theories_of_growth": {
         "title": "Balloon Inside a Jacket",
         "analogy": "In Moss' view the skull is the jacket and the brain is the balloon. The jacket does not decide to grow; it is carried outward as the balloon expands (capsular matrix), while its pockets are pulled into shape by whatever tugs on them (periosteal matrix)."
+    },
+    "growth_ch03_cranial_base": {
+        "title": "The Zipper Under the Brain",
+        "analogy": "The spheno-occipital synchondrosis works like a loading dock between two railway wagons: planks are added on both sides of the dock, so the wagons move apart and each also becomes longer. Under the heavy brain only cartilage can keep working, because it tolerates pressure."
+    },
+    "growth_ch03_prenatal_maxilla_palate": {
+        "title": "Two Garage Doors and a Parked Car",
+        "analogy": "The palatal shelves are two garage doors hanging down beside a parked car, the tongue. When the car drives out as the jaw opens a little, the doors swing up to the horizontal within hours and lock together."
+    },
+    "growth_ch03_prenatal_mandible": {
+        "title": "Scaffolding Beside a Wall",
+        "analogy": "Meckel's cartilage is scaffolding: the mandible is built alongside it, on its outer side, and most of the scaffold is then removed. The few pieces kept are used elsewhere, such as the malleus and incus."
+    },
+    "growth_ch03_postnatal_maxilla": {
+        "title": "A Drawer Pulled Out",
+        "analogy": "The parallel sutures are like the runners of a drawer. The soft tissue pulls the drawer (maxilla) downward and forward, a gap opens along the runners and new bone fills it."
+    },
+    "growth_ch03_postnatal_mandible": {
+        "title": "The Escalator and the Follower",
+        "analogy": "Old view: the condyle pushes the mandible like a jack against the skull base. Present view: the soft tissues carry the mandible away and the condyle grows after it, like a person walking to keep hold of a moving handrail."
     },
 }
 
@@ -4389,5 +4513,40 @@ FLASHCARDS = {
         {"q": "Capsular matrix produces?", "a": "Translation (p36)."},
         {"q": "van Limborgh's theory?", "a": "Multi-factorial, 1970 (p36)."},
         {"q": "Counterpart of the nasomaxillary complex?", "a": "Anterior cranial fossa (p37)."}
+    ],
+    "growth_ch03_cranial_base": [
+        {"q": "Principal growth cartilage of the cranial base?", "a": "Spheno-occipital synchondrosis (p48)."},
+        {"q": "Its closure?", "a": "Average 13-15 years, fused by 20 (p48-49)."},
+        {"q": "Flexion at the 10th week?", "a": "About 65 degrees (p42)."},
+        {"q": "Ossification centres: occipital, temporal, ethmoid, sphenoid?", "a": "7, 11, 3 and at least 15 (p41)."},
+        {"q": "Adult size at birth?", "a": "55-60% (p49)."}
+    ],
+    "growth_ch03_prenatal_maxilla_palate": [
+        {"q": "When do palatal shelves turn horizontal?", "a": "Seventh week (p44)."},
+        {"q": "What forms the premaxillary region?", "a": "Fronto-nasal process (p44)."},
+        {"q": "First contact of the shelves?", "a": "Central region of the secondary palate, behind the premaxilla (p45)."},
+        {"q": "Mid-palatal suture ossifies by?", "a": "12-14 years (p45)."},
+        {"q": "Maxillary sinus forms?", "a": "Around the 3rd intra-uterine month (p45)."}
+    ],
+    "growth_ch03_prenatal_mandible": [
+        {"q": "Meckel's cartilage arises from?", "a": "First branchial arch, 41st - 45th day (p45)."},
+        {"q": "Five remnants of Meckel's cartilage?", "a": "Mental ossicles, incus and malleus, spine of sphenoid, anterior ligament of malleus, spheno-mandibular ligament (p46)."},
+        {"q": "First mandibular ossification?", "a": "6th week, at the mental and incisive bifurcation (p46)."},
+        {"q": "Three endochondral areas?", "a": "Condylar, coronoid, mental (p46)."},
+        {"q": "Condylar cartilage fuses with the ramus?", "a": "By about 4 months (p46)."}
+    ],
+    "growth_ch03_postnatal_maxilla": [
+        {"q": "Three mechanisms of maxillary growth?", "a": "Displacement, sutures, surface remodeling (p49)."},
+        {"q": "Primary displacement is due to?", "a": "Posterior growth of the tuberosity (p49)."},
+        {"q": "Five sutures?", "a": "Fronto-nasal, fronto-maxillary, zygomatico-temporal, zygomatico-maxillary, pterygo-palatine (p49-50)."},
+        {"q": "Descent of the palate?", "a": "Nasal floor resorbs, palatal side deposits (p50)."},
+        {"q": "Sinus wall that does not resorb?", "a": "Mesial (p51)."}
+    ],
+    "growth_ch03_postnatal_mandible": [
+        {"q": "Ramus remodeling?", "a": "Anterior resorption, posterior deposition (p51-52)."},
+        {"q": "Carry away phenomenon?", "a": "Soft tissues carry the mandible forwards; condyle grows secondarily (p54)."},
+        {"q": "Condylar growth peak?", "a": "12 1/2 - 14 years (p54)."},
+        {"q": "Point B?", "a": "Deepest point of the concavity above the mental protuberance (p53)."},
+        {"q": "Coronoid growth principle?", "a": "Enlarging V (p54)."}
     ],
 }

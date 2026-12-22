@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 1, Chapter 1; Section 2, Chapter 2; Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapters 39-42.
+Current coverage: Section 1, Chapter 1; Section 2, Chapters 2-3; Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapters 39-42.
 """
 
 CHAPTERS = [
@@ -91,7 +91,24 @@ CHAPTERS = [
 | Enlow | Expanding V; counterpart principle | p37 |"""
             },
             {
-                "title": "3. Master Classification Matrix (Chapter 6)",
+                "title": "3. Growth of the Cranial and Facial Region (Chapter 3)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Ovum / embryo / fetus | 2 weeks / 14th-56th day / 56th day to birth | p39 |
+| Chondrification of the cranial base | Fortieth day; parachordal, hypophyseal, nasal, otic | p40 |
+| Ossification centres | Occipital 7, temporal 11, ethmoid 3, sphenoid at least 15 | p41 |
+| Flexure | 65 degrees at the 10th week | p42 |
+| Palatal shelves | Horizontal in the 7th week; together by 8 1/2 weeks | p44-45 |
+| Mid-palatal suture | Ossifies by 12-14 years | p45 |
+| Meckel's cartilage | First arch, 41st-45th day | p45 |
+| Mandibular ossification | 6th week, at the mental and incisive bifurcation | p46 |
+| Spheno-occipital synchondrosis | Active to 12-15, closes 13-15, fused by 20 years | p48-49 |
+| Cranial base size | Birth 55-60%, 4-7 years 94%, 8-13 years 98% | p49 |
+| Maxillary sutures | Five, oblique and parallel | p49-50 |
+| Condylar growth | Peak 12 1/2 - 14 years, ends around 20 | p54 |"""
+            },
+            {
+                "title": "4. Master Classification Matrix (Chapter 6)",
                 "content": """| Grouping | Author / Source | Types | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
 | **Occlusion terms** | OAS Reference | Ideal, physiologic, balanced, functional, therapeutic, traumatic, trauma from occlusion | Physiologic = deviates from ideal but adapted, esthetic, no dysfunction |
@@ -102,7 +119,7 @@ CHAPTERS = [
 | **Six keys** | Andrews (1970s; Am J Orthod 1972) | Molar relation, angulation, inclination, no rotation, tight contacts, curve of Spee | 120 models; Spee not more than 1.5 mm |"""
             },
             {
-                "title": "4. Master Classification Matrix (Chapter 7)",
+                "title": "5. Master Classification Matrix (Chapter 7)",
                 "content": """| Classification | Author | Classes / Categories | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
 | **Types of malocclusion** | OAS Reference | Intra-arch, inter-arch, skeletal | Often occur in combination (p81) |
@@ -114,7 +131,7 @@ CHAPTERS = [
 | **Ackerman-Profitt** | Ackerman and Profitt (1960 as printed) | Alignment, profile, type, class, bite depth | Venn diagram (p97) |"""
             },
             {
-                "title": "5. Class II Division 1 versus Division 2 (Table 1, p93)",
+                "title": "6. Class II Division 1 versus Division 2 (Table 1, p93)",
                 "content": """| Feature | Division 1 | Division 2 |
 | :--- | :--- | :--- |
 | Overjet | Increased | Decreased |
@@ -128,7 +145,7 @@ CHAPTERS = [
 | Malar process | Not prominent | Prominent |"""
             },
             {
-                "title": "6. High-Yield Numbers",
+                "title": "7. High-Yield Numbers",
                 "content": """| Item | Value | Page |
 | :--- | :--- | :--- |
 | Curve of Spee extended | Circle of about 4 inch diameter | p74 |
@@ -144,7 +161,7 @@ CHAPTERS = [
 | Drawbacks of Angle | 7 (a to g) | p93-94 |"""
             },
             {
-                "title": "7. Orthodontic Diagnosis (Chapter 11)",
+                "title": "8. Orthodontic Diagnosis (Chapter 11)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Diagnostic aids | Essential (5) and supplemental (7) | p133-134 |
@@ -168,7 +185,7 @@ CHAPTERS = [
 | Cineradiography | 240 frames per second | p160 |"""
             },
             {
-                "title": "8. Cephalometrics (Chapter 12)",
+                "title": "9. Cephalometrics (Chapter 12)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | History | Roentgen 1895; Paccini 1922 (2 m); Broadbent and Hofrath 1931 (cephalostat) | p161 |
@@ -187,7 +204,7 @@ CHAPTERS = [
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |"""
             },
             {
-                "title": "9. Skeletal Maturity Indicators (Chapter 13)",
+                "title": "10. Skeletal Maturity Indicators (Chapter 13)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Methods | Hand-wrist (most widely accepted), cervical vertebrae, tooth development | p179-180 |
@@ -204,7 +221,7 @@ CHAPTERS = [
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |"""
             },
             {
-                "title": "10. Model Analysis (Chapter 14)",
+                "title": "11. Model Analysis (Chapter 14)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Carey | Lower cast; brass wire mesial 6 to mesial 6; tooth material 5 to 5 | p193 |
@@ -220,7 +237,7 @@ CHAPTERS = [
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |"""
             },
             {
-                "title": "11. Biology of Tooth Movement (Chapter 15)",
+                "title": "12. Biology of Tooth Movement (Chapter 15)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Physiologic movements | Eruption, migration (mesial and occlusal), mastication (1-50 kg, cycles of 1 s or less) | p199-200 |
@@ -238,7 +255,7 @@ CHAPTERS = [
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |"""
             },
             {
-                "title": "12. Mechanics of Tooth Movement (Chapter 16)",
+                "title": "13. Mechanics of Tooth Movement (Chapter 16)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Force | Vector: magnitude, direction, point of application; grams | p213-214 |
@@ -252,7 +269,7 @@ CHAPTERS = [
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |"""
             },
             {
-                "title": "13. Anchorage (Chapter 17)",
+                "title": "14. Anchorage (Chapter 17)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Basis | Newton's third law | p221 |
@@ -267,7 +284,7 @@ CHAPTERS = [
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |"""
             },
             {
-                "title": "14. Age Factor in Orthodontics (Chapter 18)",
+                "title": "15. Age Factor in Orthodontics (Chapter 18)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Transient malocclusions | Gum pad open bite, deciduous spacing, first deep bite, flush terminal plane, ugly duckling, second deep bite | p229 |
@@ -278,7 +295,7 @@ CHAPTERS = [
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |"""
             },
             {
-                "title": "15. Preventive Orthodontics (Chapter 19)",
+                "title": "16. Preventive Orthodontics (Chapter 19)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Preventive vs interceptive | Anticipation of a problem vs problem already manifested | p233 |
@@ -298,7 +315,7 @@ CHAPTERS = [
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |"""
             },
             {
-                "title": "16. Interceptive Orthodontics (Chapter 20)",
+                "title": "17. Interceptive Orthodontics (Chapter 20)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Procedures | 7: serial extraction, crossbite, habits, space regaining, exercises, skeletal, barriers | p245 |
@@ -318,7 +335,7 @@ CHAPTERS = [
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |"""
             },
             {
-                "title": "17. Methods of Gaining Space (Chapter 21)",
+                "title": "18. Methods of Gaining Space (Chapter 21)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Seven methods | Stripping, expansion, extraction, distalization, uprighting, derotation, proclination | p257 |
@@ -333,7 +350,7 @@ CHAPTERS = [
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |"""
             },
             {
-                "title": "18. Arch Expansion (Chapter 22)",
+                "title": "19. Arch Expansion (Chapter 22)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | R.M.E. history | Angell 1860 (1/4 inch in 14 days); Coffin 1877; Korkhaus and Hass 1950's | p265-266 |
@@ -353,7 +370,7 @@ CHAPTERS = [
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |"""
             },
             {
-                "title": "19. Extractions (Chapter 23)",
+                "title": "20. Extractions (Chapter 23)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Controversy | Angle non-extraction versus Case extraction, 1920's; Tweed late 1940's | p277 |
@@ -370,7 +387,7 @@ CHAPTERS = [
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |"""
             },
             {
-                "title": "20. Orthodontic Appliances: General Concepts (Chapter 24)",
+                "title": "21. Orthodontic Appliances: General Concepts (Chapter 24)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Classification | Mechanical and myofunctional; each removable or fixed; active or passive | p289, p292 |
@@ -381,7 +398,7 @@ CHAPTERS = [
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |"""
             },
             {
-                "title": "21. Removable Appliances (Chapter 25)",
+                "title": "22. Removable Appliances (Chapter 25)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Components | Retentive, active, base plate | p296 |
@@ -398,7 +415,7 @@ CHAPTERS = [
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |"""
             },
             {
-                "title": "22. Fixed Appliances (Chapter 26)",
+                "title": "23. Fixed Appliances (Chapter 26)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Acid etching | Buonocore 1955; 30-50% phosphoric acid; 45-60 s; 20-25 microns | p325-327 |
@@ -415,7 +432,7 @@ CHAPTERS = [
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |"""
             },
             {
-                "title": "23. Myofunctional Appliances (Chapter 27)",
+                "title": "24. Myofunctional Appliances (Chapter 27)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Principles | Force application; force elimination | p348-349 |
@@ -435,7 +452,7 @@ CHAPTERS = [
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |"""
             },
             {
-                "title": "24. Orthopaedic Appliances (Chapter 28)",
+                "title": "25. Orthopaedic Appliances (Chapter 28)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Orthodontic / orthopaedic force | 50-100 grams / over 400 grams | p383 |
@@ -450,7 +467,7 @@ CHAPTERS = [
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |"""
             },
             {
-                "title": "25. Treatment Planning (Chapter 29)",
+                "title": "26. Treatment Planning (Chapter 29)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Goals | Esthetics, function, stability | p395 |
@@ -465,7 +482,7 @@ CHAPTERS = [
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |"""
             },
             {
-                "title": "26. Common Malocclusions (Chapter 30)",
+                "title": "27. Common Malocclusions (Chapter 30)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Midline diastema: causes | Transient, tooth-arch discrepancy, frenum, habits, midline pathology, iatrogenic, racial | p403-404 |
@@ -481,7 +498,7 @@ CHAPTERS = [
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |"""
             },
             {
-                "title": "27. Class II Malocclusion (Chapter 31)",
+                "title": "28. Class II Malocclusion (Chapter 31)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Division 1 | Proclined upper anteriors, convex profile, lip trap, hyperactive mentalis | p415-416 |
@@ -495,7 +512,7 @@ CHAPTERS = [
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |"""
             },
             {
-                "title": "28. Class III Malocclusion (Chapter 32)",
+                "title": "29. Class III Malocclusion (Chapter 32)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Molar relation | Upper 6 mesio-buccal cusp between lower 6 and 7 | p425 |
@@ -507,7 +524,7 @@ CHAPTERS = [
 | Surgery | Le Fort I advancement; mandibular set back | p432 |"""
             },
             {
-                "title": "29. Open Bite (Chapter 33)",
+                "title": "30. Open Bite (Chapter 33)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Anterior open bite | Skeletal or dental | p433 |
@@ -521,7 +538,7 @@ CHAPTERS = [
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |"""
             },
             {
-                "title": "30. Crossbite (Chapter 34)",
+                "title": "31. Crossbite (Chapter 34)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Location | Anterior: single tooth, segmental; posterior: unilateral, bilateral | p441 |
@@ -536,7 +553,7 @@ CHAPTERS = [
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |"""
             },
             {
-                "title": "31. Deep Bite (Chapter 35)",
+                "title": "32. Deep Bite (Chapter 35)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Incomplete / complete overbite | No contact / contact with upper incisors or palate | p451 |
@@ -549,7 +566,7 @@ CHAPTERS = [
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |"""
             },
             {
-                "title": "32. Cleft Lip and Palate (Chapter 36)",
+                "title": "33. Cleft Lip and Palate (Chapter 36)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Incidence | 1 in 600-1000; Negroid 1 in 2000; Mongoloid highest | p457 |
@@ -565,7 +582,7 @@ CHAPTERS = [
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |"""
             },
             {
-                "title": "33. Surgical Orthodontics (Chapter 37)",
+                "title": "34. Surgical Orthodontics (Chapter 37)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Minor procedures | Extractions, uncovering, frenectomy, pericision, transplantation, corticotomy | p468 |
@@ -580,7 +597,7 @@ CHAPTERS = [
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |"""
             },
             {
-                "title": "34. Retention and Relapse (Chapter 38)",
+                "title": "35. Retention and Relapse (Chapter 38)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Schools | Occlusion (Kingsley); apical base (Lundstrom, McCauley, Nance); mandibular incisor (Grieves, Tweed); musculature (Rojers) | p480 |
@@ -595,7 +612,7 @@ CHAPTERS = [
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |"""
             },
             {
-                "title": "35. Lab Procedures (Chapter 39)",
+                "title": "36. Lab Procedures (Chapter 39)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Soldering / brazing | Filler fuses below / above 450 degrees C | p491 |
@@ -611,7 +628,7 @@ CHAPTERS = [
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |"""
             },
             {
-                "title": "36. Genetics in Orthodontics (Chapter 40)",
+                "title": "37. Genetics in Orthodontics (Chapter 40)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Mendel / Adams | Father of Modern Genetics / founder of human genetics (1814) | p503-504 |
@@ -626,7 +643,7 @@ CHAPTERS = [
 | Commonest genetic study | Pedigree | p508 |"""
             },
             {
-                "title": "37. Computers in Orthodontics (Chapter 41)",
+                "title": "38. Computers in Orthodontics (Chapter 41)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Characteristics | Speed, accuracy and reliability, memory, integrity, versatility | p510 |
@@ -640,7 +657,7 @@ CHAPTERS = [
 | NMR | No ionizing radiation, no dye, images through bone | p519 |"""
             },
             {
-                "title": "38. Adult Orthodontics (Chapter 42)",
+                "title": "39. Adult Orthodontics (Chapter 42)",
                 "content": """| Item | Value / Fact | Page |
 | :--- | :--- | :--- |
 | Adult | Fully grown: most males 18 or 19, most females 16 | p521 |

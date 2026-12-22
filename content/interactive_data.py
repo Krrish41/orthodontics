@@ -3297,6 +3297,181 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "growth_ch03_cranial_base": {
+        "title": "Synchondroses Explorer (OAS p48-49)",
+        "types": [
+            {
+                "name": "Spheno-occipital",
+                "badge": "Most Important",
+                "hemodynamics": "Active to 12-15 | Fused by 20",
+                "summary": "Pressure adapted; two epiphyseal plates back to back; carries the anterior cranium forwards."
+            },
+            {
+                "name": "Spheno-ethmoid",
+                "badge": "5-25 Years",
+                "hemodynamics": "Sphenoid | Ethmoid",
+                "summary": "Cartilaginous band believed to ossify by 5-25 years."
+            },
+            {
+                "name": "Inter-sphenoid",
+                "badge": "At Birth",
+                "hemodynamics": "Two Parts of Sphenoid",
+                "summary": "Believed to ossify at birth."
+            },
+            {
+                "name": "Intra-occipital",
+                "badge": "3-5 Years",
+                "hemodynamics": "Within the Occipital Bone",
+                "summary": "Ossifies by 3-5 years of age."
+            }
+        ]
+    },
+    "growth_ch03_prenatal_maxilla_palate": {
+        "title": "Facial Processes Explorer (OAS p44-45)",
+        "types": [
+            {
+                "name": "Fronto-nasal Process",
+                "badge": "Above",
+                "hemodynamics": "Forebrain Mesoderm | Premaxilla",
+                "summary": "Overlaps the upper part of the stomodeum; divided by the nasal pits."
+            },
+            {
+                "name": "Maxillary Process",
+                "badge": "Either Side",
+                "hemodynamics": "Bud of the Mandibular Arch",
+                "summary": "Gives off the palatal shelves."
+            },
+            {
+                "name": "Mandibular Process",
+                "badge": "Below",
+                "hemodynamics": "Fuses in the Midline",
+                "summary": "Forms the lower lip and lower jaw."
+            },
+            {
+                "name": "Medial and Lateral Nasal Processes",
+                "badge": "Nasal Pits",
+                "hemodynamics": "Placodes Sink to Pits",
+                "summary": "The two parts of the fronto-nasal process."
+            },
+            {
+                "name": "Palatal Shelves",
+                "badge": "Seventh Week",
+                "hemodynamics": "Vertical to Horizontal",
+                "summary": "Form the palate behind the premaxillary region."
+            }
+        ]
+    },
+    "growth_ch03_prenatal_mandible": {
+        "title": "Prenatal Mandible Explorer (OAS p45-47)",
+        "types": [
+            {
+                "name": "Meckel's Cartilage",
+                "badge": "41st - 45th Day",
+                "hemodynamics": "Otic Capsule to Symphysis",
+                "summary": "Template for the mandible; a major portion disappears."
+            },
+            {
+                "name": "Body and Ramus",
+                "badge": "6th Week",
+                "hemodynamics": "Intramembranous | Lateral to Meckel's",
+                "summary": "One centre for each half at the mental and incisive bifurcation."
+            },
+            {
+                "name": "Condylar Cartilage",
+                "badge": "5th - 14th Week",
+                "hemodynamics": "Cone Shaped | Persists Above",
+                "summary": "Fuses with the ramus by about 4 months."
+            },
+            {
+                "name": "Coronoid Cartilage",
+                "badge": "10-14 Weeks",
+                "hemodynamics": "Temporalis | Disappears Before Birth",
+                "summary": "Incorporated into the intramembranous bone of the ramus."
+            },
+            {
+                "name": "Mental Region",
+                "badge": "7th Month",
+                "hemodynamics": "Mental Ossicles",
+                "summary": "Incorporated when the symphysis ossifies in the first year."
+            }
+        ]
+    },
+    "growth_ch03_postnatal_maxilla": {
+        "title": "Maxillary Growth Explorer (OAS p49-51)",
+        "types": [
+            {
+                "name": "Secondary Displacement",
+                "badge": "Passive",
+                "hemodynamics": "Cranial Base | Middle Fossa",
+                "summary": "Downward and forward; important in the primary dentition years."
+            },
+            {
+                "name": "Primary Displacement",
+                "badge": "Own Growth",
+                "hemodynamics": "Tuberosity",
+                "summary": "Forward movement equals posterior lengthening."
+            },
+            {
+                "name": "Sutural Growth",
+                "badge": "Tension Related",
+                "hemodynamics": "Five Oblique Parallel Sutures",
+                "summary": "New bone forms on either side as space opens."
+            },
+            {
+                "name": "Palatal Descent",
+                "badge": "Remodeling",
+                "hemodynamics": "Nasal Resorption | Oral Deposition",
+                "summary": "Net downward shift increases maxillary height."
+            },
+            {
+                "name": "Widening of the Face",
+                "badge": "Zygomatic Arch",
+                "hemodynamics": "Lateral Deposition | Medial Resorption",
+                "summary": "The face enlarges in width."
+            }
+        ]
+    },
+    "growth_ch03_postnatal_mandible": {
+        "title": "Mandibular Growth Explorer (OAS p51-54)",
+        "types": [
+            {
+                "name": "Ramus",
+                "badge": "Drifts Back",
+                "hemodynamics": "Anterior Resorption | Posterior Deposition",
+                "summary": "Accommodates muscles, pharyngeal space and body lengthening."
+            },
+            {
+                "name": "Body",
+                "badge": "Lengthens",
+                "hemodynamics": "Former Ramal Bone",
+                "summary": "Makes room for erupting permanent molars."
+            },
+            {
+                "name": "Lingual Tuberosity",
+                "badge": "Growth Site",
+                "hemodynamics": "Boundary of Ramus and Body",
+                "summary": "Made prominent by the lingual fossa below it."
+            },
+            {
+                "name": "Chin",
+                "badge": "Human Characteristic",
+                "hemodynamics": "Deposition | Resorption Above",
+                "summary": "Point B is the deepest point of the concavity above it."
+            },
+            {
+                "name": "Condyle",
+                "badge": "Peak 12 1/2 - 14 Years",
+                "hemodynamics": "Push | Carry Away",
+                "summary": "Growth now thought to follow soft tissue growth secondarily."
+            },
+            {
+                "name": "Coronoid Process",
+                "badge": "V Principle",
+                "hemodynamics": "Propeller-Like Twist",
+                "summary": "Lingual side faces posteriorly, superiorly and medially."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3859,6 +4034,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Resorption marked on the outer side.",
         "diagnosis": "Enlow's expanding V principle.",
         "viva_pearl": "Growth is towards the wide ends of the V (p37)."
+    },
+    {
+        "id": "spot_ch03_synchondrosis",
+        "title": "Cartilage Band Between Sphenoid and Occipital Bones",
+        "clue": "Like two epiphyseal plates back to back.",
+        "diagnosis": "Spheno-occipital synchondrosis.",
+        "viva_pearl": "Most important growth site of the cranial base (p48)."
+    },
+    {
+        "id": "spot_ch03_shelves",
+        "title": "Coronal Section With Shelves Beside the Tongue",
+        "clue": "The shelves hang vertically downwards.",
+        "diagnosis": "Palatal shelves before elevation.",
+        "viva_pearl": "They become horizontal during the seventh week (p44)."
+    },
+    {
+        "id": "spot_ch03_meckel",
+        "title": "Curved Cartilage From Ear to Symphysis",
+        "clue": "Bone is forming on its lateral side.",
+        "diagnosis": "Meckel's cartilage.",
+        "viva_pearl": "Persists as malleus, incus and ligaments (p46)."
     },
 ]
 
@@ -4751,6 +4947,54 @@ COMPARISON_PAIRS = [
                 "Capsular",
                 "Indirect, passive",
                 "Translation by capsule expansion"
+            ]
+        ]
+    },
+    {
+        "id": "comp_synchondrosis_suture",
+        "title": "Synchondrosis versus Suture (OAS p48-50)",
+        "table": [
+            [
+                "Synchondrosis",
+                "Primary cartilage",
+                "Pressure adapted"
+            ],
+            [
+                "Suture",
+                "Bone at either side",
+                "Tension adapted"
+            ]
+        ]
+    },
+    {
+        "id": "comp_condyle_views",
+        "title": "Two Views on the Condyle (OAS p54)",
+        "table": [
+            [
+                "Earlier view",
+                "Condylar cartilage pushes",
+                "Primary growth"
+            ],
+            [
+                "Present view",
+                "Soft tissues carry the mandible away",
+                "Secondary growth at the condyle"
+            ]
+        ]
+    },
+    {
+        "id": "comp_maxilla_mandible_prenatal",
+        "title": "Onset of Ossification: Palate versus Mandible (OAS p45-46)",
+        "table": [
+            [
+                "Palate",
+                "8th week",
+                "Single centre derived from the maxilla"
+            ],
+            [
+                "Mandible",
+                "6th week",
+                "One centre for each half"
             ]
         ]
     },

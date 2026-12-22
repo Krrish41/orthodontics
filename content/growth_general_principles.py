@@ -426,7 +426,7 @@ Weight, height, skeletal maturation and ossification are measured and compared w
 | **Primary** | The bone's **own growth** | Growth of the maxilla at the **tuberosity** pushes it against the cranial base, displacing it **forward and downward** |
 | **Secondary** | Growth and enlargement of an **adjacent bone** | Growth of the **cranial base** displaces the maxilla **forward and downward** |
 
-**Source note:** in the scanned copy a reader has swapped the A and B labels of Fig 4 by hand; the text calls primary displacement Fig 4.a and secondary Fig 4.b."""
+**Source note:** the text calls primary displacement Fig 4.a and secondary Fig 4.b, but the two drawings appear in the reverse order to Fig 9 of Chapter 3 (p50); a reader has corrected the labels by hand in the scanned copy."""
             },
             {
                 "title": "5. Osteogenesis",
