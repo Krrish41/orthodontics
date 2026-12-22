@@ -2422,6 +2422,35 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "corr_ch33_open_bite": {
+        "title": "Open Bite Explorer (OAS p433-440)",
+        "types": [
+            {
+                "name": "Skeletal Anterior",
+                "badge": "Long Face",
+                "hemodynamics": "Steep Mandibular Plane | Lower Height Increased",
+                "summary": "FR IV or modified activator with bite blocks during growth; vertical pull head gear with chin cup; surgery in adults."
+            },
+            {
+                "name": "Dental Anterior",
+                "badge": "Habit Related",
+                "hemodynamics": "Proclined Upper Anteriors | Narrow Maxilla",
+                "summary": "Habit breaker, then fixed appliance with box elastics in mild to moderate cases."
+            },
+            {
+                "name": "Posterior: Mechanical Interference",
+                "badge": "Submerged Tooth",
+                "hemodynamics": "Ankylosis | Supernumerary | Tongue",
+                "summary": "Remove the cause, lateral tongue spikes, extrusion; crowns on ankylosed teeth."
+            },
+            {
+                "name": "Posterior: Eruption Failure",
+                "badge": "Poor Response",
+                "hemodynamics": "No Other Disorder",
+                "summary": "Disturbance of the eruption mechanism itself; may not respond to orthodontic treatment."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2788,6 +2817,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Occlusal prematurities with habitual forward positioning of the mandible.",
         "diagnosis": "Pseudo Class III malocclusion.",
         "viva_pearl": "Caused by occlusal prematurities; improves when the cause is removed (p427, p432)."
+    },
+    {
+        "id": "spot_ch33_box_elastics",
+        "title": "Elastic Stretched Between Upper and Lower Anteriors",
+        "clue": "Fixed appliance in a patient without vertical overlap in front.",
+        "diagnosis": "Box elastics for anterior open bite.",
+        "viva_pearl": "They extrude the anteriors; not advisable in severe skeletal open bite (p436)."
+    },
+    {
+        "id": "spot_ch33_submerged_molar",
+        "title": "Molar Below the Occlusal Level of Its Neighbours",
+        "clue": "Local posterior open bite around one tooth.",
+        "diagnosis": "Ankylosed (submerged) tooth in infraocclusion.",
+        "viva_pearl": "Best treated with a crown to restore the occlusal level (p439-440)."
     },
 ]
 
@@ -3259,6 +3302,38 @@ COMPARISON_PAIRS = [
                 "Chin cup",
                 "Mandibular prognathism",
                 "Used with high pull head gear"
+            ]
+        ]
+    },
+    {
+        "id": "comp_skeletal_dental_openbite",
+        "title": "Skeletal versus Dental Anterior Open Bite (OAS p435-436)",
+        "table": [
+            [
+                "Skeletal",
+                "Long narrow face, steep mandibular plane",
+                "FR IV, vertical pull chin cup, surgery"
+            ],
+            [
+                "Dental",
+                "Proclined upper anteriors",
+                "Habit breaker, box elastics"
+            ]
+        ]
+    },
+    {
+        "id": "comp_anterior_posterior_openbite",
+        "title": "Anterior versus Posterior Open Bite (OAS p433-440)",
+        "table": [
+            [
+                "Anterior",
+                "No vertical overlap of the anteriors",
+                "Crib"
+            ],
+            [
+                "Posterior",
+                "No contact in centric occlusion",
+                "Lateral tongue spikes"
             ]
         ]
     },

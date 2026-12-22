@@ -2439,6 +2439,44 @@ def _svg_ch32_flow():
     return "".join(parts)
 
 
+def _skull_blocks(x, y, max_rot=0, man_rot=0, excess=0):
+    """Schematic cranium, maxilla and mandible facing right; rotations in degrees, positive = clockwise."""
+    hot = "#f59e0b"
+    c1 = hot if (max_rot or excess) else "#94a3b8"
+    c2 = hot if man_rot else "#94a3b8"
+    return (f'<g transform="translate({x},{y})">'
+            '<path d="M4 66 Q0 8 62 4 Q122 6 126 56 L66 58 Z" fill="#13223e" stroke="#64748b" stroke-width="1.5"/>'
+            f'<g transform="rotate({max_rot} 68 74)"><rect x="66" y="62" width="60" height="{22 + excess}" fill="#101a33" stroke="{c1}" stroke-width="1.8"/><rect x="68" y="{86 + excess}" width="60" height="10" rx="2" fill="#e2e8f0" opacity="0.85"/></g>'
+            f'<g transform="translate(0,{excess})"><g transform="rotate({man_rot} 22 78)"><path d="M10 78 L28 70 L52 118 L126 118 L126 138 L42 138 Z" fill="#101a33" stroke="{c2}" stroke-width="1.8"/><rect x="66" y="104" width="60" height="10" rx="2" fill="#e2e8f0" opacity="0.85"/></g></g></g>')
+
+
+def _svg_ch33_openbite():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "OPEN BITE: SKELETAL MECHANISMS &amp; TREATMENT (OAS p433-440)")]
+    for i, (t, a, b, e, rows) in enumerate((("A", -8, 0, 0, ["Counter-clockwise", "maxillary rotation"]), ("B", 0, 7, 0, ["Clockwise", "mandibular rotation"]), ("C", -7, 6, 0, ["Combination of", "A and B"]), ("D", 0, 0, 14, ["Vertical maxillary", "excess"]))):
+        x = 24 + i * 196
+        parts.append(_panel(x, 48, 184, 226, t))
+        parts.append(_skull_blocks(x + 22, 78, a, b, e))
+        if a:
+            parts.append(_arrow(x + 166, 152, x + 164, 124, colour="#fb7185"))
+        if b:
+            parts.append(_arrow(x + 168, 200, x + 164, 230, colour="#fb7185"))
+        if e:
+            parts.append(_arrow(x + 164, 156, x + 164, 136, colour="#fb7185") + _arrow(x + 164, 156, x + 164, 178, colour="#fb7185"))
+        parts.append(_lines(x + 92, 250, rows, anchor="middle", step=15, size=10.6))
+    parts.append(_panel(24, 288, 184, 216, "BOX ELASTICS"))
+    for dx, w in ((-41, 20), (-20, 20), (1, 20), (22, 20)):
+        parts.append(_front_crown(116 + dx, 326, w, 40))
+        parts.append(f'<path d="M{118 + dx} 440 L{116 + dx} 408 Q{116 + dx + w / 2} 402 {116 + dx + w} 408 L{114 + dx + w} 440 Q{116 + dx + w / 2} 450 {118 + dx} 440 Z" fill="#13223e" stroke="#94a3b8" stroke-width="1.5"/>')
+    parts.append('<rect x="85" y="346" width="63" height="78" rx="6" fill="none" stroke="#34d399" stroke-width="2.6"/>')
+    parts.append(_lines(116, 470, ["Extrude the anteriors;", "mild to moderate cases"], anchor="middle", step=16))
+    parts.append(_card(220, 288, 184, 216, "SKELETAL SIGNS", ["Lower anterior height up", "Upper anterior height down", "Posterior height down", "Steep mandibular plane", "Small body and ramus", "Long narrow face", "Divergent planes", "Steep cranial base"], step=20))
+    parts.append(_card(416, 288, 184, 216, "TREAT ANTERIOR", ["Habit: crib", "", "Growing: FR IV or modified", "activator with bite blocks;", "vertical pull head gear", "with chin cup", "", "Adult skeletal: surgery"], step=20))
+    parts.append(_card(612, 288, 184, 216, "POSTERIOR OPEN BITE", ["Ankylosed, submerged tooth", "Supernumerary, retained root", "Tongue, cheek or finger", "Failure of eruption", "", "Lateral tongue spikes", "Forced extrusion", "Crown on ankylosed teeth"], step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2581,6 +2619,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch31_div2()
     if "corr_ch32_class_iii_malocclusion" in ch_id:
         return _svg_ch32_flow()
+    if "corr_ch33_open_bite" in ch_id:
+        return _svg_ch33_openbite()
     return ""
 
 
@@ -2864,6 +2904,10 @@ LAYMAN_ANALOGIES = {
     "corr_ch32_class_iii_malocclusion": {
         "title": "The Lid Inside the Box",
         "analogy": "Normally the upper arch is a lid that fits over the lower box. In Class III the lid has slipped inside the box: it can no longer grow outward, and it pushes the box forward each time it closes. Free the lid early and both can grow properly."
+    },
+    "corr_ch33_open_bite": {
+        "title": "The Gate That Will Not Meet",
+        "analogy": "Two gate leaves that do not meet may have something wedged between them (a thumb or tongue) or hinges set at the wrong angle (skeletal rotation). Remove the wedge and light springs can bring the leaves together; if the hinges are wrong, pulling on the leaves is useless and the frame itself must be corrected."
     }
 }
 
@@ -3356,5 +3400,12 @@ FLASHCARDS = {
         {"q": "Pseudo Class III: cause?", "a": "Occlusal prematurities with habitual forward positioning of the mandible (p425-427)."},
         {"q": "Growing patient, maxillary retrusion?", "a": "Frankel III; face mask if severe (p432)."},
         {"q": "Surgery after growth?", "a": "Le Fort I advancement or mandibular set back (p432)."}
+    ],
+    "corr_ch33_open_bite": [
+        {"q": "Define anterior open bite.", "a": "A condition where there is no vertical overlap between the upper and lower anteriors (p433)."},
+        {"q": "Greatest etiologic importance?", "a": "Nasopharyngeal airway obstruction and mouth breathing (p435)."},
+        {"q": "Functional appliances for skeletal open bite?", "a": "FR IV or modified activator with posterior bite blocks (p436)."},
+        {"q": "Box elastics do what?", "a": "Extrude the upper and lower anteriors (p436)."},
+        {"q": "Submerged teeth?", "a": "Ankylosed teeth in infraocclusion (p439)."}
     ],
 }

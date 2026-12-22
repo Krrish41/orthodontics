@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-32.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-33.
 """
 
 CHAPTERS = [
@@ -472,6 +472,20 @@ CHAPTERS = [
 | Growing patient | Frankel III, reverse activator, chin cup with high pull head gear, face mask | p432 |
 | Extractions | Lower first premolars with Class III elastics; both arches if both are deficient | p432 |
 | Surgery | Le Fort I advancement; mandibular set back | p432 |"""
+            },
+            {
+                "title": "27. Open Bite (Chapter 33)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Anterior open bite | Skeletal or dental | p433 |
+| Most important factor | Nasopharyngeal airway obstruction with mouth breathing | p435 |
+| Skeletal features | Lower anterior height up, upper down; steep mandibular plane; long narrow face | p435-436 |
+| Mechanisms | Maxilla counter-clockwise, mandible clockwise, both, vertical maxillary excess | p435 |
+| Growing skeletal case | FR IV, modified activator with bite blocks; vertical pull head gear with chin cup | p436 |
+| Mild to moderate | Fixed appliance with box elastics | p436 |
+| Adult skeletal | Surgery | p436 |
+| Posterior open bite | Ankylosis, obstacles, or failure of eruption | p438-439 |
+| Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |"""
             }
         ],
         "comparisons": [],
