@@ -1101,6 +1101,82 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "space_ch21_methods_proximal_stripping": {
+        "title": "Space Gaining Method Explorer (OAS p257-264)",
+        "types": [
+            {
+                "name": "Proximal Stripping",
+                "badge": "0 - 2.5 mm",
+                "hemodynamics": "50% of Enamel at Most",
+                "summary": "Strips, safe sided discs or tapered burs; fluoride afterwards."
+            },
+            {
+                "name": "Expansion",
+                "badge": "Non-invasive",
+                "hemodynamics": "Skeletal | Dento-alveolar",
+                "summary": "Constricted arch or crossbite."
+            },
+            {
+                "name": "Extraction",
+                "badge": "Premolars",
+                "hemodynamics": "Crowding | Proclination",
+                "summary": "Canines and upper incisors are usually spared."
+            },
+            {
+                "name": "Uprighting",
+                "badge": "Tipped Molar",
+                "hemodynamics": "Spring | Space Regainer",
+                "summary": "Tipped molars occupy more space."
+            },
+            {
+                "name": "Derotation",
+                "badge": "Force Couple",
+                "hemodynamics": "Fixed Appliance",
+                "summary": "Rotated posterior teeth occupy more space."
+            },
+            {
+                "name": "Proclination",
+                "badge": "Retroclined Anteriors",
+                "hemodynamics": "Profile Must Allow",
+                "summary": "Gains arch length."
+            }
+        ]
+    },
+    "space_ch21_molar_distalization": {
+        "title": "Molar Distalization Explorer (OAS p261-263)",
+        "types": [
+            {
+                "name": "Head Gear",
+                "badge": "Extra-oral",
+                "hemodynamics": "Cervical | Cranial",
+                "summary": "Inner bow in buccal tubes, outer bow to head cap or neck strap; intermittent."
+            },
+            {
+                "name": "Sagittal Appliance",
+                "badge": "Jack Screw",
+                "hemodynamics": "One Tooth at a Time",
+                "summary": "Adam's clasps; screw parallel to the occlusal plane."
+            },
+            {
+                "name": "Magnets",
+                "badge": "Repelling",
+                "hemodynamics": "Nance Holding Arch",
+                "summary": "On the molar and the tooth anterior to it."
+            },
+            {
+                "name": "Jones Jig",
+                "badge": "Open Coil",
+                "hemodynamics": "Nickel Titanium | Nance Button",
+                "summary": "Compressed between molar and anterior segment."
+            },
+            {
+                "name": "Pendulum",
+                "badge": "Helix",
+                "hemodynamics": "Modified Nance Button",
+                "summary": "Wire ends engaged into palatal sleeves on the molars."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -1208,6 +1284,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Early mixed dentition, crowded incisors, localized gingival recession in the lower anterior region and no physiologic spacing.",
         "diagnosis": "Arch length deficiency: candidate for serial extraction.",
         "viva_pearl": "Deficiency should be not less than 5 - 7 mm in a Class I skeletal pattern (p246-247)."
+    },
+    {
+        "id": "spot_ch21_pendulum",
+        "title": "Palatal Acrylic Button With Two Helical Wires to the Molars",
+        "clue": "Upper arch with a large palatal button and stainless steel wires, each with a helix, ending in sleeves on the palatal side of the molars.",
+        "diagnosis": "Pendulum appliance for molar distalization.",
+        "viva_pearl": "The modified Nance button gives anchorage; opening the helix activates it (p262-263)."
+    },
+    {
+        "id": "spot_ch21_disc",
+        "title": "Diamond-shaped Gap Between Lower Incisors and a One-sided Disc",
+        "clue": "A disc abrasive on one side only is run between crowded lower incisors with a small space deficiency.",
+        "diagnosis": "Proximal stripping (reproximation) with a safe sided carborundum disc.",
+        "viva_pearl": "Only for 0 - 2.5 mm, not more than 50% of enamel, with fluoride afterwards (p257-258)."
     },
 ]
 
@@ -1351,6 +1441,14 @@ COMPARISON_PAIRS = [
             ["Dento-alveolar", "Over-retained deciduous tooth", "Tongue blade, Catalan's appliance, double cantilever spring"],
             ["Functional", "Occlusal prematurity, pseudo Class III", "Eliminate prematurities"],
             ["Skeletal", "Jaw growth discrepancy", "Myofunctional or orthopaedic appliance"]
+        ]
+    },
+    {
+        "id": "comp_distalization",
+        "title": "Extra-oral versus Intra-oral Distalization (OAS p261-263)",
+        "table": [
+            ["Extra-oral", "Head gear with face bow", "Intermittent, needs co-operation, prolonged treatment"],
+            ["Intra-oral", "Sagittal, magnets, coil springs, pendulum", "Continuous effect; Nance button for anchorage"]
         ]
     },
 ]

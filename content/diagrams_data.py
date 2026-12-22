@@ -1255,6 +1255,69 @@ def _svg_ch20_skeletal():
     return "".join(parts)
 
 
+def _svg_ch21_stripping():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">PROXIMAL STRIPPING, UPRIGHTING &amp; DEROTATION (OAS p257-264)</text>',
+             _panel(24, 48, 772, 190, "PROXIMAL STRIPPING OF LOWER INCISORS")]
+    for i in range(4):
+        x = 60 + i * 62
+        parts.append(f'<path d="M{x} 100 L{x + 56} 100 L{x + 46} 170 L{x + 10} 170 Z" fill="#e2e8f0" opacity="0.85"/>'
+                     f'<path d="M{x + 10} 110 L{x + 46} 110 L{x + 39} 170 L{x + 17} 170 Z" fill="#b45309"/>')
+        parts.append(f'<path d="M{x} 100 L{x + 5} 100 L{x + 14} 170 L{x + 10} 170 Z M{x + 56} 100 L{x + 51} 100 L{x + 42} 170 L{x + 46} 170 Z" fill="#f87171"/>')
+    parts.append(_lines(182, 194, ["Red = enamel removed from each proximal surface", "Not more than 50% of enamel thickness"], size=10, step=16, anchor="middle"))
+    parts.append(_lines(350, 100, ["Space gained: 0 - 2.5 mm", "Aids: Carey / arch perimeter,", "Bolton, periapical radiograph", "Spread equally over all teeth", "Fluoride programme afterwards"], size=10.5, step=20))
+    parts.append(_lines(580, 100, ["Metallic abrasive strips", "Safe sided carborundum discs", "Long thin tapered fissure burs", "Avoid: young patient (large pulp),", "caries susceptible patient"], size=10.5, step=20))
+    parts.append(_panel(24, 252, 380, 180, "UPRIGHTING"))
+    parts.append(_side_molar(80, 306, 56) + '<path d="M80 294 L136 294 M80 288 L80 300 M136 288 L136 300" stroke="#34d399" stroke-width="2"/>')
+    parts.append(f'<g transform="rotate(-28 290 340)">{_side_molar(262, 302, 56, colour="#f87171")}</g><path d="M246 294 L330 294 M246 288 L246 300 M330 288 L330 300" stroke="#f87171" stroke-width="2"/>')
+    parts.append(_lines(108, 412, ["Upright: less space"], size=10, anchor="middle") + _lines(290, 412, ["Mesially tipped: more space"], size=10, anchor="middle"))
+    parts.append(_panel(416, 252, 380, 180, "DEROTATION"))
+    parts.append('<rect x="488" y="316" width="44" height="66" rx="16" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><path d="M488 302 L532 302 M488 296 L488 308 M532 296 L532 308" stroke="#34d399" stroke-width="2"/>')
+    parts.append('<rect x="664" y="316" width="44" height="66" rx="16" transform="rotate(62 686 349)" fill="#13223e" stroke="#f87171" stroke-width="1.8"/><path d="M650 302 L722 302 M650 296 L650 308 M722 296 L722 308" stroke="#f87171" stroke-width="2"/>')
+    parts.append('<path d="M632 336 Q636 322 648 318" fill="none" stroke="#f59e0b" stroke-width="2.2"/><path d="M740 362 Q736 376 724 380" fill="none" stroke="#f59e0b" stroke-width="2.2"/><path d="M644 312 L656 316 L646 324 Z" fill="#f59e0b"/><path d="M728 374 L716 382 L729 386 Z" fill="#f59e0b"/>')
+    parts.append(_lines(510, 412, ["Normal premolar"], size=10, anchor="middle") + _lines(686, 412, ["Rotated: correct with a force couple"], size=10, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _upper_arch(cx, cy, skip=()):
+    out = []
+    for side, k, x, y in _arch_teeth(cx, cy, 130, 220, True):
+        if k in skip:
+            continue
+        r = 10 if k < 3 else (12 if k < 5 else 15)
+        col = "#f59e0b" if k == 5 else "#e2e8f0"
+        out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#13223e" stroke="{col}" stroke-width="1.6"/>')
+    return "".join(out)
+
+
+def _svg_ch21_distalization():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">INTRA-ORAL MOLAR DISTALIZERS (OAS p261-263)</text>',
+             _panel(24, 48, 380, 330, "PENDULUM APPLIANCE"), _panel(416, 48, 380, 330, "OPEN COIL SPRING / JONES JIG")]
+    for cx in (214, 606):
+        parts.append(_upper_arch(cx, 322, skip=(6,)))
+        parts.append(f'<ellipse cx="{cx}" cy="176" rx="50" ry="32" fill="#f472b6" opacity="0.65"/><text x="{cx}" y="180" fill="#f8fafc" font-size="10" text-anchor="middle">Nance button</text>')
+        for s in (-1, 1):
+            x5, y5 = _tooth_xy(cx, 322, 130, 220, s, 5)
+            x3, y3 = _tooth_xy(cx, 322, 130, 220, s, 3)
+            parts.append(f'<path d="M{x3 - s * 12} {y3} L{cx + s * 48} 172" stroke="#38bdf8" stroke-width="2"/>')
+            parts.append(f'<path d="M{x5 + s * 0} {y5 + 22} L{x5} {y5 + 44}" stroke="#f87171" stroke-width="3"/><path d="M{x5 - 6} {y5 + 42} L{x5} {y5 + 54} L{x5 + 6} {y5 + 42} Z" fill="#f87171"/>')
+            if cx == 214:
+                parts.append(f'<path d="M{cx + s * 14} 206 L{cx + s * 14} 226" stroke="#38bdf8" stroke-width="2.4"/><circle cx="{cx + s * 22}" cy="234" r="9" fill="none" stroke="#38bdf8" stroke-width="2.4"/>'
+                             f'<path d="M{cx + s * 30} 238 L{x5 - s * 16} {y5}" stroke="#38bdf8" stroke-width="2.4"/><rect x="{x5 - s * 16 - 5}" y="{y5 - 5}" width="10" height="10" fill="#fbbf24"/>')
+            else:
+                bx = x5 + s * 20
+                z = " ".join(f"L{bx + (6 if j % 2 else -6)} {y3 + 10 + j * (y5 - y3 - 10) / 11:.1f}" for j in range(12))
+                parts.append(f'<path d="M{bx} {y3 + 4} {z}" fill="none" stroke="#f59e0b" stroke-width="2"/>')
+    parts.append(_lines(214, 270, ["Helix opened, wire", "end in palatal sleeve"], size=9.8, step=14, anchor="middle"))
+    parts.append(_lines(606, 262, ["Compressed nickel", "titanium coil between", "anterior segment and molar"], size=9.8, step=14, anchor="middle"))
+    parts.append(_panel(24, 390, 772, 74, "ALSO"))
+    parts.append(_lines(410, 432, ["Sagittal appliance: split plate + jack screw, one tooth at a time  |  Repelling magnets + Nance holding arch", "Extra-oral: head gear with face bow (co-operation, intermittent). Best before the second molar erupts."], size=10, step=18, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1327,6 +1390,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch20_crossbite_regainer()
     if "prev_ch20_exercises_skeletal_interception_barriers" in ch_id:
         return _svg_ch20_skeletal()
+    if "space_ch21_methods_proximal_stripping" in ch_id:
+        return _svg_ch21_stripping()
+    if "space_ch21_molar_distalization" in ch_id:
+        return _svg_ch21_distalization()
     return ""
 
 
@@ -1470,6 +1537,14 @@ LAYMAN_ANALOGIES = {
     "prev_ch20_exercises_skeletal_interception_barriers": {
         "title": "Training a Growing Tree",
         "analogy": "While a tree is growing you can hold back a branch that runs ahead and stake one that lags. Headgear and chin cup are the restraining ties; myofunctional appliances and the face mask are the stakes that encourage growth. Muscle exercises keep the wind blowing evenly, and removing a barrier simply clears the paving stone lying over a shoot."
+    },
+    "space_ch21_methods_proximal_stripping": {
+        "title": "Fitting One More Book on the Shelf",
+        "analogy": "The shelf is full and one more book must go in. You can shave a little off the covers (stripping), widen the shelf (expansion), take a book out (extraction), push the end books back (distalization), straighten a leaning book (uprighting), turn a book that is sitting sideways (derotation) or let the front row stick out a little (proclination). Shaving gives only a couple of millimetres, so it suits only the smallest problem."
+    },
+    "space_ch21_molar_distalization": {
+        "title": "Pushing a Cupboard Back With Your Feet Against the Wall",
+        "analogy": "To push a heavy cupboard back you brace yourself against a wall, or you slide instead of the cupboard. The molar is the cupboard and the Nance button on the palate is the wall. Head gear braces outside the mouth, on the neck or skull, but only works while the patient is wearing it."
     }
 }
 
@@ -1717,5 +1792,19 @@ FLASHCARDS = {
         {"q": "Class II, mandibular retrognathism?", "a": "Myofunctional appliance (p255)."},
         {"q": "Class III, maxillary retrognathism?", "a": "Myofunctional appliance (FR III) and face mask (p255)."},
         {"q": "Dressing after surgical exposure?", "a": "Cement dressing for 2 weeks (p256)."}
+    ],
+    "space_ch21_methods_proximal_stripping": [
+        {"q": "Seven methods of gaining space?", "a": "Stripping, expansion, extraction, distalization, uprighting, derotation, proclination (p257)."},
+        {"q": "Synonyms of proximal stripping?", "a": "Reproximation, slenderization, disking, proximal slicing (p257)."},
+        {"q": "Space range for stripping?", "a": "0 - 2.5 mm (p257)."},
+        {"q": "Enamel limit?", "a": "Not more than 50% of its thickness (p258)."},
+        {"q": "Contra-indications?", "a": "Young patients (large pulp) and caries susceptible patients (p258)."}
+    ],
+    "space_ch21_molar_distalization": [
+        {"q": "Best timing for distalization?", "a": "Mixed dentition, before the second permanent molar erupts (p261)."},
+        {"q": "Main indication?", "a": "Mild to moderate Class II molar relation with a normal mandible (p261)."},
+        {"q": "Sagittal appliance?", "a": "Split acrylic plate with a jack screw, one tooth at a time (p261-262)."},
+        {"q": "Jones jig?", "a": "Open coil spring with a Nance button (p263)."},
+        {"q": "Pendulum activation?", "a": "Open the helix and engage the ends in the palatal sleeves (p263)."}
     ],
 }

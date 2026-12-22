@@ -665,18 +665,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 16,
-    "readingTime": "16 min read",
+    "id": "methods-of-gaining-space-and-proximal-stripping",
+    "title": "Methods of Gaining Space and Proximal Stripping",
+    "category": "Space Gaining",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 36,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/methods-of-gaining-space-and-proximal-stripping",
+    "order": 36,
+    "tags": [
+      "Space Gaining",
+      "ortho",
+      "methods-of-gaining-space-and-proximal-stripping"
+    ]
+  },
+  {
+    "id": "distalization-of-molars",
+    "title": "Distalization of Molars",
+    "category": "Space Gaining",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 37,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/distalization-of-molars",
+    "order": 37,
+    "tags": [
+      "Space Gaining",
+      "ortho",
+      "distalization-of-molars"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 17,
+    "readingTime": "17 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 38,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 36,
+    "order": 38,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

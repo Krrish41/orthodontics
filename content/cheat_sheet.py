@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapter 21.
 """
 
 CHAPTERS = [
@@ -49,7 +49,8 @@ CHAPTERS = [
             "When is maximum space lost after extraction of a deciduous tooth? (Answer: Within 6 months [p243].)",
             "Which wire is used for palatal arch space maintainers? (Answer: 0.036 inch hard stainless steel [p242].)",
             "Give Dewel's sequence of serial extraction. (Answer: Deciduous canines, deciduous first molars, erupting first premolars [p249].)",
-            "Minimum arch length deficiency for serial extraction? (Answer: Not less than 5 - 7 mm [p247].)"
+            "Minimum arch length deficiency for serial extraction? (Answer: Not less than 5 - 7 mm [p247].)",
+            "Maximum enamel removed in proximal stripping? (Answer: Not more than 50% of its thickness [p258].)"
         ],
         "sections": [
             {
@@ -278,6 +279,21 @@ CHAPTERS = [
 | Class II interception | Maxilla: headgear; mandible: myofunctional | p255 |
 | Class III interception | Mandible: chin cup; maxilla: FR III, face mask | p255 |
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |"""
+            },
+            {
+                "title": "15. Methods of Gaining Space (Chapter 21)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Seven methods | Stripping, expansion, extraction, distalization, uprighting, derotation, proclination | p257 |
+| Proximal stripping | 0 - 2.5 mm; not more than 50% of enamel; fluoride afterwards | p257-258 |
+| Synonyms | Reproximation, slenderization, disking, proximal slicing | p257 |
+| Contra-indications | Young patients (large pulp), caries susceptible | p258 |
+| Instruments | Metallic abrasive strips, safe sided carborundum discs, long thin tapered fissure burs | p258 |
+| Extraction | Premolars most often; canines and upper incisors avoided | p260-261 |
+| Distalization | Mild to moderate Class II, normal mandible; before second permanent molar erupts | p261 |
+| Extra-oral | Head gear, face bow; intermittent | p261 |
+| Intra-oral | Sagittal (one tooth), repelling magnets, open coil NiTi / Jones jig, pendulum | p261-263 |
+| Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |"""
             }
         ],
         "comparisons": [],

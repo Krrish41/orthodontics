@@ -48,12 +48,13 @@ from content.biomech_anchorage import CHAPTERS as c_bm17
 from content.biomech_age_factor import CHAPTERS as c_bm18
 from content.prev_preventive_orthodontics import CHAPTERS as c_pv19
 from content.prev_interceptive_orthodontics import CHAPTERS as c_pv20
+from content.space_methods_of_gaining_space import CHAPTERS as c_sp21
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_bm16 + c_bm17 + c_bm18 + c_pv19 + c_pv20 + c_cheat
+ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_bm16 + c_bm17 + c_bm18 + c_pv19 + c_pv20 + c_sp21 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
