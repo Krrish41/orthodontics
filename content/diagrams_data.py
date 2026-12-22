@@ -1031,6 +1031,23 @@ def _svg_ch17_types():
     return "".join(parts)
 
 
+def _svg_ch18_age():
+    parts = [_SVG_OPEN.format(w=820, h=440), '<rect width="820" height="440" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">AGE FACTOR: CHILD VERSUS ADULT (OAS p229-232)</text>',
+             _panel(24, 48, 376, 350, "CHILD (growing)"), _panel(420, 48, 376, 350, "ADULT (growth ceased)")]
+    rows = [("PDL / bone", "Vascular, cellular", "Reduced"), ("Apical foramen", "Wide: less pulpal risk", "Narrow: non-vitality, resorption"),
+            ("Bone density", "Lower: faster movement", "Higher: slower movement"), ("Growth", "Present: modify it", "Absent"),
+            ("Options", "Growth modulation, eruption", "Tooth movement, surgery"), ("Appliances", "Orthopaedic, myofunctional", "Esthetic, inconspicuous"),
+            ("Periodontium", "Involvement less common", "Involved: poor anchorage"), ("Motivation", "Less", "Well motivated")]
+    for i, (k, a, b) in enumerate(rows):
+        y = 92 + i * 40
+        parts.append(f'<text x="44" y="{y}" fill="#94a3b8" font-size="9.5">{k}</text><text x="44" y="{y + 16}" fill="#6ee7b7" font-size="11">{a}</text>')
+        parts.append(f'<text x="440" y="{y}" fill="#94a3b8" font-size="9.5">{k}</text><text x="440" y="{y + 16}" fill="#fca5a5" font-size="11">{b}</text>')
+    parts.append('<text x="410" y="414" fill="#fbbf24" font-size="10" text-anchor="middle">Transient malocclusions in children (gum pad open bite, spacing, deep bites, flush terminal plane, ugly duckling) need no treatment</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1089,6 +1106,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch17_sources()
     if "biomech_ch17_types_reinforcement_planning" in ch_id:
         return _svg_ch17_types()
+    if "biomech_ch18_age_factor" in ch_id:
+        return _svg_ch18_age()
     return ""
 
 
@@ -1204,6 +1223,10 @@ LAYMAN_ANALOGIES = {
     "biomech_ch17_types_reinforcement_planning": {
         "title": "Tug of War and Extra Team Members",
         "analogy": "Reciprocal anchorage is a tug of war between two equal teams - both move to the middle, which is exactly what is wanted in closing a gap. When one side must not move, you give it more players (more teeth), tie its members together (transpalatal arch), or bring in help from outside the arena (headgear). The plan states how far the anchor team may be dragged: no more than a quarter of the gap, up to half, or more than half."
+    },
+    "biomech_ch18_age_factor": {
+        "title": "Shaping a Sapling Versus Moving a Grown Tree",
+        "analogy": "A sapling can be guided with a stake while it grows - its growth does much of the work, and its soft wood bends easily. A grown tree can only have its branches moved, slowly, or be cut and re-set (surgery). Some childhood bends straighten by themselves, and an old tree with weak roots moves easily but holds nothing else in place."
     },
 }
 
@@ -1402,5 +1425,12 @@ FLASHCARDS = {
         {"q": "Baker's anchorage?", "a": "Intermaxillary anchorage, e.g. Class II and Class III elastics (p225)."},
         {"q": "Sved appliance?", "a": "Upper anterior inclined plane with incisal capping, reinforces maxillary anchorage (p226)."},
         {"q": "Maximum, moderate, minimum anchorage?", "a": "Not more than 1/4, 1/4 to 1/2, more than 1/2 of extraction space lost (p228)."}
+    ],
+    "biomech_ch18_age_factor": [
+        {"q": "Transient malocclusions?", "a": "Gum pad open bite, deciduous spacing, first deep bite, flush terminal plane, ugly duckling stage, second deep bite (p229)."},
+        {"q": "Dental age is judged by?", "a": "Stage of calcification and root development (p230)."},
+        {"q": "Benefits of early treatment?", "a": "Growth modification, prevention and interception, natural growth forces, less psychological distress (p230)."},
+        {"q": "Adult apical foramen risk?", "a": "Narrow: non-vitality, root resorption, ankylosis (p231)."},
+        {"q": "Periodontally involved teeth?", "a": "Move more readily, offer poor anchorage (p231)."}
     ],
 }

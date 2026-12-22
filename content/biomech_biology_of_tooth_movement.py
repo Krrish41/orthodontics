@@ -79,11 +79,13 @@ CHAPTERS = [
             {
                 "title": "2. Classification: Physiologic Tooth Movements",
                 "content": """### Physiologic Tooth Movements Include *(OAS Reference, p199)*
+
 * a. Tooth eruption
 * b. Migration or drift of teeth
 * c. Changes in tooth position during mastication
 
 ### A. Theories of Tooth Eruption *(p200)*
+
 | Theory | Proponent / Basis | Status in OAS |
 | :--- | :--- | :--- |
 | **A) Blood pressure theory** | Tissue around the developing end of the root is highly vascular; this vascular pressure is believed to cause the axial movement of the teeth. | Stated |
@@ -92,11 +94,13 @@ CHAPTERS = [
 | **D) Periodontal ligament traction** | PDL is rich in fibroblasts that contain contractile tissue; contraction of periodontal fibres (**mainly the oblique group**) results in axial movement of the tooth. | Stated |
 
 ### B. Migration or Drift of Teeth *(p200)*
+
 * Direction of migration is generally believed to vary from species to species.
 * The human dentition shows a natural tendency to move in a **mesial and occlusal** direction; largely true of the **maxillary** dentition; the lower jaw could show certain variations.
 * Usually a result of **proximal and occlusal wear**: as teeth wear they move mesially and occlusally to maintain inter-proximal and occlusal contact.
 
 ### C. Tooth Movement During Mastication *(p200)*
+
 * Teeth and periodontal structures receive **intermittent heavy forces** in cycles of **one second or less**, ranging from **1 - 50 kilograms** depending on the food.
 * The tooth shows slight movement within its socket and returns to its original position as soon as the load is removed.
 * The tissue fluid in the periodontal space, being **incompressible**, prevents major displacement; forces are transmitted through the fluid to the adjacent alveolar bone. Recent studies show the alveolar bone can **bend** in response to heavy masticatory forces.
@@ -105,6 +109,7 @@ CHAPTERS = [
             {
                 "title": "3. Biological Principles: Pressure and Tension",
                 "content": """### Why Teeth Can Be Moved *(OAS Reference, p199)*
+
 * Orthodontic treatment is possible because teeth can be moved through alveolar bone by applying appropriate forces.
 * The ability of independent tooth movement is unique to humans in particular and mammals in general. Earlier primitive animals such as **reptiles** had teeth **ankylosed or fused** to the bone.
 * During evolution the **periodontal ligament** appeared between the tooth and the alveolar socket, enabling independent tooth movement.
@@ -114,6 +119,7 @@ CHAPTERS = [
 Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone forms under **tensile force** (stretching of the PDL).
 
 ### Histology of Tooth Movement *(p201, Fig 1)*
+
 * Force produces **areas of pressure** in the **direction of tooth movement** and **areas of tension** in the **opposite direction**.
 * Bone is a living tissue that reacts to pressure and tension in a defined manner: pressure gives resorption, tension gives deposition.
 * The histologic changes vary according to the **amount and duration** of force, and are studied under two headings:
@@ -125,6 +131,7 @@ Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone fo
             {
                 "title": "4. Changes Following Application of Mild Force",
                 "content": """### Pressure Side *(OAS Reference, p201)*
+
 | Change | What Happens | Why It Matters |
 | :--- | :--- | :--- |
 | PDL compression | PDL in the direction of movement is compressed to **almost 1/3rd of its original thickness**. | Ligament stays vital and functional. |
@@ -134,6 +141,7 @@ Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone fo
 | Resorption | With forces within physiologic limits, resorption occurs in the alveolar plate immediately adjacent to the ligament. | **Frontal resorption**. |
 
 ### Tension Side *(p201)*
+
 | Change | What Happens |
 | :--- | :--- |
 | PDL | Periodontal membrane is **stretched**; distance between alveolar process and tooth is widened. |
@@ -141,6 +149,7 @@ Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone fo
 | Bone | In response to traction, **osteoid** is laid down by osteoblasts in the PDL immediately adjacent to the **lamina dura**. This lightly calcified bone in due course matures to form **woven bone**. |
 
 ### Secondary Remodeling Changes *(p201-203, Fig 2)*
+
 * The bone immediately adjacent shows osteoclastic (pressure) and osteoblastic (tension) activity; in addition bony changes take place **elsewhere to maintain the width or thickness** of the alveolar bone.
 * Example: tooth moved **labially** gives compensatory **deposition** of new bone on the **outer side of the labial alveolar plate** and compensatory **resorption** on the **lingual side of the lingual alveolar bone**.
 * These alterations maintain the thickness of the supporting alveolar process even though the tooth may be moved over a distance **several times greater** than the thickness of the alveolar plates.
@@ -244,6 +253,7 @@ Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone fo
 **Oppenheim and Schwarz**, following extensive studies, state that the optimum force is equivalent to the **capillary pulse pressure**, which is **20-26 gm/ sq. cm of root surface area**.
 
 ### Characteristics *(p204)*
+
 | Clinical point of view | Histologic point of view |
 | :--- | :--- |
 | a. Produces **rapid** tooth movement | a. **Vitality** of the tooth and supporting PDL is maintained |
@@ -254,11 +264,13 @@ Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone fo
             {
                 "title": "3. Hyalinization: Changes, Elimination and Location",
                 "content": """### Nature *(OAS Reference, p204)*
+
 * Can occur in organs such as kidneys, lungs etc.
 * The conventional pathologic process of hyalinization is **irreversible**; hyalinization of the **periodontal ligament is reversible**.
 * Experimental evidence: hyalinization on the pressure side occurs in some areas during **almost all forms** of orthodontic tooth movement, but the areas are **wider when the force is extreme**.
 
 ### Changes During Formation of Hyalinized Zones *(p204)*
+
 1. Gradual **shrinkage** of PDL fibres.
 2. Cellular structures become indistinct; some nuclei become smaller (**pycnotic**) while some disappear.
 3. Compressed collagenous fibres gradually unite into a more or less **cell free mass**.
@@ -270,6 +282,7 @@ Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone fo
 A hyalinized zone means the ligament is **non-functional**, so bone resorption cannot occur there. The tooth cannot move further until the local damaged tissue is removed and the adjacent alveolar bone wall resorbs.
 
 ### Elimination of Hyalinized Tissue: Two Mechanisms *(p204)*
+
 1. **Resorption of alveolar bone by osteoclasts** differentiating in the peripheral intact periodontal membrane and in adjacent marrow spaces.
 2. **Invasion of cells and blood vessels** from the periphery of the compressed zone, removing necrotic tissue; invading cells penetrate the hyalinized tissue and eliminate unwanted fibrous tissue by **enzymatic action and phagocytosis**.
 
@@ -277,6 +290,7 @@ A hyalinized zone means the ligament is **non-functional**, so bone resorption c
 Greater the force, wider the hyalinization, larger functionless areas and large areas of **rearward resorption**. Lighter forces give smaller hyalinized zones, a larger functioning ligament, and **frontal resorption predominates**.
 
 ### Location Depends on Type of Movement *(p204-205, Fig 3)*
+
 | Movement | Site of Hyalinization |
 | :--- | :--- |
 | (A) **Tipping** | Close to the **alveolar crest** |
@@ -296,6 +310,7 @@ The form and outline of the adjacent alveolar bone also plays a role: **bony pro
 | **c. Post lag phase** | Movement progresses rapidly as the hyalinized zone is removed and bone resorbs; osteoclasts over a large surface give **direct resorption** of the bone surface facing the PDL. | - *(p206)* |
 
 ### Factors Governing Duration of the Lag Phase *(p206)*
+
 * Amount of force used.
 * **Density** of alveolar bone.
 * **Age** of the patient.
@@ -382,6 +397,7 @@ Y axis: tooth movement (0, 1 mm, 2 mm); X axis: initial phase, lag phase, post l
             {
                 "title": "2. Classification: Theories of Tooth Movement",
                 "content": """The theories that are accepted and have stood the test of time *(OAS Reference, p206)*:
+
 1. **Pressure tension theory** by **Schwarz**
 2. **Blood flow theory** by **Bien** (fluid dynamic theory)
 3. **Bone bending piezoelectric theory**"""
@@ -389,6 +405,7 @@ Y axis: tooth movement (0, 1 mm, 2 mm); X axis: initial phase, lag phase, post l
             {
                 "title": "3. Pressure Tension Theory",
                 "content": """*(OAS Reference, p206-207)*
+
 * **Oppenheim in 1911** was the first person to study tissue changes in bone incident to orthodontic tooth movement.
 * **Schwarz (1932)** is said to be the author of the theory.
 * Whenever a tooth is subjected to an orthodontic force, it results in areas of **pressure and tension**.
@@ -423,6 +440,7 @@ Y axis: tooth movement (0, 1 mm, 2 mm); X axis: initial phase, lag phase, post l
 
 ### Piezoelectricity *(p207-208)*
 A small electric current is generated when bone is mechanically deformed. Possible sources:
+
 | Source | Why |
 | :--- | :--- |
 | a. **Collagen** | Exists in a crystallized state in bone. |
@@ -431,14 +449,17 @@ A small electric current is generated when bone is mechanically deformed. Possib
 | d. **Mucopolysaccharide fraction of ground substance** | Not crystalline, but may generate current when deformed. |
 
 ### Mechanism *(p208)*
+
 * Deformation makes electrons migrate, giving an electric charge. While force is maintained the crystal is stable and no further effect is seen. On release, crystals return to shape with a **reverse flow** of electrons.
 * Rhythmic activity gives a constant interplay of signals; occasional application and release gives occasional signals.
 
 ### Two Unusual Characteristics of Piezoelectric Signals *(p208)*
+
 * a. **Quick decay rate**: the charge quickly dies away to zero even though the force is maintained.
 * b. On release, **electron flow in the opposite direction**.
 
 ### Charge and Bone Response *(p208)*
+
 | Bone surface | Charge | Response |
 | :--- | :--- | :--- |
 | **Concavity** | **Negative** | **Bone deposition** |
@@ -535,6 +556,7 @@ When force is applied the alveolar wall is compressed and the alveolar and medul
 | 5 | **Osteoblasts** | Bone forming cells |
 
 ### Three Stages of New Bone *(p208)*
+
 | Stage | Description |
 | :--- | :--- |
 | **Osteoid** | New bone formed by osteoblasts; lightly calcified. |
@@ -568,6 +590,7 @@ Osteoid on the tension side calcifies to form bone lamellae; periodontal fibres 
             {
                 "title": "4. Biochemical Reaction to Orthodontic Tooth Movement",
                 "content": """*(OAS Reference, p210-212)*
+
 * Osteoclasts and osteoblasts respond to force by proliferation; changes at the cellular level are **not totally understood**.
 * Force causes **biophysical events**: compression of PDL, bone deformation, tissue injury. These lead to biochemical reactions at a cellular level that bring about remodeling: **transduction**.
 

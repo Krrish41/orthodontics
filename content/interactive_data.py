@@ -832,6 +832,35 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "biomech_ch18_age_factor": {
+        "title": "Age Factor Explorer (OAS p229-232)",
+        "types": [
+            {
+                "name": "Transient Malocclusions",
+                "badge": "Self-correcting",
+                "hemodynamics": "Gum Pad Open Bite | Spacing | Deep Bites",
+                "summary": "Also flush terminal plane and ugly duckling stage; need no treatment."
+            },
+            {
+                "name": "Early Treatment",
+                "badge": "Catch Them Young",
+                "hemodynamics": "Growth Modification | Interception",
+                "summary": "Natural mesial and occlusal forces harnessed; less psychological distress."
+            },
+            {
+                "name": "Late Treatment",
+                "badge": "Growth Ceased",
+                "hemodynamics": "Tooth Movement | Surgery",
+                "summary": "Orthognathic cases after growth; compromise on function, esthetics, stability."
+            },
+            {
+                "name": "Adult Tooth Movement",
+                "badge": "Slower",
+                "hemodynamics": "Narrow Foramen | Dense Bone",
+                "summary": "Risk of non-vitality, root resorption, ankylosis; poor anchorage of perio teeth."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -1006,6 +1035,14 @@ COMPARISON_PAIRS = [
             ["Maximum", "Not more than 1/4th of extraction space lost", "Anchorage must be augmented"],
             ["Moderate", "1/4th to 1/2 of extraction space", "-"],
             ["Minimum", "More than half of extraction space", "Anchor teeth may move mesially"]
+        ]
+    },
+    {
+        "id": "comp_child_adult",
+        "title": "Child versus Adult Orthodontic Patient (OAS p230-232)",
+        "table": [
+            ["Child", "Growth present; vascular cellular PDL; wide apical foramen", "Orthopaedic and myofunctional appliances; tolerates appliances"],
+            ["Adult", "No growth; dense bone; narrow foramen; periodontal problems", "Tooth movement or surgery; esthetic appliances; better motivated"]
         ]
     },
 ]

@@ -532,18 +532,37 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 12,
-    "readingTime": "12 min read",
+    "id": "age-factor-in-orthodontics-diagnosis-treatment-timing-tooth-movement-and-young-versus-adult-patients",
+    "title": "Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients",
+    "category": "Biomechanics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 29,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/age-factor-in-orthodontics-diagnosis-treatment-timing-tooth-movement-and-young-versus-adult-patients",
+    "order": 29,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "age-factor-in-orthodontics-diagnosis-treatment-timing-tooth-movement-and-young-versus-adult-patients"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 13,
+    "readingTime": "13 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 30,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 29,
+    "order": 30,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

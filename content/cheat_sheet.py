@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-17.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18.
 """
 
 CHAPTERS = [
@@ -223,6 +223,17 @@ CHAPTERS = [
 | Baker's | Intermaxillary; Class II / III elastics | p225 |
 | Reinforcement | Extraoral force, upper anterior inclined plane, Sved appliance, transpalatal arch | p226-227 |
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |"""
+            },
+            {
+                "title": "12. Age Factor in Orthodontics (Chapter 18)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Transient malocclusions | Gum pad open bite, deciduous spacing, first deep bite, flush terminal plane, ugly duckling, second deep bite | p229 |
+| Skeletal / dental age | Hand-wrist radiograph / calcification and root development | p229-230 |
+| Early treatment | Growth modification, prevention and interception, natural forces, less psychological distress | p230 |
+| Late treatment | No growth; tooth movement and surgery; compromise; orthognathic cases after growth | p230 |
+| Adult tooth movement | Less vascular and cellular, narrow apical foramen (non-vitality, resorption, ankylosis), dense bone (slower) | p230-231 |
+| Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |"""
             }
         ],
         "comparisons": [],
