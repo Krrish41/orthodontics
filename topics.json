@@ -1387,18 +1387,37 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 30,
-    "readingTime": "30 min read",
+    "id": "deep-bite-classification-diagnosis-and-management",
+    "title": "Deep Bite: Classification, Diagnosis and Management",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 74,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/deep-bite-classification-diagnosis-and-management",
+    "order": 74,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "deep-bite-classification-diagnosis-and-management"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 31,
+    "readingTime": "31 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 75,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 74,
+    "order": 75,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-34.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-35.
 """
 
 CHAPTERS = [
@@ -501,6 +501,19 @@ CHAPTERS = [
 | Coffin spring / quad helix | Omega wire 1.25 mm / four helices | p448 |
 | Rapid maxillary expansion | Bilateral skeletal; splits the mid-palatal suture | p448 |
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |"""
+            },
+            {
+                "title": "29. Deep Bite (Chapter 35)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Incomplete / complete overbite | No contact / contact with upper incisors or palate | p451 |
+| Skeletal deep bite | Mandible up and forward; planes parallel; anterior height and freeway space reduced | p452 |
+| Dental deep bite | Anterior over-eruption (normal clearance); molar infra-occlusion (large clearance) | p452 |
+| Intrude anteriors | Short upper lip, gummy smile, normal clearance | p453-454 |
+| Extrude posteriors | 2-3 mm incisal exposure, increased clearance, horizontal grower | p453-454 |
+| Average inter-occlusal space | 2-4 mm, premolar region | p454 |
+| Anterior bite plane | Posteriors separated by 1.5 to 2 mm | p455 |
+| Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |"""
             }
         ],
         "comparisons": [],

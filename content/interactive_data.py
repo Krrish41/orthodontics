@@ -2527,6 +2527,41 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "corr_ch35_deep_bite": {
+        "title": "Deep Bite Explorer (OAS p451-456)",
+        "types": [
+            {
+                "name": "Skeletal",
+                "badge": "Horizontal Grower",
+                "hemodynamics": "Parallel Planes | Reduced Facial Height",
+                "summary": "Upward and forward rotation of the mandible; reduced freeway space. Molar extrusion increases the anterior facial height."
+            },
+            {
+                "name": "Dental: Anterior Over-eruption",
+                "badge": "Normal Clearance",
+                "hemodynamics": "Excessive Curve of Spee | Class II",
+                "summary": "Lower incisors erupt to the palatal mucosa. Normal clearance indicates intrusion of the incisors."
+            },
+            {
+                "name": "Dental: Molar Infra-occlusion",
+                "badge": "Large Clearance",
+                "hemodynamics": "Lateral Tongue Thrust | Early Tooth Loss",
+                "summary": "Partially erupted molars. Extrude with a trimmed activator, bionator or bite plane."
+            },
+            {
+                "name": "Incomplete Overbite",
+                "badge": "No Contact",
+                "hemodynamics": "Lower Incisors Free",
+                "summary": "Lower incisors touch neither the upper incisors nor the palate."
+            },
+            {
+                "name": "Complete Overbite",
+                "badge": "Palatal Trauma",
+                "hemodynamics": "Lower Incisors in Contact",
+                "summary": "Lower incisors touch the palatal surface of the upper incisors or the palatal tissue."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2928,6 +2963,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Expansion of the molar and premolar region.",
         "diagnosis": "Quad helix appliance.",
         "viva_pearl": "Dento-alveolar; skeletal in younger patients (p448)."
+    },
+    {
+        "id": "spot_ch35_bite_plane",
+        "title": "Hawley Type Plate With a Flat Ledge Behind the Upper Incisors",
+        "clue": "Posterior teeth are held apart by 1.5 to 2 mm.",
+        "diagnosis": "Anterior bite plane.",
+        "viva_pearl": "Posteriors erupt; the height is gradually increased (p455)."
+    },
+    {
+        "id": "spot_ch35_utility_arch",
+        "title": "Arch Wire That Skips the Buccal Teeth",
+        "clue": "Engages only the molar tube and the incisors; V bend in the buccal segment.",
+        "diagnosis": "Utility arch.",
+        "viva_pearl": "Intrusion, protraction or retraction of incisors (p456)."
     },
 ]
 
@@ -3463,6 +3512,38 @@ COMPARISON_PAIRS = [
                 "Quad helix",
                 "Four helices",
                 "Expands molar and premolar region"
+            ]
+        ]
+    },
+    {
+        "id": "comp_skeletal_dental_deepbite",
+        "title": "Skeletal versus Dental Deep Bite (OAS p452)",
+        "table": [
+            [
+                "Skeletal",
+                "Upward forward mandibular rotation",
+                "Reduced facial height and freeway space"
+            ],
+            [
+                "Dental",
+                "Anterior over-eruption or molar infra-occlusion",
+                "Normal or large freeway space"
+            ]
+        ]
+    },
+    {
+        "id": "comp_intrusion_extrusion",
+        "title": "Intrusion versus Extrusion in Deep Bite (OAS p453-454)",
+        "table": [
+            [
+                "Intrude anteriors",
+                "Short lip, gummy smile",
+                "Normal clearance"
+            ],
+            [
+                "Extrude posteriors",
+                "2-3 mm incisal exposure",
+                "Increased clearance"
             ]
         ]
     },

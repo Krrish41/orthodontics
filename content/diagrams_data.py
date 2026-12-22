@@ -2530,6 +2530,35 @@ def _svg_ch34_appliances():
     return "".join(parts)
 
 
+def _svg_ch35_deepbite():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "DEEP BITE: TYPES AND CORRECTION (OAS p451-456)")]
+    for i, (t, dx, dy, rows) in enumerate((("NORMAL", -4, 10, ["Some overlap is normal"]), ("INCOMPLETE", -22, -4, ["Lower incisor touches neither", "tooth nor palate"]), ("COMPLETE", -17, -10, ["Contact with the upper incisor", "or palate: mucosal trauma"]))):
+        x = 24 + i * 130
+        c = x + 66
+        parts.append(_panel(x, 48, 122, 232, t))
+        parts.append(f'<path d="M{x + 6} 128 Q{c - 26} 124 {c - 2} 142" fill="none" stroke="#fda4af" stroke-width="1.8"/>')
+        parts.append(f'<g transform="translate({c + 8},126) scale(0.62)">' + _side_incisor(0, 0, -22) + f'</g><g transform="translate({c + dx},{188 + dy}) scale(0.62,-0.62)">' + _side_incisor(0, 0, -16, colour="#94a3b8") + '</g>')
+        parts.append(_lines(x + 61, 262, rows, anchor="middle", size=8.4, step=12))
+    parts.append(_panel(418, 48, 184, 232, "ANTERIOR BITE PLANE"))
+    parts.append('<path d="M430 116 Q500 100 542 138 L560 162 L560 172 L528 172 Q516 140 430 128 Z" fill="#2e1065" stroke="#a78bfa" stroke-width="1.6"/>')
+    parts.append('<g transform="translate(570,138) scale(0.6)">' + _side_incisor(0, 0, -12) + '</g><g transform="translate(544,209) scale(0.6,-0.6)">' + _side_incisor(0, 0, -6, colour="#94a3b8") + '</g>')
+    parts.append(_molar_front(456, 172) + _molar_front(456, 184, False, "#94a3b8") + '<path d="M478 168 L478 186" stroke="#fbbf24" stroke-width="1.6"/><path d="M474 168 L482 168 M474 186 L482 186" stroke="#fbbf24" stroke-width="1.6"/><text x="502" y="194" fill="#fbbf24" font-size="9.6" text-anchor="middle">1.5-2 mm</text>')
+    parts.append(_lines(510, 256, ["Posteriors disoccluded, free to erupt"], anchor="middle", size=9.6))
+    parts.append(_panel(612, 48, 184, 232, "ANCHORAGE BEND"))
+    for k in range(5):
+        w = (30, 24, 22, 20, 18)[k]
+        xx = (630, 662, 688, 712, 734)[k]
+        parts.append(f'<rect x="{xx}" y="{122 - (6 if k > 2 else 0)}" width="{w}" height="34" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/><rect x="{xx + w / 2 - 5}" y="{134 - (6 if k > 2 else 0)}" width="10" height="9" fill="#94a3b8"/>')
+    parts.append('<path d="M632 138 L658 138 L770 192" fill="none" stroke="#f59e0b" stroke-width="2.4"/>' + _arrow(744, 160, 744, 186))
+    parts.append(_lines(704, 222, ["Lower arch: wire lies gingival to", "the slots; when engaged it", "intrudes the incisors"], anchor="middle", size=9.8, step=15))
+    parts.append(_card(24, 294, 252, 208, "WHICH TYPE?", ["SKELETAL: mandible up and forward", "Reduced anterior facial height", "Reduced freeway space, parallel planes", "", "DENTAL: anterior over-eruption", "Curve of Spee, normal clearance", "", "DENTAL: molar infra-occlusion", "Short molar crowns, large clearance"], step=18))
+    parts.append(_card(284, 294, 252, 208, "INTRUDE OR EXTRUDE?", ["INTRUDE ANTERIORS IF", "Short upper lip or gummy smile", "Normal clearance (2-4 mm)", "", "EXTRUDE POSTERIORS IF", "Only 2-3 mm of incisor shows", "Increased clearance", "Horizontal grower: mandible rotates", "down and back, face height increases"], step=18))
+    parts.append(_card(544, 294, 252, 208, "APPLIANCES", ["Removable: anterior bite plane", "Myofunctional: trimmed activator,", "bionator (infra-occluded molars)", "", "Fixed: anchorage bends", "Reverse curve of Spee", "Utility arch: bypasses buccal teeth,", "activated by a V bend"], step=18))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2678,6 +2707,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch34_types()
     if "corr_ch34_crossbite_management" in ch_id:
         return _svg_ch34_appliances()
+    if "corr_ch35_deep_bite" in ch_id:
+        return _svg_ch35_deepbite()
     return ""
 
 
@@ -2973,6 +3004,10 @@ LAYMAN_ANALOGIES = {
     "corr_ch34_crossbite_management": {
         "title": "Freeing a Stuck Drawer",
         "analogy": "A single tooth in crossbite is a drawer caught behind its frame: a small lever (tongue blade) or a ramp (inclined plane) slips it over if there is room. If the whole cabinet is too narrow, you must widen the frame with an expander."
+    },
+    "corr_ch35_deep_bite": {
+        "title": "The Curtain Hiding the Window",
+        "analogy": "In a deep bite the upper front teeth are a curtain drawn too far down over the lower teeth. You can shorten the curtain (intrude the front teeth) or raise the curtain rail (let the back teeth erupt). Which one to choose depends on how much curtain shows when the patient smiles and on how much slack there is at rest."
     }
 }
 
@@ -3486,5 +3521,12 @@ FLASHCARDS = {
         {"q": "Danger after 6 weeks of an inclined plane?", "a": "Anterior open bite from supra-eruption of the posteriors (p447)."},
         {"q": "Coffin spring wire?", "a": "1.25 mm omega shaped (p448)."},
         {"q": "Bilateral skeletal crossbite?", "a": "Rapid maxillary expansion (p448)."}
+    ],
+    "corr_ch35_deep_bite": [
+        {"q": "Define deep bite.", "a": "Excessive vertical overlapping of the mandibular anteriors by the maxillary anteriors (p451)."},
+        {"q": "Skeletal deep bite: mandibular rotation?", "a": "Upward and forward (p452)."},
+        {"q": "Average inter-occlusal space?", "a": "2-4 mm in the premolar region (p454)."},
+        {"q": "Bite plane clearance?", "a": "1.5 to 2 mm between the posteriors (p455)."},
+        {"q": "Utility arch activation?", "a": "V bend in the buccal segment (p456)."}
     ],
 }
