@@ -971,6 +971,66 @@ def _svg_ch16_movements():
     return "".join(parts)
 
 
+def _svg_ch17_sources():
+    parts = [_SVG_OPEN.format(w=820, h=440), '<rect width="820" height="440" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">SOURCES OF ANCHORAGE &amp; ROOT FORMS (OAS p221-223)</text>',
+             _panel(24, 48, 380, 374, "ROOT CROSS-SECTIONS (p222)")]
+    parts.append('<circle cx="94" cy="150" r="32" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>')
+    for a in range(0, 360, 45):
+        parts.append(f'<line x1="94" y1="150" x2="94" y2="104" stroke="#34d399" stroke-width="1.5" transform="rotate({a} 94 150)"/>')
+    parts.append('<ellipse cx="214" cy="150" rx="18" ry="40" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>')
+    parts.append('<path d="M214 100 L214 92 M214 200 L214 208" stroke="#34d399" stroke-width="3"/><path d="M180 150 L192 150 M236 150 L248 150" stroke="#f87171" stroke-width="2" stroke-dasharray="3,2"/>')
+    parts.append('<path d="M334 112 L370 182 L298 182 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>')
+    parts.append(_lines(94, 222, ["ROUND", "Bicuspids, palatal", "root of upper molars", "Resists any direction"], size=9.5, step=14, anchor="middle"))
+    parts.append(_lines(214, 222, ["FLAT", "Lower incisors, molars;", "buccal roots upper 6", "Resists mesio-distal"], size=9.5, step=14, anchor="middle"))
+    parts.append(_lines(334, 222, ["TRIANGULAR", "Canines, upper", "incisors", "MAXIMUM resistance"], size=9.5, step=14, anchor="middle"))
+    parts.append(_lines(44, 312, ["Also: multi-rooted large roots, longer roots, force", "opposite to axial inclination, ankylosed teeth (no PDL)",
+                                  "Other intra-oral: alveolar bone, basal bone (palate,", "lingual mandible), musculature (lip bumper)"], size=9.8, step=16))
+    parts.append(_panel(420, 48, 376, 374, "EXTRA-ORAL SOURCES (p222-223)"))
+    parts.append('<path d="M540 330 Q520 250 548 190 Q560 120 630 100 Q710 96 730 160 Q742 220 716 260 L716 330" fill="none" stroke="#e2e8f0" stroke-width="2"/>')
+    parts.append('<path d="M548 190 Q534 214 548 236 Q540 260 556 280 Q546 300 566 312" fill="none" stroke="#e2e8f0" stroke-width="2"/>')
+    parts.append('<circle cx="700" cy="120" r="8" fill="#f59e0b"/><text x="712" y="100" fill="#fbbf24" font-size="10">Occipital / parietal</text>')
+    parts.append('<circle cx="716" cy="300" r="8" fill="#38bdf8"/><text x="728" y="304" fill="#7dd3fc" font-size="10">Cervical</text>')
+    parts.append('<circle cx="556" cy="150" r="8" fill="#f472b6"/><circle cx="560" cy="312" r="8" fill="#f472b6"/><text x="462" y="146" fill="#f9a8d4" font-size="10">Forehead</text><text x="482" y="336" fill="#f9a8d4" font-size="10">Chin</text>')
+    parts.append(_lines(440, 370, ["Head gear + face bow: restrict maxilla, distalize", "Cervical head gear: back of neck",
+                                   "Face mask (reverse headgear): protract maxilla"], size=9.8, step=16))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch17_types():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">TYPES OF ANCHORAGE &amp; ANCHORAGE DEMAND (OAS p223-228)</text>',
+             _panel(24, 48, 250, 200, "RECIPROCAL (diastema)")]
+    parts.append('<rect x="104" y="110" width="40" height="70" rx="10" fill="#13223e" stroke="#e2e8f0"/><rect x="154" y="110" width="40" height="70" rx="10" fill="#13223e" stroke="#e2e8f0"/>')
+    parts.append('<path d="M66 145 L92 145" stroke="#f59e0b" stroke-width="3"/><path d="M100 145 L90 139 L90 151 Z" fill="#f59e0b"/>'
+                 '<path d="M232 145 L206 145" stroke="#f59e0b" stroke-width="3"/><path d="M198 145 L208 139 L208 151 Z" fill="#f59e0b"/>')
+    parts.append(_lines(149, 210, ["Equal units, opposite directions", "Also crossbite elastics, expansion"], size=9.5, step=14, anchor="middle"))
+    parts.append(_panel(286, 48, 250, 200, "BAKER'S (Class II elastics)"))
+    parts.append('<path d="M310 120 L512 120" stroke="#e2e8f0" stroke-width="2"/><path d="M310 176 L512 176" stroke="#e2e8f0" stroke-width="2"/>')
+    parts.append('<text x="300" y="112" fill="#94a3b8" font-size="9">Upper</text><text x="300" y="194" fill="#94a3b8" font-size="9">Lower</text>')
+    parts.append('<line x1="338" y1="120" x2="484" y2="176" stroke="#f472b6" stroke-width="3"/><circle cx="338" cy="120" r="5" fill="#f472b6"/><circle cx="484" cy="176" r="5" fill="#f472b6"/>')
+    parts.append(_lines(411, 212, ["Upper anteriors to lower molar", "Class III: upper molar to lower anteriors"], size=9.5, step=14, anchor="middle"))
+    parts.append(_panel(548, 48, 248, 200, "TRANSPALATAL ARCH"))
+    parts.append('<path d="M592 200 Q600 90 672 82 Q744 90 752 200" fill="none" stroke="#475569" stroke-width="2"/>')
+    parts.append('<rect x="588" y="160" width="28" height="30" rx="6" fill="#13223e" stroke="#e2e8f0"/><rect x="728" y="160" width="28" height="30" rx="6" fill="#13223e" stroke="#e2e8f0"/>')
+    parts.append('<path d="M616 175 Q672 130 728 175" fill="none" stroke="#38bdf8" stroke-width="2.5"/>')
+    parts.append(_lines(672, 226, ["Wire joining upper first molars"], size=9.5, anchor="middle"))
+    parts.append(_panel(24, 262, 772, 170, "ANCHORAGE DEMAND: EXTRACTION SPACE LOST BY ANCHOR TEETH (p228)"))
+    for i, (lab, frac, col) in enumerate([("MAXIMUM", 0.25, "#34d399"), ("MODERATE", 0.5, "#fbbf24"), ("MINIMUM", 0.8, "#f87171")]):
+        x = 60 + i * 250
+        parts.append(f'<rect x="{x}" y="310" width="200" height="26" fill="#13223e" stroke="#e2e8f0" rx="4"/>')
+        parts.append(f'<rect x="{x}" y="310" width="{200 * frac}" height="26" fill="{col}" opacity="0.6" rx="4"/>')
+        for q in (1, 2, 3):
+            parts.append(f'<line x1="{x + q * 50}" y1="306" x2="{x + q * 50}" y2="340" stroke="#475569" stroke-dasharray="2,2"/>')
+        txt = ["Not more than 1/4", "1/4 to 1/2", "More than 1/2"][i]
+        parts.append(f'<text x="{x + 100}" y="300" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">{lab}</text>')
+        parts.append(f'<text x="{x + 100}" y="360" fill="#cbd5e1" font-size="10" text-anchor="middle">{txt}</text>')
+    parts.append('<text x="410" y="400" fill="#94a3b8" font-size="10" text-anchor="middle">Shaded = space that may be lost by forward (mesial) movement of anchor teeth</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1025,6 +1085,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch16_mechanics()
     if "biomech_ch16_types_tooth_movement_force" in ch_id:
         return _svg_ch16_movements()
+    if "biomech_ch17_anchorage_sources_classification" in ch_id:
+        return _svg_ch17_sources()
+    if "biomech_ch17_types_reinforcement_planning" in ch_id:
+        return _svg_ch17_types()
     return ""
 
 
@@ -1132,6 +1196,14 @@ LAYMAN_ANALOGIES = {
     "biomech_ch16_types_tooth_movement_force": {
         "title": "Swinging a Door, Sliding a Drawer, and Three Ways of Pushing",
         "analogy": "Tipping is a door swinging on a hinge - the hinge at the root tip (controlled) or near the middle (uncontrolled); translation is a drawer sliding straight out; intrusion and extrusion push the drawer in or pull it up. As for pushing: a gentle steady lean (continuous), a hard shove that fades away (intermittent), or a firm push only at certain hours each night (interrupted)."
+    },
+    "biomech_ch17_anchorage_sources_classification": {
+        "title": "A Rowing Boat Pushing Off a Pier",
+        "analogy": "To push a small boat away you brace against something that should not move - a pier. Every push sends an equal push back into the pier (Newton's third law). Teeth with big, many, long or triangular roots are sturdy piers; an ankylosed tooth is a pier set in concrete. When no pier in the mouth is strong enough, you brace against the head, the neck or the forehead and chin instead."
+    },
+    "biomech_ch17_types_reinforcement_planning": {
+        "title": "Tug of War and Extra Team Members",
+        "analogy": "Reciprocal anchorage is a tug of war between two equal teams - both move to the middle, which is exactly what is wanted in closing a gap. When one side must not move, you give it more players (more teeth), tie its members together (transpalatal arch), or bring in help from outside the arena (headgear). The plan states how far the anchor team may be dragged: no more than a quarter of the gap, up to half, or more than half."
     },
 }
 
@@ -1316,5 +1388,19 @@ FLASHCARDS = {
         {"q": "Two types of pure rotation?", "a": "Transverse (long axis changes) and long-axis (angulation unchanged) (p217)."},
         {"q": "Intermittent force example and activation?", "a": "Removable active plates; activation twice the expected soft-tissue deformation (p219-220)."},
         {"q": "Interrupted force pattern?", "a": "200-300 gms for 10-14 hours a day, e.g. night-time extra-oral appliance (p220)."}
+    ],
+    "biomech_ch17_anchorage_sources_classification": [
+        {"q": "Graber's definition of anchorage?", "a": "The nature and degree of resistance to displacement offered by an anatomic unit for the purpose of effecting tooth movement (p221)."},
+        {"q": "Intra-oral sources?", "a": "Teeth, alveolar bone, basal jaw bone, musculature (p221)."},
+        {"q": "Root form with maximum resistance?", "a": "Triangular - canines and maxillary incisors (p222)."},
+        {"q": "Extra-oral sources?", "a": "Cranium, back of the neck, facial bones (p222)."},
+        {"q": "Bases of Moyers' classification?", "a": "Manner of force application, jaws involved, site, number of units (p223)."}
+    ],
+    "biomech_ch17_types_reinforcement_planning": [
+        {"q": "Simple anchorage root area rule?", "a": "Anchor unit root area double that of teeth moved (p223)."},
+        {"q": "Examples of reciprocal anchorage?", "a": "Midline diastema closure, crossbite elastics, arch expansion (p224)."},
+        {"q": "Baker's anchorage?", "a": "Intermaxillary anchorage, e.g. Class II and Class III elastics (p225)."},
+        {"q": "Sved appliance?", "a": "Upper anterior inclined plane with incisal capping, reinforces maxillary anchorage (p226)."},
+        {"q": "Maximum, moderate, minimum anchorage?", "a": "Not more than 1/4, 1/4 to 1/2, more than 1/2 of extraction space lost (p228)."}
     ],
 }

@@ -494,18 +494,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 11,
-    "readingTime": "11 min read",
+    "id": "anchorage-definitions-sources-and-classification-moyers",
+    "title": "Anchorage: Definitions, Sources and Classification (Moyers)",
+    "category": "Biomechanics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 27,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/anchorage-definitions-sources-and-classification-moyers",
+    "order": 27,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "anchorage-definitions-sources-and-classification-moyers"
+    ]
+  },
+  {
+    "id": "types-of-anchorage-reinforcement-of-anchorage-and-anchorage-planning",
+    "title": "Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning",
+    "category": "Biomechanics",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 28,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/types-of-anchorage-reinforcement-of-anchorage-and-anchorage-planning",
+    "order": 28,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "types-of-anchorage-reinforcement-of-anchorage-and-anchorage-planning"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 29,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 27,
+    "order": 29,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

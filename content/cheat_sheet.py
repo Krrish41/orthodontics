@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-16.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-17.
 """
 
 CHAPTERS = [
@@ -208,6 +208,21 @@ CHAPTERS = [
 | Movements | Tipping, bodily, intrusion, extrusion, torquing, uprighting (and rotation) | p216-217 |
 | Scientific | Pure translation, pure rotation (transverse, long-axis), generalized rotation | p217-219 |
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |"""
+            },
+            {
+                "title": "11. Anchorage (Chapter 17)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Basis | Newton's third law | p221 |
+| Definitions | Graber: nature and degree of resistance to displacement; White and Gardiner: site of delivery of force | p221 |
+| Intra-oral sources | Teeth, alveolar bone, basal bone (palate, lingual mandible), musculature (lip bumper) | p221-222 |
+| Root forms | Round (premolars, palatal root upper 6); flat (lower incisors, molars, buccal roots upper 6); triangular (canines, upper incisors) - maximum | p222 |
+| Extra-oral | Cranium (occipital / parietal), cervical, facial (face mask, reverse headgear) | p222-223 |
+| Moyers' classification | Force application (simple, stationary, reciprocal); jaws (intra-, intermaxillary); site (intraoral, extraoral A-D, muscular); units (single, compound, reinforced) | p223 |
+| Simple | Root area of anchor unit double | p223 |
+| Baker's | Intermaxillary; Class II / III elastics | p225 |
+| Reinforcement | Extraoral force, upper anterior inclined plane, Sved appliance, transpalatal arch | p226-227 |
+| Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |"""
             }
         ],
         "comparisons": [],

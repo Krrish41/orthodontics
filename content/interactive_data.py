@@ -768,6 +768,70 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "biomech_ch17_anchorage_sources_classification": {
+        "title": "Anchorage Source Explorer (OAS p221-223)",
+        "types": [
+            {
+                "name": "Teeth",
+                "badge": "Root Form",
+                "hemodynamics": "Round | Flat | Triangular",
+                "summary": "Triangular roots (canines, upper incisors) resist most; ankylosed teeth are excellent anchors."
+            },
+            {
+                "name": "Bone and Muscle",
+                "badge": "Intra-oral",
+                "hemodynamics": "Alveolar | Basal | Musculature",
+                "summary": "Palate and lingual mandible; hypertonic lip used via a lip bumper."
+            },
+            {
+                "name": "Cranium and Neck",
+                "badge": "Extra-oral",
+                "hemodynamics": "Occipital / Parietal | Cervical",
+                "summary": "Head gear with face bow restricts maxilla or distalizes; cervical head gear."
+            },
+            {
+                "name": "Facial Bones",
+                "badge": "Reverse Headgear",
+                "hemodynamics": "Forehead and Chin",
+                "summary": "Face mask to protract the maxilla."
+            }
+        ]
+    },
+    "biomech_ch17_types_reinforcement_planning": {
+        "title": "Anchorage Type and Demand Explorer (OAS p223-228)",
+        "types": [
+            {
+                "name": "Simple",
+                "badge": "Resists Tipping",
+                "hemodynamics": "Root Area x2",
+                "summary": "More teeth engaged than moved; palatal premolar pushed buccally with a screw."
+            },
+            {
+                "name": "Stationary",
+                "badge": "Resists Bodily",
+                "hemodynamics": "Greater Than Simple",
+                "summary": "Force tends to displace the anchor unit bodily."
+            },
+            {
+                "name": "Reciprocal",
+                "badge": "Equal and Opposite",
+                "hemodynamics": "Diastema | Crossbite | Expansion",
+                "summary": "Two units of equal value moved in opposite directions."
+            },
+            {
+                "name": "Reinforced",
+                "badge": "More Than One Type",
+                "hemodynamics": "Headgear | Inclined Plane | TPA",
+                "summary": "Sved appliance adds incisal capping to the inclined plane."
+            },
+            {
+                "name": "Anchorage Demand",
+                "badge": "1/4 | 1/2",
+                "hemodynamics": "Maximum | Moderate | Minimum",
+                "summary": "Space lost: not more than 1/4; 1/4 to 1/2; more than 1/2."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -833,6 +897,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Compressed periodontal ligament with pycnotic or absent nuclei, a cell-free eosinophilic mass and osteoclasts in the marrow spaces behind it.",
         "diagnosis": "Hyalinization with undermining (rearward) resorption from excessive force.",
         "viva_pearl": "PDL hyalinization is reversible; osteoclasts appear in marrow spaces after 20-30 hours (p204)."
+    },
+    {
+        "id": "spot_ch17_sved",
+        "title": "Upper Removable Plate With Anterior Ramp and Incisal Capping",
+        "clue": "Upper acrylic plate with an inclined plane behind the incisors and acrylic covering the incisal edges; mandible glides forward on closure.",
+        "diagnosis": "Sved appliance - reinforcement of maxillary anchorage.",
+        "viva_pearl": "Stretched mandibular retractors push the mandible against the plane, giving a distal force on the maxillary teeth (p226)."
     },
 ]
 
@@ -926,6 +997,15 @@ COMPARISON_PAIRS = [
         "table": [
             ["Controlled tipping", "Centre of rotation at the apex", "Lingual crown movement, minimal labial root movement"],
             ["Uncontrolled tipping", "Centre of rotation apical to and close to centre of resistance", "Crown and root move in opposite directions"]
+        ]
+    },
+    {
+        "id": "comp_anchorage_demand",
+        "title": "Maximum versus Moderate versus Minimum Anchorage (OAS p228)",
+        "table": [
+            ["Maximum", "Not more than 1/4th of extraction space lost", "Anchorage must be augmented"],
+            ["Moderate", "1/4th to 1/2 of extraction space", "-"],
+            ["Minimum", "More than half of extraction space", "Anchor teeth may move mesially"]
         ]
     },
 ]
