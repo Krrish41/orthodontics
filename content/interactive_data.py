@@ -2632,6 +2632,82 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "surg_ch37_minor_procedures": {
+        "title": "Minor Surgical Procedures Explorer (OAS p467-472)",
+        "types": [
+            {
+                "name": "Extraction",
+                "badge": "Commonest",
+                "hemodynamics": "Atraumatic | Preserve Bony Plates",
+                "summary": "Therapeutic, serial, carious, malformed, supernumerary or impacted teeth. Sutures stay for a week after a flap."
+            },
+            {
+                "name": "Surgical Uncovering",
+                "badge": "Impacted Canine",
+                "hemodynamics": "Locate | Judge | Expose | Attach",
+                "summary": "Remove bone up to the maximum height of contour, then guide the tooth with a ligature wire."
+            },
+            {
+                "name": "Frenectomy",
+                "badge": "Midline Diastema",
+                "hemodynamics": "Excise to Bone Level",
+                "summary": "Remove palatal and inter-maxillary suture fibres; undermine the lip mucosa."
+            },
+            {
+                "name": "Corticotomy",
+                "badge": "Hastens Movement",
+                "hemodynamics": "Interdental Bony Cuts",
+                "summary": "For dental proclination with spacing. Do not totally separate the units."
+            },
+            {
+                "name": "Pericision",
+                "badge": "Retention",
+                "hemodynamics": "2 mm Apical to Crest",
+                "summary": "Cuts trans-septal and alveolar crestal fibres after correction of rotations."
+            }
+        ]
+    },
+    "surg_ch37_orthognathic_surgery": {
+        "title": "Orthognathic Surgery Explorer (OAS p472-478)",
+        "types": [
+            {
+                "name": "Mandibular Prognathism",
+                "badge": "Set Back",
+                "hemodynamics": "Sagittal Split | Sub Condylar",
+                "summary": "Sagittal split osteotomy with set back, or oblique sub condylar (sub sigmoid) osteotomy."
+            },
+            {
+                "name": "Mandibular Retrognathism",
+                "badge": "Advancement",
+                "hemodynamics": "Sagittal Split | Genioplasty",
+                "summary": "Sagittal split with advancement; a forward sliding genioplasty may be added."
+            },
+            {
+                "name": "Maxillary Hypoplasia",
+                "badge": "Le Fort I",
+                "hemodynamics": "Advancement",
+                "summary": "Le Fort I osteotomy with maxillary advancement."
+            },
+            {
+                "name": "Vertical Maxillary Excess",
+                "badge": "Long Face",
+                "hemodynamics": "Le Fort I Impaction",
+                "summary": "Also used in skeletal open bite with Angle's Class I or II."
+            },
+            {
+                "name": "Bimaxillary Protrusion",
+                "badge": "Segmental",
+                "hemodynamics": "Upper and Lower Set Back",
+                "summary": "Maxillary and mandibular segmental osteotomy to set back the anterior segments."
+            },
+            {
+                "name": "Deep Bite",
+                "badge": "Lower Segment",
+                "hemodynamics": "Downwards and Forwards",
+                "summary": "Lower anterior dento-alveolar segmental osteotomy."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3068,6 +3144,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Strapping runs across the premaxilla to the face or a head cap.",
         "diagnosis": "Presurgical orthopaedics by extra-oral strapping.",
         "viva_pearl": "The premaxilla is displaced in bilateral and the greater segment in unilateral clefts (p463-464)."
+    },
+    {
+        "id": "spot_ch37_impacted_canine",
+        "title": "Exposed Canine With a Button and Ligature Wire",
+        "clue": "Crown uncovered up to the maximum height of contour; wire tied to the arch wire.",
+        "diagnosis": "Surgical uncovering and orthodontic traction of an impacted canine.",
+        "viva_pearl": "Favourable when the apex is close to its normal position (p469)."
+    },
+    {
+        "id": "spot_ch37_pericision",
+        "title": "Scalpel Passed Through the Gingival Sulcus Around a Derotated Tooth",
+        "clue": "Blade reaches 2 mm apical to the alveolar crest.",
+        "diagnosis": "Pericision (circumferential supra-crestal fibrotomy).",
+        "viva_pearl": "Cuts trans-septal and alveolar crestal fibres (p472)."
+    },
+    {
+        "id": "spot_ch37_mock_surgery",
+        "title": "Cut Models Joined With Sticky Wax on an Articulator",
+        "clue": "Segments moved to the desired position before the operation.",
+        "diagnosis": "Mock surgery.",
+        "viva_pearl": "Also used to prepare the occlusal splint (p478)."
     },
 ]
 
@@ -3667,6 +3764,38 @@ COMPARISON_PAIRS = [
                 "Late",
                 "After completion of dentition",
                 "More muscle mass"
+            ]
+        ]
+    },
+    {
+        "id": "comp_corticotomy_pericision",
+        "title": "Corticotomy versus Pericision (OAS p472)",
+        "table": [
+            [
+                "Corticotomy",
+                "Cuts interdental bone",
+                "Hastens tooth movement"
+            ],
+            [
+                "Pericision",
+                "Cuts supra-crestal fibres",
+                "Prevents relapse of rotations"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pre_post_surgical",
+        "title": "Pre-Surgical versus Post-Surgical Orthodontics (OAS p474, p478)",
+        "table": [
+            [
+                "Pre-surgical",
+                "Alignment, co-ordination, decompensation",
+                "Never more than one year"
+            ],
+            [
+                "Post-surgical",
+                "Occlusal detailing, root paralleling",
+                "4-6 months"
             ]
         ]
     },

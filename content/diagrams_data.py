@@ -2626,6 +2626,71 @@ def _svg_ch36_stages():
     return "".join(parts)
 
 
+def _svg_ch37_minor():
+    root = '<path d="M{a} 118 Q{b} 96 {c} 118 L{d} 196 Q{b} 244 {e} 196 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>'
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "MINOR SURGICAL ORTHODONTIC PROCEDURES (OAS p467-472)"),
+             _panel(24, 48, 252, 268, "UNCOVERING AN IMPACTED CANINE"), _panel(284, 48, 252, 268, "CORTICOTOMY"), _panel(544, 48, 252, 268, "PERICISION")]
+    # impacted canine
+    parts.append('<path d="M36 100 L264 100 L264 196 Q150 206 36 196 Z" fill="#101a33" stroke="#64748b" stroke-width="1.2"/>')
+    for xx, w in ((40, 34), (76, 32), (186, 34), (222, 36)):
+        parts.append(f'<path d="M{xx + 5} 204 L{xx + w / 2} 118 L{xx + w - 5} 204 Z" fill="#13223e" stroke="#94a3b8" stroke-width="1.2"/>' + _front_crown(xx, 206, w, 40))
+        parts.append(f'<rect x="{xx + w / 2 - 6}" y="222" width="12" height="10" rx="2" fill="#94a3b8"/>')
+    parts.append('<line x1="34" y1="227" x2="266" y2="227" stroke="#94a3b8" stroke-width="2"/>')
+    parts.append('<g transform="rotate(-14 146 150)"><path d="M136 158 L146 84 L156 158 Z" fill="#2e1065" stroke="#fbbf24" stroke-width="1.6"/><path d="M130 160 Q146 148 162 160 L160 184 L146 200 L132 184 Z" fill="#2e1065" stroke="#fbbf24" stroke-width="1.6"/></g>')
+    parts.append('<circle cx="150" cy="178" r="5" fill="#34d399"/><path d="M150 182 L147 227" stroke="#34d399" stroke-width="2" stroke-dasharray="4,2"/>')
+    parts.append(_lines(150, 266, ["Bone removed to the maximum height of", "contour; button and ligature wire (green)", "tightened at regular intervals"], anchor="middle", size=10.2, step=15))
+    # corticotomy
+    for k in range(4):
+        x = 308 + k * 54
+        parts.append(root.format(a=x + 6, b=x + 21, c=x + 36, d=x + 40, e=x + 2))
+    for k in range(3):
+        parts.append(f'<line x1="{356 + k * 54}" y1="92" x2="{356 + k * 54}" y2="182" stroke="#fb7185" stroke-width="2.6" stroke-dasharray="6,3"/>')
+    parts.append('<line x1="306" y1="92" x2="514" y2="92" stroke="#fb7185" stroke-width="2.6" stroke-dasharray="6,3"/>')
+    parts.append(_lines(410, 256, ["Interdental cuts parallel to the long axes,", "joined by a horizontal cut above the apices", "Do not totally separate the units"], anchor="middle", size=10.2, step=15))
+    # pericision
+    parts.append('<path d="M650 84 Q672 74 694 84 L700 132 L686 240 Q672 252 658 240 L644 132 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.7"/>')
+    parts.append('<path d="M570 240 L570 176 Q610 168 644 174 L656 240 Z" fill="#101a33" stroke="#94a3b8" stroke-width="1.4"/><path d="M774 240 L774 176 Q734 168 700 174 L688 240 Z" fill="#101a33" stroke="#94a3b8" stroke-width="1.4"/>')
+    parts.append('<path d="M570 160 Q620 152 640 126 L646 172 Q610 164 570 172 Z" fill="#fda4af" opacity="0.55"/><path d="M774 160 Q724 152 704 126 L698 172 Q734 164 774 172 Z" fill="#fda4af" opacity="0.55"/>')
+    parts.append('<path d="M712 74 L722 78 L701 190 L696 188 Z" fill="#cbd5e1" stroke="#7dd3fc" stroke-width="1.2"/>')
+    parts.append('<path d="M712 174 L742 174 M712 190 L742 190" stroke="#fbbf24" stroke-width="1.5"/><text x="748" y="198" fill="#fbbf24" font-size="10.5">2 mm</text><text x="578" y="206" fill="#94a3b8" font-size="10">Bone</text><text x="730" y="92" fill="#7dd3fc" font-size="10">Scalpel</text>')
+    parts.append(_lines(670, 268, ["Through the sulcus, 2 mm apical to the crest", "Cuts trans-septal and alveolar crestal fibres", "after correction of rotations"], anchor="middle", size=10.2, step=15))
+    parts.append(_card(24, 328, 252, 174, "IMPACTED TOOTH: 5 STEPS", ["1. Location: tube shift or right angle", "2. Favourable: apex near normal", "3. Space: remove deciduous canine", "4. Excise soft tissue and bone", "5. Attachment: crown with hook,", "celluloid crown, bracket or button"], step=20))
+    parts.append(_card(284, 328, 252, 174, "FRENECTOMY", ["Thick, fleshy, fibrous frenum", "Excise totally to the bone level", "Remove palatal fibrous tissue", "Clear the inter-maxillary suture", "Undermine the lip mucosa", "After closure: less scar risk"], step=20))
+    parts.append(_card(544, 328, 252, 174, "MAJOR PROCEDURES", ["Orthognathic surgery", "Cosmetic surgery", "Cleft lip and palate corrections", "Surgical assisted rapid", "maxillary expansion"], step=22))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch37_orthognathic():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "ORTHOGNATHIC SURGERY: STEPS AND PROCEDURES (OAS p472-478)")]
+    steps = (["1. Diagnosis"], ["2. Pre-surgical", "Never over 1 year"], ["3. Mock surgery", "Occlusal splint"], ["4. Surgery", "Fixation 6-8 weeks"], ["5. Post-surgical", "4-6 months"])
+    for i, t in enumerate(steps):
+        x = 24 + i * 157
+        parts.append(_flow_box(x, 46, 142, 40, t, fill="#2e1065", colour="#ddd6fe", size=10.6))
+        if i < 4:
+            parts.append(_arrow(x + 143, 66, x + 156, 66))
+    cut = 'fill="none" stroke="#fb7185" stroke-width="2.6" stroke-dasharray="6,3"'
+    cells = (("SAGITTAL SPLIT: SET BACK", f'<path d="M18 48 L36 66 L44 84" {cut}/>', (98, 88, 66, 88), ["Mandibular prognathism"]),
+             ("SAGITTAL SPLIT: ADVANCE", f'<path d="M18 48 L36 66 L44 84" {cut}/>', (62, 88, 94, 88), ["Mandibular retrognathism"]),
+             ("LE FORT I: ADVANCE", f'<path d="M28 36 L98 36" {cut}/>', (58, 46, 90, 46), ["Maxillary hypoplasia"]),
+             ("LE FORT I: IMPACT", f'<path d="M28 36 L98 36" {cut}/>', (70, 54, 70, 24), ["Vertical maxillary excess"]),
+             ("ANTERIOR SEGMENTAL", f'<path d="M68 28 L68 58 M68 64 L68 86 L98 86" {cut}/>', (96, 47, 74, 47), ["Maxillary or bimaxillary protrusion"]),
+             ("GENIOPLASTY", f'<path d="M66 100 L98 84" {cut}/>', (82, 101, 112, 101), ["Horizontal chin deficiency"]),
+             ("OPEN BITE, CLASS III", f'<path d="M18 48 L36 66 L44 84" {cut}/>', (92, 94, 66, 72), ["Body moved up and back"]),
+             ("DEEP BITE", f'<path d="M66 64 L66 84 L98 84" {cut}/>', (78, 68, 96, 82), ["Lower segment down, forward"]))
+    for i, (t, d, ar, rows) in enumerate(cells):
+        x, y = 24 + (i % 4) * 196, 98 + (i // 4) * 160
+        parts.append(_panel(x, y, 184, 152, t))
+        parts.append(_jaw_profile(x + 34, y + 26) + f'<g transform="translate({x + 34},{y + 26})">' + d + _arrow(*ar) + '</g>')
+        parts.append(_lines(x + 92, y + (136 if len(rows) > 1 else 144), rows, anchor="middle", size=9.8, step=11))
+    parts.append(_card(24, 420, 378, 84, "PRE-SURGICAL ORTHODONTICS", ["Align teeth; co-ordinate the arches; correct incisor inclination", "Decompensate: teeth back over their supporting bone", "Not meant to make the occlusion ideal"], step=17))
+    parts.append(_card(418, 420, 378, 84, "RECORDS", ["Burstone and quadrilateral analyses; frontal cephalogram", "Periapical, panoramic, submento-vertex views", "Study models, TMJ, medical and psychological evaluation"], step=17))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2780,6 +2845,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch36_classification()
     if "corr_ch36_cleft_management" in ch_id:
         return _svg_ch36_stages()
+    if "surg_ch37_minor_procedures" in ch_id:
+        return _svg_ch37_minor()
+    if "surg_ch37_orthognathic_surgery" in ch_id:
+        return _svg_ch37_orthognathic()
     return ""
 
 
@@ -3087,7 +3156,15 @@ LAYMAN_ANALOGIES = {
     "corr_ch36_cleft_management": {
         "title": "A Relay Team",
         "analogy": "Cleft care is a relay from birth to adulthood. Each runner (surgeon, orthodontist, speech pathologist and others) must take the baton at the right time: feeding plate first, lip, palate, crossbite, then final alignment. The finishing line needs lifelong guarding because scar tissue keeps pulling."
-    }
+    },
+    "surg_ch37_minor_procedures": {
+        "title": "Clearing the Road for the Tooth",
+        "analogy": "Minor surgery is road work done for traffic. Extractions remove a parked car, exposure of a canine opens a blocked lane, frenectomy takes away a rope tied across the road, corticotomy loosens the surface so that traffic moves faster, and pericision cuts the elastic cord that would pull the car back."
+    },
+    "surg_ch37_orthognathic_surgery": {
+        "title": "Moving the Shelf, Not the Books",
+        "analogy": "When the shelves (jaws) are fixed at the wrong level, sliding the books (teeth) only hides the fault. First stand the books upright on their own shelf (decompensation), rehearse the move on a model (mock surgery), then cut and refix the shelf itself and tidy the books at the end."
+    },
 }
 
 FLASHCARDS = {
@@ -3621,5 +3698,19 @@ FLASHCARDS = {
         {"q": "Aim of presurgical orthopaedics?", "a": "Upper arch form that conforms to the lower arch (p463)."},
         {"q": "Stage three work?", "a": "Anterior and buccal crossbite correction in the mixed dentition (p466)."},
         {"q": "Reasons for long term retention?", "a": "Inadequate bone, missing teeth, stretched scar tissue (p466)."}
+    ],
+    "surg_ch37_minor_procedures": [
+        {"q": "Most commonly impacted tooth?", "a": "Maxillary permanent canine (p468)."},
+        {"q": "When is an impacted canine favourable?", "a": "When its apex is close to its normal position (p469)."},
+        {"q": "Limit of bone removal?", "a": "Maximum height of contour (p470)."},
+        {"q": "Depth of pericision?", "a": "2 mm apical to the alveolar crest (p472)."},
+        {"q": "Indication for corticotomy?", "a": "Dental proclination with spacing (p472)."}
+    ],
+    "surg_ch37_orthognathic_surgery": [
+        {"q": "Five steps of orthognathic surgery?", "a": "Diagnosis, pre-surgical orthodontics, mock surgery, surgery and stabilization, post-surgical orthodontics (p473)."},
+        {"q": "What is decompensation?", "a": "Positioning the teeth correctly over their supporting bone before surgery (p474)."},
+        {"q": "Duration of intermaxillary fixation?", "a": "6-8 weeks (p478)."},
+        {"q": "Vertical maxillary excess?", "a": "Le Fort I osteotomy with impaction (p475)."},
+        {"q": "Mandibular retrognathism?", "a": "Sagittal split osteotomy with advancement (p475)."}
     ],
 }

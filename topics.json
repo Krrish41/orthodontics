@@ -1444,18 +1444,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 32,
-    "readingTime": "32 min read",
+    "id": "minor-surgical-orthodontic-procedures-and-the-impacted-canine",
+    "title": "Minor Surgical Orthodontic Procedures and the Impacted Canine",
+    "category": "Surgical Orthodontics and Retention",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 77,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/minor-surgical-orthodontic-procedures-and-the-impacted-canine",
+    "order": 77,
+    "tags": [
+      "Surgical Orthodontics and Retention",
+      "ortho",
+      "minor-surgical-orthodontic-procedures-and-the-impacted-canine"
+    ]
+  },
+  {
+    "id": "orthognathic-surgery-etiology-planning-pre-surgical-orthodontics-and-procedures",
+    "title": "Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures",
+    "category": "Surgical Orthodontics and Retention",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 78,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/orthognathic-surgery-etiology-planning-pre-surgical-orthodontics-and-procedures",
+    "order": 78,
+    "tags": [
+      "Surgical Orthodontics and Retention",
+      "ortho",
+      "orthognathic-surgery-etiology-planning-pre-surgical-orthodontics-and-procedures"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 33,
+    "readingTime": "33 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 79,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 77,
+    "order": 79,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

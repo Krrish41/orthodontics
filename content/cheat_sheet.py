@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapter 37.
 """
 
 CHAPTERS = [
@@ -530,6 +530,21 @@ CHAPTERS = [
 | Stages | Birth-18 months; to 5 years; 6-11 years; 12-18 years | p463 |
 | Lip / palate closure | Within 45 days or rule of ten / 12-24 months | p464 |
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |"""
+            },
+            {
+                "title": "31. Surgical Orthodontics (Chapter 37)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Minor procedures | Extractions, uncovering, frenectomy, pericision, transplantation, corticotomy | p468 |
+| Major procedures | Orthognathic, cosmetic, cleft corrections, surgical assisted RME | p468 |
+| Commonest impacted tooth | Maxillary permanent canine; favourable if the apex is near normal | p468-469 |
+| Exposure | Bone removed up to the maximum height of contour | p470 |
+| Pericision | 2 mm apical to the alveolar crest; after rotations | p472 |
+| Orthognathic steps | Diagnosis, pre-surgical, mock surgery, surgery, post-surgical | p473 |
+| Pre-surgical orthodontics | Never more than one year | p478 |
+| Intermaxillary fixation / post-surgical phase | 6-8 weeks / 4-6 months | p478 |
+| Mandibular prognathism / retrognathism | Sagittal split set back or sub condylar / sagittal split advancement | p475 |
+| Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |"""
             }
         ],
         "comparisons": [],
