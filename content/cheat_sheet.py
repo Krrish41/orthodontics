@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-29.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-30.
 """
 
 CHAPTERS = [
@@ -430,6 +430,22 @@ CHAPTERS = [
 | Upper-only / lower-only extraction | Class II molar / Class III molar; canine Class I in both | p399 |
 | Anchorage demand | Number, type of teeth, type of movement, duration | p399-401 |
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |"""
+            },
+            {
+                "title": "24. Common Malocclusions (Chapter 30)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Midline diastema: causes | Transient, tooth-arch discrepancy, frenum, habits, midline pathology, iatrogenic, racial | p403-404 |
+| Blanch test | Lip pulled out; incisive papilla blanches: thick frenum | p404-406 |
+| Phases of treatment | Removal of cause, active treatment, retention | p406 |
+| Split labial bow | 0.7 mm hard stainless steel, to the distal of the opposite central | p406 |
+| M spring | Three helices; activated by closing them | p407 |
+| Retainer | Lingual bonded | p407 |
+| Spacing | Oligodontia, microdontia, peg laterals, habits, macroglossia, pathology, tooth loss | p409 |
+| Crowding | 1 mm of space per mm; loops or nickel-titanium wires | p411-412 |
+| Rotations | Anterior: need space; posterior: give space | p412 |
+| Derotation | Z spring; wedge; resilient wire; elastic thread; couple; derotation spring | p414 |
+| Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |"""
             }
         ],
         "comparisons": [],

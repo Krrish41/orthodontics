@@ -2241,6 +2241,76 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "corr_ch30_midline_diastema": {
+        "title": "Midline Diastema Cause Explorer (OAS p403-406)",
+        "types": [
+            {
+                "name": "Transient",
+                "badge": "Self-correcting",
+                "hemodynamics": "Deciduous Spacing | Ugly Duckling Stage",
+                "summary": "Erupting canines push the lateral incisor roots mesially; the space closes when the canines erupt."
+            },
+            {
+                "name": "Tooth Material - Arch Length",
+                "badge": "Excess Arch",
+                "hemodynamics": "Missing Teeth | Microdontia | Macrognathia",
+                "summary": "Arch length exceeds tooth material; also extraction with drifting of adjacent teeth. Shown by model analysis."
+            },
+            {
+                "name": "Thick Labial Frenum",
+                "badge": "Blanch Test Positive",
+                "hemodynamics": "Notched Interdental Bone",
+                "summary": "Fibrous tissue between the centrals prevents approximation. Frenectomy."
+            },
+            {
+                "name": "Pressure Habits",
+                "badge": "Habit Breaker",
+                "hemodynamics": "Thumb Sucking | Tongue Thrusting",
+                "summary": "Usually with proclination and generalized anterior spacing."
+            },
+            {
+                "name": "Midline Pathology",
+                "badge": "Radiograph",
+                "hemodynamics": "Cyst | Tumor | Odontome | Mesiodens",
+                "summary": "Treat the pathology; extract an unerupted mesiodens."
+            },
+            {
+                "name": "Iatrogenic and Racial",
+                "badge": "RME Sign",
+                "hemodynamics": "Intermaxillary Suture Opening | Negroid Race",
+                "summary": "Diastema during rapid maxillary expansion shows opening of the intermaxillary suture. Racial and familial tendency exists."
+            }
+        ]
+    },
+    "corr_ch30_spacing_crowding_rotations": {
+        "title": "Spacing, Crowding and Rotation Explorer (OAS p409-414)",
+        "types": [
+            {
+                "name": "Spacing",
+                "badge": "Excess Arch Length",
+                "hemodynamics": "Elastic Chain | Crown | Prosthesis",
+                "summary": "Remove the cause; labial bow with proclination; fixed appliance for generalized spacing; crown or prosthesis for small or missing laterals."
+            },
+            {
+                "name": "Crowding",
+                "badge": "Deficient Arch Length",
+                "hemodynamics": "1 mm per mm of Crowding",
+                "summary": "Gain space first, then align with removable springs or fixed multilooped or nickel-titanium wires."
+            },
+            {
+                "name": "Anterior Rotation",
+                "badge": "Needs Space",
+                "hemodynamics": "Z Spring if Mild",
+                "summary": "Rotated anteriors occupy less space, so derotation needs additional space."
+            },
+            {
+                "name": "Posterior Rotation",
+                "badge": "Gives Space",
+                "hemodynamics": "Couple | Elastic Thread",
+                "summary": "Rotated posteriors occupy more space, so derotation gains space."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2551,6 +2621,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Upper premolar missing on each side, lower arch complete.",
         "diagnosis": "Class II treated with upper-only extraction.",
         "viva_pearl": "Lower-only extraction in Class III gives a Class III molar and Class I canine (p399)."
+    },
+    {
+        "id": "spot_ch30_blanch_test",
+        "title": "Upper Lip Pulled Outwards, Papilla Turns White",
+        "clue": "Blanching palatal to the central incisors in a patient with a midline gap.",
+        "diagnosis": "Positive blanch test: thick fleshy labial frenum.",
+        "viva_pearl": "The radiograph shows notching of the interdental bone; treat by frenectomy (p404-406)."
+    },
+    {
+        "id": "spot_ch30_split_labial_bow",
+        "title": "Two Half Bows Crossing the Midline",
+        "clue": "Each wire ends at the distal aspect of the opposite central incisor.",
+        "diagnosis": "Split labial bow for midline diastema.",
+        "viva_pearl": "0.7 mm hard stainless steel wire (p406)."
+    },
+    {
+        "id": "spot_ch30_m_spring",
+        "title": "M Shaped Wire With Three Helices",
+        "clue": "The two legs sit in the central incisor brackets.",
+        "diagnosis": "M spring for midline diastema.",
+        "viva_pearl": "Activated by closing the helices (p407)."
+    },
+    {
+        "id": "spot_ch30_rotation_wedge",
+        "title": "Elastomeric Wedge Between Wire and Rotated Tooth",
+        "clue": "Placed on one side of the bracket.",
+        "diagnosis": "Rotation wedge.",
+        "viva_pearl": "Other methods: resilient wire, elastic thread, couple, derotation spring in a vertical slot (p414)."
     },
 ]
 
@@ -2926,6 +3024,38 @@ COMPARISON_PAIRS = [
                 "Lower only",
                 "Class III cases",
                 "Molar Class III, canine Class I"
+            ]
+        ]
+    },
+    {
+        "id": "comp_spacing_crowding",
+        "title": "Spacing versus Crowding (OAS p409-412)",
+        "table": [
+            [
+                "Spacing",
+                "Arch length exceeds tooth material",
+                "Elastic chain or thread"
+            ],
+            [
+                "Crowding",
+                "Tooth material exceeds arch length",
+                "Gain space, then align"
+            ]
+        ]
+    },
+    {
+        "id": "comp_anterior_posterior_rotation",
+        "title": "Anterior versus Posterior Rotation (OAS p412)",
+        "table": [
+            [
+                "Anterior",
+                "Occupies less space",
+                "Derotation needs space"
+            ],
+            [
+                "Posterior",
+                "Occupies more space",
+                "Derotation gains space"
             ]
         ]
     },

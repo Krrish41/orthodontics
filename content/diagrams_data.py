@@ -2275,6 +2275,81 @@ def _svg_ch29_extraction():
     return "".join(parts)
 
 
+def _front_crown(x, y, w, h, rot=0, colour="#e2e8f0"):
+    """Upper anterior crown from the front, hanging down from (x, y)."""
+    return (f'<path d="M{x + 3} {y + 4} Q{x + w / 2} {y - 8} {x + w - 3} {y + 4} L{x + w} {y + h - 4} Q{x + w / 2} {y + h + 3} {x} {y + h - 4} Z" fill="#13223e" stroke="{colour}" stroke-width="1.5" transform="rotate({rot} {x + w / 2} {y})"/>')
+
+
+def _svg_ch30_diastema():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "MIDLINE DIASTEMA: UGLY DUCKLING STAGE &amp; CLOSURE (OAS p403-407)"),
+             _panel(24, 48, 378, 222, "UGLY DUCKLING STAGE")]
+    for sx in (1, -1):
+        g = f'<g transform="translate(213,0) scale({sx},1)">'
+        g += '<g transform="rotate(-9 32 160)"><path d="M18 164 L24 104 Q30 92 36 104 L46 164 L48 214 Q32 220 16 214 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/></g>'
+        g += '<g transform="rotate(-16 76 160)"><path d="M62 166 L68 110 Q73 98 78 110 L88 166 L89 208 Q76 213 62 208 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/></g>'
+        g += '<g transform="rotate(12 112 100)"><path d="M100 104 Q112 140 124 104 L118 78 L106 78 Z" fill="#2e1065" stroke="#fbbf24" stroke-width="1.5"/></g>'
+        g += _arrow(98, 122, 74, 122, colour="#fb7185") + '</g>'
+        parts.append(g)
+    parts.append(_lines(213, 246, ["Canines (yellow) push the lateral roots mesially; central crowns diverge", "Closes by itself when the canines erupt"], anchor="middle", size=10.4, step=15))
+    parts.append(_card(418, 48, 378, 222, "THREE PHASES", ["1. REMOVAL OF CAUSE", "Habit breaker, frenectomy, extraction of mesiodens", "", "2. ACTIVE TREATMENT", "Removable: finger springs, split labial bow", "Fixed: elastics, chain, closed coil spring, M spring", "", "3. RETENTION, long term", "Lingual bonded retainer; banded or Hawley's retainer", "Blanch test and notched bone: thick frenum"], step=18, size=10.6))
+    for i, t in enumerate(("FINGER SPRINGS", "SPLIT LABIAL BOW", "ELASTIC OR COIL SPRING", "M SPRING")):
+        x = 24 + i * 196
+        c = x + 92
+        parts.append(_panel(x, 284, 184, 220, t))
+        for k, (dx, w, h) in enumerate(((9, 32, 52), (43, 25, 44), (70, 21, 46))):
+            for xx in (c + dx, c - dx - w):
+                parts.append(_front_crown(xx, 366, w, h))
+        if i == 0:
+            for sgn in (1, -1):
+                parts.append(f'<circle cx="{c + sgn * 52}" cy="336" r="6" fill="none" stroke="#f59e0b" stroke-width="2"/><path d="M{c + sgn * 58} 338 L{c + sgn * 42} 404 M{c + sgn * 46} 334 L{c + sgn * 30} 324" fill="none" stroke="#f59e0b" stroke-width="2"/>')
+                parts.append(_arrow(c + sgn * 36, 392, c + sgn * 14, 392))
+        elif i == 1:
+            parts.append(f'<path d="M{c + 78} 340 L{c + 66} 340 L{c + 66} 384 L{c - 41} 384 L{c - 41} 396" fill="none" stroke="#f59e0b" stroke-width="2"/><path d="M{c - 78} 336 L{c - 66} 336 L{c - 66} 392 L{c + 41} 392 L{c + 41} 402" fill="none" stroke="#7dd3fc" stroke-width="2"/>')
+        else:
+            parts.append(f'<line x1="{c - 90}" y1="390" x2="{c + 90}" y2="390" stroke="#94a3b8" stroke-width="1.6"/>')
+            for dx in (25, 55, 80, -25, -55, -80):
+                parts.append(f'<rect x="{c + dx - 5}" y="385" width="10" height="10" rx="2" fill="#94a3b8"/>')
+            if i == 2:
+                z = " ".join(f"L{c - 18 + j * 4} {386 if j % 2 else 394}" for j in range(1, 10))
+                parts.append(f'<path d="M{c - 20} 390 {z} L{c + 20} 390" fill="none" stroke="#34d399" stroke-width="2.2"/>')
+            else:
+                parts.append(f'<path d="M{c - 25} 388 L{c - 14} 344 L{c} 368 L{c + 14} 344 L{c + 25} 388" fill="none" stroke="#f59e0b" stroke-width="2.2"/>' + "".join(f'<circle cx="{a}" cy="{b}" r="4.5" fill="#0b1329" stroke="#f59e0b" stroke-width="2"/>' for a, b in ((c - 14, 342), (c, 370), (c + 14, 342))))
+        parts.append(_lines(c, 446, [["Placed distal to", "the central incisors"], ["0.7 mm hard steel wire;", "each half reaches the distal of", "the opposite central incisor"], ["Stretched between the", "central incisors"], ["Three helices; activate by", "closing the helices"]][i], anchor="middle", size=10.2, step=17))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch30_rotations():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             _title(820, "SPACING, CROWDING AND DEROTATION (OAS p409-414)")]
+    tooth = '<ellipse cx="{x}" cy="{y}" rx="17" ry="25" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6" transform="rotate({r} {x} {y})"/>'
+    for i, t in enumerate(("A. ROTATION WEDGE", "B. RESILIENT WIRE", "C. ELASTIC THREAD", "D. COUPLE")):
+        x = 24 + i * 196
+        c = x + 92
+        parts.append(_panel(x, 48, 184, 210, t))
+        parts.append(tooth.format(x=c - 50, y=140, r=0) + tooth.format(x=c + 50, y=140, r=0) + tooth.format(x=c, y=142, r=32))
+        parts.append(f'<line x1="{c - 84}" y1="104" x2="{c + 84}" y2="104" stroke="#94a3b8" stroke-width="2.2"/>' if i != 1 else f'<path d="M{c - 84} 104 L{c - 44} 104 Q{c - 16} 106 {c + 6} 116 Q{c + 20} 120 {c + 34} 106 L{c + 84} 104" fill="none" stroke="#34d399" stroke-width="2.4"/>')
+        for bx, by, r in ((c - 50, 110, 0), (c + 50, 110, 0), (c + 12, 119, 32)):
+            parts.append(f'<rect x="{bx - 7}" y="{by - 4}" width="14" height="8" rx="2" fill="#94a3b8" transform="rotate({r} {bx} {by})"/>')
+        if i == 0:
+            parts.append(f'<path d="M{c + 16} 106 L{c + 30} 106 L{c + 24} 124 Z" fill="#f59e0b"/>')
+        if i in (2, 3):
+            parts.append(f'<circle cx="{c - 13}" cy="165" r="4" fill="#fb7185"/>')
+        if i == 2:
+            parts.append(f'<path d="M{c - 13} 165 Q{c - 36} 146 {c - 22} 104" fill="none" stroke="#fb7185" stroke-width="2.4"/>')
+        if i == 3:
+            parts.append(f'<path d="M{c - 13} 165 L{c - 50} 168" stroke="#fb7185" stroke-width="2.4" fill="none"/><path d="M{c + 12} 117 L{c + 50} 109" stroke="#fb7185" stroke-width="2.4" fill="none"/>')
+        parts.append(f'<path d="M{c + 21} 162 A28 28 0 0 1 {c + 2} 176" fill="none" stroke="#34d399" stroke-width="2"/><path d="M{c - 5} 176 L{c + 4} 171 L{c + 5} 181 Z" fill="#34d399"/>' if i < 0 else "")
+        parts.append(_lines(c, 206, [["Wedged between the arch", "wire and the tooth"], ["Nickel titanium wire", "engaged in the slot;", "mild rotations"], ["From the lingual attachment", "around the tooth to the", "arch wire buccally"], ["Threads pull both", "buccally and lingually"]][i], anchor="middle", size=10.2, step=16))
+    parts.append(_card(24, 272, 252, 128, "SPACING", ["Arch length exceeds tooth material", "Remove the cause", "Labial bow; elastic chain or thread", "Peg lateral: regain space, then crown", "Missing lateral: consolidate, prosthesis"]))
+    parts.append(_card(284, 272, 252, 128, "CROWDING", ["Tooth material exceeds arch length", "1 mm of space for every 1 mm", "Gain space first", "Multilooped archwires or", "nickel-titanium wires"]))
+    parts.append(_card(544, 272, 252, 128, "ROTATIONS", ["Anterior: occupy less, need space", "Posterior: occupy more, give space", "Mild: Z spring with a labial bow", "Multiple: fixed appliance", "Vertical slot: derotation spring"]))
+    parts.append(_card(24, 414, 772, 66, "RETENTION OF ROTATIONS", ["Supra-alveolar and transeptal gingival fibres readapt very slowly: long term retention, with pericision", "(circumferential supracrestal fibrotomy) as an adjunct"], stroke="#f59e0b", colour="#fbbf24", size=10.6))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2407,6 +2482,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch29_incisors()
     if "corr_ch29_space_extraction_anchorage_retention" in ch_id:
         return _svg_ch29_extraction()
+    if "corr_ch30_midline_diastema" in ch_id:
+        return _svg_ch30_diastema()
+    if "corr_ch30_spacing_crowding_rotations" in ch_id:
+        return _svg_ch30_rotations()
     return ""
 
 
@@ -2670,6 +2749,14 @@ LAYMAN_ANALOGIES = {
     "corr_ch29_space_extraction_anchorage_retention": {
         "title": "Balancing a Budget",
         "analogy": "Space is money. Add up every expense (crowding, rotations, curve of Spee, retraction, molar correction), allow for leakage (anchorage loss of almost 40%), and only then decide where the income comes from: stripping, expansion, distalization or extraction."
+    },
+    "corr_ch30_midline_diastema": {
+        "title": "The Curtain That Will Not Stay Closed",
+        "analogy": "Pulling two curtains together is easy; if something thick sits between them, or a breeze keeps blowing, they drift apart again. A diastema closes quickly, but it stays closed only if the frenum, habit or hidden tooth is dealt with and the curtains are pinned with a bonded retainer."
+    },
+    "corr_ch30_spacing_crowding_rotations": {
+        "title": "Seats in a Row",
+        "analogy": "Spacing is a bench with too few people, crowding a bench with too many: you either fill the gaps or make room first. A person sitting sideways (a rotated front tooth) takes less bench, so turning them to face forward needs more room; a broad person sitting sideways (a rotated molar) takes more, so turning them frees some."
     }
 }
 
@@ -3127,5 +3214,19 @@ FLASHCARDS = {
         {"q": "Upper-only extraction: final relation?", "a": "Class II molar, Class I canine (p399)."},
         {"q": "Lower-only extraction: final relation?", "a": "Class III molar, Class I canine (p399)."},
         {"q": "Three relapse factors?", "a": "Stretched periodontal ligament, unstable occlusion, continued growth pattern (p402)."}
+    ],
+    "corr_ch30_midline_diastema": [
+        {"q": "Define midline diastema.", "a": "An anterior midline spacing between the two maxillary central incisors (p403)."},
+        {"q": "Blanch test positive means?", "a": "Thick and fleshy labial frenum (p404-406)."},
+        {"q": "Split labial bow wire?", "a": "0.7 mm hard stainless steel (p406)."},
+        {"q": "M spring activation?", "a": "Close the three helices (p407)."},
+        {"q": "Retainer of choice?", "a": "Lingual bonded retainer (p407)."}
+    ],
+    "corr_ch30_spacing_crowding_rotations": [
+        {"q": "Two types of rotation?", "a": "Mesio-lingual or disto-buccal; disto-lingual or mesio-buccal (p412)."},
+        {"q": "Rotated posterior tooth: space?", "a": "Occupies more; derotation gains space (p412)."},
+        {"q": "Fibres causing relapse of rotation?", "a": "Supra-alveolar and transeptal gingival fibres (p414)."},
+        {"q": "Pericision?", "a": "Circumferential supracrestal fibrotomy: gingival fibres incised to prevent relapse (p414)."},
+        {"q": "Best for generalized spacing?", "a": "Fixed appliance with elastic chain or thread (p410)."}
     ],
 }

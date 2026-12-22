@@ -1235,18 +1235,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 26,
-    "readingTime": "26 min read",
+    "id": "midline-diastema-causes-diagnosis-and-management",
+    "title": "Midline Diastema: Causes, Diagnosis and Management",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 66,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/midline-diastema-causes-diagnosis-and-management",
+    "order": 66,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "midline-diastema-causes-diagnosis-and-management"
+    ]
+  },
+  {
+    "id": "spacing-crowding-and-rotations-etiology-diagnosis-and-management",
+    "title": "Spacing, Crowding and Rotations: Etiology, Diagnosis and Management",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 67,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/spacing-crowding-and-rotations-etiology-diagnosis-and-management",
+    "order": 67,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "spacing-crowding-and-rotations-etiology-diagnosis-and-management"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 27,
+    "readingTime": "27 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 68,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 66,
+    "order": 68,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",
