@@ -2883,6 +2883,82 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "misc_ch40_basis_of_genetics": {
+        "title": "Chromosomal Disorders Explorer (OAS p506)",
+        "types": [
+            {
+                "name": "Polyploidy",
+                "badge": "Numerical",
+                "hemodynamics": "Full Extra Set",
+                "summary": "An additional full set of chromosomes."
+            },
+            {
+                "name": "Monosomy and Trisomy",
+                "badge": "Numerical",
+                "hemodynamics": "One Missing | One Added",
+                "summary": "Monosomy: one autosome missing. Trisomy: addition of a single chromosome."
+            },
+            {
+                "name": "Klinefelter's Syndrome",
+                "badge": "Male",
+                "hemodynamics": "Additional X",
+                "summary": "Sex chromosome abnormality with additional X chromosomes."
+            },
+            {
+                "name": "Turner's Syndrome",
+                "badge": "Female",
+                "hemodynamics": "One X Missing",
+                "summary": "Sex chromosome abnormality with one X chromosome missing."
+            },
+            {
+                "name": "Structural Disorders",
+                "badge": "3 Types",
+                "hemodynamics": "Translocation | Deletion | Ring",
+                "summary": "Exchange of segments, loss of a segment, or both deleted ends sticking together."
+            }
+        ]
+    },
+    "misc_ch40_genetics_in_orthodontics": {
+        "title": "Genetic Transmission and Study Explorer (OAS p505-508)",
+        "types": [
+            {
+                "name": "Repetitive",
+                "badge": "Pattern",
+                "hemodynamics": "Immediate Family",
+                "summary": "The same deviation recurs in the immediate family and its progenitors."
+            },
+            {
+                "name": "Discontinuous",
+                "badge": "Pattern",
+                "hemodynamics": "Skips Generations",
+                "summary": "The trait reappears over several generations but not continuously."
+            },
+            {
+                "name": "Variable",
+                "badge": "Pattern",
+                "hemodynamics": "Related Malocclusions",
+                "summary": "Different but related malocclusions in several generations."
+            },
+            {
+                "name": "Twin Studies",
+                "badge": "Method",
+                "hemodynamics": "Monozygotic | Dizygotic",
+                "summary": "Separate genetic from environmental influence."
+            },
+            {
+                "name": "Pedigree Studies",
+                "badge": "Most Common",
+                "hemodynamics": "Family Tree",
+                "summary": "Bimaxillary protrusion, missing teeth, high arched palate."
+            },
+            {
+                "name": "Inbreeding",
+                "badge": "Method",
+                "hemodynamics": "Marriages Within the Family",
+                "summary": "Shows dominant and recessive characteristics."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3382,6 +3458,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "The poured impression is inverted into it.",
         "diagnosis": "Rubber base former.",
         "viva_pearl": "The base sets for 30-60 minutes (p497)."
+    },
+    {
+        "id": "spot_ch40_ring_chromosome",
+        "title": "Chromosome in the Shape of a Ring",
+        "clue": "Both ends deleted, then joined.",
+        "diagnosis": "Ring chromosome.",
+        "viva_pearl": "A structural disorder (p506)."
+    },
+    {
+        "id": "spot_ch40_pedigree",
+        "title": "Family Tree With One Trait Marked",
+        "clue": "Affected members are followed through the generations.",
+        "diagnosis": "Pedigree study.",
+        "viva_pearl": "The most common of genetic studies (p508)."
     },
 ]
 
@@ -4093,6 +4183,38 @@ COMPARISON_PAIRS = [
                 "Single mix",
                 "Mixed to a stringy stage",
                 "Adapted with a moist finger"
+            ]
+        ]
+    },
+    {
+        "id": "comp_klinefelter_turner",
+        "title": "Klinefelter's versus Turner's Syndrome (OAS p506)",
+        "table": [
+            [
+                "Klinefelter's",
+                "Male",
+                "Additional X chromosomes"
+            ],
+            [
+                "Turner's",
+                "Female",
+                "One X chromosome missing"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mono_dizygotic",
+        "title": "Monozygotic versus Dizygotic Twins (OAS p507-508)",
+        "table": [
+            [
+                "Monozygotic",
+                "One fertilized ovum",
+                "Identical genes"
+            ],
+            [
+                "Dizygotic",
+                "Two ova, two sperms",
+                "Like siblings"
             ]
         ]
     },

@@ -1577,18 +1577,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 35,
-    "readingTime": "35 min read",
+    "id": "basis-of-genetics-genes-mutations-and-chromosomal-disorders",
+    "title": "Basis of Genetics: Genes, Mutations and Chromosomal Disorders",
+    "category": "Miscellaneous",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 84,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/basis-of-genetics-genes-mutations-and-chromosomal-disorders",
+    "order": 84,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "basis-of-genetics-genes-mutations-and-chromosomal-disorders"
+    ]
+  },
+  {
+    "id": "genetics-in-orthodontics-transmission-butler-s-field-theory-and-methods-of-study",
+    "title": "Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study",
+    "category": "Miscellaneous",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 85,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/genetics-in-orthodontics-transmission-butler-s-field-theory-and-methods-of-study",
+    "order": 85,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "genetics-in-orthodontics-transmission-butler-s-field-theory-and-methods-of-study"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 36,
+    "readingTime": "36 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 86,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 84,
+    "order": 86,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

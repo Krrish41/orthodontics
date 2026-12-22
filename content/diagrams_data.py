@@ -2857,6 +2857,84 @@ def _svg_ch39_acrylic():
     return "".join(parts)
 
 
+def _svg_ch40_basis():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             _title(820, "MOLECULAR BASIS OF INHERITANCE (OAS p504-506)"), _panel(24, 48, 252, 260, "DNA: A STEP LADDER"), _panel(284, 48, 512, 260, "SOLENOID MODEL: FOUR LEVELS OF COILING")]
+    cols = {"A": "#f59e0b", "T": "#34d399", "G": "#fb7185", "C": "#7dd3fc"}
+    for k, (a, b) in enumerate((("A", "T"), ("G", "C"), ("T", "A"), ("C", "G"))):
+        y = 96 + k * 38
+        parts.append(f'<rect x="72" y="{y}" width="22" height="18" rx="3" fill="#2e1065" stroke="#a78bfa" stroke-width="1.3"/><rect x="206" y="{y}" width="22" height="18" rx="3" fill="#2e1065" stroke="#a78bfa" stroke-width="1.3"/>')
+        parts.append(f'<rect x="96" y="{y + 1}" width="48" height="16" rx="3" fill="{cols[a]}"/><rect x="156" y="{y + 1}" width="48" height="16" rx="3" fill="{cols[b]}"/><path d="M146 {y + 9} L154 {y + 9}" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="2,2"/><text x="120" y="{y + 13}" fill="#0b1329" font-size="11" font-weight="700" text-anchor="middle">{a}</text><text x="180" y="{y + 13}" fill="#0b1329" font-size="11" font-weight="700" text-anchor="middle">{b}</text>')
+        if k < 3:
+            parts.append(f'<circle cx="83" cy="{y + 28}" r="7" fill="#64748b"/><circle cx="217" cy="{y + 28}" r="7" fill="#64748b"/>')
+    parts.append(_lines(150, 256, ["Purple: deoxyribose sugar. Grey: phosphate", "A adenine, T thymine, G guanine, C cytosine", "Dashed: weak hydrogen bond"], anchor="middle", size=9.8, step=15))
+    # four coiling levels
+    def wave(x0, y0, amp, n, w, ph):
+        p = f'M{x0} {y0} '
+        for j in range(n):
+            s = 1 if (j + ph) % 2 else -1
+            p += f'Q{x0 + (j + 0.5) * w} {y0 + s * amp} {x0 + (j + 1) * w} {y0} '
+        return p
+    parts.append(f'<path d="{wave(304, 150, 26, 5, 18, 0)}" fill="none" stroke="#a78bfa" stroke-width="2.4"/><path d="{wave(304, 150, 26, 5, 18, 1)}" fill="none" stroke="#34d399" stroke-width="2.4"/>')
+    for j in range(3):
+        cx = 440 + j * 34
+        parts.append(f'<circle cx="{cx}" cy="150" r="12" fill="#13223e" stroke="#fbbf24" stroke-width="1.6"/><path d="M{cx - 17} 158 Q{cx - 8} 132 {cx + 2} 150 Q{cx + 8} 168 {cx + 17} 142" fill="none" stroke="#a78bfa" stroke-width="2.2"/>')
+    for j in range(14):
+        parts.append(f'<circle cx="{566 + j * 6.4:.1f}" cy="{138 + (j % 3) * 12}" r="7" fill="#2e1065" stroke="#fbbf24" stroke-width="1.2"/>')
+    parts.append('<path d="M700 122 Q716 134 722 150 Q716 166 700 178 M756 122 Q738 134 734 150 Q738 166 756 178" fill="none" stroke="#a78bfa" stroke-width="13" stroke-linecap="round"/><ellipse cx="728" cy="150" rx="9" ry="7" fill="#fbbf24"/>')
+    for x in (400, 538, 668):
+        parts.append(_arrow(x, 150, x + 18, 150))
+    for x, t in ((349, ["Primary", "DNA duplex", "coils"]), (474, ["Secondary", "around histones:", "nucleosomes"]), (608, ["Tertiary", "chromatin", "fibres"]), (728, ["Quaternary", "chromatic loops:", "chromosome"])):
+        parts.append(_lines(x, 210, t, anchor="middle", size=10.4, step=16))
+    parts.append(_lines(540, 278, ["Gene = 300 to 1000 nucleotide pairs. DNA to mRNA: transcription. To protein: translation"], anchor="middle", size=10.4))
+    parts.append(_card(24, 322, 252, 160, "CHROMOSOMES IN MAN", ["46 = 23 pairs", "44 autosomes + 2 sex", "Male XY, female XX", "Gametes 23, haploid", "Tjio and Levan, 1956"], step=22))
+    parts.append(_card(284, 322, 252, 160, "NUMERICAL DISORDERS", ["Polyploidy: extra full set", "Monosomy: one autosome missing", "Trisomy: one chromosome added", "Klinefelter: male, additional X", "Turner: female, one X missing"], step=22))
+    parts.append('<rect x="544" y="322" width="252" height="160" rx="8" fill="#13223e" stroke="#8b5cf6" stroke-width="1.3"/><text x="670" y="342" fill="#c4b5fd" font-size="11.5" font-weight="700" text-anchor="middle">STRUCTURAL DISORDERS</text>')
+    parts.append('<rect x="566" y="360" width="12" height="44" rx="6" fill="#a78bfa"/><rect x="566" y="404" width="12" height="22" rx="6" fill="#34d399"/><rect x="590" y="372" width="12" height="32" rx="6" fill="#34d399"/><rect x="590" y="404" width="12" height="22" rx="6" fill="#a78bfa"/>')
+    parts.append('<rect x="654" y="360" width="12" height="40" rx="6" fill="#a78bfa"/><rect x="654" y="404" width="12" height="22" rx="6" fill="none" stroke="#fb7185" stroke-width="1.4" stroke-dasharray="3,2"/><circle cx="748" cy="394" r="22" fill="none" stroke="#a78bfa" stroke-width="10"/>')
+    for x, a in ((584, "Translocation"), (660, "Deletion"), (748, "Ring")):
+        parts.append(f'<text x="{x}" y="450" fill="#cbd5e1" font-size="10.4" text-anchor="middle">{a}</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch40_ortho():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             _title(820, "GENETICS IN ORTHODONTICS (OAS p505-508)")]
+    pats = (("REPETITIVE", [["a"], ["a", "n"], ["a", "a"]], ["Same deviation in the immediate", "family and its progenitors"]),
+            ("DISCONTINUOUS", [["a"], ["n", "n"], ["n", "a"]], ["Reappears over generations", "but not continuously"]),
+            ("VARIABLE", [["a"], ["b", "n"], ["n", "c"]], ["Different but related", "types of malocclusion"]))
+    fill = {"a": "#8b5cf6", "n": "#13223e", "b": "#f59e0b", "c": "#34d399"}
+    for i, (t, rows, cap) in enumerate(pats):
+        x = 24 + i * 260
+        c = x + 126
+        parts.append(_panel(x, 48, 252, 206, t))
+        parts.append(f'<path d="M{c} 98 L{c} 120 M{c - 40} 120 L{c + 40} 120 M{c - 40} 120 L{c - 40} 140 M{c + 40} 120 L{c + 40} 140 M{c - 40} 150 L{c - 40} 178 M{c + 40} 150 L{c + 40} 178" stroke="#64748b" stroke-width="1.6" fill="none"/>')
+        for r, row in enumerate(rows):
+            for k, v in enumerate(row):
+                xx = c if len(row) == 1 else c + (-40, 40)[k]
+                parts.append(f'<circle cx="{xx}" cy="{88 + r * 50}" r="12" fill="{fill[v]}" stroke="#e2e8f0" stroke-width="1.5"/>')
+        parts.append(_lines(c, 224, cap, anchor="middle", size=10.4, step=15))
+    parts.append(_panel(24, 266, 252, 216, "BUTLER'S FIELD THEORY"))
+    x = 40
+    for w, col, n in ((22, "#34d399", "1"), (18, "#34d399", "2"), (20, "#fbbf24", "3"), (22, "#a78bfa", "4"), (22, "#a78bfa", "5"), (34, "#a78bfa", "6"), (32, "#a78bfa", "7"), (30, "#a78bfa", "8")):
+        parts.append(f'<rect x="{x}" y="304" width="{w}" height="38" rx="6" fill="#13223e" stroke="{col}" stroke-width="2"/><text x="{x + w / 2}" y="328" fill="{col}" font-size="11" text-anchor="middle">{n}</text>')
+        x += w + 2.4
+    parts.append(_lines(61, 360, ["Incisor"], anchor="middle", size=9.8, colour="#34d399") + _lines(98, 374, ["Canine"], anchor="middle", size=9.8, colour="#fbbf24") + _lines(184, 360, ["Molar / premolar"], anchor="middle", size=9.8, colour="#a78bfa"))
+    parts.append(_arrow(44, 394, 256, 394, colour="#fb7185") + _lines(150, 414, ["Variability is stronger distally", "Example: lateral incisor varies", "more than the central"], anchor="middle", size=10.6, step=18))
+    parts.append(_panel(284, 266, 252, 216, "TWIN STUDIES"))
+    for c, mono in ((350, True), (470, False)):
+        if mono:
+            parts.append(f'<circle cx="{c}" cy="310" r="13" fill="#8b5cf6"/><path d="M{c - 4} 323 L{c - 18} 346 M{c + 4} 323 L{c + 18} 346" stroke="#64748b" stroke-width="1.6"/><circle cx="{c - 20}" cy="358" r="12" fill="#8b5cf6"/><circle cx="{c + 20}" cy="358" r="12" fill="#8b5cf6"/>')
+        else:
+            parts.append(f'<circle cx="{c - 20}" cy="310" r="13" fill="#8b5cf6"/><circle cx="{c + 20}" cy="310" r="13" fill="#34d399"/><path d="M{c - 20} 323 L{c - 20} 346 M{c + 20} 323 L{c + 20} 346" stroke="#64748b" stroke-width="1.6"/><circle cx="{c - 20}" cy="358" r="12" fill="#8b5cf6"/><circle cx="{c + 20}" cy="358" r="12" fill="#34d399"/>')
+        parts.append(_lines(c, 392, ["Monozygotic", "One ovum", "Identical genes"] if mono else ["Dizygotic", "Two ova, two sperms", "Like siblings"], anchor="middle", size=10.4, step=17))
+    parts.append(_lines(410, 458, ["Compare genes with environment"], anchor="middle", size=10.4))
+    parts.append(_card(544, 266, 252, 216, "OTHER METHODS AND RELAPSE", ["PEDIGREE: most common", "Trait along the family tree", "Bimaxillary protrusion, missing teeth,", "high arched palate", "", "INBREEDING: dominant or recessive", "", "RELAPSE: genetic expression may", "re-establish after treatment"], step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3025,6 +3103,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch39_models()
     if "misc_ch39_acrylization" in ch_id:
         return _svg_ch39_acrylic()
+    if "misc_ch40_basis_of_genetics" in ch_id:
+        return _svg_ch40_basis()
+    if "misc_ch40_genetics_in_orthodontics" in ch_id:
+        return _svg_ch40_ortho()
     return ""
 
 
@@ -3360,6 +3442,14 @@ LAYMAN_ANALOGIES = {
     "misc_ch39_acrylization": {
         "title": "Icing a Cake",
         "analogy": "Salt and pepper is dusting sugar and dripping water on it, part by part, so the thickness is uneven and bubbles stay inside. Single mix is making the icing in a bowl first and spreading it. A thermoplastic sheet is ready-rolled icing laid over the cake."
+    },
+    "misc_ch40_basis_of_genetics": {
+        "title": "The Recipe Library",
+        "analogy": "Chromosomes are shelves, genes are recipes and DNA is the alphabet they are written in. Transcription is copying one recipe onto a card (messenger RNA); translation is cooking the dish (protein). A mutation is a spelling mistake in the recipe; a numerical disorder is a missing or an extra shelf."
+    },
+    "misc_ch40_genetics_in_orthodontics": {
+        "title": "The Last Runner in Each Team",
+        "analogy": "In Butler's theory every group of teeth is a relay team. The first runner (central incisor, first molar) follows the plan closely; the farther back in the team, the less exact the instructions, so the last members vary most. The first molar is an extra example, not in the source."
     },
 }
 
@@ -3942,5 +4032,19 @@ FLASHCARDS = {
         {"q": "Disadvantages of salt and pepper?", "a": "Uneven thickness, time consuming, high risk of porosity (p502)."},
         {"q": "Pressure pot time?", "a": "Not less than 10 minutes (p502)."},
         {"q": "Thermoplastic sheet temperature?", "a": "220 degrees C (p502)."}
+    ],
+    "misc_ch40_basis_of_genetics": [
+        {"q": "Father of Modern Genetics?", "a": "Gregor Mendel (p504)."},
+        {"q": "Size of a gene?", "a": "300 to 1000 nucleotide pairs (p505)."},
+        {"q": "Chromosomes in man?", "a": "46: 44 autosomes and 2 sex chromosomes (p506)."},
+        {"q": "Turner's syndrome?", "a": "Female with one X chromosome missing (p506)."},
+        {"q": "Three structural disorders?", "a": "Translocation, deletion, ring chromosome (p506)."}
+    ],
+    "misc_ch40_genetics_in_orthodontics": [
+        {"q": "Three patterns of transmission?", "a": "Repetitive, discontinuous, variable (p505)."},
+        {"q": "Butler's field theory: which tooth of a field varies more?", "a": "The distal one, e.g. the lateral incisor (p507)."},
+        {"q": "Commonest genetic study?", "a": "Pedigree study (p508)."},
+        {"q": "Kussel, 1836?", "a": "Skeletal and dental malocclusion can be transmitted from one generation to another (p507)."},
+        {"q": "Monozygotic twins?", "a": "From a single fertilized ovum; identical genes (p507-508)."}
     ],
 }

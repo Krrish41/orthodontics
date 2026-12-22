@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapter 39.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapters 39-40.
 """
 
 CHAPTERS = [
@@ -576,6 +576,21 @@ CHAPTERS = [
 | Upper cast angles | Buccal 65, anterior 30 degrees; pointed front | p499 |
 | Self cure acrylic | Soak 10-15 min; pressure pot at least 10 min or hot water 20 min | p501-502 |
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |"""
+            },
+            {
+                "title": "34. Genetics in Orthodontics (Chapter 40)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Mendel / Adams | Father of Modern Genetics / founder of human genetics (1814) | p503-504 |
+| DNA / solenoid model | Watson and Crick 1953 / Finch and Klung | p504 |
+| Gene | 300 to 1000 nucleotide pairs | p505 |
+| Transmission | Repetitive, discontinuous, variable | p505 |
+| Chromosomes | 46; Tjio and Levan, Ford and Hamerton, 1956 | p506 |
+| Klinefelter's / Turner's | Male, additional X / female, one X missing | p506 |
+| Structural disorders | Translocation, deletion, ring | p506 |
+| Kussel, 1836 | Malocclusion can be inherited | p507 |
+| Butler's field theory | Variability greater distally; lateral more than central incisor | p507 |
+| Commonest genetic study | Pedigree | p508 |"""
             }
         ],
         "comparisons": [],
