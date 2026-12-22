@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11 onwards as added.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14.
 """
 
 CHAPTERS = [
@@ -41,7 +41,9 @@ CHAPTERS = [
             "Give the Tweed triangle norms. (Answer: FMPA 25, IMPA 90, FMIA 65 degrees [p176].)",
             "What is the cephalostat source to mid-sagittal plane distance? (Answer: 5 feet, 152.4 cm [p163].)",
             "Which Bjork stage heralds the pubertal peak? (Answer: Stage 5 - capping in MP3, thumb proximal phalanx and radius [p185].)",
-            "Fishman SMI 4? (Answer: Appearance of the adductor sesamoid of the thumb [p186].)"
+            "Fishman SMI 4? (Answer: Appearance of the adductor sesamoid of the thumb [p186].)",
+            "Bolton overall and anterior ratios? (Answer: 91.3% and 77.2% [p197].)",
+            "Pont's divisors for premolar and molar width? (Answer: 80 and 64 [p196].)"
         ],
         "sections": [
             {
@@ -156,6 +158,22 @@ CHAPTERS = [
 | Hagg and Taranger | Annual films 6-18 years; S, MP3, DP3, R | p186-189 |
 | Hassel and Farman | 6 stages: initiation 80-100%, acceleration 65-85%, transition 25-65%, deceleration 10-25%, maturation 5-10%, completion | p189-191 |
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |"""
+            },
+            {
+                "title": "8. Model Analysis (Chapter 14)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Carey | Lower cast; brass wire mesial 6 to mesial 6; tooth material 5 to 5 | p193 |
+| Carey inference | 0-2.5 mm stripping; 2.5-5 mm extract 5s; more than 5 mm extract 4s | p194 |
+| Ashley Howe | Arch width deficiency; TTM = 12 teeth; PMD = 4 buccal cusp tips | p194 |
+| PMBAW | Canine fossa to canine fossa, or 8 mm below papilla crest distal to canine | p195 |
+| PMBAW % | PMBAW x 100 / TTM; 37 or less extraction, 44 or more non-extraction, 37-44 borderline | p195 |
+| Pont (1909) | CPV = SI x 100 / 80; CMV = SI x 100 / 64 | p195-196 |
+| Linder Harth | CPV = SI x 100 / 85; CMV = SI x 100 / 64 | p196 |
+| Korkhaus | Inter-premolar midpoint to incisors: up = proclined, down = retroclined | p196 |
+| Bolton | Overall 91.3%; anterior 77.2% | p197 |
+| Moyers | Four lower incisors predict 3+4+5; 75% level reliable | p197-198 |
+| Radiographic | Y1 = X1 x Y2 / X2 | p198 |"""
             }
         ],
         "comparisons": [],

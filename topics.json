@@ -323,18 +323,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 8,
-    "readingTime": "8 min read",
+    "id": "model-analysis-carey-s-analysis-and-ashley-howe-s-analysis",
+    "title": "Model Analysis: Carey's Analysis and Ashley Howe's Analysis",
+    "category": "Diagnosis",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 18,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/model-analysis-carey-s-analysis-and-ashley-howe-s-analysis",
+    "order": 18,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "model-analysis-carey-s-analysis-and-ashley-howe-s-analysis"
+    ]
+  },
+  {
+    "id": "arch-width-analyses-pont-s-analysis-linder-harth-index-and-korkhaus-analysis",
+    "title": "Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis",
+    "category": "Diagnosis",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 19,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/arch-width-analyses-pont-s-analysis-linder-harth-index-and-korkhaus-analysis",
+    "order": 19,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "arch-width-analyses-pont-s-analysis-linder-harth-index-and-korkhaus-analysis"
+    ]
+  },
+  {
+    "id": "bolton-s-tooth-size-analysis-and-mixed-dentition-analysis-moyers-and-radiographic-method",
+    "title": "Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)",
+    "category": "Diagnosis",
+    "readMinutes": 13,
+    "readingTime": "13 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 20,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/bolton-s-tooth-size-analysis-and-mixed-dentition-analysis-moyers-and-radiographic-method",
+    "order": 20,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "bolton-s-tooth-size-analysis-and-mixed-dentition-analysis-moyers-and-radiographic-method"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 21,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 18,
+    "order": 21,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

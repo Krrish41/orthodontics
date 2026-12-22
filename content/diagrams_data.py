@@ -682,6 +682,100 @@ def _svg_ch13_cvmi():
     return "".join(parts)
 
 
+def _arch_teeth(cx, cy, rx, ry, upper=True):
+    """Positions of 14 teeth (7 per side, central to second molar) on a half-ellipse arch."""
+    import math
+    pts = []
+    for side in (-1, 1):
+        for k in range(7):
+            ang = math.radians(8 + k * 13.5)
+            x = cx + side * rx * math.sin(ang)
+            y = cy - ry * math.cos(ang) if upper else cy + ry * math.cos(ang)
+            pts.append((side, k, round(x, 1), round(y, 1)))
+    return pts
+
+
+def _arch_svg(cx, cy, rx, ry, upper=True):
+    out = []
+    for side, k, x, y in _arch_teeth(cx, cy, rx, ry, upper):
+        r = 9 if k < 3 else (11 if k < 5 else 14)
+        out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.3"/>')
+    return "".join(out)
+
+
+def _tooth_xy(cx, cy, rx, ry, side, k, upper=True):
+    for s, kk, x, y in _arch_teeth(cx, cy, rx, ry, upper):
+        if s == side and kk == k:
+            return x, y
+
+
+def _svg_ch14_carey_howe():
+    cx = 200
+    parts = [_SVG_OPEN.format(w=820, h=440), '<rect width="820" height="440" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">CAREY\'S BRASS WIRE &amp; ASHLEY HOWE\'S ARCH WIDTHS (OAS p193-195)</text>',
+             _panel(24, 48, 370, 374, "CAREY: LOWER ARCH (schematic)")]
+    parts.append(_arch_svg(cx, 110, 150, 230, upper=False))
+    pts = [(_tooth_xy(cx, 110, 150, 230, s, k, upper=False)) for s, k in [(-1, 5), (-1, 4), (-1, 3), (-1, 2), (-1, 1), (-1, 0), (1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (1, 5)]]
+    d = "M" + " L".join(f"{x} {y + 6}" for x, y in pts)
+    parts.append(f'<path d="{d}" fill="none" stroke="#f59e0b" stroke-width="2.5"/>')
+    parts.append(_lines(44, 388, ["Wire: mesial of 6 over premolar buccal cusps and incisors to opposite 6",
+                                  "Tooth material: 5 to 5  |  0-2.5 strip, 2.5-5 extract 5s, >5 extract 4s"], size=9.5, step=16))
+    parts.append(_panel(410, 48, 386, 374, "ASHLEY HOWE: UPPER ARCH"))
+    ucx, ucy = 603, 330
+    parts.append(_arch_svg(ucx, ucy, 150, 230, upper=True))
+    (x1, y1), (x2, y2) = _tooth_xy(ucx, ucy, 150, 230, -1, 3), _tooth_xy(ucx, ucy, 150, 230, 1, 3)
+    parts.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#10b981" stroke-width="2"/><text x="{ucx}" y="{y1 - 6}" fill="#34d399" font-size="10" text-anchor="middle">PMD (4 to 4 buccal cusp tips)</text>')
+    (x1, y1), (x2, y2) = _tooth_xy(ucx, ucy, 150, 230, -1, 3), _tooth_xy(ucx, ucy, 150, 230, 1, 3)
+    parts.append(f'<line x1="{x1 + 26}" y1="{y1 + 48}" x2="{x2 - 26}" y2="{y2 + 48}" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5,3"/><text x="{ucx}" y="{y1 + 66}" fill="#7dd3fc" font-size="10" text-anchor="middle">PMBAW (canine fossa to fossa, apical base)</text>')
+    parts.append(_lines(430, 376, ["PMBAW % = PMBAW x 100 / TTM (12 teeth)", "37 or less: extract | 44 or more: non-extraction",
+                                   "PMBAW &gt; PMD: expansion possible"], size=9.5, step=15))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch14_pont():
+    ucx, ucy = 300, 400
+    parts = [_SVG_OPEN.format(w=820, h=430), '<rect width="820" height="430" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">PONT\'S, LINDER HARTH &amp; KORKHAUS ARCH WIDTHS (OAS p195-196)</text>',
+             _panel(24, 48, 520, 364, "UPPER ARCH (schematic)"), _arch_svg(ucx, ucy, 190, 260, upper=True)]
+    (a, b), (c, d) = _tooth_xy(ucx, ucy, 190, 260, -1, 1), _tooth_xy(ucx, ucy, 190, 260, 1, 1)
+    parts.append(f'<path d="M{a - 10} {b - 20} Q{ucx} {b - 50} {c + 10} {d - 20}" fill="none" stroke="#f472b6" stroke-width="2"/><text x="{ucx}" y="{b - 52}" fill="#f9a8d4" font-size="10" text-anchor="middle">S.I. = 4 maxillary incisors</text>')
+    (a, b), (c, d) = _tooth_xy(ucx, ucy, 190, 260, -1, 3), _tooth_xy(ucx, ucy, 190, 260, 1, 3)
+    parts.append(f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="#10b981" stroke-width="2"/><text x="{ucx}" y="{b + 16}" fill="#34d399" font-size="10" text-anchor="middle">MPV: distal pits of 4s</text>')
+    parts.append(f'<line x1="{ucx}" y1="{b}" x2="{ucx}" y2="{_tooth_xy(ucx, ucy, 190, 260, 1, 0)[1]}" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4,3"/><text x="{ucx + 6}" y="{b - 40}" fill="#fbbf24" font-size="9.5">Korkhaus</text>')
+    (a, b), (c, d) = _tooth_xy(ucx, ucy, 190, 260, -1, 5), _tooth_xy(ucx, ucy, 190, 260, 1, 5)
+    parts.append(f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="#38bdf8" stroke-width="2"/><text x="{ucx}" y="{b + 16}" fill="#7dd3fc" font-size="10" text-anchor="middle">MMV: mesial pits of 6s</text>')
+    parts.append(_panel(560, 48, 236, 364, "FORMULAS"))
+    parts.append(_lines(576, 92, ["PONT (1909)", "CPV = SI x 100 / 80", "CMV = SI x 100 / 64", "", "LINDER HARTH",
+                                  "CPV = SI x 100 / 85", "CMV = SI x 100 / 64", "", "KORKHAUS", "Linder Harth widths +",
+                                  "inter-premolar midpoint", "to incisors: longer =", "proclined, shorter =", "retroclined",
+                                  "", "Measured &lt; calculated:", "expansion needed"], size=10, step=18))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch14_bolton_moyers():
+    cx = 200
+    parts = [_SVG_OPEN.format(w=820, h=430), '<rect width="820" height="430" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">MOYERS SPACE ANALYSIS &amp; BOLTON RATIOS (OAS p196-198)</text>',
+             _panel(24, 48, 370, 364, "MOYERS: LOWER ARCH"), _arch_svg(cx, 80, 150, 200, upper=False)]
+    (a, b), (c, d) = _tooth_xy(cx, 80, 150, 200, -1, 1, False), _tooth_xy(cx, 80, 150, 200, 1, 1, False)
+    parts.append(f'<path d="M{a - 10} {b + 20} Q{cx} {b + 50} {c + 10} {d + 20}" fill="none" stroke="#f472b6" stroke-width="2"/><text x="{cx}" y="{b + 62}" fill="#f9a8d4" font-size="10" text-anchor="middle">Sum of 4 lower incisors</text>')
+    for s in (-1, 1):
+        (x1, y1), (x2, y2) = _tooth_xy(cx, 80, 150, 200, s, 1, False), _tooth_xy(cx, 80, 150, 200, s, 5, False)
+        parts.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#f59e0b" stroke-width="3" opacity="0.8"/>')
+    parts.append(_lines(44, 352, ["Space: distal of 2 to mesial of 6 (amber)", "Predict 3+4+5 from chart at 75%",
+                                  "Predicted &gt; space: crowding expected", "Radiographic: Y1 = X1 x Y2 / X2"], size=9.8, step=16))
+    parts.append(_panel(410, 48, 386, 364, "BOLTON TOOTH SIZE RATIOS"))
+    parts.append(_lines(430, 96, ["OVERALL RATIO (12 teeth, mesial to 7s)", "Md 12 x 100 / Mx 12 = 91.3%",
+                                  "  Less: maxillary excess", "    = Mx 12 - (Md 12 x 100 / 91.3)", "  More: mandibular excess",
+                                  "    = Md 12 - (Mx 12 x 91.3 / 100)", "", "ANTERIOR RATIO (6 teeth, mesial to 4s)",
+                                  "Md 6 x 100 / Mx 6 = 77.2%", "  Less: maxillary anterior excess", "    = Mx 6 - (Md 6 x 100 / 77.2)",
+                                  "  More: mandibular anterior excess", "    = Md 6 - (Mx 6 x 77.2 / 100)"], size=10.2, step=21))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -718,6 +812,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch13_growth_curve()
     if "dx_ch13_cervical_vertebrae_tooth_mineralization" in ch_id:
         return _svg_ch13_cvmi()
+    if "dx_ch14_carey_ashley_howe" in ch_id:
+        return _svg_ch14_carey_howe()
+    if "dx_ch14_pont_linder_harth_korkhaus" in ch_id:
+        return _svg_ch14_pont()
+    if "dx_ch14_bolton_mixed_dentition" in ch_id:
+        return _svg_ch14_bolton_moyers()
     return ""
 
 
@@ -789,6 +889,18 @@ LAYMAN_ANALOGIES = {
     "dx_ch13_cervical_vertebrae_tooth_mineralization": {
         "title": "Bricks That Change Shape",
         "analogy": "The neck vertebrae are like bricks that start as wedges, become rectangles and end as squares, while their bottom edges, flat at first, are scooped out one brick at a time from the top down. Count how many bricks are scooped and how square they are, and you know how much growing is left."
+    },
+    "dx_ch14_carey_ashley_howe": {
+        "title": "Measuring the Shelf Before Buying the Books",
+        "analogy": "Carey runs a tape (the brass wire) along the shelf and adds up the widths of the books meant to stand on it; the shortfall decides whether you shave the books (stripping) or remove one or two (premolar extraction). Ashley Howe asks instead whether the wall behind the shelf is wide enough - the basal bone width - because a shelf cannot safely be widened beyond its wall."
+    },
+    "dx_ch14_pont_linder_harth_korkhaus": {
+        "title": "Predicting the Room From the Front Door",
+        "analogy": "Pont measures the four front incisors - the front door - and from that predicts how wide the rooms behind (premolar and molar widths) ought to be. If the rooms are narrower than predicted, they need widening. Linder Harth simply changes one of the multipliers, and Korkhaus also checks how far forward the front door juts out."
+    },
+    "dx_ch14_bolton_mixed_dentition": {
+        "title": "A Matched Lid and Box, and Parking for Cars Not Yet Arrived",
+        "analogy": "Bolton checks that the lower teeth (the box) and upper teeth (the lid) are cut to matching sizes - if one is too big, they never close neatly. Moyers is a parking plan for cars still on the way: from the size of the four lower incisors already parked, a chart predicts how long the canine and premolar cars will be, and you check whether the bay between the lateral incisor and first molar is long enough."
     },
 }
 
@@ -910,5 +1022,26 @@ FLASHCARDS = {
         {"q": "Growth expected at transition?", "a": "25% to 65%, acceleration towards peak height velocity (p189)."},
         {"q": "Order in which concavities appear?", "a": "C2, then C3, then C4 (p189)."},
         {"q": "Tooth used by Chertkow?", "a": "Lower canine (p192)."}
+    ],
+    "dx_ch14_carey_ashley_howe": [
+        {"q": "Carey's analysis: which cast and what is measured?", "a": "Lower cast; arch length (brass wire, mesial of 6 to mesial of 6) versus tooth material 5 to 5 (p193)."},
+        {"q": "Carey inference?", "a": "0-2.5 mm proximal stripping; 2.5-5 mm extract second premolars; more than 5 mm extract first premolars (p194)."},
+        {"q": "PMBAW measuring point if canine fossa unclear?", "a": "8 mm below the crest of the inter-dental papilla distal to the canine (p195)."},
+        {"q": "PMBAW % formula?", "a": "PMBAW x 100 / TTM (p195)."},
+        {"q": "PMBAW % inference?", "a": "37 or less extraction; 44 or more non-extraction; 37-44 borderline (p195)."}
+    ],
+    "dx_ch14_pont_linder_harth_korkhaus": [
+        {"q": "Pont's CPV and CMV?", "a": "SI x 100 / 80 and SI x 100 / 64 (p196)."},
+        {"q": "MPV and MMV landmarks?", "a": "Distal pits of first premolars; mesial pits of first molars (p196)."},
+        {"q": "When is expansion needed?", "a": "Measured value less than calculated value (p196)."},
+        {"q": "Linder Harth CPV?", "a": "SI x 100 / 85 (p196)."},
+        {"q": "Korkhaus: increased incisor distance?", "a": "Proclined upper anteriors (p196)."}
+    ],
+    "dx_ch14_bolton_mixed_dentition": [
+        {"q": "Bolton overall ratio and norm?", "a": "Md 12 x 100 / Mx 12 = 91.3% (p197)."},
+        {"q": "Bolton anterior ratio and norm?", "a": "Md 6 x 100 / Mx 6 = 77.2% (p197)."},
+        {"q": "Moyers predicts what from what?", "a": "Combined width of 3, 4, 5 from the sum of four lower permanent incisors (p197)."},
+        {"q": "Reliable probability level?", "a": "75% (p198)."},
+        {"q": "Radiographic formula?", "a": "Y1 = X1 x Y2 / X2 (p198)."}
     ],
 }

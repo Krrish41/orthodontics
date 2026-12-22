@@ -495,6 +495,93 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "dx_ch14_carey_ashley_howe": {
+        "title": "Arch Length and Basal Width Explorer (OAS p193-195)",
+        "types": [
+            {
+                "name": "Carey's Analysis",
+                "badge": "Lower Cast",
+                "hemodynamics": "Brass Wire | 5 to 5 Tooth Material",
+                "summary": "Discrepancy = arch length minus tooth material; on the upper cast it is the arch perimeter analysis."
+            },
+            {
+                "name": "Carey Inference",
+                "badge": "2.5 | 5 mm",
+                "hemodynamics": "Stripping | Extract 5s | Extract 4s",
+                "summary": "0-2.5 mm proximal stripping; 2.5-5 mm second premolars; more than 5 mm first premolars."
+            },
+            {
+                "name": "Ashley Howe Measurements",
+                "badge": "TTM, PMD, PMBAW",
+                "hemodynamics": "Canine Fossa | 8 mm Point",
+                "summary": "PMBAW greater than PMD means expansion is possible; less means it is not."
+            },
+            {
+                "name": "PMBAW %",
+                "badge": "37 | 44",
+                "hemodynamics": "PMBAW x 100 / TTM",
+                "summary": "37 or less extraction; 44 or more non-extraction; 37-44 borderline."
+            }
+        ]
+    },
+    "dx_ch14_pont_linder_harth_korkhaus": {
+        "title": "Arch Width Index Explorer (OAS p195-196)",
+        "types": [
+            {
+                "name": "Pont (1909)",
+                "badge": "/80 and /64",
+                "hemodynamics": "S.I. of 4 Maxillary Incisors",
+                "summary": "CPV = SI x 100 / 80; CMV = SI x 100 / 64."
+            },
+            {
+                "name": "Measured Values",
+                "badge": "MPV and MMV",
+                "hemodynamics": "Distal Pits 4s | Mesial Pits 6s",
+                "summary": "Measured less than calculated indicates the need for expansion."
+            },
+            {
+                "name": "Linder Harth",
+                "badge": "/85 and /64",
+                "hemodynamics": "New Premolar Divisor",
+                "summary": "Same method as Pont with CPV = SI x 100 / 85."
+            },
+            {
+                "name": "Korkhaus",
+                "badge": "Incisor Depth",
+                "hemodynamics": "Inter-premolar Midpoint to Incisors",
+                "summary": "Uses the Linder Harth formula; longer distance = proclined, shorter = retroclined upper anteriors."
+            }
+        ]
+    },
+    "dx_ch14_bolton_mixed_dentition": {
+        "title": "Tooth Size and Mixed Dentition Explorer (OAS p196-198)",
+        "types": [
+            {
+                "name": "Bolton Overall",
+                "badge": "91.3%",
+                "hemodynamics": "Md 12 x 100 / Mx 12",
+                "summary": "Below: maxillary excess; above: mandibular excess."
+            },
+            {
+                "name": "Bolton Anterior",
+                "badge": "77.2%",
+                "hemodynamics": "Md 6 x 100 / Mx 6",
+                "summary": "Below: maxillary anterior excess; above: mandibular anterior excess."
+            },
+            {
+                "name": "Moyers",
+                "badge": "75% Level",
+                "hemodynamics": "Four Lower Incisors Predict 3, 4, 5",
+                "summary": "Predicted width greater than space from lateral incisor to first molar means crowding."
+            },
+            {
+                "name": "Radiographic Method",
+                "badge": "Y1 = X1 x Y2 / X2",
+                "hemodynamics": "Cast Plus Radiograph",
+                "summary": "Corrects radiographic distortion using an erupted tooth measured on both cast and film."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -622,6 +709,14 @@ COMPARISON_PAIRS = [
         "table": [
             ["ANB", "Norm 2 deg; measured at nasion", "Affected by nasion position and jaw rotation"],
             ["Wits", "Males BO 1 mm ahead of AO; females coincide", "Uses the functional occlusal plane; Class II positive, Class III negative"]
+        ]
+    },
+    {
+        "id": "comp_pont_linder_harth",
+        "title": "Pont versus Linder Harth (OAS p196)",
+        "table": [
+            ["Pont (1909)", "CPV = SI x 100 / 80", "CMV = SI x 100 / 64"],
+            ["Linder Harth", "CPV = SI x 100 / 85", "CMV = SI x 100 / 64"]
         ]
     },
 ]
