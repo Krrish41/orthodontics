@@ -776,6 +776,125 @@ def _svg_ch14_bolton_moyers():
     return "".join(parts)
 
 
+def _root_socket(x, y, h=200, tilt=0, pdl_left=10, pdl_right=10):
+    """Tooth root (single-rooted) in a socket with adjustable PDL widths. x,y = crown centre top."""
+    w = 56
+    out = [f'<g transform="rotate({tilt} {x} {y + h / 2})">']
+    out.append(f'<rect x="{x - w / 2 - pdl_left - 26}" y="{y + 50}" width="{w + pdl_left + pdl_right + 52}" height="{h - 30}" fill="#334155" rx="6"/>')
+    out.append(f'<path d="M{x - w / 2 - pdl_left} {y + 50} L{x - w / 2 - pdl_left + 6} {y + h + 6} Q{x} {y + h + 26} {x + w / 2 + pdl_right - 6} {y + h + 6} L{x + w / 2 + pdl_right} {y + 50} Z" fill="#0f766e" opacity="0.55"/>')
+    out.append(f'<path d="M{x - w / 2} {y + 50} L{x - w / 2 + 8} {y + h} Q{x} {y + h + 18} {x + w / 2 - 8} {y + h} L{x + w / 2} {y + 50} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+    out.append(f'<path d="M{x - w / 2 - 6} {y + 50} Q{x - w / 2 - 8} {y} {x} {y - 6} Q{x + w / 2 + 8} {y} {x + w / 2 + 6} {y + 50} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+    out.append('</g>')
+    return "".join(out)
+
+
+def _svg_ch15_pressure_tension():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">HISTOLOGY OF TOOTH MOVEMENT: MILD FORCE (OAS p201-203)</text>',
+             _panel(24, 48, 420, 384, "PRESSURE AND TENSION SIDES"),
+             _root_socket(234, 110, h=220, pdl_left=4, pdl_right=20)]
+    parts.append('<path d="M70 150 L150 150" stroke="#f59e0b" stroke-width="3"/><path d="M150 150 L140 144 L140 156 Z" fill="#f59e0b"/>')
+    parts.append('<text x="64" y="140" fill="#fbbf24" font-size="10.5">Orthodontic force</text>')
+    for yy in (190, 230, 270):
+        parts.append(f'<path d="M{176} {yy} q-6 6 0 12" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="170" cy="{yy + 6}" r="3" fill="#f87171"/>')
+        parts.append(f'<circle cx="{300}" cy="{yy + 6}" r="3.5" fill="#34d399"/>')
+    parts.append(_lines(44, 364, ["PRESSURE side (direction of movement):", "PDL to about 1/3rd; osteoclasts in Howship's lacunae;",
+                                  "frontal resorption"], colour="#fca5a5", size=10, step=15))
+    parts.append(_lines(44, 410, ["TENSION side: PDL stretched; osteoblasts lay osteoid -> woven bone"], colour="#6ee7b7", size=10))
+    parts.append(_panel(460, 48, 336, 384, "SECONDARY REMODELING (labial move)"))
+    parts.append('<rect x="520" y="120" width="34" height="220" fill="#334155" rx="6"/><rect x="700" y="120" width="34" height="220" fill="#334155" rx="6"/>')
+    parts.append('<rect x="590" y="110" width="70" height="240" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5" rx="20"/>')
+    parts.append('<text x="537" y="110" fill="#94a3b8" font-size="10" text-anchor="middle">Labial plate</text><text x="717" y="110" fill="#94a3b8" font-size="10" text-anchor="middle">Lingual plate</text>')
+    parts.append('<path d="M660 230 L585 230" stroke="#f59e0b" stroke-width="3"/><path d="M576 230 L588 224 L588 236 Z" fill="#f59e0b"/>')
+    parts.append('<line x1="512" y1="130" x2="512" y2="330" stroke="#34d399" stroke-width="4"/><text x="500" y="364" fill="#6ee7b7" font-size="10" text-anchor="middle">+ outer labial</text>')
+    parts.append('<line x1="742" y1="130" x2="742" y2="330" stroke="#f87171" stroke-width="4" stroke-dasharray="6,4"/><text x="742" y="364" fill="#fca5a5" font-size="10" text-anchor="middle">- outer lingual</text>')
+    parts.append(_lines(628, 396, ["Deposition outer labial, resorption lingual:", "plate thickness maintained"], size=10, step=15, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch15_phases():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">PHASES OF TOOTH MOVEMENT &amp; SITES OF HYALINIZATION (OAS p204-206)</text>',
+             _panel(24, 48, 470, 384, "BURSTONE: TOOTH MOVEMENT vs TIME")]
+    ox, oy = 70, 380
+    parts.append(f'<line x1="{ox}" y1="{oy}" x2="470" y2="{oy}" stroke="#94a3b8"/><line x1="{ox}" y1="{oy}" x2="{ox}" y2="90" stroke="#94a3b8"/>')
+    parts.append(f'<text x="{ox - 8}" y="{oy - 140}" fill="#94a3b8" font-size="10" text-anchor="end">1 mm</text><text x="{ox - 8}" y="100" fill="#94a3b8" font-size="10" text-anchor="end">2 mm</text>')
+    parts.append(f'<line x1="190" y1="90" x2="190" y2="{oy}" stroke="#f87171" stroke-dasharray="3,3"/><line x1="350" y1="90" x2="350" y2="{oy}" stroke="#f87171" stroke-dasharray="3,3"/>')
+    parts.append(f'<path d="M{ox} {oy} Q110 280 190 288 L350 284 Q400 270 470 190" fill="none" stroke="#f59e0b" stroke-width="3"/>')
+    for lx, lab in ((130, "Initial phase"), (270, "Lag phase"), (410, "Post lag phase")):
+        parts.append(f'<text x="{lx}" y="402" fill="#cbd5e1" font-size="10.5" text-anchor="middle">{lab}</text>')
+    parts.append(f'<text x="40" y="240" fill="#94a3b8" font-size="10" text-anchor="middle" transform="rotate(-90 40 240)">Tooth movement</text>')
+    parts.append(_lines(80, 120, ["0.4-0.9 mm in", "about 1 week"], colour="#fbbf24", size=9.5, step=13))
+    parts.append(_lines(200, 120, ["Undermining resorption", "2-3 weeks (up to 10)"], colour="#fca5a5", size=9.5, step=13))
+    parts.append(_lines(360, 120, ["Frontal resorption", "direct, rapid"], colour="#6ee7b7", size=9.5, step=13))
+    parts.append(_panel(510, 48, 286, 384, "HYALINIZATION SITES"))
+    for i, (lab, marks) in enumerate([("Tipping", [(0.1,)]), ("Excess tipping", [(0.1,), (0.9,)]), ("Bodily", [(0.5,)])]):
+        x = 560 + i * 92
+        parts.append(f'<path d="M{x - 18} 110 L{x - 10} 330 Q{x} 346 {x + 10} 330 L{x + 18} 110 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+        for (f,) in marks:
+            yy = 110 + f * 220
+            parts.append(f'<ellipse cx="{x - 22}" cy="{yy}" rx="7" ry="14" fill="#f472b6" opacity="0.85"/>')
+        parts.append(f'<text x="{x}" y="370" fill="#cbd5e1" font-size="10" text-anchor="middle">{lab}</text>')
+    parts.append(_lines(653, 396, ["Pink = hyalinized PDL", "crest | apex + crest | mid-root"], size=9.5, step=14, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch15_theories():
+    parts = [_SVG_OPEN.format(w=820, h=430), '<rect width="820" height="430" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">THEORIES OF TOOTH MOVEMENT (OAS p206-208)</text>']
+    titles = ["1. PRESSURE TENSION (Schwarz 1932)", "2. FLUID DYNAMIC (Bien)", "3. BONE BENDING / PIEZO"]
+    for i, t in enumerate(titles):
+        parts.append(_panel(24 + i * 262, 48, 248, 364, t))
+    parts.append(_root_socket(148, 110, h=170, pdl_left=4, pdl_right=18))
+    parts.append('<path d="M50 150 L100 150" stroke="#f59e0b" stroke-width="3"/><path d="M106 150 L96 144 L96 156 Z" fill="#f59e0b"/>')
+    parts.append(_lines(40, 340, ["Pressure side: resorption", "Tension side: deposition", "Oppenheim 1911 first studied"], size=10, step=16))
+    cx = 410
+    parts.append(f'<rect x="{cx - 70}" y="90" width="40" height="200" fill="#334155" rx="6"/><rect x="{cx - 30}" y="90" width="20" height="200" fill="#0f766e" opacity="0.55"/><rect x="{cx - 10}" y="90" width="70" height="200" fill="#13223e" stroke="#e2e8f0" rx="10"/>')
+    parts.append(f'<path d="M{cx - 20} 290 L{cx - 20} 200" stroke="#f87171" stroke-width="3"/><path d="M{cx - 23} 200 L{cx - 17} 200 L{cx - 20} 180 Z" fill="#f87171"/><circle cx="{cx - 20}" cy="160" r="9" fill="none" stroke="#f87171" stroke-width="2.5"/>')
+    parts.append(f'<text x="{cx - 4}" y="158" fill="#fca5a5" font-size="9.5">aneurysm</text><text x="{cx - 4}" y="196" fill="#fca5a5" font-size="9.5">stenosis</text>')
+    parts.append(f'<path d="M{cx - 20} 120 L{cx - 20} 100" stroke="#38bdf8" stroke-width="2"/><path d="M{cx - 20} 262 L{cx - 20} 284" stroke="#38bdf8" stroke-width="2"/>')
+    parts.append(_lines(300, 330, ["Fluid squeezed to cervix and apex:", "'squeeze film effect'", "Low O2, blood gases escape -> resorption"], size=9.5, step=15))
+    bx = 672
+    parts.append(f'<path d="M{bx - 60} 100 Q{bx + 20} 190 {bx - 60} 280" fill="none" stroke="#e2e8f0" stroke-width="10" opacity="0.5"/>')
+    parts.append(f'<text x="{bx - 84}" y="194" fill="#6ee7b7" font-size="18" font-weight="700">-</text><text x="{bx + 10}" y="194" fill="#fca5a5" font-size="18" font-weight="700">+</text>')
+    parts.append(f'<text x="{bx - 80}" y="214" fill="#6ee7b7" font-size="9.5">concave</text><text x="{bx + 2}" y="214" fill="#fca5a5" font-size="9.5">convex</text>')
+    parts.append(_lines(560, 320, ["Concavity: negative -> deposition", "Convexity: positive -> resorption", "Farrar 1876: bending noted", "Signal decays fast; reverses on release"], size=9.5, step=15))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch15_biochem():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">BIOCHEMICAL CASCADE &amp; OSTEOBLAST HISTOGENESIS (OAS p208-211)</text>',
+             _panel(24, 48, 500, 404, "SUMMARY OF BIOCHEMICAL REACTIONS (p211)")]
+    boxes = [("Orthodontic force", ""), ("Bio-physical reactions", "bone deformation, PDL compression, tissue injury"),
+             ("First messengers", "PTH, prostaglandins, neurotransmitters"), ("Second messengers", "cAMP, cGMP, Ca++"),
+             ("+VE resorption cells / -VE deposition cells", ""), ("Bone remodeling", ""), ("Orthodontic tooth movement", "")]
+    for i, (a, b) in enumerate(boxes):
+        y = 80 + i * 52
+        parts.append(f'<rect x="114" y="{y}" width="300" height="38" rx="10" fill="#13223e" stroke="#8b5cf6" stroke-width="1.3"/>')
+        parts.append(f'<text x="264" y="{y + 16}" fill="#f8fafc" font-size="10.5" font-weight="700" text-anchor="middle">{a}</text>')
+        if b:
+            parts.append(f'<text x="264" y="{y + 30}" fill="#94a3b8" font-size="9" text-anchor="middle">{b}</text>')
+        if i < len(boxes) - 1:
+            parts.append(f'<line x1="264" y1="{y + 38}" x2="264" y2="{y + 52}" stroke="#f59e0b" stroke-width="2"/>')
+    parts.append('<path d="M114 151 L70 151 L70 307 L114 307" fill="none" stroke="#38bdf8" stroke-width="1.6"/><text x="62" y="236" fill="#7dd3fc" font-size="9.5" text-anchor="middle" transform="rotate(-90 62 236)">Piezoelectric response</text>')
+    parts.append('<path d="M414 151 L470 151 L470 359 L414 359" fill="none" stroke="#f472b6" stroke-width="1.6"/><text x="482" y="256" fill="#f9a8d4" font-size="9.5" text-anchor="middle" transform="rotate(90 482 256)">Inflammation -> collagenase</text>')
+    parts.append(_panel(540, 48, 256, 404, "OSTEOBLAST LINE (Fig 5)"))
+    steps = ["Paravascular precursor", "Committed osteoprogenitor", "G1 preosteoblast", "G2 preosteoblast", "Osteoblast"]
+    notes = ["mitosis + DNA synthesis", "stress / strain", "DNA synthesis", "mitosis", ""]
+    for i, (s, n) in enumerate(zip(steps, notes)):
+        y = 86 + i * 70
+        parts.append(f'<rect x="572" y="{y}" width="192" height="34" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.2"/><text x="668" y="{y + 22}" fill="#f8fafc" font-size="10.5" text-anchor="middle">{s}</text>')
+        if n:
+            parts.append(f'<line x1="668" y1="{y + 34}" x2="668" y2="{y + 70}" stroke="#34d399" stroke-width="2"/><text x="676" y="{y + 56}" fill="#6ee7b7" font-size="9">{n}</text>')
+    parts.append(_lines(668, 436, ["Osteoid -> bundle -> lamellated bone"], size=9.5, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -818,6 +937,14 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch14_pont()
     if "dx_ch14_bolton_mixed_dentition" in ch_id:
         return _svg_ch14_bolton_moyers()
+    if "biomech_ch15_physiologic_histology_tooth_movement" in ch_id:
+        return _svg_ch15_pressure_tension()
+    if "biomech_ch15_optimum_force_hyalinization_phases" in ch_id:
+        return _svg_ch15_phases()
+    if "biomech_ch15_theories_tooth_movement" in ch_id:
+        return _svg_ch15_theories()
+    if "biomech_ch15_bone_deposition_resorption_biochemistry" in ch_id:
+        return _svg_ch15_biochem()
     return ""
 
 
@@ -901,6 +1028,22 @@ LAYMAN_ANALOGIES = {
     "dx_ch14_bolton_mixed_dentition": {
         "title": "A Matched Lid and Box, and Parking for Cars Not Yet Arrived",
         "analogy": "Bolton checks that the lower teeth (the box) and upper teeth (the lid) are cut to matching sizes - if one is too big, they never close neatly. Moyers is a parking plan for cars still on the way: from the size of the four lower incisors already parked, a chart predicts how long the canine and premolar cars will be, and you check whether the bay between the lateral incisor and first molar is long enough."
+    },
+    "biomech_ch15_physiologic_histology_tooth_movement": {
+        "title": "A Post Pushed Through Wet Sand",
+        "analogy": "Push a post through firm wet sand and it will not budge; but if the sand in front is quietly removed while sand is packed in behind, the post walks forward. Osteoclasts clear the bone ahead of the tooth and osteoblasts fill in behind it. Push too hard and you crush the cushion in front so badly that the removal crew cannot reach the face, and they have to dig round behind it instead."
+    },
+    "biomech_ch15_optimum_force_hyalinization_phases": {
+        "title": "Leaning on a Garden Hose",
+        "analogy": "The ligament's blood vessels are like a garden hose: lean on it gently (about capillary pressure) and water still flows, so the cells keep working. Stand on it and the flow stops - that patch dies and turns glassy (hyalinized), and nothing moves until the crew clears it away. That waiting time is the lag phase: short with a light lean, long with a heavy stamp."
+    },
+    "biomech_ch15_theories_tooth_movement": {
+        "title": "Three Ways to Hear the Push",
+        "analogy": "The bone hears the push in three ways. Schwarz says it feels being squeezed or stretched; Bien says it notices the water being wrung out of a sponge and the pipes kinking; the piezoelectric view says the bent bone hums with tiny electric charges, negative on the hollow side to build, positive on the bulging side to remove - a hum that fades even while you keep pushing."
+    },
+    "biomech_ch15_bone_deposition_resorption_biochemistry": {
+        "title": "A Message Relay to the Building Crew",
+        "analogy": "The force is a phone call. The first messengers (PTH, prostaglandins, neurotransmitters) carry it to the door of the cell, the second messengers (cAMP, cGMP, calcium) pass it inside, and the cell sends out two crews: demolition (osteoclasts with acid and Cathepsin) on one side and builders (osteoblasts laying osteoid that hardens into bundle and then lamellar bone) on the other."
     },
 }
 
@@ -1043,5 +1186,33 @@ FLASHCARDS = {
         {"q": "Moyers predicts what from what?", "a": "Combined width of 3, 4, 5 from the sum of four lower permanent incisors (p197)."},
         {"q": "Reliable probability level?", "a": "75% (p198)."},
         {"q": "Radiographic formula?", "a": "Y1 = X1 x Y2 / X2 (p198)."}
+    ],
+    "biomech_ch15_physiologic_histology_tooth_movement": [
+        {"q": "Rule of thumb of tooth movement?", "a": "Bone under pressure resorbs; bone under tension forms (p199)."},
+        {"q": "Theories of eruption?", "a": "Blood pressure, root growth (not accepted), hammock ligament (Sicher), PDL traction (p200)."},
+        {"q": "PDL compression with mild force?", "a": "To almost 1/3rd of original thickness (p201)."},
+        {"q": "Frontal resorption?", "a": "Resorption in the alveolar plate immediately adjacent to the ligament with physiologic forces (p201)."},
+        {"q": "Secondary remodeling for labial movement?", "a": "Deposition on outer labial plate, resorption on lingual side of lingual plate (p201-203)."}
+    ],
+    "biomech_ch15_optimum_force_hyalinization_phases": [
+        {"q": "Optimum force value?", "a": "Capillary pulse pressure, 20-26 gm/sq. cm of root surface (Oppenheim and Schwarz, p204)."},
+        {"q": "Define hyalinization.", "a": "Tissue degeneration with formation of a clear, eosinophilic homogenous substance (p204)."},
+        {"q": "Osteoclasts appear in marrow spaces after?", "a": "20-30 hours (p204)."},
+        {"q": "Hyalinization site in bodily movement?", "a": "Middle portion of the root (p205)."},
+        {"q": "Burstone's three phases with numbers?", "a": "Initial 0.4-0.9 mm in a week; lag 2-3 weeks (up to 10); post lag (p205-206)."}
+    ],
+    "biomech_ch15_theories_tooth_movement": [
+        {"q": "Three accepted theories?", "a": "Pressure tension (Schwarz), blood flow (Bien), bone bending piezoelectric (p206)."},
+        {"q": "Squeeze film effect?", "a": "Sustained force squeezes PDL fluid to apex and cervical margins, decreasing movement (Bien, p207)."},
+        {"q": "Who first noted bone bending?", "a": "Farrar, 1876 (p207)."},
+        {"q": "Sources of piezoelectricity?", "a": "Collagen, hydroxyapatite, their interface, ground substance mucopolysaccharide (p207-208)."},
+        {"q": "Concavity charge and response?", "a": "Negative; bone deposition (p208)."}
+    ],
+    "biomech_ch15_bone_deposition_resorption_biochemistry": [
+        {"q": "Osteoblast histogenesis?", "a": "Paravascular precursor, committed osteoprogenitor, G1 then G2 preosteoblast, osteoblast (p208)."},
+        {"q": "Three stages of new bone?", "a": "Osteoid, bundle bone, lamellated bone (p208)."},
+        {"q": "Matrix-degrading enzyme?", "a": "Cathepsin B-1 (p210)."},
+        {"q": "Second messengers?", "a": "Cyclic AMP, cyclic GMP, calcium (p210)."},
+        {"q": "Alternative pathway?", "a": "Tissue injury releases hydrolytic enzymes activating collagenase (p210, p212)."}
     ],
 }

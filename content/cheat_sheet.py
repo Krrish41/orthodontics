@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapter 15.
 """
 
 CHAPTERS = [
@@ -43,7 +43,9 @@ CHAPTERS = [
             "Which Bjork stage heralds the pubertal peak? (Answer: Stage 5 - capping in MP3, thumb proximal phalanx and radius [p185].)",
             "Fishman SMI 4? (Answer: Appearance of the adductor sesamoid of the thumb [p186].)",
             "Bolton overall and anterior ratios? (Answer: 91.3% and 77.2% [p197].)",
-            "Pont's divisors for premolar and molar width? (Answer: 80 and 64 [p196].)"
+            "Pont's divisors for premolar and molar width? (Answer: 80 and 64 [p196].)",
+            "Optimum orthodontic force per Oppenheim and Schwarz? (Answer: 20-26 gm/sq. cm of root surface area [p204].)",
+            "Duration of the lag phase? (Answer: 2-3 weeks, up to 10 weeks [p206].)"
         ],
         "sections": [
             {
@@ -174,6 +176,24 @@ CHAPTERS = [
 | Bolton | Overall 91.3%; anterior 77.2% | p197 |
 | Moyers | Four lower incisors predict 3+4+5; 75% level reliable | p197-198 |
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |"""
+            },
+            {
+                "title": "9. Biology of Tooth Movement (Chapter 15)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Physiologic movements | Eruption, migration (mesial and occlusal), mastication (1-50 kg, cycles of 1 s or less) | p199-200 |
+| Eruption theories | Blood pressure; root growth (not accepted); hammock ligament (Sicher); PDL traction (oblique fibres) | p200 |
+| Mild force | PDL compressed to about 1/3rd; Howship's lacunae; frontal resorption; osteoid on tension side | p201 |
+| Extreme force | Hyalinization; undermining (rearward) resorption; tooth loosened | p203 |
+| Optimum force | Oppenheim and Schwarz: capillary pulse pressure, 20-26 gm/sq. cm of root surface | p204 |
+| Hyalinization | Reversible in PDL; osteoclasts in marrow spaces after 20-30 hours | p204 |
+| Hyalinization site | Tipping: crest; excess tipping: apex + crest; bodily: mid-root | p205 |
+| Phases (Burstone) | Initial 0.4-0.9 mm in about a week; lag 2-3 weeks (up to 10); post lag | p205-206 |
+| Theories | Pressure tension (Oppenheim 1911; Schwarz 1932); blood flow (Bien, squeeze film); bone bending (Farrar 1876), piezoelectric | p206-208 |
+| Piezo charges | Concave negative = deposition; convex positive = resorption | p208 |
+| New bone | Osteoid, bundle bone, lamellated bone | p208 |
+| Osteoclast | 12 or more nuclei; ruffled border; Cathepsin B-1 | p210 |
+| Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |"""
             }
         ],
         "comparisons": [],

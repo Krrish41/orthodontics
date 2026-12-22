@@ -582,6 +582,122 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "biomech_ch15_physiologic_histology_tooth_movement": {
+        "title": "Tissue Response Explorer (OAS p199-203)",
+        "types": [
+            {
+                "name": "Physiologic Movement",
+                "badge": "3 Types",
+                "hemodynamics": "Eruption | Drift | Mastication",
+                "summary": "Mesial and occlusal drift from wear; masticatory loads of 1-50 kg in cycles of one second or less."
+            },
+            {
+                "name": "Mild Force: Pressure Side",
+                "badge": "PDL to 1/3rd",
+                "hemodynamics": "Osteoclasts in Howship's Lacunae",
+                "summary": "Increased vascularity, frontal resorption of the adjacent alveolar plate."
+            },
+            {
+                "name": "Mild Force: Tension Side",
+                "badge": "PDL Stretched",
+                "hemodynamics": "Osteoblasts Lay Osteoid",
+                "summary": "Osteoid next to the lamina dura matures to woven bone; secondary remodeling keeps plate thickness."
+            },
+            {
+                "name": "Extreme Force",
+                "badge": "Hyalinization",
+                "hemodynamics": "Vessels Occluded / Torn",
+                "summary": "Undermining (rearward) resorption, tooth loosened, pain and gingival hyperemia."
+            }
+        ]
+    },
+    "biomech_ch15_optimum_force_hyalinization_phases": {
+        "title": "Force and Phase Explorer (OAS p203-206)",
+        "types": [
+            {
+                "name": "Optimum Force",
+                "badge": "20-26 gm/sq cm",
+                "hemodynamics": "Capillary Pulse Pressure",
+                "summary": "Oppenheim and Schwarz; rapid movement, minimal lag, vitality kept, frontal resorption."
+            },
+            {
+                "name": "Initial Phase",
+                "badge": "0.4-0.9 mm",
+                "hemodynamics": "About One Week",
+                "summary": "Displacement in PDL space and bone bending; light and heavy forces displace equally."
+            },
+            {
+                "name": "Lag Phase",
+                "badge": "2-3 weeks",
+                "hemodynamics": "Up to 10 Weeks",
+                "summary": "Hyalinized tissue must be removed; longer with heavy force, dense bone, age."
+            },
+            {
+                "name": "Post Lag Phase",
+                "badge": "Direct Resorption",
+                "hemodynamics": "Rapid Movement",
+                "summary": "Osteoclasts over a large surface resorb bone facing the PDL."
+            }
+        ]
+    },
+    "biomech_ch15_theories_tooth_movement": {
+        "title": "Theories of Tooth Movement Explorer (OAS p206-208)",
+        "types": [
+            {
+                "name": "Pressure Tension",
+                "badge": "Schwarz 1932",
+                "hemodynamics": "Oppenheim 1911 First Studied",
+                "summary": "Pressure areas resorb, tension areas deposit."
+            },
+            {
+                "name": "Fluid Dynamic",
+                "badge": "Bien",
+                "hemodynamics": "Squeeze Film Effect",
+                "summary": "Vascular stenosis and aneurysms lower oxygen and release blood gases favouring resorption."
+            },
+            {
+                "name": "Bone Bending",
+                "badge": "Farrar 1876",
+                "hemodynamics": "Interseptal Walls Deform",
+                "summary": "First suggested bending of alveolar bone as the mechanism."
+            },
+            {
+                "name": "Piezoelectric",
+                "badge": "- Deposit / + Resorb",
+                "hemodynamics": "Concave vs Convex",
+                "summary": "Quick decay of the signal; reverse flow on release."
+            }
+        ]
+    },
+    "biomech_ch15_bone_deposition_resorption_biochemistry": {
+        "title": "Bone Cell and Messenger Explorer (OAS p208-212)",
+        "types": [
+            {
+                "name": "Osteoblast",
+                "badge": "Tension Side",
+                "hemodynamics": "Precursor -> G1 -> G2 -> Osteoblast",
+                "summary": "Osteoid, then bundle bone, then lamellated bone."
+            },
+            {
+                "name": "Osteoclast",
+                "badge": "12+ Nuclei",
+                "hemodynamics": "Ruffled Border",
+                "summary": "Decalcification (citric, lactic acid, H+), Cathepsin B-1, transport of products."
+            },
+            {
+                "name": "First Messengers",
+                "badge": "Extra-cellular",
+                "hemodynamics": "PTH | Prostaglandins | Substance P | VIP",
+                "summary": "Bind receptors on target cells."
+            },
+            {
+                "name": "Second Messengers",
+                "badge": "Intra-cellular",
+                "hemodynamics": "cAMP | cGMP | Calcium",
+                "summary": "Initiate formation of osteoclasts and osteoblasts."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -640,6 +756,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Hand-wrist film showing initial mineralization of the ulnar sesamoid with increased ossification of the hamular process of the hamate.",
         "diagnosis": "Bjork, Grave and Brown stage 4: beginning of the pubertal growth spurt.",
         "viva_pearl": "Ages (Schopf): males 13.0 y, females 10.6 y (p182)."
+    },
+    {
+        "id": "spot_ch15_hyalinization",
+        "title": "Cell-Free Glassy PDL Next to the Root on the Pressure Side",
+        "clue": "Compressed periodontal ligament with pycnotic or absent nuclei, a cell-free eosinophilic mass and osteoclasts in the marrow spaces behind it.",
+        "diagnosis": "Hyalinization with undermining (rearward) resorption from excessive force.",
+        "viva_pearl": "PDL hyalinization is reversible; osteoclasts appear in marrow spaces after 20-30 hours (p204)."
     },
 ]
 
@@ -717,6 +840,14 @@ COMPARISON_PAIRS = [
         "table": [
             ["Pont (1909)", "CPV = SI x 100 / 80", "CMV = SI x 100 / 64"],
             ["Linder Harth", "CPV = SI x 100 / 85", "CMV = SI x 100 / 64"]
+        ]
+    },
+    {
+        "id": "comp_frontal_undermining",
+        "title": "Frontal versus Undermining Resorption (OAS p201-204)",
+        "table": [
+            ["Frontal (direct)", "Physiologic / light force; vital PDL", "Alveolar plate immediately adjacent to the ligament"],
+            ["Undermining (rearward)", "Extreme force; hyalinized PDL", "Marrow spaces and plate below, behind and above the hyalinized zone"]
         ]
     },
 ]

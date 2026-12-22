@@ -380,18 +380,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
+    "id": "physiologic-tooth-movement-and-histology-of-orthodontic-tooth-movement-mild-and-extreme-forces",
+    "title": "Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)",
+    "category": "Biomechanics",
     "readMinutes": 9,
     "readingTime": "9 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 21,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/physiologic-tooth-movement-and-histology-of-orthodontic-tooth-movement-mild-and-extreme-forces",
+    "order": 21,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "physiologic-tooth-movement-and-histology-of-orthodontic-tooth-movement-mild-and-extreme-forces"
+    ]
+  },
+  {
+    "id": "optimum-orthodontic-force-hyalinization-and-phases-of-tooth-movement",
+    "title": "Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement",
+    "category": "Biomechanics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 22,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/optimum-orthodontic-force-hyalinization-and-phases-of-tooth-movement",
+    "order": 22,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "optimum-orthodontic-force-hyalinization-and-phases-of-tooth-movement"
+    ]
+  },
+  {
+    "id": "theories-of-orthodontic-tooth-movement-pressure-tension-fluid-dynamic-and-bone-bending-piezoelectric",
+    "title": "Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric",
+    "category": "Biomechanics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 23,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/theories-of-orthodontic-tooth-movement-pressure-tension-fluid-dynamic-and-bone-bending-piezoelectric",
+    "order": 23,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "theories-of-orthodontic-tooth-movement-pressure-tension-fluid-dynamic-and-bone-bending-piezoelectric"
+    ]
+  },
+  {
+    "id": "bone-deposition-bone-resorption-and-biochemical-reactions-to-orthodontic-tooth-movement",
+    "title": "Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement",
+    "category": "Biomechanics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 24,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/bone-deposition-bone-resorption-and-biochemical-reactions-to-orthodontic-tooth-movement",
+    "order": 24,
+    "tags": [
+      "Biomechanics",
+      "ortho",
+      "bone-deposition-bone-resorption-and-biochemical-reactions-to-orthodontic-tooth-movement"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 25,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 21,
+    "order": 25,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

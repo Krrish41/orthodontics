@@ -42,12 +42,13 @@ from content.dx_orthodontic_diagnosis import CHAPTERS as c_dx11
 from content.dx_cephalometrics import CHAPTERS as c_dx12
 from content.dx_skeletal_maturity_indicators import CHAPTERS as c_dx13
 from content.dx_model_analysis import CHAPTERS as c_dx14
+from content.biomech_biology_of_tooth_movement import CHAPTERS as c_bm15
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_cheat
+ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
