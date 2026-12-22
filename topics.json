@@ -836,18 +836,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 20,
-    "readingTime": "20 min read",
+    "id": "removable-appliances-action-components-and-clasps",
+    "title": "Removable Appliances: Action, Components and Clasps",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 45,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/removable-appliances-action-components-and-clasps",
+    "order": 45,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "removable-appliances-action-components-and-clasps"
+    ]
+  },
+  {
+    "id": "active-components-labial-bows",
+    "title": "Active Components: Labial Bows",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 46,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/active-components-labial-bows",
+    "order": 46,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "active-components-labial-bows"
+    ]
+  },
+  {
+    "id": "active-components-springs-and-canine-retractors",
+    "title": "Active Components: Springs and Canine Retractors",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 47,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/active-components-springs-and-canine-retractors",
+    "order": 47,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "active-components-springs-and-canine-retractors"
+    ]
+  },
+  {
+    "id": "screws-elastics-base-plate-and-clinical-management-of-removable-appliances",
+    "title": "Screws, Elastics, Base Plate and Clinical Management of Removable Appliances",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 48,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/screws-elastics-base-plate-and-clinical-management-of-removable-appliances",
+    "order": 48,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "screws-elastics-base-plate-and-clinical-management-of-removable-appliances"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 21,
+    "readingTime": "21 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 49,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 45,
+    "order": 49,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

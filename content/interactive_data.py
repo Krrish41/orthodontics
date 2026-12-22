@@ -1446,6 +1446,188 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "appl_ch25_action_components_clasps": {
+        "title": "Clasp Explorer (OAS p297-304)",
+        "types": [
+            {
+                "name": "Circumferential",
+                "badge": "C Clasp",
+                "hemodynamics": "Bucco-cervical Undercut",
+                "summary": "Simple; not for partially erupted teeth."
+            },
+            {
+                "name": "Jackson's",
+                "badge": "1906",
+                "hemodynamics": "Cervical and Both Proximal",
+                "summary": "Full or U clasp; two retentive arms."
+            },
+            {
+                "name": "Adams",
+                "badge": "0.7 mm",
+                "hemodynamics": "Two Arrowheads | Bridge",
+                "summary": "Maximum retention; bridge 45 degrees to the long axis."
+            },
+            {
+                "name": "Southend",
+                "badge": "Anterior",
+                "hemodynamics": "Both Central Incisors",
+                "summary": "Retention in the anterior region."
+            },
+            {
+                "name": "Schwarz",
+                "badge": "Arrowhead",
+                "hemodynamics": "Predecessor of Adams",
+                "summary": "Needs special pliers; may injure interdental tissues."
+            },
+            {
+                "name": "Crozat",
+                "badge": "Soldered Wire",
+                "hemodynamics": "Full Clasp Plus Proximal",
+                "summary": "Better retention than the full clasp."
+            }
+        ]
+    },
+    "appl_ch25_labial_bows": {
+        "title": "Labial Bow Explorer (OAS p304-307)",
+        "types": [
+            {
+                "name": "Short",
+                "badge": "0.7 mm",
+                "hemodynamics": "Activate 1 mm",
+                "summary": "Stiff; minor overjet and anterior space closure."
+            },
+            {
+                "name": "Long",
+                "badge": "Premolar to Premolar",
+                "hemodynamics": "Canine Guidance",
+                "summary": "Also closes space distal to the canine."
+            },
+            {
+                "name": "Split",
+                "badge": "1-2 mm",
+                "hemodynamics": "Two Buccal Arms",
+                "summary": "Anterior retraction; modified form closes a diastema."
+            },
+            {
+                "name": "Reverse",
+                "badge": "Two Steps",
+                "hemodynamics": "Open Loop | Compensatory Bend",
+                "summary": "Loops distal to the canine."
+            },
+            {
+                "name": "Robert's",
+                "badge": "0.5 mm",
+                "hemodynamics": "Coil 3 mm | Tubing",
+                "summary": "Severe proclination, overjet over 4 mm."
+            },
+            {
+                "name": "Mills",
+                "badge": "Large Overjet",
+                "hemodynamics": "Extensive Looping",
+                "summary": "Difficult to make; poor acceptance."
+            },
+            {
+                "name": "High With Apron",
+                "badge": "0.4 mm Spring",
+                "hemodynamics": "Activate Up to 3 mm",
+                "summary": "Large overjet; adults; risk of soft tissue injury."
+            },
+            {
+                "name": "Fitted",
+                "badge": "Retainer",
+                "hemodynamics": "No Active Movement",
+                "summary": "After fixed orthodontic therapy."
+            }
+        ]
+    },
+    "appl_ch25_springs_canine_retractors": {
+        "title": "Spring and Retractor Explorer (OAS p308-312)",
+        "types": [
+            {
+                "name": "Finger",
+                "badge": "0.5 or 0.6 mm",
+                "hemodynamics": "Mesio-distal",
+                "summary": "Active arm 12-15 mm, helix 3 mm, retentive arm 4-5 mm."
+            },
+            {
+                "name": "Z",
+                "badge": "0.5 mm",
+                "hemodynamics": "Labial | Minor Rotation",
+                "summary": "Open both helices 2-3 mm; one for rotation."
+            },
+            {
+                "name": "T",
+                "badge": "0.5 mm",
+                "hemodynamics": "Buccal",
+                "summary": "Premolars and sometimes canines."
+            },
+            {
+                "name": "Coffin",
+                "badge": "1.2 mm",
+                "hemodynamics": "Slow Expansion",
+                "summary": "Omega wire; pull apart 1-2 mm."
+            },
+            {
+                "name": "U Loop Retractor",
+                "badge": "0.6 or 0.7 mm",
+                "hemodynamics": "1-2 mm Retraction",
+                "summary": "Mechanically least effective."
+            },
+            {
+                "name": "Helical Retractor",
+                "badge": "0.6 mm",
+                "hemodynamics": "Shallow Sulcus",
+                "summary": "Coil 3 mm; open the helix 1 mm."
+            },
+            {
+                "name": "Palatal Retractor",
+                "badge": "0.6 mm",
+                "hemodynamics": "Palatal Canine",
+                "summary": "Coil 3 mm with guide arm; open 2 mm."
+            },
+            {
+                "name": "Buccal Retractor",
+                "badge": "0.5 or 0.7 mm",
+                "hemodynamics": "Buccal or High Canine",
+                "summary": "Supported 0.5 mm in tubing; self supported 0.7 mm."
+            }
+        ]
+    },
+    "appl_ch25_screws_baseplate_management": {
+        "title": "Base Plate and Care Explorer (OAS p312-318)",
+        "types": [
+            {
+                "name": "Screw",
+                "badge": "Patient Activated",
+                "hemodynamics": "Key | Split Plate",
+                "summary": "Expansion, labial or distal movement."
+            },
+            {
+                "name": "Base Plate",
+                "badge": "1.5 - 2 mm",
+                "hemodynamics": "Till Distal of First Molar",
+                "summary": "Unites all components."
+            },
+            {
+                "name": "Anterior Bite Plane",
+                "badge": "Deep Bite",
+                "hemodynamics": "Posterior Teeth Erupt",
+                "summary": "Plate thickened behind maxillary anteriors."
+            },
+            {
+                "name": "Posterior Bite Plane",
+                "badge": "Crossbite",
+                "hemodynamics": "Interference Removed",
+                "summary": "Plate extended over occlusal surfaces."
+            },
+            {
+                "name": "Wear",
+                "badge": "24 Hours",
+                "hemodynamics": "Meals Included",
+                "summary": "Clean after every meal and before sleep."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -1616,6 +1798,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "One-piece loose fitting removable appliance without active components, used in a growing child.",
         "diagnosis": "Activator: a removable myofunctional appliance.",
         "viva_pearl": "It harnesses the natural forces of the oro-facial musculature (p289, p293)."
+    },
+    {
+        "id": "spot_ch25_adams",
+        "title": "Molar Clasp With Two Arrowheads",
+        "clue": "0.7 mm wire on a molar: two arrowheads in the proximal undercuts joined by a straight buccal bridge.",
+        "diagnosis": "Adams clasp (Liverpool, universal, modified arrowhead).",
+        "viva_pearl": "Bridge at 45 degrees to the long axis; made with Young's universal pliers (p298)."
+    },
+    {
+        "id": "spot_ch25_roberts",
+        "title": "Thin Labial Bow With Coils and Sleeves",
+        "clue": "Labial bow with a coil mesial to each canine and the distal arms inside fine tubing.",
+        "diagnosis": "Robert's retractor.",
+        "viva_pearl": "0.5 mm wire, 3 mm coil; severe proclination with overjet over 4 mm (p305-306)."
+    },
+    {
+        "id": "spot_ch25_z_spring",
+        "title": "Two Small Coils Behind an Incisor",
+        "clue": "Palatal spring with two coils lying perpendicular to the palatal surface of an in-standing incisor.",
+        "diagnosis": "Z spring (double cantilever spring).",
+        "viva_pearl": "0.5 mm wire; open both helices 2-3 mm; one only for rotation (p309-310)."
+    },
+    {
+        "id": "spot_ch25_ant_bite_plane",
+        "title": "Thickened Acrylic Behind Upper Incisors",
+        "clue": "Lower incisors bite on the plate and the molars are held apart.",
+        "diagnosis": "Anterior bite plane.",
+        "viva_pearl": "Treats deep bite by selective eruption of the posterior teeth (p317)."
     },
 ]
 
@@ -1815,6 +2025,38 @@ COMPARISON_PAIRS = [
         "table": [
             ["Mechanical", "Springs, elastics, screws", "Pre-determined direction of pressure"],
             ["Myofunctional", "Natural oro-facial muscle forces", "Loose fitting or passive; growth modification"]
+        ]
+    },
+    {
+        "id": "comp_adams_jackson",
+        "title": "Adams versus Jackson's Clasp (OAS p298)",
+        "table": [
+            ["Adams", "Proximal undercuts, two arrowheads", "Partially or fully erupted teeth"],
+            ["Jackson's (1906)", "Bucco-cervical and proximal undercuts", "Inadequate in partially erupted teeth"]
+        ]
+    },
+    {
+        "id": "comp_short_roberts_bow",
+        "title": "Short Labial Bow versus Robert's Retractor (OAS p304-306)",
+        "table": [
+            ["Short labial bow", "0.7 mm, stiff", "Minor overjet; activate 1 mm"],
+            ["Robert's retractor", "0.5 mm with 3 mm coil, flexible", "Severe proclination, overjet over 4 mm"]
+        ]
+    },
+    {
+        "id": "comp_supported_self_supported",
+        "title": "Supported versus Self Supported Buccal Canine Retractor (OAS p312)",
+        "table": [
+            ["Supported", "0.5 mm wire in stainless steel tubing", "Up to 2 mm at a time"],
+            ["Self supported", "0.7 mm wire", "Close helix 1 mm at a time"]
+        ]
+    },
+    {
+        "id": "comp_bite_planes",
+        "title": "Anterior versus Posterior Bite Plane (OAS p317)",
+        "table": [
+            ["Anterior", "Behind the maxillary anteriors", "Deep bite: posteriors erupt"],
+            ["Posterior", "Over the occlusal surfaces", "Crossbite: interference removed"]
         ]
     },
 ]

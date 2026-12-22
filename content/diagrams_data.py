@@ -1530,6 +1530,181 @@ def _svg_ch24_tree():
     return "".join(parts)
 
 
+def _front_teeth(cx, y, gap=0):
+    """Six upper anterior teeth in front view; returns svg and the x centre of each tooth (3-2-1-1-2-3)."""
+    out, xs = [], []
+    ws = [30, 26, 36, 36, 26, 30]
+    x = cx - sum(ws) / 2 - gap / 2
+    for i, w in enumerate(ws):
+        if i == 3:
+            x += gap
+        h = 62 if i in (2, 3) else (54 if i in (1, 4) else 64)
+        out.append(f'<path d="M{x + 2} {y + 14} Q{x + w / 2} {y - 10} {x + w - 2} {y + 14} L{x + w - 3} {y + h - 4} Q{x + w / 2} {y + h + 3} {x + 3} {y + h - 4} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+        xs.append(x + w / 2)
+        x += w
+    return "".join(out), xs
+
+
+def _svg_ch25_clasps():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">UNDERCUTS &amp; THE ADAMS CLASP (OAS p296-302)</text>',
+             _panel(24, 48, 248, 250, "UNDERCUTS OF A MOLAR"), _panel(286, 48, 248, 250, "ADAMS: BUCCAL VIEW"), _panel(548, 48, 248, 250, "ADAMS: OCCLUSAL VIEW")]
+    molar = 'M{a} 196 Q{b} 150 {c} 108 Q{d} 96 {e} 108 Q{f} 100 {g} 108 Q{h} 150 {i} 196 Z'
+    def m(x):
+        return molar.format(a=x + 14, b=x - 6, c=x + 8, d=x + 30, e=x + 50, f=x + 72, g=x + 92, h=x + 106, i=x + 86)
+    parts.append(f'<path d="{m(98)}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>')
+    parts.append('<path d="M97 150 L108 192 M199 150 L188 192" stroke="#34d399" stroke-width="4"/><path d="M116 199 L180 199" stroke="#f59e0b" stroke-width="4"/>')
+    parts.append(_lines(148, 226, ["Green: mesial and distal proximal", "More retention: Adams, Crozat"], colour="#6ee7b7", size=10, step=15, anchor="middle"))
+    parts.append(_lines(148, 262, ["Amber: buccal / lingual cervical", "Fully erupted only: C clasp, Jackson's"], colour="#fbbf24", size=10, step=15, anchor="middle"))
+    parts.append(f'<path d="{m(360)}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>')
+    parts.append('<path d="M352 100 L358 116 L372 182 Q366 192 360 182 L362 160 L374 150 L446 150 L458 160 L460 182 Q454 192 448 182 L462 116 L468 100" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"/>')
+    parts.append('<text x="410" y="143" fill="#7dd3fc" font-size="10" text-anchor="middle">Bridge</text><text x="318" y="190" fill="#7dd3fc" font-size="10" text-anchor="middle">Arrowhead</text><text x="502" y="190" fill="#7dd3fc" font-size="10" text-anchor="middle">Arrowhead</text>')
+    parts.append(_lines(410, 226, ["0.7 mm hard round stainless steel", "Bridge at the middle third,", "parallel to the occlusal surface", "45 degrees to the long axis"], size=10, step=16, anchor="middle"))
+    parts.append('<rect x="626" y="112" width="92" height="82" rx="20" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><path d="M642 152 L702 152 M660 128 L664 178 M688 128 L684 178" stroke="#94a3b8" stroke-width="1.2"/>')
+    parts.append('<path d="M668 252 L640 240 L618 196 L618 118 L628 104 L632 90 L712 90 L716 104 L726 118 L726 196 L704 240 L676 252" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"/>')
+    parts.append('<text x="672" y="84" fill="#7dd3fc" font-size="10" text-anchor="middle">Bridge stands away from the tooth</text><text x="672" y="224" fill="#7dd3fc" font-size="10" text-anchor="middle">Retentive arms</text><text x="672" y="276" fill="#94a3b8" font-size="10" text-anchor="middle">Arms cross the occlusal embrasures</text>')
+    parts.append(_panel(24, 312, 772, 172, "MODIFICATIONS OF THE ADAMS CLASP"))
+    mods = [("Single arrowhead", "partially erupted", "last molar"), ("J hook", "elastics", ""), ("Helix", "elastics", ""), ("Added arrowhead", "adjacent tooth,", "more retention"), ("Buccal tube", "face bow -", "head gear"), ("Distal extension", "elastics", ""), ("Incisor / premolar", "one or two", "teeth")]
+    for i, (a, b, c) in enumerate(mods):
+        x = 36 + i * 108
+        parts.append(f'<path d="M{x + 18} 384 L{x + 22} 362 L{x + 30} 356 L{x + 70} 356 L{x + 78} 362 L{x + 82} 384" fill="none" stroke="#38bdf8" stroke-width="2.4"/>')
+        if i == 0:
+            parts.append(f'<path d="M{x + 72} 356 L{x + 92} 356 L{x + 92} 392" fill="none" stroke="#38bdf8" stroke-width="2.4"/><rect x="{x + 71}" y="358" width="16" height="30" fill="#101a33"/>')
+        elif i == 1:
+            parts.append(f'<path d="M{x + 50} 356 L{x + 50} 372 Q{x + 50} 380 {x + 42} 374" fill="none" stroke="#fbbf24" stroke-width="2.4"/>')
+        elif i == 2:
+            parts.append(f'<circle cx="{x + 50}" cy="364" r="7" fill="none" stroke="#fbbf24" stroke-width="2.4"/>')
+        elif i == 3:
+            parts.append(f'<path d="M{x + 50} 356 Q{x + 30} 400 {x + 2} 388 L{x + 6} 370" fill="none" stroke="#fbbf24" stroke-width="2.4"/>')
+        elif i == 4:
+            parts.append(f'<rect x="{x + 34}" y="358" width="32" height="10" rx="4" fill="none" stroke="#fbbf24" stroke-width="2.4"/>')
+        elif i == 5:
+            parts.append(f'<path d="M{x + 82} 380 L{x + 98} 376 Q{x + 104} 370 {x + 98} 366 L{x + 80} 368" fill="none" stroke="#fbbf24" stroke-width="2.4"/>')
+        parts.append(f'<text x="{x + 50}" y="424" fill="#f8fafc" font-size="10" font-weight="700" text-anchor="middle">{a}</text>')
+        parts.append(_lines(x + 50, 442, [b, c], colour="#94a3b8", size=9.5, step=14, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch25_bows():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">LABIAL BOWS OF REMOVABLE APPLIANCES (OAS p304-307)</text>']
+    data = [("SHORT: 0.7 mm", ["Minor overjet, anterior space closure", "Compress U loops: 1 mm palatally"]),
+            ("SPLIT", ["Anterior retraction", "Compress U loop 1-2 mm"]),
+            ("SPLIT FOR DIASTEMA", ["Arms hook on the distal surface", "of the opposite central incisor"]),
+            ("ROBERT'S: 0.5 mm", ["Coil 3 mm mesial to canine, in tubing", "Overjet over 4 mm; adults"]),
+            ("MILLS", ["Extensive looping, flexible", "Large overjet"]),
+            ("HIGH BOW + APRON SPRING", ["Bow 0.9 mm, apron spring 0.4 mm", "Bend apron spring up to 3 mm"])]
+    for i, (n, foot) in enumerate(data):
+        x = 24 + (i % 3) * 262
+        y = 48 + (i // 3) * 232
+        cx = x + 124
+        parts.append(_panel(x, y, 248, 218, n))
+        t, xs = _front_teeth(cx, y + 92, 12 if i == 2 else 0)
+        parts.append(t)
+        yb = y + 134
+        L, R = xs[0], xs[5]
+        loop = lambda c, s: f'M{c - s * 9} {y + 128} L{c - s * 9} {y + 86} Q{c} {y + 70} {c + s * 9} {y + 86} L{c + s * 9} {yb}'
+        w = '#38bdf8'
+        if i == 0:
+            d = [loop(L, 1) + f' L{R - 9} {yb}', loop(R, -1)]
+        elif i == 1:
+            d = [loop(L, 1) + f' L{xs[2] + 8} {yb}', loop(R, -1) + f' L{xs[3] - 8} {yb}']
+        elif i == 2:
+            d = [loop(L, 1) + f' L{xs[3] + 18} {yb} L{xs[3] + 18} {yb - 8}', loop(R, -1) + f' M{R - 9} {yb + 6} L{xs[2] - 18} {yb + 6} L{xs[2] - 18} {yb - 4} M{R - 9} {yb} L{R - 9} {yb + 6}']
+        elif i == 3:
+            d = [f'M{L - 14} {y + 134} L{L - 1} {y + 80}', f'M{R + 14} {y + 134} L{R + 1} {y + 80}', f'M{L + 8} {y + 80} L{L + 14} {yb} L{R - 14} {yb} L{R - 8} {y + 80}']
+            for c, s in ((L, 1), (R, -1)):
+                parts.append(f'<path d="M{c - s * 13} {y + 128} L{c - s * 4} {y + 92}" stroke="#fbbf24" stroke-width="6"/><circle cx="{c + s * 3}" cy="{y + 76}" r="7" fill="none" stroke="{w}" stroke-width="2.4"/>')
+        elif i == 4:
+            d = [f'M{c - s * 14} {y + 130} L{c - s * 14} {y + 80} L{c + s * 48} {y + 80} L{c + s * 48} {y + 106} L{c + s * 14} {y + 106} L{c + s * 14} {yb}' for c, s in ((L, 1), (R, -1))] + [f'M{L + 14} {yb} L{R - 14} {yb}']
+        else:
+            d = [f'M{L - 14} {y + 134} L{L - 10} {y + 62} L{R + 10} {y + 62} L{R + 14} {y + 134}']
+            parts.append(f'<path d="M{xs[2] - 14} {y + 62} L{xs[2] - 14} {yb} L{xs[3] + 14} {yb} L{xs[3] + 14} {y + 62}" fill="none" stroke="#fbbf24" stroke-width="2"/>')
+        parts.append("".join(f'<path d="{k}" fill="none" stroke="{w}" stroke-width="{3.4 if i == 5 else 2.4}" stroke-linejoin="round"/>' for k in d))
+        parts.append(_lines(cx, y + 184, foot, size=10, step=17, anchor="middle"))
+    parts.append('<text x="410" y="508" fill="#94a3b8" font-size="9.5" text-anchor="middle">Yellow = supporting tubing (Robert\'s) or apron spring. Fitted labial bow follows the tooth contours and is used only as a retainer.</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch25_springs():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">SPRINGS &amp; CANINE RETRACTORS (OAS p307-312)</text>']
+    names = [("FINGER SPRING (0.5 or 0.6 mm)", ["Mesio-distal movement", "Up to 3 mm; half with 0.6 mm wire"]),
+             ("Z SPRING (0.5 mm)", ["Labial movement, minor rotation", "Open helices 2-3 mm"]),
+             ("T SPRING (0.5 mm)", ["Buccal movement of premolars", "Pull the T towards the tooth"]),
+             ("U LOOP RETRACTOR (0.6 or 0.7 mm)", ["Retraction of 1-2 mm only", "Close loop 1-2 mm"]),
+             ("BUCCAL RETRACTOR, SUPPORTED", ["0.5 mm in tubing (0.7 mm: no tubing)", "Buccal or high canines"]),
+             ("DESIGN RULE", [])]
+    for i, (n, foot) in enumerate(names):
+        x = 24 + (i % 3) * 262
+        y = 48 + (i // 3) * 232
+        c = x + 124
+        parts.append(_panel(x, y, 248, 218, n))
+        if i == 0:
+            parts.append(f'<path d="M{c - 26} {y + 44} L{c + 14} {y + 44} L{c + 8} {y + 86} Q{c - 6} {y + 98} {c - 20} {y + 86} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+            parts.append(f'<path d="M{c + 6} {y + 62} L{c + 18} {y + 62} L{c + 34} {y + 132}" fill="none" stroke="#38bdf8" stroke-width="2.6"/><circle cx="{c + 28}" cy="{y + 138}" r="8" fill="none" stroke="#38bdf8" stroke-width="2.6"/><path d="M{c + 26} {y + 146} L{c + 32} {y + 158} L{c + 24} {y + 162}" fill="none" stroke="#38bdf8" stroke-width="2.6"/>')
+            parts.append(f'<path d="M{c - 34} {y + 66} L{c - 62} {y + 66}" stroke="#34d399" stroke-width="3"/><path d="M{c - 60} {y + 60} L{c - 72} {y + 66} L{c - 60} {y + 72} Z" fill="#34d399"/>')
+            parts.append(f'<text x="{c + 36}" y="{y + 96}" fill="#7dd3fc" font-size="9.5">Active arm 12-15 mm</text><text x="{c + 14}" y="{y + 141}" fill="#7dd3fc" font-size="9.5" text-anchor="end">Helix 3 mm</text><text x="{c + 40}" y="{y + 160}" fill="#7dd3fc" font-size="9.5">Retentive 4-5 mm</text>')
+        elif i == 1:
+            parts.append(f'<path d="M{c - 32} {y + 50} L{c + 32} {y + 50} L{c + 22} {y + 94} Q{c} {y + 106} {c - 22} {y + 94} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+            parts.append(f'<path d="M{c + 24} {y + 88} L{c - 20} {y + 88} M{c - 20} {y + 100} L{c + 22} {y + 112} M{c + 22} {y + 124} L{c - 4} {y + 126} L{c - 4} {y + 162}" fill="none" stroke="#38bdf8" stroke-width="2.6"/><circle cx="{c - 22}" cy="{y + 94}" r="6" fill="none" stroke="#38bdf8" stroke-width="2.6"/><circle cx="{c + 24}" cy="{y + 118}" r="6" fill="none" stroke="#38bdf8" stroke-width="2.6"/>')
+            parts.append(f'<text x="{c + 4}" y="{y + 156}" fill="#7dd3fc" font-size="9.5">Retentive arm 10-12 mm</text><text x="{c + 38}" y="{y + 108}" fill="#7dd3fc" font-size="9.5">Two small coils</text>')
+        elif i == 2:
+            parts.append(f'<path d="M{c - 26} {y + 48} Q{c} {y + 36} {c + 26} {y + 48} L{c + 18} {y + 90} Q{c} {y + 100} {c - 18} {y + 90} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+            parts.append(f'<path d="M{c - 30} {y + 164} Q{c - 6} {y + 162} {c - 6} {y + 146} Q{c - 28} {y + 128} {c - 6} {y + 118} L{c - 6} {y + 82} L{c - 18} {y + 72} L{c + 18} {y + 72} L{c + 6} {y + 82} L{c + 6} {y + 118} Q{c + 28} {y + 128} {c + 6} {y + 146} Q{c + 6} {y + 162} {c + 30} {y + 164}" fill="none" stroke="#38bdf8" stroke-width="2.6"/>')
+            parts.append(f'<text x="{c + 30}" y="{y + 78}" fill="#7dd3fc" font-size="9.5">Head of T</text><text x="{c + 30}" y="{y + 134}" fill="#7dd3fc" font-size="9.5">Loops</text><text x="{c + 36}" y="{y + 166}" fill="#7dd3fc" font-size="9.5">Ends in acrylic</text>')
+        elif i in (3, 4):
+            yt = y + 96
+            for k, (lab, w) in enumerate((("5", 34), ("", 30), ("3", 32), ("2", 24))):
+                tx = c - 78 + [0, 40, 76, 114][k]
+                if lab:
+                    parts.append(f'<path d="M{tx} {yt + 10} Q{tx + w / 2} {yt - 12} {tx + w} {yt + 10} L{tx + w - 4} {yt + 58} Q{tx + w / 2} {yt + 66} {tx + 4} {yt + 58} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/><text x="{tx + w / 2}" y="{yt + 48}" fill="#cbd5e1" font-size="11" text-anchor="middle">{lab}</text>')
+            if i == 3:
+                parts.append(f'<path d="M{c - 42} {yt + 60} L{c - 40} {yt - 14} Q{c - 22} {yt - 38} {c - 6} {yt - 14} L{c - 4} {yt + 26} L{c + 34} {yt + 26}" fill="none" stroke="#38bdf8" stroke-width="2.6"/>')
+                parts.append(f'<text x="{c - 22}" y="{y + 54}" fill="#7dd3fc" font-size="9.5" text-anchor="middle">U loop</text>')
+            else:
+                parts.append(f'<path d="M{c - 42} {yt + 60} L{c - 22} {yt - 22} M{c - 8} {yt - 22} L{c + 8} {yt + 28} L{c + 34} {yt + 28}" fill="none" stroke="#38bdf8" stroke-width="2.6"/><circle cx="{c - 15}" cy="{yt - 26}" r="8" fill="none" stroke="#38bdf8" stroke-width="2.6"/><path d="M{c - 38} {yt + 44} L{c - 26} {yt - 6}" stroke="#fbbf24" stroke-width="6"/>')
+                parts.append(f'<text x="{c + 2}" y="{y + 70}" fill="#7dd3fc" font-size="9.5">Coil 3 mm, distal to 3</text><text x="{c - 46}" y="{y + 92}" fill="#fbbf24" font-size="9.5" text-anchor="end">Tubing</text>')
+        else:
+            parts.append(f'<text x="{c - 22}" y="{y + 78}" fill="#f8fafc" font-size="20" font-weight="700" text-anchor="middle">F =</text><text x="{c + 20}" y="{y + 66}" fill="#fbbf24" font-size="18" text-anchor="middle">D</text><text x="{c + 32}" y="{y + 58}" fill="#fbbf24" font-size="11">4</text><path d="M{c + 6} {y + 74} L{c + 42} {y + 74}" stroke="#f8fafc" stroke-width="1.6"/><text x="{c + 20}" y="{y + 94}" fill="#34d399" font-size="18" text-anchor="middle">L</text><text x="{c + 32}" y="{y + 86}" fill="#34d399" font-size="11">3</text>')
+            parts.append(_lines(c, y + 122, ["Double the diameter: force x 16", "Double the length: force reduced 8 times", "Helix or loop = more length", "About 20 gm/cm2 of root area"], size=10.5, step=21, anchor="middle"))
+        parts.append(_lines(c, y + 188, foot, size=10, step=16, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch25_baseplate():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">BITE PLANES &amp; SCREW PLATES (OAS p312-317)</text>',
+             _panel(24, 48, 380, 200, "ANTERIOR BITE PLANE: DEEP BITE"), _panel(416, 48, 380, 200, "POSTERIOR BITE PLANE: CROSSBITE")]
+    parts.append('<path d="M96 96 L112 156 L126 152 L122 96 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M126 112 Q170 84 330 88 L330 98 Q190 96 166 134 L164 156 L128 156 Z" fill="#f472b6" opacity="0.65"/><path d="M134 158 L148 158 L156 212 L138 212 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+    parts.append('<rect x="262" y="104" width="50" height="40" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><rect x="256" y="166" width="50" height="40" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+    parts.append('<text x="222" y="158" fill="#6ee7b7" font-size="10" text-anchor="middle">Posteriors</text><text x="222" y="171" fill="#6ee7b7" font-size="10" text-anchor="middle">erupt</text><text x="214" y="232" fill="#cbd5e1" font-size="10" text-anchor="middle">Plate thickened behind the maxillary anteriors</text>')
+    for s in (-1, 1):
+        x = 606 + s * 110
+        parts.append(f'<rect x="{x - 26}" y="100" width="52" height="42" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><rect x="{x - 26}" y="156" width="52" height="42" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+    parts.append('<path d="M470 142 L522 142 L526 116 Q606 58 686 116 L690 142 L742 142 L742 154 L678 154 L676 122 Q606 72 536 122 L534 154 L470 154 Z" fill="#f472b6" opacity="0.65"/>')
+    parts.append('<text x="606" y="150" fill="#cbd5e1" font-size="10" text-anchor="middle">Frontal section</text><text x="606" y="232" fill="#cbd5e1" font-size="10" text-anchor="middle">Plate extended over the occlusal surfaces; interference removed</text>')
+    titles = [("EXPANSION OF ARCH", 0), ("LABIAL MOVEMENT", 1), ("DISTAL MOVEMENT", 2)]
+    for t, i in titles:
+        x = 24 + i * 262
+        cx = x + 124
+        parts.append(_panel(x, 262, 248, 176, t))
+        parts.append(f'<path d="M{cx - 62} 420 L{cx - 58} 346 Q{cx - 44} 298 {cx} 296 Q{cx + 44} 298 {cx + 58} 346 L{cx + 62} 420 Z" fill="#f472b6" opacity="0.45" stroke="#f9a8d4" stroke-width="1.4"/>')
+        if i == 0:
+            parts.append(f'<path d="M{cx} 296 L{cx} 420" stroke="#0b1329" stroke-width="4"/><rect x="{cx - 14}" y="350" width="28" height="14" rx="3" fill="#cbd5e1"/><path d="M{cx - 72} 370 L{cx - 92} 370 M{cx + 72} 370 L{cx + 92} 370" stroke="#34d399" stroke-width="3"/><path d="M{cx - 90} 364 L{cx - 102} 370 L{cx - 90} 376 Z M{cx + 90} 364 L{cx + 102} 370 L{cx + 90} 376 Z" fill="#34d399"/>')
+        elif i == 1:
+            parts.append(f'<path d="M{cx - 34} 306 L{cx - 34} 340 L{cx + 34} 340 L{cx + 34} 306" fill="none" stroke="#0b1329" stroke-width="4"/><rect x="{cx - 7}" y="326" width="14" height="28" rx="3" fill="#cbd5e1"/><path d="M{cx} 322 L{cx} 304" stroke="#34d399" stroke-width="3"/><path d="M{cx - 6} 308 L{cx} 297 L{cx + 6} 308 Z" fill="#34d399"/>')
+        else:
+            parts.append(f'<path d="M{cx + 20} 420 L{cx + 20} 366 L{cx + 60} 366" fill="none" stroke="#0b1329" stroke-width="4"/><rect x="{cx + 32}" y="352" width="14" height="28" rx="3" fill="#cbd5e1"/><path d="M{cx + 74} 370 L{cx + 74} 400" stroke="#34d399" stroke-width="3"/><path d="M{cx + 68} 398 L{cx + 74} 410 L{cx + 80} 398 Z" fill="#34d399"/>')
+    parts.append(_lines(410, 462, ["Base plate 1.5 - 2 mm thick; maxillary plate covers the palate till the distal of the first molar; mandibular plate shallow but thicker.",
+                                   "Grey = screw across the acrylic split, turned by the patient with a key. Green = direction of movement (schematic)."], size=10, step=18, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1620,6 +1795,14 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch23_balance()
     if "appl_ch24_general_concepts" in ch_id:
         return _svg_ch24_tree()
+    if "appl_ch25_action_components_clasps" in ch_id:
+        return _svg_ch25_clasps()
+    if "appl_ch25_labial_bows" in ch_id:
+        return _svg_ch25_bows()
+    if "appl_ch25_springs_canine_retractors" in ch_id:
+        return _svg_ch25_springs()
+    if "appl_ch25_screws_baseplate_management" in ch_id:
+        return _svg_ch25_baseplate()
     return ""
 
 
@@ -1799,6 +1982,22 @@ LAYMAN_ANALOGIES = {
     "appl_ch24_general_concepts": {
         "title": "Push the Trolley or Steer the River",
         "analogy": "A mechanical appliance is a hand pushing a trolley: its own spring or screw supplies the push. A myofunctional appliance is a gate placed in a river: it makes no force of its own, it only guides the current of the cheek, lip and tongue muscles where you want it. A passive retainer is the wheel stop that keeps the trolley parked."
+    },
+    "appl_ch25_action_components_clasps": {
+        "title": "A Shirt Collar and Clothes Pegs",
+        "analogy": "A tooth is widest at its contact point and narrow at the neck, like a head above a collar. A clasp grips the narrow collar and cannot slide off over the wide head. The Adams clasp puts one peg on each side of the neck, which holds far better than a string laid only across the front."
+    },
+    "appl_ch25_labial_bows": {
+        "title": "Fishing Rods",
+        "analogy": "A thick short rod pulls hard and hardly bends: that is the short labial bow, fit only for a small job. A thin long rod with a reel bends a long way and pulls gently for a long time: that is the Robert's retractor with its coil. When the front teeth have far to travel, choose the bendy rod."
+    },
+    "appl_ch25_springs_canine_retractors": {
+        "title": "A Diving Board",
+        "analogy": "A short thick diving board hardly moves and throws you hard; a long thin one dips far and pushes softly. Wire behaves the same way: twice as thick gives almost sixteen times the force, twice as long gives one eighth. A helix is a way of folding extra board into a small pool."
+    },
+    "appl_ch25_screws_baseplate_management": {
+        "title": "The Chassis of a Car",
+        "analogy": "The base plate is the chassis: engine (springs and screws) and seat belts (clasps) are useless until they are fixed to it. Make it too thick and nobody wants the car, too thin and it cracks. Bite planes are a jack placed under one end so that the wheels at the other end hang free and can move."
     }
 }
 
@@ -2109,5 +2308,33 @@ FLASHCARDS = {
         {"q": "Major limitation of removable appliances?", "a": "Only tipping movements (p290)."},
         {"q": "Most important disadvantage of fixed appliances?", "a": "Oral hygiene maintenance (p292)."},
         {"q": "Four headings of ideal requirements?", "a": "Biologic, mechanical, esthetic, hygienic (p293)."}
+    ],
+    "appl_ch25_action_components_clasps": [
+        {"q": "How do removable appliances move teeth?", "a": "Single force on the crown: tipping around the centre of resistance (p296)."},
+        {"q": "Adams clasp wire and bridge angle?", "a": "0.7 mm hard round stainless steel; 45 degrees to the long axis (p298)."},
+        {"q": "Synonyms of the Adams clasp?", "a": "Liverpool, universal, modified arrowhead (p298)."},
+        {"q": "Jackson's clasp?", "a": "1906; full or U clasp (p298)."},
+        {"q": "Clasps using proximal undercuts?", "a": "Adams and Crozat (p297)."}
+    ],
+    "appl_ch25_labial_bows": [
+        {"q": "Short labial bow gauge and activation?", "a": "0.7 mm; 1 mm palatal displacement (p304)."},
+        {"q": "Robert's retractor?", "a": "0.5 mm wire, 3 mm coil mesial to canine, in tubing; overjet over 4 mm (p305-306)."},
+        {"q": "Apron spring gauge and activation?", "a": "0.4 mm; up to 3 mm (p307)."},
+        {"q": "Bow used only as a retainer?", "a": "Fitted labial bow (p307)."},
+        {"q": "Reverse labial bow activation?", "a": "Open the U loop, then a compensatory bend at its base (p305)."}
+    ],
+    "appl_ch25_springs_canine_retractors": [
+        {"q": "Force formula?", "a": "F = D4 / L3 (p307)."},
+        {"q": "Double the diameter? Double the length?", "a": "Force almost 16 times more; 8 times less (p308)."},
+        {"q": "Finger spring dimensions?", "a": "Active arm 12-15 mm, helix 3 mm, retentive arm 4-5 mm (p308)."},
+        {"q": "Z spring?", "a": "0.5 mm double cantilever; open helices 2-3 mm (p309-310)."},
+        {"q": "Buccal canine retractor types?", "a": "Supported 0.5 mm; self supported 0.7 mm (p312)."}
+    ],
+    "appl_ch25_screws_baseplate_management": [
+        {"q": "Base plate thickness?", "a": "1.5 - 2 mm (p316)."},
+        {"q": "Anterior bite plane?", "a": "Deep bite: posterior teeth erupt (p317)."},
+        {"q": "Posterior bite plane?", "a": "Crossbite: removes interference (p317)."},
+        {"q": "Hours of wear?", "a": "24 hours, meals included (p317)."},
+        {"q": "Three screw movements?", "a": "Expansion; buccal or labial; distal or mesial (p312)."}
     ],
 }

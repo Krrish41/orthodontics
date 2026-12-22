@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapter 24.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-25.
 """
 
 CHAPTERS = [
@@ -346,6 +346,23 @@ CHAPTERS = [
 | Removable | Only tipping; cooperation vital; trained general practitioner can use | p290 |
 | Fixed | All movements, simultaneous; hygiene is the main disadvantage | p292 |
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |"""
+            },
+            {
+                "title": "19. Removable Appliances (Chapter 25)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Components | Retentive, active, base plate | p296 |
+| Adams clasp | 0.7 mm; two arrowheads, bridge at 45 degrees, two retentive arms | p298 |
+| Short labial bow | 0.7 mm; activate 1 mm | p304 |
+| Robert's retractor | 0.5 mm; coil 3 mm; overjet over 4 mm | p305-306 |
+| Apron spring | 0.4 mm; up to 3 mm | p307 |
+| Spring force | F = D4 / L3; diameter x 2 = force x 16; length x 2 = force reduced 8 times | p307-308 |
+| Finger spring | 0.5 / 0.6 mm; 12-15 mm, 3 mm, 4-5 mm | p308 |
+| Z / T spring | 0.5 mm; labial / buccal movement | p309-310 |
+| Coffin spring | 1.2 mm (1.25 mm on p274) | p310 |
+| Canine retractors | U loop 0.6-0.7; helical 0.6; palatal 0.6; buccal 0.5 supported or 0.7 self supported | p310-312 |
+| Base plate | 1.5 - 2 mm | p316 |
+| Bite planes | Anterior: deep bite; posterior: crossbite | p317 |"""
             }
         ],
         "comparisons": [],
