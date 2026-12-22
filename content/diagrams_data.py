@@ -3407,6 +3407,77 @@ def _svg_ch08_local():
     return "".join(parts)
 
 
+def _ch09_incisor(x, y, r, up=True):
+    s = "1" if up else "-1"
+    return f'<g transform="translate({x},{y}) rotate({r}) scale(1,{s})"><path d="M-3 0 Q-13 -26 -9 -44 L-2 -84 Q2 -88 6 -84 L11 -44 Q12 -20 3 0 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/></g>'
+
+
+def _svg_ch09_thumb():
+    parts = [_SVG_OPEN.format(w=820, h=490), '<rect width="820" height="490" fill="#0b1329" rx="12"/>', _title(820, "THUMB SUCKING: EFFECTS, PHASES AND HABIT BREAKER (OAS p115-120)"),
+             _panel(24, 48, 380, 250, "EFFECT ON THE INCISORS (FRONT TO THE LEFT)"), _panel(416, 48, 380, 250, "PALATAL CRIB, FROM BELOW")]
+    parts.append(_ch09_incisor(176, 170, 28) + _ch09_incisor(236, 214, 22, up=False))
+    parts.append('<path d="M60 212 Q104 196 150 190 Q204 172 252 166 Q276 168 270 184 Q250 196 210 202 Q160 214 112 236 L74 252 Z" fill="#7f1d1d" fill-opacity="0.75" stroke="#fb7185" stroke-width="1.8"/>')
+    parts.append(_arrow(178, 132, 142, 124, colour="#fbbf24") + _arrow(206, 262, 244, 262, colour="#fbbf24"))
+    parts.append(_lines(96, 104, ["Uppers tip", "labially"], anchor="middle", size=10.6, step=15, colour="#fbbf24") + _lines(320, 246, ["Lowers tip", "lingually"], anchor="middle", size=10.6, step=15, colour="#fbbf24") + _lines(330, 176, ["Thumb"], anchor="middle", size=10.6, colour="#fb7185") + _lines(320, 112, ["Overjet up", "Anterior open bite"], anchor="middle", size=10.6, step=17))
+    parts.append('<path d="M506 270 Q500 92 606 88 Q712 92 706 270" fill="none" stroke="#e2e8f0" stroke-width="15" stroke-linecap="round" stroke-dasharray="1,20"/>')
+    for x in (506, 706):
+        parts.append(f'<rect x="{x - 14}" y="222" width="28" height="30" rx="7" fill="#13223e" stroke="#fbbf24" stroke-width="3"/>')
+    parts.append('<path d="M520 238 Q536 172 562 150 L650 150 Q676 172 692 238" fill="none" stroke="#34d399" stroke-width="2.6"/><path d="M570 150 L570 128 Q577 118 584 128 L584 150 M599 150 L599 128 Q606 118 613 128 L613 150 M628 150 L628 128 Q635 118 642 128 L642 150" fill="none" stroke="#34d399" stroke-width="2.6"/>')
+    parts.append(_lines(606, 176, ["Crib behind the incisors"], anchor="middle", size=10.4, colour="#34d399") + _lines(606, 226, ["Fixed: soldered to", "molar bands (yellow)", "Removable: clasps"], anchor="middle", size=10.4, step=16))
+    parts.append(_card(24, 310, 250, 164, "TRIDENT OF FACTORS", ["Duration", "Frequency", "Intensity"], size=11.5, step=32) + _card(286, 310, 250, 164, "PHASES", ["I: first three years, normal", "II: 3 - 6 1/2 years,", "clinically significant", "III: intractable, beyond the", "fourth or fifth year"], size=10.8, step=23) + _card(548, 310, 248, 164, "MANAGEMENT", ["Psychological: beta hypothesis", "Mechanical: habit breakers,", "bandaging thumb or elbow", "Chemical: pepper, quinine,", "asafetida"], size=10.8, step=23))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch09_tongue():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>', _title(820, "TONGUE THRUST: SIMPLE AND COMPLEX (OAS p120-121)"),
+             _panel(24, 48, 380, 250, "SIMPLE TONGUE THRUST"), _panel(416, 48, 380, 250, "COMPLEX TONGUE THRUST")]
+    for ox, gap in ((24, 0), (416, 24)):
+        parts.append(_ch09_incisor(ox + 104, 160, 14) + _ch09_incisor(ox + 108, 196 + gap / 2, -12, up=False))
+        parts.append(f'<path d="M{ox + 84} 176 Q{ox + 104} {166} {ox + 140} 160 Q{ox + 210} 132 {ox + 296} 146 Q{ox + 316} 180 {ox + 296} {216 + gap / 2} Q{ox + 200} 226 {ox + 140} 194 Q{ox + 104} 190 {ox + 84} 184 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="1.6"/>')
+        for k in range(3):
+            x = ox + 184 + k * 38
+            yl = 182 + gap
+            parts.append(f'<rect x="{x}" y="146" width="35" height="{35 if not gap else 28}" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><rect x="{x}" y="{yl}" width="35" height="32" rx="6" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+        parts.append(_arrow(ox + 84, 180, ox + 42, 180, colour="#fbbf24", width=2.8))
+    parts.append(_lines(370, 182, ["Teeth", "in contact"], anchor="middle", size=10.4, step=15, colour="#34d399") + _lines(752, 186, ["Teeth", "apart"], anchor="middle", size=10.4, step=15, colour="#fbbf24"))
+    parts.append(_lines(278, 262, ["Anterior open bite", "Good intercuspation"], anchor="middle", size=10.6, step=18) + _lines(676, 262, ["Open bite diffuse or absent", "Occlusion may be poor"], anchor="middle", size=10.6, step=18))
+    parts.append(_card(24, 310, 250, 154, "ETIOLOGY (FLETCHER)", ["Genetic, learned behavior", "Maturational", "Mechanical restrictions", "Neurological disturbance", "Psychogenic"], size=10.8, step=22) + _card(286, 310, 250, 154, "TYPES (TABLE 2)", ["I: Non-deforming", "II: Deforming anterior", "III: Deforming lateral", "IV: Anterior and lateral"], size=10.8, step=26) + _card(548, 310, 248, 154, "MANAGEMENT", ["Cribs or rakes", "Teach the correct swallow", "Tongue exercises", "Then correct the malocclusion"], size=10.8, step=26))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch09_mouth():
+    parts = [_SVG_OPEN.format(w=820, h=490), '<rect width="820" height="490" fill="#0b1329" rx="12"/>', _title(820, "MOUTH BREATHING (OAS p122-124)"), _panel(24, 48, 270, 270, "ADENOID FACIES"), _panel(306, 48, 490, 270, "HOW MOUTH BREATHING CAUSES MALOCCLUSION")]
+    parts.append('<path d="M159 82 Q216 84 214 160 Q212 236 186 274 Q159 300 132 274 Q106 236 104 160 Q102 84 159 82 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><ellipse cx="136" cy="154" rx="10" ry="5" fill="#0b1329" stroke="#94a3b8" stroke-width="1.4"/><ellipse cx="182" cy="154" rx="10" ry="5" fill="#0b1329" stroke="#94a3b8" stroke-width="1.4"/><path d="M156 156 L153 198 Q159 204 165 198 L162 156" fill="none" stroke="#94a3b8" stroke-width="1.5"/>')
+    parts.append('<path d="M136 226 Q159 212 182 226 Q180 252 159 254 Q138 252 136 226 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="2"/><path d="M146 224 L172 224 L172 236 Q166 240 159 236 Q152 240 146 236 Z" fill="#e2e8f0"/>')
+    parts.append(_lines(62, 130, ["Long", "narrow", "face"], anchor="middle", size=10.2, step=14) + _lines(254, 176, ["Narrow", "nose"], anchor="middle", size=10.2, step=14) + _lines(62, 226, ["Short", "upper lip"], anchor="middle", size=10.2, step=14) + _lines(254, 230, ["Flared", "incisors"], anchor="middle", size=10.2, step=14))
+    for y, t, col in ((82, "Nasal obstruction, habit or short upper lip", "#fbbf24"), (128, "Mandible lowered, tongue down and forward, head tipped back", "#a78bfa"), (174, "Oro-facial equilibrium upset", "#a78bfa"), (220, "Unrestricted buccinator activity", "#fb7185"), (266, "Narrow upper arch, posterior cross bite, long face", "#34d399")):
+        parts.append(f'<rect x="336" y="{y}" width="430" height="30" rx="7" fill="#13223e" stroke="{col}" stroke-width="1.5"/>' + _lines(551, y + 20, [t], anchor="middle", size=11))
+        if y < 266:
+            parts.append(_arrow(551, y + 31, 551, y + 45, colour="#94a3b8"))
+    parts.append(_card(24, 330, 250, 144, "TYPES", ["Obstructive", "Habitual", "Anatomic"], size=11.5, step=28) + _card(286, 330, 250, 144, "DIAGNOSIS", ["History", "Mirror test, water test", "Cephalometrics", "Rhinomanometry"], size=11, step=24) + _card(548, 330, 248, 144, "MANAGEMENT", ["E.N.T. referral", "Vestibular screen or", "adhesive tapes", "Rapid maxillary expansion"], size=11, step=24))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch09_bruxism():
+    parts = [_SVG_OPEN.format(w=820, h=440), '<rect width="820" height="440" fill="#0b1329" rx="12"/>', _title(820, "BRUXISM, LIP BITING AND NUT NOTCH (OAS p124-126)"),
+             _panel(24, 48, 250, 220, "BRUXISM: WEAR FACETS"), _panel(286, 48, 250, 220, "LIP BITING"), _panel(548, 48, 248, 220, "NUT NOTCH")]
+    for k in range(3):
+        x = 62 + k * 60
+        parts.append(f'<path d="M{x} 94 L{x + 54} 94 L{x + 52} 142 L{x + 2} 142 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M{x + 2} 156 L{x + 52} 156 L{x + 54} 204 L{x} 204 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M{x + 2} 142 L{x + 52} 142 M{x + 2} 156 L{x + 52} 156" stroke="#fbbf24" stroke-width="3.4"/>')
+    parts.append(_lines(149, 230, ["Flattened cusps (yellow)", "Fractures, mobility, muscle pain"], anchor="middle", size=10.4, step=18))
+    parts.append(_ch09_incisor(388, 162, 24) + _ch09_incisor(468, 158, 16, up=False))
+    parts.append('<path d="M330 224 Q340 186 380 180 Q404 176 414 152 Q428 146 430 162 Q428 196 400 210 Q384 220 382 232 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="1.8"/>')
+    parts.append(_lines(330, 168, ["Lower", "lip"], anchor="middle", size=10.4, step=14, colour="#fb7185") + _lines(490, 104, ["Uppers", "procline"], anchor="middle", size=10.4, step=14) + _lines(496, 216, ["Lowers", "retrocline"], anchor="middle", size=10.4, step=14) + _lines(411, 256, ["Intercepted with a lip bumper"], anchor="middle", size=10.4))
+    parts.append('<path d="M612 196 Q606 150 620 120 L640 84 L664 84 Q672 128 668 196 L650 196 L640 176 L630 196 Z M676 196 Q672 128 680 84 L704 84 L724 120 Q738 150 732 196 L714 196 L704 176 L694 196 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M630 196 L640 176 L650 196 M694 196 L704 176 L714 196" fill="none" stroke="#fbbf24" stroke-width="3"/>')
+    parts.append(_lines(672, 226, ["Notched incisal edges", "Cracking open hard nuts"], anchor="middle", size=10.4, step=18))
+    parts.append(_card(24, 280, 250, 144, "CAUSES OF BRUXISM", ["Psychological, emotional stress", "Occlusal interference", "Pericoronitis, periodontal pain"], size=10.8, step=27) + _card(286, 280, 250, 144, "TREATMENT OF BRUXISM", ["Counselling, relaxation", "Occlusal adjustment", "Night guards"], size=10.8, step=27) + _card(548, 280, 248, 144, "NAIL BITING", ["No gross malocclusion", "Rotation, incisal wear,", "minor crowding"], size=10.8, step=27))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3625,6 +3696,14 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch08_general()
     if "occ_ch08_local_factors" in ch_id:
         return _svg_ch08_local()
+    if "occ_ch09_thumb_sucking" in ch_id:
+        return _svg_ch09_thumb()
+    if "occ_ch09_tongue_thrust" in ch_id:
+        return _svg_ch09_tongue()
+    if "occ_ch09_mouth_breathing" in ch_id:
+        return _svg_ch09_mouth()
+    if "occ_ch09_bruxism_lip_nail_biting" in ch_id:
+        return _svg_ch09_bruxism()
     return ""
 
 
@@ -4060,6 +4139,22 @@ LAYMAN_ANALOGIES = {
     "occ_ch08_local_factors": {
         "title": "Seats in a Full Bus",
         "analogy": "Teeth behave like passengers. An extra passenger (supernumerary) crowds everyone, an empty seat (early loss) is quickly taken by the neighbour, and someone who refuses to get down (retained tooth) forces the next one to stand in the aisle."
+    },
+    "occ_ch09_thumb_sucking": {
+        "title": "A Doorstop Between the Teeth",
+        "analogy": "The thumb is a doorstop: it holds the front door open (open bite), pushes the upper panel out and the lower panel in. How badly the door warps depends on how long, how often and how hard the stop is wedged: the trident."
+    },
+    "occ_ch09_tongue_thrust": {
+        "title": "Closing a Gap With Your Shoulder",
+        "analogy": "In the simple type the tongue leans into one gap to seal the lips while the back teeth stay shut. In the complex type the whole gate is open, so there is no fixed gap to blame and the occlusion is unreliable."
+    },
+    "occ_ch09_mouth_breathing": {
+        "title": "A Tent Without Its Pole",
+        "analogy": "The tongue is the pole that holds the upper arch from inside. When it drops to let air in through the mouth, the cheeks (tent walls) press inwards and the arch narrows."
+    },
+    "occ_ch09_bruxism_lip_nail_biting": {
+        "title": "Grinding a Pestle With No Spice",
+        "analogy": "Bruxism is a pestle worked in an empty mortar: no food, only wear of the stone. A night guard is the cloth laid in between."
     },
 }
 
@@ -4823,5 +4918,34 @@ FLASHCARDS = {
         {"q": "Test for an abnormal frenum?", "a": "Blanch test (p109)."},
         {"q": "Early loss of deciduous second molar?", "a": "First permanent molar shifts forward (p109)."},
         {"q": "Submerged tooth?", "a": "Ankylosed tooth below the normal level (p112)."}
+    ],
+    "occ_ch09_thumb_sucking": [
+        {"q": "Normal age limit for thumb sucking?", "a": "3 1/2 - 4 years (p115)."},
+        {"q": "Trident of factors?", "a": "Duration, frequency, intensity (p117)."},
+        {"q": "Oral drive theory?", "a": "Sears and Wise, 1950 (p116)."},
+        {"q": "Rooting reflex disappears?", "a": "7 - 8 months (p116)."},
+        {"q": "Beta hypothesis?", "a": "Dunlop: conscious, purposeful repetition (p119)."},
+        {"q": "Chemicals used?", "a": "Pepper, quinine, asafetida (p120)."}
+    ],
+    "occ_ch09_tongue_thrust": [
+        {"q": "Tongue thrust: contact with?", "a": "Any teeth anterior to the molars during swallowing (p120)."},
+        {"q": "Etiology by?", "a": "Fletcher (p120)."},
+        {"q": "Simple type: teeth in swallowing?", "a": "In normal contact (p121)."},
+        {"q": "Complex type?", "a": "Teeth apart swallow (p121)."},
+        {"q": "Type III?", "a": "Deforming lateral tongue thrust (p120)."}
+    ],
+    "occ_ch09_mouth_breathing": [
+        {"q": "Types of mouth breathers?", "a": "Obstructive, habitual, anatomic (p122)."},
+        {"q": "Posture changes?", "a": "Mandible lowered, tongue down and forward, head back (p122)."},
+        {"q": "Facial picture?", "a": "Long face syndrome, adenoid facies (p122)."},
+        {"q": "Rhinomanometry measures?", "a": "Nasal air flow and resistance (p124)."},
+        {"q": "Appliance?", "a": "Vestibular screen (p124)."}
+    ],
+    "occ_ch09_bruxism_lip_nail_biting": [
+        {"q": "Bruxomania?", "a": "Day time grinding (p124)."},
+        {"q": "Morning sign of bruxism?", "a": "Muscle pain on waking (p124)."},
+        {"q": "Night guards act by?", "a": "Removing interference, preventing wear, breaking neuromuscular adaptation (p125)."},
+        {"q": "Lip biting appliance?", "a": "Lip bumper (p125)."},
+        {"q": "Nut notch?", "a": "Notched wear from cracking hard nuts (p125-126)."}
     ],
 }

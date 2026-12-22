@@ -3758,6 +3758,140 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "occ_ch09_thumb_sucking": {
+        "title": "Thumb Sucking Explorer (OAS p115-120)",
+        "types": [
+            {
+                "name": "Phase I",
+                "badge": "First Three Years",
+                "hemodynamics": "Normal | Sub-clinically Significant",
+                "summary": "Usually terminates at the end of the phase."
+            },
+            {
+                "name": "Phase II",
+                "badge": "3 - 6 1/2 Years",
+                "hemodynamics": "Clinically Significant",
+                "summary": "Child is under great anxiety; start treatment of dental problems."
+            },
+            {
+                "name": "Phase III",
+                "badge": "Beyond Fourth or Fifth Year",
+                "hemodynamics": "Intractable",
+                "summary": "A psychologist might have to be consulted."
+            },
+            {
+                "name": "Dental Effects",
+                "badge": "Trident",
+                "hemodynamics": "Proclination | Open Bite | Narrow Arch",
+                "summary": "Severity depends on duration, frequency and intensity."
+            },
+            {
+                "name": "Habit Breakers",
+                "badge": "Mechanical",
+                "hemodynamics": "Removable | Fixed",
+                "summary": "Crib palatal to the maxillary incisors reminds the willing child."
+            }
+        ]
+    },
+    "occ_ch09_tongue_thrust": {
+        "title": "Tongue Thrust Explorer (OAS p120-121)",
+        "types": [
+            {
+                "name": "Simple Tongue Thrust",
+                "badge": "Teeth in Contact",
+                "hemodynamics": "Anterior Open Bite | Good Intercuspation",
+                "summary": "Tongue thrusts forward to establish an anterior lip seal."
+            },
+            {
+                "name": "Complex Tongue Thrust",
+                "badge": "Teeth Apart",
+                "hemodynamics": "Open Bite Diffuse or Absent",
+                "summary": "Circumoral contraction without temporal muscle constriction."
+            },
+            {
+                "name": "Type II",
+                "badge": "Deforming Anterior",
+                "hemodynamics": "Open Bite | Proclination | Crossbite",
+                "summary": "Anterior open bite, anterior proclination, posterior crossbite."
+            },
+            {
+                "name": "Type III",
+                "badge": "Deforming Lateral",
+                "hemodynamics": "Posterior Open Bite",
+                "summary": "Also posterior crossbite and deep overbite."
+            },
+            {
+                "name": "Management",
+                "badge": "Two Steps",
+                "hemodynamics": "Intercept | Correct",
+                "summary": "Cribs or rakes, swallowing training and exercises, then appliances."
+            }
+        ]
+    },
+    "occ_ch09_mouth_breathing": {
+        "title": "Mouth Breathing Explorer (OAS p122-124)",
+        "types": [
+            {
+                "name": "Obstructive",
+                "badge": "Type",
+                "hemodynamics": "Polyps | Septum | Adenoids",
+                "summary": "Complete or partial obstruction of the nasal passage."
+            },
+            {
+                "name": "Habitual",
+                "badge": "Type",
+                "hemodynamics": "Unconscious",
+                "summary": "Continues even though the obstruction is removed."
+            },
+            {
+                "name": "Anatomic",
+                "badge": "Type",
+                "hemodynamics": "Short Upper Lip",
+                "summary": "Lip morphology does not permit complete closure."
+            },
+            {
+                "name": "Adenoid Facies",
+                "badge": "Features",
+                "hemodynamics": "Long Face | Narrow Arch",
+                "summary": "Flaccid upper lip, blank face, posterior cross bite, gingivitis."
+            },
+            {
+                "name": "Rapid Maxillary Expansion",
+                "badge": "Management",
+                "hemodynamics": "Wider Arch | More Air Flow",
+                "summary": "Increases nasal air flow and decreases nasal air resistance."
+            }
+        ]
+    },
+    "occ_ch09_bruxism_lip_nail_biting": {
+        "title": "Bruxism and Biting Habits Explorer (OAS p124-126)",
+        "types": [
+            {
+                "name": "Bruxism",
+                "badge": "Grinding",
+                "hemodynamics": "Wear Facets | Muscle Pain",
+                "summary": "Treated by counselling, occlusal adjustment and night guards."
+            },
+            {
+                "name": "Lip Biting",
+                "badge": "Lower Lip",
+                "hemodynamics": "Proclined Uppers | Retroclined Lowers",
+                "summary": "Intercepted with lip bumpers."
+            },
+            {
+                "name": "Nail Biting",
+                "badge": "Minor Effects",
+                "hemodynamics": "Rotation | Wear | Crowding",
+                "summary": "Does not produce gross malocclusion."
+            },
+            {
+                "name": "Nut Notch",
+                "badge": "Incisal Wear",
+                "hemodynamics": "Hard Nuts",
+                "summary": "Notch in the anteriors with mild irregularity."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -4397,6 +4531,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Neighbouring teeth are at normal height.",
         "diagnosis": "Ankylosed (submerged) tooth.",
         "viva_pearl": "The root is fused to bone without a periodontal membrane (p112)."
+    },
+    {
+        "id": "spot_ch09_callus",
+        "title": "Child's Thumb With a Callus and a Very Clean Nail",
+        "clue": "Upper incisors are proclined with an open bite.",
+        "diagnosis": "Thumb sucking habit.",
+        "viva_pearl": "Severity follows duration, frequency and intensity (p117-119)."
+    },
+    {
+        "id": "spot_ch09_crib",
+        "title": "Palatal Wire Crib Soldered to Molar Bands",
+        "clue": "Lies behind the maxillary incisors.",
+        "diagnosis": "Fixed habit breaker.",
+        "viva_pearl": "A reminding appliance for thumb sucking and tongue thrust (p119-121)."
+    },
+    {
+        "id": "spot_ch09_adenoid",
+        "title": "Long Narrow Face With an Open Mouth",
+        "clue": "Short flaccid upper lip and a blank expression.",
+        "diagnosis": "Adenoid facies (mouth breathing).",
+        "viva_pearl": "Expect a contracted upper arch and anterior marginal gingivitis (p122)."
+    },
+    {
+        "id": "spot_ch09_nutnotch",
+        "title": "V Shaped Notch on the Incisal Edge",
+        "clue": "The patient cracks hard nuts with the front teeth.",
+        "diagnosis": "Nut notch.",
+        "viva_pearl": "Seen in certain countries of the Middle East (p125-126)."
     },
 ]
 
@@ -5475,6 +5637,59 @@ COMPARISON_PAIRS = [
                 "Supplemental",
                 "Normal form",
                 "Premolar and lateral incisor region"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tongue_thrust_types",
+        "title": "Simple versus Complex Tongue Thrust (OAS p121)",
+        "table": [
+            [
+                "Simple",
+                "Teeth in contact",
+                "Anterior open bite"
+            ],
+            [
+                "Complex",
+                "Teeth apart",
+                "Open bite diffuse or absent"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mouth_breathers",
+        "title": "Mouth Breathers (OAS p122)",
+        "table": [
+            [
+                "Obstructive",
+                "Nasal obstruction",
+                "Polyps, adenoids"
+            ],
+            [
+                "Habitual",
+                "Unconscious",
+                "Persists after removal"
+            ],
+            [
+                "Anatomic",
+                "Lip form",
+                "Short upper lip"
+            ]
+        ]
+    },
+    {
+        "id": "comp_habit_breakers",
+        "title": "Habit Breakers (OAS p119)",
+        "table": [
+            [
+                "Removable",
+                "Clasps",
+                "Passive appliance with crib"
+            ],
+            [
+                "Fixed",
+                "Molar bands",
+                "Heavy gauge stainless steel wire"
             ]
         ]
     },

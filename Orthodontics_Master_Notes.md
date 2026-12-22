@@ -27,91 +27,95 @@
 22. [Etiology of Malocclusion: Classifications and Heredity](#occ_ch08_classification_heredity) - *Occlusion and Malocclusion*
 23. [General Etiologic Factors: Congenital, Environmental, Metabolic, Dietary, Posture and Trauma](#occ_ch08_general_factors) - *Occlusion and Malocclusion*
 24. [Local Etiologic Factors: Anomalies of Teeth, Frenum, Early Loss, Retention, Ankylosis and Caries](#occ_ch08_local_factors) - *Occlusion and Malocclusion*
-25. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
-26. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
-27. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
-28. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
-29. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
-30. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
-31. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
-32. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
-33. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
-34. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
-35. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
-36. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
-37. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
-38. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
-39. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
-40. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
-41. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
-42. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
-43. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
-44. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
-45. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
-46. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
-47. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
-48. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
-49. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
-50. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
-51. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
-52. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
-53. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
-54. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
-55. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
-56. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
-57. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
-58. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
-59. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
-60. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
-61. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
-62. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
-63. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
-64. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
-65. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
-66. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
-67. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
-68. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
-69. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
-70. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
-71. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
-72. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
-73. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
-74. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
-75. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
-76. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
-77. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
-78. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
-79. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
-80. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
-81. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
-82. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
-83. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
-84. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
-85. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
-86. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
-87. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
-88. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
-89. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
-90. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
-91. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
-92. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
-93. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
-94. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
-95. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
-96. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
-97. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
-98. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
-99. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
-100. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
-101. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
-102. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
-103. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
-104. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
-105. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
-106. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
-107. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
-108. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
-109. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+25. [Oral Habits: Classification, Thumb and Digit Sucking](#occ_ch09_thumb_sucking) - *Occlusion and Malocclusion*
+26. [Tongue Thrust Habit: Etiology, Classification, Features and Management](#occ_ch09_tongue_thrust) - *Occlusion and Malocclusion*
+27. [Mouth Breathing Habit: Types, Adenoid Facies, Diagnosis and Management](#occ_ch09_mouth_breathing) - *Occlusion and Malocclusion*
+28. [Bruxism, Lip Biting and Nail Biting](#occ_ch09_bruxism_lip_nail_biting) - *Occlusion and Malocclusion*
+29. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
+30. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
+31. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
+32. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
+33. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
+34. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
+35. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
+36. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
+37. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
+38. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
+39. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
+40. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
+41. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
+42. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
+43. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
+44. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
+45. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
+46. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
+47. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
+48. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
+49. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
+50. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
+51. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
+52. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
+53. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
+54. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
+55. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
+56. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
+57. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
+58. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
+59. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
+60. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
+61. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
+62. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
+63. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
+64. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
+65. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
+66. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
+67. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
+68. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
+69. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
+70. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
+71. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
+72. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
+73. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
+74. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
+75. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
+76. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
+77. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
+78. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
+79. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
+80. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
+81. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
+82. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
+83. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
+84. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
+85. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
+86. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
+87. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
+88. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
+89. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
+90. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
+91. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
+92. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
+93. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
+94. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
+95. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
+96. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
+97. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
+98. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
+99. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
+100. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
+101. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
+102. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
+103. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
+104. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
+105. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
+106. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
+107. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
+108. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
+109. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
+110. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
+111. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
+112. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
+113. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -4367,6 +4371,636 @@ Draw a mesiodens between the central incisors, a thick labial frenum, loss of a 
 - Why are maxillary canines often malposed? (Answer: They develop almost near the floor of the orbit and travel a long way down [p111].)
 - What are submerged teeth? (Answer: Ankylosed teeth that fail to erupt to the normal level [p112].)
 - Effect of an over-contoured occlusal restoration? (Answer: Premature contacts and a functional shift of the mandible [p112].)
+
+
+---
+
+<a id='occ_ch09_thumb_sucking'></a>
+## Oral Habits: Classification, Thumb and Digit Sucking
+**Category:** Occlusion and Malocclusion | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- A habit starts as a conscious act and, with repetition, may become unconscious (OAS Reference, p115).
+- Classified as useful/harmful, empty/meaningful, pressure/non-pressure/biting, compulsive/non-compulsive (p116).
+- Thumb sucking is considered quite normal till the age of 3 1/2 - 4 years (p115).
+- Theories: Freudian, oral drive (Sears and Wise, 1950), Benjamin's rooting reflex, psychological, learned pattern (p115-116).
+- Three phases: I, first three years; II, 3 - 6 1/2 years; III, intractable, beyond the fourth or fifth year (p116-117).
+- Severity depends on the trident of factors: duration, frequency, intensity (p117).
+- Effects: proclined upper anteriors, increased overjet, anterior open bite, narrow maxillary arch, posterior crossbite (p117-118).
+- Clean nails and callus on the finger help diagnosis (p119).
+- Management: psychological approach (including Dunlop's beta hypothesis), mechanical aids, chemical approach (p119-120).
+
+> [!TIP]
+> **Clinical Pearl:** Habit breakers are reminding appliances: they assist the child who is willing to quit but cannot, because the habit has entered a subconscious level (OAS Reference, p119).
+
+> [!NOTE]
+> **Layman's Intuition — A Doorstop Between the Teeth:**
+> The thumb is a doorstop: it holds the front door open (open bite), pushes the upper panel out and the lower panel in. How badly the door warps depends on how long, how often and how hard the stop is wedged: the trident.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Define and classify oral habits. Describe the etiology, effects and management of thumb sucking.
+* **Short Notes:** (a) Classification of habits; (b) Phases of thumb sucking; (c) Effects of thumb sucking; (d) Habit breakers; (e) Beta hypothesis.
+* **Brief Answers:** (1) Define habit; (2) What is the trident of factors? (3) What is the rooting reflex? (4) Name three chemicals used to discourage thumb sucking; (5) Compulsive versus non-compulsive habits.
+
+### Definitions *(OAS Reference)*
+> **Habit:** "A habit can be defined as the tendency towards an act that has become a repeated performance, relatively fixed, consistent and easy to perform by an individual." *(OAS Reference, p115)*
+
+> **Digit sucking:** "Digit sucking is defined as placement of the thumb or one or more fingers in varying depths into the mouth." *(OAS Reference, p115)*
+
+> **Rooting reflex:** "Rooting reflex is the movement of the infant's head and tongue towards an object touching his cheek." *(OAS Reference, p116)*
+
+> **Beta hypothesis (Dunlop):** "the best way to break a habit is by its conscious, purposeful repetition." *(OAS Reference, p119)*
+
+
+#### 2. Classification of Habits
+
+*(OAS Reference, p115-116, Table 1)*
+
+| Group | Type | Meaning |
+| :--- | :--- | :--- |
+| **I** | **Useful** | Essential for normal function: proper positioning of the tongue, respiration, normal deglutition |
+| - | **Harmful** | Deleterious effect on the teeth and supporting structures: thumb sucking, tongue thrusting |
+| **II** | **Empty** | Not associated with any deep rooted psychological problems |
+| - | **Meaningful** | Have a psychological bearing |
+| **III** | **Pressure** | Thumb sucking, lip sucking, finger sucking, tongue thrusting |
+| - | **Non-pressure** | Do not apply a direct force on the teeth or supporting structures: mouth breathing |
+| - | **Biting** | Nail biting, pencil biting, lip biting |
+| **IV** | **Compulsive** | Deep rooted habits with fixation; the child retreats to the habit whenever security is threatened and suffers increased anxiety when correction is attempted |
+| - | **Non-compulsive** | Easily learned and dropped as the child matures |
+
+
+#### 3. Etiology of Thumb Sucking
+
+One of the commonly seen habits; may be practised even during **intrauterine life**. Persistence beyond **3 1/2 - 4 years** can lead to malocclusion *(OAS Reference, p115)*.
+
+| Theory | Explanation |
+| :--- | :--- |
+| **Freudian** (Sigmund Freud, printed "Sigmond") | Oral and anal phases are seen in the first three years. In the **oral phase** the mouth is an **oro-erotic zone**. Prevention is believed to cause emotional insecurity and the risk of other habits |
+| **Oral drive** (Sears and Wise, 1950) | **Prolonged suckling** can lead to thumb sucking |
+| **Benjamin's** | Arises from the **rooting or placing reflex** of all mammalian infants; the object is usually the mother's breast, but may be a finger or pacifier. Disappears around **7 - 8 months** |
+| **Psychological aspects** | Children deprived of parental love, care and affection resort to it from **insecurity** |
+| **Learned pattern** | Merely learned, with no underlying cause or psychological bearing |
+
+*(p115-116)*
+
+
+#### 4. Phases of Development
+
+*(OAS Reference, p116-117)*
+
+| Phase | Age | Significance |
+| :--- | :--- | :--- |
+| **I. Normal and sub-clinically significant** | First three years | Quite normal; usually terminates at the end of the phase |
+| **II. Clinically significant sucking** | 3 - 6 1/2 years | The child is under **great anxiety**. Treatment of the dental problems should be initiated |
+| **III. Intractable sucking** | Persisting beyond the fourth or fifth year | Alerts to underlying **psychological** aspects; a psychologist might have to be consulted |
+
+
+#### 5. Effects of Thumb Sucking
+
+**Trident of factors deciding severity** *(OAS Reference, p117)*
+
+| Factor | Meaning |
+| :--- | :--- |
+| **Duration** | The amount of time spent indulging in the habit |
+| **Frequency** | The number of times the habit is activated in a day |
+| **Intensity** | The vigor with which the habit is performed |
+
+**Effects** *(p117-118, Fig 1-2)*
+
+1. **Labial tipping** of the maxillary anterior teeth: proclination.
+2. **Increased overjet**; resting the hand on the mandibular anteriors tips the **mandibular incisors lingually**, increasing it further.
+3. **Anterior open bite**, from restriction of incisor eruption and supraeruption of the buccal teeth.
+4. **Narrow maxillary arch**, as the cheek muscles contract during sucking; predisposes to **posterior crossbites**.
+5. **Tongue thrust habit**, as a result of the open bite.
+6. **Hypotonic upper lip**, with **hyperactive mentalis** activity in the lower face.
+
+
+#### 6. Diagnosis
+
+*(OAS Reference, p119)*
+
+* **Parents** are questioned on the **frequency and duration** of the habit.
+* **Emotional status** is assessed: feeding habits, parental care, and whether the parents are working.
+* **Intra-oral examination** records proclination, open bite etc.
+* **Fingers:** **clean nails** and **callus** are commonly associated.
+
+
+#### 7. Management of Thumb Sucking
+
+**A. Psychological approach** *(OAS Reference, p119)*
+
+* Parents are counselled to give adequate **love and affection**, and to **divert attention** to play and toys.
+* Success largely depends on the child's **co-operation**; parents and dentist should **motivate** the child.
+* **Dunlop's beta hypothesis:** the child sits before a large **mirror** and sucks the thumb, observing the act. Very effective when done at a time when the child is involved in an enjoyable activity.
+
+**B. Mechanical aids: habit breakers** *(p119-120, Fig 3)*
+
+Usually a **crib placed palatal to the maxillary incisors**.
+
+| Type | Design |
+| :--- | :--- |
+| **Removable** | Passive removable appliance with a crib, anchored by **clasps on the posterior teeth** |
+| **Fixed** | **Heavy gauge stainless steel wire** frame soldered to **bands on the molars** |
+
+Other aids: **bandaging the thumb** and **bandaging of the elbow**.
+
+**C. Chemical approach** *(p120)*
+
+Bitter tasting or foul smelling preparations on the thumb:
+
+1. **Pepper** dissolved in a volatile medium
+2. **Quinine**
+3. **Asafetida**
+
+
+#### 8. Must-Draw Diagram: Effects of Thumb Sucking
+
+Draw the thumb between the incisors with proclined upper and lingually tipped lower incisors, and a palatal crib. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Compulsive versus Non-Compulsive Habits (OAS Reference, p116)
+
+| Feature | Compulsive | Non-compulsive |
+| --- | --- | --- |
+| Root | Deep rooted, with fixation | Easily learned |
+| Course | Child retreats to it when security is threatened | Dropped as the child matures |
+| On correction | Increased anxiety | Given up easily |
+
+
+##### Removable versus Fixed Habit Breakers (OAS Reference, p119)
+
+| Feature | Removable | Fixed |
+| --- | --- | --- |
+| Anchorage | Clasps on the posterior teeth | Soldered to bands on the molars |
+| Active part | Palatal crib | Heavy gauge stainless steel wire frame |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Thumb in position with its effect on the incisors; removable and fixed habit breakers.
+
+
+### High-Yield Viva Voce Pearls
+- Define a habit. (Answer: The tendency towards an act that has become a repeated performance, relatively fixed, consistent and easy to perform by an individual [p115].)
+- Give an example of a non-pressure habit. (Answer: Mouth breathing [p116].)
+- What are empty habits? (Answer: Habits not associated with any deep rooted psychological problems [p116].)
+- Till what age is thumb sucking normal? (Answer: 3 1/2 - 4 years [p115].)
+- What is the oral drive theory? (Answer: Sears and Wise, 1950: prolonged suckling can lead to thumb sucking [p116].)
+- When does the rooting reflex disappear? (Answer: Around 7 - 8 months [p116].)
+- What is phase II of thumb sucking? (Answer: Clinically significant sucking, 3 - 6 1/2 years [p116].)
+- What is the trident of factors? (Answer: Duration, frequency and intensity [p117].)
+- Why does an anterior open bite form? (Answer: Restricted incisor eruption and supraeruption of the buccal teeth [p118].)
+- Why is the maxillary arch narrow? (Answer: The cheek muscles contract during sucking [p118].)
+- What do you look for on the fingers? (Answer: Clean nails and callus [p119].)
+- What is the beta hypothesis? (Answer: Dunlop: the best way to break a habit is by its conscious, purposeful repetition [p119].)
+- What is a habit breaker? (Answer: A reminding appliance, usually a crib palatal to the maxillary incisors [p119].)
+- Name the chemicals used. (Answer: Pepper in a volatile medium, quinine and asafetida [p120].)
+- Which habit may follow thumb sucking? (Answer: Tongue thrust [p118].)
+
+
+---
+
+<a id='occ_ch09_tongue_thrust'></a>
+## Tongue Thrust Habit: Etiology, Classification, Features and Management
+**Category:** Occlusion and Malocclusion | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Tongue contacts any teeth anterior to the molars during swallowing (OAS Reference, p120).
+- Fletcher's causes: genetic, learned behavior, maturational, mechanical restrictions, neurological disturbance, psychogenic (p120-121).
+- Table 2 classification: Type I non-deforming, II anterior, III lateral, IV anterior and lateral (p120).
+- Simple tongue thrust: normal tooth contact in swallowing, anterior open bite, good intercuspation (p121).
+- Complex tongue thrust: teeth apart swallow, open bite diffuse or absent, no temporal muscle constriction (p121).
+- Management: intercept the habit first, then treat the malocclusion (p121).
+
+> [!TIP]
+> **Clinical Pearl:** Children who are forced to leave thumb sucking often take up tongue thrusting, so forced discontinuation is itself a cause (OAS Reference, p121).
+
+> [!NOTE]
+> **Layman's Intuition — Closing a Gap With Your Shoulder:**
+> In the simple type the tongue leans into one gap to seal the lips while the back teeth stay shut. In the complex type the whole gate is open, so there is no fixed gap to blame and the occlusion is unreliable.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Define tongue thrust. Discuss its etiology, classification, clinical features and management.
+* **Short Notes:** (a) Simple versus complex tongue thrust; (b) Etiology of tongue thrust; (c) Management of tongue thrust; (d) Classification of tongue thrust by James S. Braner and Holt.
+* **Brief Answers:** (1) Define tongue thrust; (2) What is non-deforming tongue thrust? (3) Which conditions mechanically predispose to it? (4) Name its psychogenic cause.
+
+### Definitions *(OAS Reference)*
+> **Tongue thrust:** "Tongue thrust is defined as a condition in which the tongue makes contact with any teeth anterior to the molars during swallowing." *(OAS Reference, p120)*
+
+> **Non-deforming tongue thrust:** "The term non-deforming in this classification implies that the inter-digitation of teeth and the profile are acceptable and within normal range." *(OAS Reference, p120)*
+
+> **Deforming tongue thrust:** "Deforming tongue thrust is associated with some dento-alveolar defect." *(OAS Reference, p120)*
+
+
+#### 2. Etiology (Fletcher)
+
+*(OAS Reference, p120-121)*
+
+| Factor | Details |
+| :--- | :--- |
+| **Genetic** | Specific anatomic or neuromuscular variations, e.g. **hypertonic orbicularis oris** activity |
+| **Learned behavior (habit)** | (a) Improper bottle feeding; (b) prolonged thumb sucking; (c) prolonged tonsillar and upper respiratory tract infections; (d) prolonged tenderness of gum or teeth, which changes the swallow to avoid pressure on the tender zone |
+| **Maturational** | Part of normal childhood behavior, gradually modified with age. The infantile swallow becomes mature once the **posterior deciduous teeth** start erupting; if maturation is delayed, it persists longer |
+| **Mechanical restrictions** | **Macroglossia**, constricted dental arches, enlarged **adenoids** |
+| **Neurological disturbance** | **Hyposensitive palate**, moderate motor disability |
+| **Psychogenic** | **Forced discontinuation** of other habits such as thumb sucking |
+
+
+#### 3. Classification
+
+**Table 2, by James S. Braner and Holt** *(OAS Reference, p120; "James and Holt" in the text)*
+
+| Type | Sub groups |
+| :--- | :--- |
+| **I. Non-deforming tongue thrust** | - |
+| **II. Deforming anterior tongue thrust** | 1. Anterior open bite; 2. Anterior proclination; 3. Posterior crossbite |
+| **III. Deforming lateral tongue thrust** | 1. Posterior open bite; 2. Posterior crossbite; 3. Deep overbite |
+| **IV. Deforming anterior and lateral tongue thrust** | 1. Anterior and posterior open bite; 2. Proclination of anterior teeth; 3. Posterior crossbite |
+
+**Simple classification:** simple tongue thrust and complex tongue thrust.
+
+
+#### 4. Simple and Complex Tongue Thrust
+
+**Simple tongue thrust** *(OAS Reference, p121)*
+
+1. **Normal tooth contact** during the swallowing act.
+2. **Anterior open bite** is present.
+3. **Good intercuspation** of teeth.
+4. The tongue is thrust forward to help establish an **anterior lip seal**.
+5. **Abnormal mentalis** muscle activity.
+
+**Complex tongue thrust** *(p121)*
+
+1. A **teeth apart swallow**.
+2. The anterior open bite can be **diffuse or absent**.
+3. **Absence of temporal muscle constriction** during swallowing.
+4. Contraction of the **circumoral muscles** during swallowing.
+5. The occlusion of teeth may be **poor**.
+
+
+#### 5. Clinical Features
+
+*(OAS Reference, p121, Fig 4)*
+
+1. Proclination of anterior teeth
+2. Anterior open bite
+3. Bimaxillary protrusion
+4. Posterior open bite, in lateral tongue thrust
+5. Posterior crossbite
+
+
+#### 6. Management
+
+Interception of the habit, **followed by** treatment of the malocclusion *(OAS Reference, p121)*.
+
+**A. Habit interception**
+
+1. **Habit breakers**, as for thumb sucking: fixed and removable **cribs or rakes**.
+2. Teaching the correct **method of swallowing**.
+3. **Muscle exercises** of the tongue, to train it to the new swallowing pattern (chapter 20 of the book).
+
+**B. Treatment of malocclusion:** removable or fixed orthodontic appliances, once the habit is intercepted.
+
+
+#### 7. Must-Draw Diagram: Simple and Complex Tongue Thrust
+
+Draw the simple thrust with posterior teeth in contact and the tongue in an anterior open bite, and the complex thrust with the teeth apart. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Simple versus Complex Tongue Thrust (OAS Reference, p121)
+
+| Feature | Simple | Complex |
+| --- | --- | --- |
+| Teeth during swallowing | Normal contact | Apart |
+| Anterior open bite | Present | Diffuse or absent |
+| Occlusion | Good intercuspation | May be poor |
+| Muscles | Abnormal mentalis activity | Circumoral contraction; no temporal muscle constriction |
+
+
+##### Anterior versus Lateral Deforming Tongue Thrust (OAS Reference, p120)
+
+| Sub group | Type II, anterior | Type III, lateral |
+| --- | --- | --- |
+| 1 | Anterior open bite | Posterior open bite |
+| 2 | Anterior proclination | Posterior crossbite |
+| 3 | Posterior crossbite | Deep overbite |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Simple tongue thrust (teeth in contact) and complex tongue thrust (teeth apart).
+
+
+### High-Yield Viva Voce Pearls
+- Define tongue thrust. (Answer: A condition in which the tongue makes contact with any teeth anterior to the molars during swallowing [p120].)
+- Who proposed the etiologic factors? (Answer: Fletcher [p120].)
+- Give an example of a genetic factor. (Answer: Hypertonic orbicularis oris activity [p120].)
+- Name the mechanical restrictions. (Answer: Macroglossia, constricted dental arches and enlarged adenoids [p120].)
+- Name a neurological cause. (Answer: Hyposensitive palate [p120].)
+- What is the psychogenic cause? (Answer: Forced discontinuation of other habits such as thumb sucking [p121].)
+- What is Type I tongue thrust? (Answer: Non-deforming tongue thrust [p120].)
+- Which type gives a posterior open bite? (Answer: Type III, deforming lateral tongue thrust [p120].)
+- What characterizes simple tongue thrust? (Answer: Normal tooth contact during swallowing, with an anterior open bite [p121].)
+- What characterizes complex tongue thrust? (Answer: A teeth apart swallow [p121].)
+- Which muscle does not constrict in the complex type? (Answer: The temporal muscle [p121].)
+- Why is the tongue thrust forward in the simple type? (Answer: To help establish an anterior lip seal [p121].)
+- What are the steps of management? (Answer: Interception of the habit, then treatment of the malocclusion [p121].)
+- How is the habit intercepted? (Answer: Cribs or rakes, teaching the correct swallow, and tongue exercises [p121].)
+
+
+---
+
+<a id='occ_ch09_mouth_breathing'></a>
+## Mouth Breathing Habit: Types, Adenoid Facies, Diagnosis and Management
+**Category:** Occlusion and Malocclusion | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Three types: obstructive, habitual, anatomic (OAS Reference, p122).
+- Three posture changes: mandible lowered, tongue down and forward, head tipped back (p122).
+- Unrestricted buccinator activity then influences tooth position and jaw growth (p122).
+- Typical picture: long face syndrome or classic adenoid facies (p122).
+- Anterior marginal gingivitis follows drying of the gingiva (p122).
+- Diagnosis: history, mirror and water tests, cephalometrics, rhinomanometry (p122-124).
+- Management: E.N.T. referral, vestibular screen or adhesive tapes, rapid maxillary expansion (p124).
+- Rapid maxillary expansion increases nasal air flow and decreases nasal air resistance (p124).
+
+> [!TIP]
+> **Clinical Pearl:** Remove the nasal or pharyngeal obstruction, but remember the habitual type: the patient continues to mouth breathe even after the obstruction is removed, so the habit also needs interception (OAS Reference, p122-124).
+
+> [!NOTE]
+> **Layman's Intuition — A Tent Without Its Pole:**
+> The tongue is the pole that holds the upper arch from inside. When it drops to let air in through the mouth, the cheeks (tent walls) press inwards and the arch narrows.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the etiology, clinical features, diagnosis and management of mouth breathing.
+* **Short Notes:** (a) Adenoid facies; (b) Classification of mouth breathers; (c) Rhinomanometry; (d) Management of mouth breathing.
+* **Brief Answers:** (1) Who is an anatomic mouth breather? (2) List the causes of nasal obstruction; (3) Name the tests for mouth breathing; (4) What posture changes occur?
+
+### Definitions *(OAS Reference)*
+> **Habitual mouth breather:** "A habitual mouth breather is one who continues to breathe through his mouth even though the nasal obstruction is removed." *(OAS Reference, p122)*
+
+> **Anatomic mouth breather:** "An anatomic mouth breather is one whose lip morphology does not permit complete closure of the mouth, such as a patient having short upper lip." *(OAS Reference, p122)*
+
+> **Rhinomanometry:** "It is the study of nasal air flow characteristics using devices consisting of flow meters, and pressure gauges." *(OAS Reference, p124)*
+
+
+#### 2. Classification of Mouth Breathers
+
+The mode of respiration influences the posture of the **jaw**, the **tongue** and to a lesser extent the **head**. Most normal people mouth breathe during physical exertion *(OAS Reference, p122)*.
+
+| Type | Meaning |
+| :--- | :--- |
+| **Obstructive** | Complete or partial obstruction of the nasal passage |
+| **Habitual** | Continues after the obstruction is removed; deep rooted and unconscious |
+| **Anatomic** | Lip morphology, such as a **short upper lip**, prevents complete closure |
+
+**Causes of nasal obstruction** *(p122)*
+
+1. Deviated nasal septum
+2. Nasal polyps
+3. Chronic inflammation of nasal mucosa
+4. Localized benign tumors
+5. Congenital enlargement of nasal turbinates
+6. Allergic reaction of the nasal mucosa
+7. Obstructive adenoids
+
+
+#### 3. Pathophysiology
+
+**Three changes in posture during oral respiration** *(OAS Reference, p122)*
+
+1. **Lowering of the mandible.**
+2. Positioning the **tongue downwards and forwards**.
+3. **Tipping back of the head.**
+
+Lowering of the tongue and mandible upsets the **oro-facial equilibrium**. **Unrestricted buccinator activity** then influences the position of the teeth and the growth of the jaws.
+
+
+#### 4. Clinical Features
+
+**Long face syndrome** or the **classic adenoid facies** *(OAS Reference, p122-124, Fig 5-6)*
+
+| Region | Feature |
+| :--- | :--- |
+| **Face** | Long and narrow; expressionless or blank |
+| **Nose** | Narrow nose and nasal passage |
+| **Lip** | Short and flaccid upper lip |
+| **Upper arch** | Contracted, with possible posterior cross bite |
+| **Incisors** | Flared, increased overjet; anterior open bite can occur |
+| **Gingiva** | Anterior marginal gingivitis, due to drying |
+| **Teeth** | Dryness of the mouth predisposes to caries |
+
+
+#### 5. Diagnosis
+
+*(OAS Reference, p122-124)*
+
+* **History:** from the patient as well as the parents.
+* **Clinical examination:** the clinical features; simple tests such as the **mirror test** and **water test** (chapter 11 of the book).
+* **Cephalometrics:** amount of **nasopharyngeal space**, size of **adenoids**, and the long face.
+* **Rhinomanometry:** flow meters and pressure gauges estimate **air flow through the nasal passage** and **nasal resistance**.
+
+
+#### 6. Management
+
+*(OAS Reference, p124)*
+
+1. **Removal of nasal or pharyngeal obstruction**, by referral to the **E.N.T. surgeon**.
+2. **Interception of the habit:** a **vestibular screen**; alternatively **adhesive tapes** to establish lip seal.
+3. **Rapid maxillary expansion**, for narrow, constricted maxillary arches. It widens the arch, **increases nasal air flow** and **decreases nasal air resistance**.
+
+
+#### 7. Must-Draw Diagram: Mouth Breathing
+
+Draw a flow chart from nasal obstruction through the three posture changes to the adenoid facies, with a simple face sketch. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Types of Mouth Breathers (OAS Reference, p122)
+
+| Feature | Obstructive | Habitual | Anatomic |
+| --- | --- | --- | --- |
+| Cause | Nasal passage obstructed | Deep rooted unconscious habit | Lip morphology |
+| Example | Polyps, deviated septum, adenoids | Persists after obstruction is removed | Short upper lip |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flow chart: nasal obstruction, posture changes, adenoid facies.
+
+
+### High-Yield Viva Voce Pearls
+- Classify mouth breathers. (Answer: Obstructive, habitual and anatomic [p122].)
+- Name four causes of nasal obstruction. (Answer: Deviated septum, nasal polyps, chronic mucosal inflammation and obstructive adenoids [p122].)
+- Who is a habitual mouth breather? (Answer: One who continues to breathe through the mouth even though the nasal obstruction is removed [p122].)
+- Who is an anatomic mouth breather? (Answer: One whose lip morphology, such as a short upper lip, does not permit complete closure [p122].)
+- Which three posture changes occur? (Answer: Mandible lowered, tongue downwards and forwards, head tipped back [p122].)
+- Which muscle acts unrestricted? (Answer: The buccinator [p122].)
+- What is the typical facial picture called? (Answer: Long face syndrome or classic adenoid facies [p122].)
+- Why does gingivitis occur? (Answer: Drying of the anterior gingiva [p122].)
+- What type of cross bite is expected? (Answer: Posterior, from the contracted upper arch [p122].)
+- Name two simple tests. (Answer: The mirror test and the water test [p122].)
+- What does a cephalogram show? (Answer: Nasopharyngeal space, adenoid size and the long face [p122-124].)
+- What is rhinomanometry? (Answer: The study of nasal air flow characteristics using flow meters and pressure gauges [p124].)
+- Which appliance intercepts mouth breathing? (Answer: A vestibular screen [p124].)
+- How does rapid maxillary expansion help? (Answer: It widens the arch, increases nasal air flow and decreases nasal air resistance [p124].)
+
+
+---
+
+<a id='occ_ch09_bruxism_lip_nail_biting'></a>
+## Bruxism, Lip Biting and Nail Biting
+**Category:** Occlusion and Malocclusion | **Standard:** Short Note Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Bruxism is the grinding of teeth for non-functional purposes (OAS Reference, p124).
+- Some authors use bruxism for nocturnal and bruxomania for day time grinding (p124).
+- Causes: psychological and emotional stress, occlusal interference, pericoronitis and periodontal pain (p124).
+- Signs: wear facets, fractures, mobility, tender hypertrophied muscles, morning muscle pain, joint pain (p124).
+- Treatment: counselling, relaxation, occlusal adjustment, night guards (p125).
+- Lip biting mostly involves the lower lip; intercepted with lip bumpers (p125).
+- Nail biting does not produce gross malocclusion (p125).
+- Nut notch: notched incisal wear from cracking hard nuts (p125-126).
+
+> [!TIP]
+> **Clinical Pearl:** Lip bumpers do two jobs: they keep the lips away, and they improve the axial inclination of the anterior teeth through the unrestrained action of the tongue (OAS Reference, p125).
+
+> [!NOTE]
+> **Layman's Intuition — Grinding a Pestle With No Spice:**
+> Bruxism is a pestle worked in an empty mortar: no food, only wear of the stone. A night guard is the cloth laid in between.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Enumerate oral habits. Add a note on bruxism and its management.
+* **Short Notes:** (a) Bruxism; (b) Lip biting; (c) Nail biting; (d) Night guards.
+* **Brief Answers:** (1) Define bruxism; (2) What is bruxomania? (3) What is the nut notch? (4) How does a lip bumper act?
+
+### Definitions *(OAS Reference)*
+> **Bruxism:** "Bruxism can be defined as the grinding of teeth for non-functional purposes" *(OAS Reference, p124)*
+
+> **Bruxomania:** "Some authors refer to nocturnal grinding as bruxism while the term bruxomania is given for grinding during the day time." *(OAS Reference, p124)*
+
+
+#### 2. Bruxism: Etiology and Clinical Features
+
+**Etiology** *(OAS Reference, p124)*
+
+1. **Psychological and emotional stresses.**
+2. **Occlusal interference**, or discrepancy between centric relation and centric occlusion.
+3. **Pericoronitis and periodontal pain**, said to trigger it in some individuals.
+
+**Clinical features** *(p124, Fig 7)*
+
+1. Occlusal **wear facets**
+2. **Fractures** of teeth and restorations
+3. **Mobility** of teeth
+4. Tenderness and **hypertrophy of masticatory muscles**
+5. **Muscle pain** on waking in the morning
+6. **Temporomandibular joint** pain and discomfort
+
+
+#### 3. Bruxism: Diagnosis and Treatment
+
+**Diagnosis** *(OAS Reference, p125)*
+
+* **History and clinical examination** are sufficient in most cases.
+* **Articulating papers** diagnose occlusal prematurities.
+* **Electro-myographic** examination checks for hyperactivity of the muscles of mastication.
+
+**Treatment** *(p125)*
+
+| Measure | Purpose |
+| :--- | :--- |
+| **Psychological counselling** by a psychiatrist | Emotional and psychological disturbances |
+| **Hypnosis, relaxing exercises, massage** | Relieve muscle tension |
+| **Occlusal adjustments** | Eliminate prematurities |
+| **Night guards** or other occlusal splints | Eliminate occlusal interference, prevent occlusal wear, break the neuromuscular adaptation |
+
+
+#### 4. Lip Biting
+
+*(OAS Reference, p125)*
+
+* Lip biting and lip sucking sometimes appear after **forced discontinuation of thumb or finger sucking**.
+* Most often the **lower lip** is turned inwards and presses on the **lingual surfaces of the maxillary anteriors**.
+
+**Features**
+
+1. **Proclined upper anteriors** and **retroclined lower anteriors**
+2. **Hypertrophic and redundant lower lip**
+3. **Cracking of lips**
+
+**Interception:** **lip bumpers** keep the lips away and improve the axial inclination of the anterior teeth due to unrestrained action of the tongue.
+
+
+#### 5. Nail Biting and the Nut Notch
+
+*(OAS Reference, p125-126, Fig 8)*
+
+* **Nail biting** does not produce gross malocclusion. Minor local irregularities: **rotation**, **wear of the incisal edge** and **minor crowding**.
+* **Nut notch:** wear in the form of a notch, seen in people of certain Middle East countries who crack open and eat **hard nuts** using the incisal edge of the anteriors. Mild irregularities and rotation may be seen.
+
+
+#### 6. Must-Draw Diagram: Lip Biting and Nut Notch
+
+Draw the lower lip trapped behind the maxillary incisors, attrition in bruxism and the nut notch on an incisal edge. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lip Biting versus Nail Biting (OAS Reference, p125)
+
+| Feature | Lip biting | Nail biting |
+| --- | --- | --- |
+| Effect | Proclined upper and retroclined lower anteriors | Rotation, incisal wear, minor crowding |
+| Severity | Can alter incisor inclination | No gross malocclusion |
+| Soft tissue | Hypertrophic, redundant lower lip; cracked lips | - |
+
+
+##### Bruxism versus Bruxomania (OAS Reference, p124)
+
+| Feature | Bruxism | Bruxomania |
+| --- | --- | --- |
+| Time (some authors) | Nocturnal | Day time |
+| Act | Grinding of teeth | Grinding of teeth |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Lower lip behind the upper incisors; wear facets of bruxism; nut notch.
+
+
+### High-Yield Viva Voce Pearls
+- Define bruxism. (Answer: The grinding of teeth for non-functional purposes [p124].)
+- What is bruxomania? (Answer: Grinding during the day time, according to some authors [p124].)
+- Name the causes of bruxism. (Answer: Psychological stress, occlusal interference, pericoronitis and periodontal pain [p124].)
+- What is seen on the teeth? (Answer: Occlusal wear facets, fractures and mobility [p124].)
+- When is the muscle pain felt? (Answer: On waking in the morning [p124].)
+- How are prematurities diagnosed? (Answer: With articulating papers [p125].)
+- Which examination shows muscle hyperactivity? (Answer: Electro-myographic examination [p125].)
+- How do night guards help? (Answer: They eliminate interference, prevent wear and break the neuromuscular adaptation [p125].)
+- Which lip is usually bitten? (Answer: The lower lip [p125].)
+- Effect of lip biting on the incisors? (Answer: Uppers procline and lowers retrocline [p125].)
+- Which appliance intercepts lip biting? (Answer: The lip bumper [p125].)
+- Does nail biting cause gross malocclusion? (Answer: No, only minor irregularities [p125].)
+- What is the nut notch? (Answer: Notch shaped wear of the anteriors from cracking hard nuts [p125-126].)
 
 
 ---
@@ -19765,7 +20399,24 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Thyroid | Hypo: late eruption; hyper: early eruption, osteoporosis | p112-113 |
 
 
-#### 11. Orthodontic Diagnosis (Chapter 11)
+#### 11. Oral Habits (Chapter 9)
+
+| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Thumb sucking normal till | 3 1/2 - 4 years | p115 |
+| Trident of factors | Duration, frequency, intensity | p117 |
+| Phases | I: first three years; II: 3 - 6 1/2 years; III: beyond fourth or fifth year | p116-117 |
+| Beta hypothesis (Dunlop) | Conscious, purposeful repetition before a mirror | p119 |
+| Chemicals | Pepper, quinine, asafetida | p120 |
+| Tongue thrust | Simple: teeth in contact; complex: teeth apart | p121 |
+| Mouth breathers | Obstructive, habitual, anatomic | p122 |
+| Adenoid facies | Long face, narrow arch, short upper lip, gingivitis | p122 |
+| Rapid maxillary expansion | Increases nasal air flow, decreases resistance | p124 |
+| Bruxism | Night guards, occlusal adjustment, counselling | p125 |
+| Lip biting | Lip bumper | p125 |
+
+
+#### 12. Orthodontic Diagnosis (Chapter 11)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19790,7 +20441,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Cineradiography | 240 frames per second | p160 |
 
 
-#### 12. Cephalometrics (Chapter 12)
+#### 13. Cephalometrics (Chapter 12)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19810,7 +20461,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |
 
 
-#### 13. Skeletal Maturity Indicators (Chapter 13)
+#### 14. Skeletal Maturity Indicators (Chapter 13)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19828,7 +20479,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |
 
 
-#### 14. Model Analysis (Chapter 14)
+#### 15. Model Analysis (Chapter 14)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19845,7 +20496,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |
 
 
-#### 15. Biology of Tooth Movement (Chapter 15)
+#### 16. Biology of Tooth Movement (Chapter 15)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19864,7 +20515,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |
 
 
-#### 16. Mechanics of Tooth Movement (Chapter 16)
+#### 17. Mechanics of Tooth Movement (Chapter 16)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19879,7 +20530,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |
 
 
-#### 17. Anchorage (Chapter 17)
+#### 18. Anchorage (Chapter 17)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19895,7 +20546,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |
 
 
-#### 18. Age Factor in Orthodontics (Chapter 18)
+#### 19. Age Factor in Orthodontics (Chapter 18)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19907,7 +20558,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |
 
 
-#### 19. Preventive Orthodontics (Chapter 19)
+#### 20. Preventive Orthodontics (Chapter 19)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19928,7 +20579,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |
 
 
-#### 20. Interceptive Orthodontics (Chapter 20)
+#### 21. Interceptive Orthodontics (Chapter 20)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19949,7 +20600,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |
 
 
-#### 21. Methods of Gaining Space (Chapter 21)
+#### 22. Methods of Gaining Space (Chapter 21)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19965,7 +20616,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |
 
 
-#### 22. Arch Expansion (Chapter 22)
+#### 23. Arch Expansion (Chapter 22)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19986,7 +20637,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |
 
 
-#### 23. Extractions (Chapter 23)
+#### 24. Extractions (Chapter 23)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20004,7 +20655,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |
 
 
-#### 24. Orthodontic Appliances: General Concepts (Chapter 24)
+#### 25. Orthodontic Appliances: General Concepts (Chapter 24)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20016,7 +20667,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |
 
 
-#### 25. Removable Appliances (Chapter 25)
+#### 26. Removable Appliances (Chapter 25)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20034,7 +20685,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |
 
 
-#### 26. Fixed Appliances (Chapter 26)
+#### 27. Fixed Appliances (Chapter 26)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20052,7 +20703,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |
 
 
-#### 27. Myofunctional Appliances (Chapter 27)
+#### 28. Myofunctional Appliances (Chapter 27)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20073,7 +20724,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |
 
 
-#### 28. Orthopaedic Appliances (Chapter 28)
+#### 29. Orthopaedic Appliances (Chapter 28)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20089,7 +20740,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |
 
 
-#### 29. Treatment Planning (Chapter 29)
+#### 30. Treatment Planning (Chapter 29)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20105,7 +20756,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |
 
 
-#### 30. Common Malocclusions (Chapter 30)
+#### 31. Common Malocclusions (Chapter 30)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20122,7 +20773,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |
 
 
-#### 31. Class II Malocclusion (Chapter 31)
+#### 32. Class II Malocclusion (Chapter 31)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20137,7 +20788,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |
 
 
-#### 32. Class III Malocclusion (Chapter 32)
+#### 33. Class III Malocclusion (Chapter 32)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20150,7 +20801,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgery | Le Fort I advancement; mandibular set back | p432 |
 
 
-#### 33. Open Bite (Chapter 33)
+#### 34. Open Bite (Chapter 33)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20165,7 +20816,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |
 
 
-#### 34. Crossbite (Chapter 34)
+#### 35. Crossbite (Chapter 34)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20181,7 +20832,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |
 
 
-#### 35. Deep Bite (Chapter 35)
+#### 36. Deep Bite (Chapter 35)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20195,7 +20846,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |
 
 
-#### 36. Cleft Lip and Palate (Chapter 36)
+#### 37. Cleft Lip and Palate (Chapter 36)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20212,7 +20863,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |
 
 
-#### 37. Surgical Orthodontics (Chapter 37)
+#### 38. Surgical Orthodontics (Chapter 37)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20228,7 +20879,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |
 
 
-#### 38. Retention and Relapse (Chapter 38)
+#### 39. Retention and Relapse (Chapter 38)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20244,7 +20895,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |
 
 
-#### 39. Lab Procedures (Chapter 39)
+#### 40. Lab Procedures (Chapter 39)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20261,7 +20912,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |
 
 
-#### 40. Genetics in Orthodontics (Chapter 40)
+#### 41. Genetics in Orthodontics (Chapter 40)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20277,7 +20928,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Commonest genetic study | Pedigree | p508 |
 
 
-#### 41. Computers in Orthodontics (Chapter 41)
+#### 42. Computers in Orthodontics (Chapter 41)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -20292,7 +20943,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | NMR | No ionizing radiation, no dye, images through bone | p519 |
 
 
-#### 42. Adult Orthodontics (Chapter 42)
+#### 43. Adult Orthodontics (Chapter 42)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
