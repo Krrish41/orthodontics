@@ -3647,6 +3647,117 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "occ_ch08_classification_heredity": {
+        "title": "Etiology Classification Explorer (OAS p99-101)",
+        "types": [
+            {
+                "name": "Graber",
+                "badge": "General | Local",
+                "hemodynamics": "Eight General | Eleven Local",
+                "summary": "Based on whether the whole body or only nearby teeth are affected."
+            },
+            {
+                "name": "Moyer",
+                "badge": "Seven Heads",
+                "hemodynamics": "Heredity to Malnutrition",
+                "summary": "Heredity, developmental defects, trauma, physical agents, habits, diseases, malnutrition."
+            },
+            {
+                "name": "White and Gardiner",
+                "badge": "Three Groups",
+                "hemodynamics": "Dental Base | Pre-eruption | Post-eruption",
+                "summary": "Groups causes by the dental base and the time of eruption."
+            },
+            {
+                "name": "Lundstrom",
+                "badge": "Heredity",
+                "hemodynamics": "Eight Traits",
+                "summary": "Tooth size, shape and number, arch dimensions, crowding, overjet, inter-arch variations, frenum."
+            }
+        ]
+    },
+    "occ_ch08_general_factors": {
+        "title": "General Factors Explorer (OAS p101-113)",
+        "types": [
+            {
+                "name": "Congenital Syphilis",
+                "badge": "Congenital",
+                "hemodynamics": "Hutchinson's Incisors | Mulberry Molars",
+                "summary": "Enamel deficiencies, decay, small maxilla, anterior cross bite."
+            },
+            {
+                "name": "Cleidocranial Dysostosis",
+                "badge": "Congenital",
+                "hemodynamics": "Absent Clavicle | Extra Teeth",
+                "summary": "Over retained deciduous teeth, retarded eruption, short thin roots."
+            },
+            {
+                "name": "Postnatal Injury",
+                "badge": "Environment",
+                "hemodynamics": "Forceps | Condylar Fracture | Scar",
+                "summary": "Ankylosis, asymmetry and restricted growth."
+            },
+            {
+                "name": "Hypothyroidism",
+                "badge": "Endocrine",
+                "hemodynamics": "Delayed Eruption | Crowding",
+                "summary": "Deciduous teeth over-retained; delayed calcification."
+            },
+            {
+                "name": "Hyperthyroidism",
+                "badge": "Endocrine",
+                "hemodynamics": "Early Eruption | Osteoporosis",
+                "summary": "Osteoporosis contra-indicates orthodontic treatment."
+            },
+            {
+                "name": "Posture",
+                "badge": "Not Proved",
+                "hemodynamics": "Chin on Hand | Chin on Chest",
+                "summary": "Associated with mandibular deficiency; accentuates other malocclusions."
+            }
+        ]
+    },
+    "occ_ch08_local_factors": {
+        "title": "Local Factors Explorer (OAS p103-112)",
+        "types": [
+            {
+                "name": "Extra Teeth",
+                "badge": "Number",
+                "hemodynamics": "Mesiodens | Supplemental",
+                "summary": "Crowding, rotation, non-eruption and risk of cystic change."
+            },
+            {
+                "name": "Missing Teeth",
+                "badge": "Number",
+                "hemodynamics": "Third Molars | Upper Laterals",
+                "summary": "Spacing, migration and over-retained deciduous teeth."
+            },
+            {
+                "name": "Abnormal Frenum",
+                "badge": "Soft Tissue",
+                "hemodynamics": "Blanch Test | Notched Crest",
+                "summary": "Keeps the maxillary central incisors apart."
+            },
+            {
+                "name": "Premature Loss",
+                "badge": "Deciduous",
+                "hemodynamics": "Second Molar | Forward Shift",
+                "summary": "Second premolar is impacted or deflected."
+            },
+            {
+                "name": "Prolonged Retention",
+                "badge": "Deciduous",
+                "hemodynamics": "Hypothyroidism | Ankylosis | Non-vital",
+                "summary": "Successors erupt lingually, palatally or are impacted."
+            },
+            {
+                "name": "Ankylosis",
+                "badge": "Submerged Tooth",
+                "hemodynamics": "Root Fused to Bone",
+                "summary": "Most often after trauma that perforates the periodontal membrane."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -4265,6 +4376,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Narrow maxillary arch and wide mandibular arch.",
         "diagnosis": "Ankyloglossia.",
         "viva_pearl": "The arch changes are due to the lowered tongue position (p70)."
+    },
+    {
+        "id": "spot_ch08_mesiodens",
+        "title": "Conical Tooth Between the Upper Central Incisors",
+        "clue": "Adjacent central incisor is rotated.",
+        "diagnosis": "Mesiodens.",
+        "viva_pearl": "A frequently seen supernumerary tooth; may be single or paired (p104)."
+    },
+    {
+        "id": "spot_ch08_frenum",
+        "title": "Midline Diastema With a Thick Band to the Papilla",
+        "clue": "The papilla turns pale on stretching the lip.",
+        "diagnosis": "Abnormal maxillary labial frenum.",
+        "viva_pearl": "Radiograph shows notching of the inter-dental alveolar crest (p109)."
+    },
+    {
+        "id": "spot_ch08_submerged",
+        "title": "Molar Lying Below the Occlusal Level",
+        "clue": "Neighbouring teeth are at normal height.",
+        "diagnosis": "Ankylosed (submerged) tooth.",
+        "viva_pearl": "The root is fused to bone without a periodontal membrane (p112)."
     },
 ]
 
@@ -5295,6 +5427,54 @@ COMPARISON_PAIRS = [
                 "Pterygoid",
                 "Second and third molars",
                 "Base of the skull"
+            ]
+        ]
+    },
+    {
+        "id": "comp_general_local",
+        "title": "General versus Local Factors (OAS p99)",
+        "table": [
+            [
+                "General",
+                "Body as a whole",
+                "Heredity, congenital, environment"
+            ],
+            [
+                "Local",
+                "One or more teeth",
+                "Number, size, shape, frenum"
+            ]
+        ]
+    },
+    {
+        "id": "comp_thyroid",
+        "title": "Hypothyroidism versus Hyperthyroidism (OAS p112-113)",
+        "table": [
+            [
+                "Hypothyroidism",
+                "Late eruption",
+                "Deciduous teeth over-retained"
+            ],
+            [
+                "Hyperthyroidism",
+                "Early eruption",
+                "Osteoporosis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_extra_teeth",
+        "title": "Supernumerary versus Supplemental (OAS p103-104)",
+        "table": [
+            [
+                "Supernumerary",
+                "Abnormal form",
+                "Mesiodens"
+            ],
+            [
+                "Supplemental",
+                "Normal form",
+                "Premolar and lateral incisor region"
             ]
         ]
     },

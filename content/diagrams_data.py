@@ -3356,6 +3356,57 @@ def _svg_ch05_trajectories():
     return "".join(parts)
 
 
+def _svg_ch08_classification():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>', _title(820, "ETIOLOGY OF MALOCCLUSION: CLASSIFICATIONS (OAS p99-101)")]
+    parts.append('<rect x="300" y="48" width="220" height="34" rx="8" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/>' + _lines(410, 70, ["GRABER"], anchor="middle", size=13))
+    parts.append('<path d="M410 82 L410 96 M218 96 L602 96" stroke="#a78bfa" stroke-width="1.8"/>' + _arrow(218, 96, 218, 110, colour="#a78bfa") + _arrow(602, 96, 602, 110, colour="#a78bfa"))
+    parts.append(_card(24, 112, 380, 206, "GENERAL FACTORS (BODY AS A WHOLE)", ["1. Heredity", "2. Congenital", "3. Environment: prenatal, postnatal", "4. Metabolic climate and disease", "5. Dietary problems", "6. Abnormal pressure habits", "7. Posture", "8. Trauma and accidents"], size=11, step=20))
+    parts.append(_panel(416, 112, 380, 206, "LOCAL FACTORS (ONE OR MORE TEETH)"))
+    parts.append(_lines(434, 158, ["1. Number", "2. Size", "3. Shape", "4. Labial frenum", "5. Premature loss", "6. Prolonged retention"], size=11, step=24) + _lines(610, 158, ["7. Delayed eruption", "8. Eruptive path", "9. Ankylosis", "10. Caries", "11. Restorations"], size=11, step=24))
+    parts.append(_card(24, 332, 250, 172, "WHITE AND GARDINER", ["A. Dental base abnormalities", "B. Pre-eruption abnormalities", "C. Post-eruption abnormalities"], size=11, step=34))
+    parts.append(_card(286, 332, 250, 172, "MOYER", ["1. Heredity", "2. Developmental defects", "3. Trauma   4. Physical agents", "5. Habits   6. Diseases", "7. Malnutrition"], size=11, step=24))
+    parts.append(_card(548, 332, 248, 172, "GENE TRAITS (LUNDSTROM)", ["Tooth size, shape, number", "Arch dimensions", "Crowding and spacing", "Overjet, inter-arch variations", "Frenum"], size=11, step=24))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch08_general():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>', _title(820, "GENERAL FACTORS AND THEIR EFFECTS (OAS p101-113)"), _panel(24, 48, 772, 254, "CAUSE TO EFFECT")]
+    rows = [("Forceps delivery", "Joint ankylosis", "Hypoplastic mandible"), ("Condylar fracture", "Growth retardation", "Facial asymmetry"), ("Milwaukee braces", "Support from the mandible", "Mandibular retardation"), ("Cerebral palsy", "Muscle inco-ordination", "Muscle balance upset"), ("Burn or cleft lip scar", "Restrictive tissue", "Growth restricted")]
+    for i, (a, b, c) in enumerate(rows):
+        y = 84 + i * 42
+        for x, t, col in ((48, a, "#fbbf24"), (308, b, "#a78bfa"), (568, c, "#34d399")):
+            parts.append(f'<rect x="{x}" y="{y}" width="204" height="31" rx="7" fill="#13223e" stroke="{col}" stroke-width="1.5"/>' + _lines(x + 102, y + 20, [t], anchor="middle", size=11))
+        parts.append(_arrow(254, y + 15, 304, y + 15, colour="#94a3b8") + _arrow(514, y + 15, 564, y + 15, colour="#94a3b8"))
+    parts.append(_card(24, 314, 250, 170, "CONGENITAL", ["Syphilis: Hutchinson's incisors,", "mulberry molars", "Rubella: hypoplasia, caries", "Cleidocranial dysostosis: extra", "teeth, short thin roots"], size=10.8, step=23))
+    parts.append(_card(286, 314, 250, 170, "THYROID", ["Hypothyroidism: late eruption,", "deciduous teeth retained", "", "Hyperthyroidism: early eruption,", "osteoporosis"], size=10.8, step=23))
+    parts.append(_card(548, 314, 248, 170, "PARATHYROID AND DIET", ["Hypo: delayed eruption, hypoplasia", "Hyper: mobile teeth,", "bone demineralized", "Rickets, scurvy, beriberi:", "severe malocclusion"], size=10.8, step=23))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch08_local():
+    parts = [_SVG_OPEN.format(w=820, h=530), '<rect width="820" height="530" fill="#0b1329" rx="12"/>', _title(820, "LOCAL FACTORS (OAS p103-112)"),
+             _panel(24, 48, 250, 200, "MESIODENS"), _panel(286, 48, 250, 200, "THICK LABIAL FRENUM"), _panel(548, 48, 248, 200, "DILACERATION")]
+    inc = '<path d="M{a} 172 L{a} 146 Q{a} 128 {b} 122 L{c} 84 Q{d} 80 {e} 84 L{f} 122 Q{g} 128 {g} 146 L{g} 172 Q{d} 178 {a} 172 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>'
+    for cx in (106, 192, 380, 442):
+        parts.append(inc.format(a=cx - 24, b=cx - 14, c=cx - 5, d=cx, e=cx + 5, f=cx + 14, g=cx + 24))
+    parts.append('<path d="M149 170 L138 134 Q142 98 149 92 Q156 98 160 134 Z" fill="#fbbf24" fill-opacity="0.35" stroke="#fbbf24" stroke-width="2"/>')
+    parts.append(_lines(149, 206, ["Conical extra tooth, maxillary midline", "Crowding, rotation or midline spacing"], anchor="middle", size=10.4, step=18))
+    parts.append('<path d="M396 78 Q411 100 406 160 L416 160 Q411 100 426 78 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="1.6"/><path d="M405 160 Q411 172 417 160 Z" fill="#f472b6"/>')
+    parts.append(_lines(411, 206, ["Fibres reach the interdental papilla", "Positive blanch test, notched crest"], anchor="middle", size=10.4, step=18))
+    parts.append('<path d="M640 172 L642 142 Q646 126 654 122 L664 104 Q690 88 712 92 L712 102 Q692 104 682 122 Q690 132 690 146 L688 172 Q664 178 640 172 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M665 172 L665 122 L706 96" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3"/>')
+    parts.append(_lines(672, 206, ["Angulation of crown and root", "Blow to a deciduous tooth"], anchor="middle", size=10.4, step=18))
+    parts.append(_panel(24, 260, 380, 156, "EARLY LOSS OF DECIDUOUS SECOND MOLAR") + _panel(416, 260, 380, 156, "SUBMERGED (ANKYLOSED) TOOTH"))
+    mol = lambda x, y, w, t, col="#e2e8f0": f'<path d="M{x} {y} Q{x + w / 2} {y + 7} {x + w} {y} L{x + w - 3} {y + 28} L{x + w - 9} {y + 60} L{x + w / 2} {y + 34} L{x + 9} {y + 60} L{x + 3} {y + 28} Z" fill="#13223e" stroke="{col}" stroke-width="1.6"/><text x="{x + w / 2}" y="{y + 23}" fill="#cbd5e1" font-size="11" text-anchor="middle">{t}</text>'
+    parts.append('<g transform="rotate(9 262 330)">' + mol(234, 304, 58, "6", "#fbbf24") + '</g>' + mol(112, 304, 50, "D") + '<path d="M182 352 Q194 342 206 352 L204 372 Q194 380 184 372 Z" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.6"/>' + _lines(194, 367, ["5"], anchor="middle", size=10.5))
+    parts.append(_arrow(230, 300, 188, 300, colour="#fbbf24", width=2.6) + _lines(214, 402, ["First permanent molar shifts forward; premolar blocked"], anchor="middle", size=10.4) + _lines(340, 330, ["Behind"], anchor="middle", size=10) + _lines(70, 330, ["Front"], anchor="middle", size=10))
+    parts.append(mol(490, 304, 58, "") + mol(578, 322, 56, "", "#fb7185") + mol(664, 304, 58, "") + '<path d="M470 303 L742 303" stroke="#34d399" stroke-width="1.6" stroke-dasharray="5,3"/>' + _lines(606, 402, ["Root fused to bone: stays below the occlusal level"], anchor="middle", size=10.4))
+    parts.append(_card(24, 428, 380, 88, "MISSING TEETH, MOST TO LEAST COMMON", ["Third molars, upper laterals, lower second premolars,", "lower incisors, upper second premolars"], size=10.8, step=20) + _card(416, 428, 380, 88, "RETAINED DECIDUOUS TEETH", ["Anteriors: successors erupt lingually or palatally", "Buccal: successors deflected or impacted"], size=10.8, step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3568,6 +3619,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch05_swallow()
     if "growth_ch05_buccinator_trajectories" in ch_id:
         return _svg_ch05_trajectories()
+    if "occ_ch08_classification_heredity" in ch_id:
+        return _svg_ch08_classification()
+    if "occ_ch08_general_factors" in ch_id:
+        return _svg_ch08_general()
+    if "occ_ch08_local_factors" in ch_id:
+        return _svg_ch08_local()
     return ""
 
 
@@ -3991,6 +4048,18 @@ LAYMAN_ANALOGIES = {
     "growth_ch05_buccinator_trajectories": {
         "title": "A Tent Between Two Winds",
         "analogy": "The teeth stand like a tent wall with wind on both sides: the buccinator band pushes in, the tongue pushes out. The tent stays where the two winds balance. The buttresses are its poles, placed exactly where the load falls."
+    },
+    "occ_ch08_classification_heredity": {
+        "title": "Weather versus a Leaking Tap",
+        "analogy": "General factors are the weather: they affect the whole house (body). Local factors are a leaking tap: only the nearby floor (adjacent and opposing teeth) is spoiled. Graber's list simply asks whether to blame the sky or the tap."
+    },
+    "occ_ch08_general_factors": {
+        "title": "A Clock Running Slow or Fast",
+        "analogy": "The thyroid sets the clock of the dentition. Too little hormone and every tooth is late, with milk teeth overstaying; too much and every tooth is early, but the bone underneath is thin."
+    },
+    "occ_ch08_local_factors": {
+        "title": "Seats in a Full Bus",
+        "analogy": "Teeth behave like passengers. An extra passenger (supernumerary) crowds everyone, an empty seat (early loss) is quickly taken by the neighbour, and someone who refuses to get down (retained tooth) forces the next one to stand in the aisle."
     },
 }
 
@@ -4731,5 +4800,28 @@ FLASHCARDS = {
         {"q": "Teeth of the pterygoid buttress?", "a": "Second and third molars (p72)."},
         {"q": "Main mandibular trajectory?", "a": "Condyle to condyle along the symphysis (p72)."},
         {"q": "Basis of Wolff's law?", "a": "Just the quantity and shape needed, with greatest economy of structure (p72)."}
+    ],
+    "occ_ch08_classification_heredity": [
+        {"q": "Graber's two groups?", "a": "General and local factors (p99)."},
+        {"q": "White and Gardiner's groups?", "a": "Dental base, pre-eruption, post-eruption (p100)."},
+        {"q": "Moyer's heads?", "a": "Seven (p100)."},
+        {"q": "Traits listed by Lundstrom?", "a": "Tooth size, shape, number, arch dimensions, crowding/spacing, overjet, inter-arch variations, frenum (p101)."},
+        {"q": "Genetic craniofacial distances by?", "a": "Harris and Johnson (p101)."}
+    ],
+    "occ_ch08_general_factors": [
+        {"q": "Teeth of congenital syphilis?", "a": "Hutchinson's incisors and mulberry molars (p102)."},
+        {"q": "Missing bone in cleidocranial dysostosis?", "a": "Clavicle (p102)."},
+        {"q": "Milwaukee braces retard?", "a": "Mandibular growth (p103)."},
+        {"q": "Hypothyroidism and eruption?", "a": "Delayed; deciduous teeth over-retained (p113)."},
+        {"q": "Contra-indication in hyperthyroidism?", "a": "Osteoporosis (p113)."},
+        {"q": "Posture as a cause?", "a": "Not proved; may accentuate (p113)."}
+    ],
+    "occ_ch08_local_factors": [
+        {"q": "Supplemental tooth?", "a": "Extra tooth resembling a normal tooth (p103-104)."},
+        {"q": "Shape of a mesiodens?", "a": "Usually conical (p104)."},
+        {"q": "Most commonly missing tooth?", "a": "Third molar (p104)."},
+        {"q": "Test for an abnormal frenum?", "a": "Blanch test (p109)."},
+        {"q": "Early loss of deciduous second molar?", "a": "First permanent molar shifts forward (p109)."},
+        {"q": "Submerged tooth?", "a": "Ankylosed tooth below the normal level (p112)."}
     ],
 }

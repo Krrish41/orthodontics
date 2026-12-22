@@ -24,91 +24,94 @@
 19. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
 20. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
 21. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
-22. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
-23. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
-24. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
-25. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
-26. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
-27. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
-28. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
-29. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
-30. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
-31. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
-32. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
-33. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
-34. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
-35. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
-36. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
-37. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
-38. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
-39. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
-40. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
-41. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
-42. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
-43. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
-44. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
-45. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
-46. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
-47. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
-48. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
-49. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
-50. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
-51. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
-52. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
-53. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
-54. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
-55. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
-56. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
-57. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
-58. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
-59. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
-60. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
-61. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
-62. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
-63. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
-64. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
-65. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
-66. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
-67. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
-68. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
-69. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
-70. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
-71. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
-72. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
-73. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
-74. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
-75. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
-76. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
-77. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
-78. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
-79. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
-80. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
-81. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
-82. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
-83. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
-84. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
-85. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
-86. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
-87. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
-88. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
-89. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
-90. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
-91. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
-92. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
-93. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
-94. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
-95. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
-96. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
-97. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
-98. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
-99. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
-100. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
-101. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
-102. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
-103. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
-104. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
-105. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
-106. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+22. [Etiology of Malocclusion: Classifications and Heredity](#occ_ch08_classification_heredity) - *Occlusion and Malocclusion*
+23. [General Etiologic Factors: Congenital, Environmental, Metabolic, Dietary, Posture and Trauma](#occ_ch08_general_factors) - *Occlusion and Malocclusion*
+24. [Local Etiologic Factors: Anomalies of Teeth, Frenum, Early Loss, Retention, Ankylosis and Caries](#occ_ch08_local_factors) - *Occlusion and Malocclusion*
+25. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
+26. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
+27. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
+28. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
+29. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
+30. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
+31. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
+32. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
+33. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
+34. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
+35. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
+36. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
+37. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
+38. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
+39. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
+40. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
+41. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
+42. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
+43. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
+44. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
+45. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
+46. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
+47. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
+48. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
+49. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
+50. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
+51. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
+52. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
+53. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
+54. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
+55. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
+56. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
+57. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
+58. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
+59. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
+60. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
+61. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
+62. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
+63. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
+64. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
+65. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
+66. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
+67. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
+68. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
+69. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
+70. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
+71. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
+72. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
+73. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
+74. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
+75. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
+76. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
+77. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
+78. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
+79. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
+80. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
+81. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
+82. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
+83. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
+84. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
+85. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
+86. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
+87. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
+88. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
+89. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
+90. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
+91. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
+92. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
+93. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
+94. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
+95. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
+96. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
+97. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
+98. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
+99. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
+100. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
+101. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
+102. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
+103. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
+104. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
+105. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
+106. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
+107. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
+108. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
+109. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -3763,6 +3766,607 @@ Draw a lateral face outline with the Frankfort horizontal plane (upper margin of
 - On what basis did Bennet classify malocclusion? (Answer: Etiology [p96].)
 - List the five characteristics of the Ackerman-Proffit system. (Answer: Alignment, profile, type, class, bite depth [p97-98].)
 - Give the salient features of the Ackerman-Proffit system. (Answer: Considers transverse and vertical as well as antero-posterior; evaluates crowding and arch asymmetry; accounts for incisor protrusion [p97].)
+
+
+---
+
+<a id='occ_ch08_classification_heredity'></a>
+## Etiology of Malocclusion: Classifications and Heredity
+**Category:** Occlusion and Malocclusion | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Malocclusions are broadly caused by genetic or environmental factors (OAS Reference, p99).
+- Three classifications: Moyer's (seven heads), White and Gardiner's (three groups), Graber's (general and local factors) (p100).
+- Local factors affect one or more adjacent or opposing teeth; general factors affect the body as a whole (p99).
+- Graber lists eight general factors and eleven local factors (p100).
+- Malocclusion may follow inheritance of conflicting traits from both parents (p99-101).
+- Lundstrom listed eight gene-influenced traits: tooth size, arch dimensions, crowding/spacing, tooth shape, tooth number, overjet, inter-arch variations, frenum (p101).
+- Harris and Johnson found significant genetic influence on seven craniofacial measurements (p101).
+
+> [!TIP]
+> **Clinical Pearl:** The cause often cannot be eliminated, but finding it is of value in preventive and interceptive procedures, where its timely removal prevents or intercepts the malocclusion (OAS Reference, p99).
+
+> [!NOTE]
+> **Layman's Intuition — Weather versus a Leaking Tap:**
+> General factors are the weather: they affect the whole house (body). Local factors are a leaking tap: only the nearby floor (adjacent and opposing teeth) is spoiled. Graber's list simply asks whether to blame the sky or the tap.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Classify the etiology of malocclusion. Describe the general factors, or the local factors, in detail (with the next two topics).
+* **Short Notes:** (a) Graber's classification of etiology; (b) Role of heredity in malocclusion; (c) White and Gardiner's classification; (d) Moyer's classification.
+* **Brief Answers:** (1) Differentiate local and general factors; (2) List the traits influenced by genes according to Lundstrom; (3) Name the craniofacial parameters under genetic influence.
+
+### Definitions *(OAS Reference)*
+> **Etiology of malocclusion:** "Etiology of malocclusion is the study of its cause or causes." *(OAS Reference, p99)*
+
+> **Local factors:** "The local factors responsible for malocclusion produce a localized effect confined to one or more adjacent or opposing teeth." *(OAS Reference, p99)*
+
+> **General factors:** "The general factors on the other hand are those that affect the body as a whole and have a profound effect on the greater part of the dento-facial structures." *(OAS Reference, p99)*
+
+> **Overjet:** "The horizontal overlap of the upper and lower dentition referred to as the overjet is believed to be genetically influenced." *(OAS Reference, p101)*
+
+
+#### 2. Introduction
+
+*(OAS Reference, p99)*
+
+* Broadly, malocclusions are caused by either **genetic** or **environmental** factors.
+* Comprehensive management involves **identification** of the possible etiologic factors and an attempt to **eliminate** them.
+* Normal dentition and occlusion depend on interrelated **dentoalveolar, skeletal and neuromuscular** factors, so localising the cause may be very difficult.
+
+
+#### 3. Moyer's Classification
+
+*(OAS Reference, p100, Table 1)*
+
+| Head | Sub-divisions |
+| :--- | :--- |
+| **1. Heredity** | a. Neuromuscular system; b. Bone; c. Teeth; d. Soft parts |
+| **2. Developmental defects of unknown origin** | - |
+| **3. Trauma** | a. Prenatal trauma and birth injuries; b. Postnatal trauma |
+| **4. Physical agents** | a. Premature extraction of primary teeth; b. Nature of food |
+| **5. Habits** | a. Thumb sucking and finger sucking; b. Tongue thrusting; c. Lip sucking and lip biting; d. Posture; e. Nail biting; f. Other habits |
+| **6. Diseases** | a. Systemic diseases; b. Endocrine disorders; c. Local diseases: (i) nasopharyngeal diseases and disturbed respiratory function, (ii) gingival and periodontal disease, (iii) tumors, (iv) caries |
+| **7. Malnutrition** | - |
+
+
+#### 4. White and Gardiner's Classification
+
+*(OAS Reference, p100, Table 1)*
+
+| Group | Contents |
+| :--- | :--- |
+| **A. Dental base abnormalities** | 1. Antero-posterior malrelationship; 2. Vertical malrelationship; 3. Lateral malrelationship; 4. Disproportion of size between teeth and basal bone; 5. Congenital abnormalities |
+| **B. Pre-eruption abnormalities** | 1. Abnormalities in position of developing tooth germ; 2. Missing teeth; 3. Supernumerary teeth and teeth abnormal in form; 4. Prolonged retention of deciduous teeth; 5. Large labial frenum; 6. Traumatic injury |
+| **C. Post-eruption abnormalities** | 1. Muscular: (a) active muscle force, (b) rest position of musculature, (c) sucking habits, (d) abnormalities in path of closure; 2. Premature loss of deciduous teeth; 3. Extraction of permanent teeth |
+
+
+#### 5. Graber's Classification
+
+**General factors** *(OAS Reference, p100, Table 1)*
+
+| Factor | Details |
+| :--- | :--- |
+| **1. Heredity** | - |
+| **2. Congenital** | - |
+| **3. Environment** | a. Pre-natal (trauma, maternal diet, German measles, maternal metabolism etc.); b. Post natal (birth injury, cerebral palsy, T.M.J. injury) |
+| **4. Pre-disposing metabolic climate and disease** | a. Endocrine imbalance; b. Metabolic disturbances; c. Infectious diseases |
+| **5. Dietary problems** | Nutritional deficiency |
+| **6. Abnormal pressure habits and functional aberrations** | a. Abnormal sucking; b. Thumb and finger sucking; c. Tongue thrust and tongue sucking; d. Lip and nail biting; e. Abnormal swallowing habits (improper deglutition); f. Speech defects; g. Respiratory abnormalities (mouth breathing etc.); h. Tonsils and adenoids; i. Psychogenic tics and bruxism |
+| **7. Posture** | - |
+| **8. Trauma and accidents** | - |
+
+**Local factors**
+
+1. Anomalies of **number**: supernumerary teeth; missing teeth (congenital absence, or loss due to accidents, caries, etc.)
+2. Anomalies of tooth **size**
+3. Anomalies of tooth **shape**
+4. Abnormal **labial frenum**: mucosal barriers
+5. **Premature loss** of deciduous teeth
+6. **Prolonged retention** of deciduous teeth
+7. **Delayed eruption** of permanent teeth
+8. Abnormal **eruptive path**
+9. **Ankylosis**
+10. Dental **caries**
+11. Improper dental **restoration**
+
+
+#### 6. Heredity: Why It Causes Malocclusion
+
+*(OAS Reference, p99-101)*
+
+* The parents have **dissimilar genetic material**; the child may inherit **conflicting traits** from both, resulting in abnormalities of the dentofacial region.
+* **Racial, ethnic and regional inter-mixture** might have led to unco-ordinated inheritance of teeth and jaws.
+* Many malocclusions can be partly or solely genetic; the traits can be further influenced by pre-natal or post-natal **environmental** factors.
+
+
+#### 7. Traits Under Genetic Influence
+
+**According to Lundstrom** *(OAS Reference, p101)*
+
+| Trait | Note |
+| :--- | :--- |
+| **a. Tooth size** | Microdontia and macrodontia are attributed to heredity |
+| **b. Arch dimensions** | Arch length and arch width are believed to be inherited |
+| **c. Crowding / spacing** | Uncoordinated inheritance of arch length and tooth material |
+| **d. Tooth shape** | Peg shaped laterals show high genetic predisposition |
+| **e. Tooth number** | More or fewer teeth: anodontia, oligodontia |
+| **f. Overjet** | Horizontal overlap of the upper and lower dentition |
+| **g. Inter-arch variations** | Transverse, sagittal and vertical discrepancies between the jaws |
+| **h. Frenum** | Size, position and shape; hence midline diastema due to the frenum |
+
+**According to Harris and Johnson**, significant genetic influence on these distances *(p101)*:
+
+1. Sella - gnathion
+2. Sella - point A
+3. Sella - gonion
+4. Nasion - anterior nasal spine
+5. Articulare - pogonion
+6. Bizygomatic width
+7. Anterior facial height
+
+
+#### 8. Must-Draw Diagram: Classification of Etiology
+
+Draw Graber's classification as a chart with general factors on one side and local factors on the other. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### General versus Local Factors (OAS Reference, p99-100)
+
+| Feature | General factors | Local factors |
+| --- | --- | --- |
+| Effect | On the body as a whole | Confined to one or more adjacent or opposing teeth |
+| Extent | Greater part of the dento-facial structures | Localized |
+| Number (Graber) | Eight | Eleven |
+| Examples | Heredity, congenital, environment, posture | Anomalies of number, size and shape; frenum; ankylosis |
+
+
+##### Three Classifications (OAS Reference, p100)
+
+| Author | Basis | Main heads |
+| --- | --- | --- |
+| Moyer | Cause | Heredity, developmental defects, trauma, physical agents, habits, diseases, malnutrition |
+| White and Gardiner | Dental base and time of eruption | Dental base, pre-eruption, post-eruption |
+| Graber | Extent of effect | General and local |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Chart of Graber's classification: eight general and eleven local factors.
+
+
+### High-Yield Viva Voce Pearls
+- Define etiology of malocclusion. (Answer: The study of its cause or causes [p99].)
+- What are the two broad causes? (Answer: Genetic and environmental factors [p99].)
+- How did Graber classify the factors? (Answer: As general and local [p99].)
+- What is a local factor? (Answer: One producing a localized effect confined to one or more adjacent or opposing teeth [p99].)
+- Name the three groups of White and Gardiner. (Answer: Dental base, pre-eruption and post-eruption abnormalities [p100].)
+- Under which head does Moyer place premature extraction of primary teeth? (Answer: Physical agents [p100].)
+- Name Moyer's seven heads. (Answer: Heredity, developmental defects of unknown origin, trauma, physical agents, habits, diseases and malnutrition [p100].)
+- Give any four of Graber's local factors. (Answer: Anomalies of number, size and shape, and abnormal labial frenum [p100].)
+- How many general factors did Graber list? (Answer: Eight [p100].)
+- Who listed the human traits influenced by genes? (Answer: Lundstrom [p101].)
+- Which tooth shape anomaly shows high genetic predisposition? (Answer: Peg shaped laterals [p101].)
+- Why does crowding occur genetically? (Answer: Uncoordinated inheritance of arch length and tooth material [p101].)
+- What did Harris and Johnson show? (Answer: Significant genetic influence on a number of craniofacial parameters [p101].)
+- Name three of those parameters. (Answer: Sella - gnathion, sella - point A and bizygomatic width [p101].)
+- Can the environment modify genetic traits? (Answer: Yes, pre-natal and post-natal factors can influence them further [p101].)
+
+
+---
+
+<a id='occ_ch08_general_factors'></a>
+## General Etiologic Factors: Congenital, Environmental, Metabolic, Dietary, Posture and Trauma
+**Category:** Occlusion and Malocclusion | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Congenital defects are malformations seen at the time of birth; factors are general or local (OAS Reference, p101-102).
+- Clefts of lip and palate are the most commonly seen developmental defects (p102).
+- Congenital syphilis: Hutchinson's incisors, mulberry molars, small maxilla, anterior cross bite (p102).
+- Cleidocranial dysostosis: absent clavicle, over-retained deciduous teeth, supernumerary teeth, short thin roots (p102).
+- Forceps delivery may injure the temporomandibular joint: ankylosis and hypoplastic mandible (p103).
+- Milwaukee braces take support from the mandible and can retard its growth (p103).
+- Hypothyroidism delays eruption; hyperthyroidism hastens it (p112-113).
+- Osteoporosis in hyperthyroidism contra-indicates orthodontic treatment (p113).
+- Poor posture is an unproved cause, but may accentuate other malocclusions (p113).
+
+> [!TIP]
+> **Clinical Pearl:** A child with over-retained deciduous teeth and slow eruption should be thought of for hypothyroidism; early shedding and early eruption point to hyperthyroidism, where osteoporosis may contra-indicate treatment (OAS Reference, p113).
+
+> [!NOTE]
+> **Layman's Intuition — A Clock Running Slow or Fast:**
+> The thyroid sets the clock of the dentition. Too little hormone and every tooth is late, with milk teeth overstaying; too much and every tooth is early, but the bone underneath is thin.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Describe the general factors in the etiology of malocclusion.
+* **Short Notes:** (a) Congenital defects causing malocclusion; (b) Congenital syphilis; (c) Cleidocranial dysostosis; (d) Endocrine imbalance and malocclusion; (e) Prenatal and postnatal factors.
+* **Brief Answers:** (1) Dental features of congenital syphilis; (2) Effect of Milwaukee braces; (3) Dental signs of hypothyroidism; (4) Why is hyperthyroidism a contra-indication to orthodontic treatment? (5) Effect of posture.
+
+### Definitions *(OAS Reference)*
+> **Congenital defects:** "Congenital defects or developmental defects are malformations seen at the time of birth." *(OAS Reference, p101)*
+
+> **Cleidocranial dysostosis:** "This is a congenital condition characterized by unilateral or bilateral, partial or complete absence of the clavicle." *(OAS Reference, p102)*
+
+> **Cerebral palsy:** "Cerebral palsy is a condition characterized by muscle inco-ordination." *(OAS Reference, p103)*
+
+
+#### 2. Congenital Defects: General and Local Factors
+
+Caused by a variety of factors: **genetic, radiologic, chemical, endocrine, infections and mechanical** *(OAS Reference, p101)*.
+
+| General congenital factors *(p101)* | Local congenital factors *(p102)* |
+| :--- | :--- |
+| a. Abnormal state of mother during pregnancy | a. Abnormalities of jaw development due to intra-uterine position |
+| b. Malnutrition | b. Clefts of the face and palate |
+| c. Endocrinopathies | c. Macro and microglossia |
+| d. Infectious diseases | d. Cleidocranial dysostosis |
+| e. Metabolic and nutritional disturbances | - |
+| f. Accidents during pregnancy and child birth | - |
+| g. Intra-uterine pressure | - |
+| h. Accidental traumatization of the fetus by external forces | - |
+
+
+#### 3. Congenital Conditions Met by the Orthodontist
+
+*(OAS Reference, p102)*
+
+| Condition | Features |
+| :--- | :--- |
+| **Clefts of the lip and palate** | Most commonly seen developmental defects; from **non-fusion** between embryonic processes. Missing teeth, mobile teeth, rotations, cross bite |
+| **Congenital syphilis** | Transmitted from the infected mother. (a) Hutchinson's incisors; (b) mulberry molars; (c) enamel deficiencies; (d) extensive dental decay; (e) maxilla may be smaller relative to the mandible; (f) anterior cross bite |
+| **Maternal rubella infections** | Widespread congenital malformations. (a) Dental hypoplasia; (b) retarded eruption of teeth; (c) extensive caries |
+| **Cleidocranial dysostosis** | (a) Maxillary retrusion and possible mandibular protrusion; (b) over retained deciduous teeth and retarded eruption of permanent teeth; (c) supernumerary teeth; (d) short and thin roots |
+| **Cerebral palsy** | Lack of muscular co-ordination, usually due to **birth injuries**; uncontrolled, aberrant muscle activity upsets the muscle balance |
+
+
+#### 4. Environment: Prenatal Factors
+
+The fetus is well protected against injuries and nutritional deficiencies, but these factors can cause abnormal oro-facial growth *(OAS Reference, p102)*:
+
+* **Abnormal fetal posture** interferes with symmetric development of the face; most such deformities are temporary and disappear with age.
+* Maternal **fibroids**, **amniotic lesions**, maternal **diet** and **metabolism**.
+* **Maternal infection** such as German measles, and **drugs** such as **Thalidomide**, can cause gross congenital deformities including clefts.
+
+
+#### 5. Environment: Postnatal Factors
+
+*(OAS Reference, p103)*
+
+| Factor | Effect |
+| :--- | :--- |
+| **a. Forceps delivery** | Injury to the temporomandibular joint area, which can undergo **ankylosis**: retarded growth, **hypoplastic mandible** |
+| **b. Cerebral palsy** | Loss of muscle balance |
+| **c. Condylar fracture** | Growth retardation, marked **facial asymmetry** |
+| **d. Scar tissue** (burns, cleft lip surgery) | Restrictive influence on growth |
+| **e. Milwaukee braces** (for scoliosis) | Derive support from the mandible; prolonged use causes marked mandibular growth retardation |
+
+
+#### 6. Endocrine Imbalance
+
+*(OAS Reference, p112-113)*
+
+| Disorder | Features |
+| :--- | :--- |
+| **Hypothyroidism** | (a) Slower calcium deposition in bones and teeth; (b) marked delay in tooth bud formation and eruption; (c) delayed carpal and epiphyseal calcification; (d) deciduous teeth over-retained, permanent teeth slow to erupt; (e) abnormal root resorption; (f) irregular arrangement and crowding |
+| **Hyperthyroidism** | Increased rate of maturation and metabolic rate. **Premature eruption** of deciduous teeth, disturbed resorption of their roots, **early eruption** of permanent teeth. **Osteoporosis** may be present and contra-indicates orthodontic treatment |
+| **Hypoparathyroidism** | Changes in calcium metabolism. Delayed eruption of deciduous and permanent teeth, altered morphology, **hypoplastic teeth** |
+| **Hyperparathyroidism** | Raised **blood calcium**, demineralization of bone, disrupted trabecular pattern. Interrupted tooth development in growing children. **Mobile teeth** from loss of cortical bone and resorption of the alveolar process |
+
+
+#### 7. Metabolic Disturbances and Disease
+
+*(OAS Reference, p113)*
+
+* **Acute febrile diseases** slow the pace of growth and development and may disturb tooth eruption and shedding.
+* Diseases affecting the **oro-facial muscles** can have a profound effect on the dento-alveolar complex.
+
+
+#### 8. Diet, Posture, Accidents and Trauma
+
+**Dietary problems (nutritional deficiency)** *(OAS Reference, p113)*
+
+* More common in developing countries. **Rickets, scurvy and beriberi** can produce severe malocclusion and upset the dental developmental time table.
+
+**Posture**
+
+* May be associated with abnormal pressure and muscle imbalance; **not proved**, but may accentuate other malocclusions.
+* Children who rest the **chin on the hand**, or hang the head so that the **chin rests against the chest**, are observed to have **mandibular deficiency**.
+
+**Accidents and trauma**
+
+* Children are prone to dento-facial injuries when they learn to **crawl, walk or during play**. Most go unnoticed.
+* They may be responsible for **non-vital teeth that do not resorb** and for **deflection of erupting permanent teeth**.
+
+
+#### 9. Must-Draw Diagram: General Factors
+
+Draw a chart leading from each general factor to its effect on the jaws and teeth. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hypothyroidism versus Hyperthyroidism (OAS Reference, p112-113)
+
+| Feature | Hypothyroidism | Hyperthyroidism |
+| --- | --- | --- |
+| Pace of maturation | Retarded calcification | Increased |
+| Deciduous teeth | Over-retained | Erupt prematurely; disturbed root resorption |
+| Permanent teeth | Slow to erupt | Erupt early |
+| Orthodontic note | Crowding and irregularity can occur | Osteoporosis contra-indicates treatment |
+
+
+##### Congenital Syphilis versus Maternal Rubella (OAS Reference, p102)
+
+| Feature | Congenital syphilis | Maternal rubella |
+| --- | --- | --- |
+| Teeth | Hutchinson's incisors, mulberry molars, enamel deficiencies | Dental hypoplasia |
+| Caries | Extensive dental decay | Extensive caries |
+| Other | Small maxilla, anterior cross bite | Retarded eruption of teeth |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Chart of general factors and their effects on the jaws and teeth.
+
+
+### High-Yield Viva Voce Pearls
+- What are congenital defects? (Answer: Malformations seen at the time of birth [p101].)
+- Which are the most commonly seen developmental defects? (Answer: Clefts involving the lip and palate [p102].)
+- Why do clefts occur? (Answer: Non-fusion between the various embryonic processes [p102].)
+- Name two classical teeth of congenital syphilis. (Answer: Hutchinson's incisors and mulberry molars [p102].)
+- Which bone is absent in cleidocranial dysostosis? (Answer: The clavicle, partly or completely, on one or both sides [p102].)
+- Give its dental features. (Answer: Over retained deciduous teeth, retarded eruption, supernumerary teeth and short thin roots [p102].)
+- Which drug in pregnancy can cause clefts? (Answer: Thalidomide [p102].)
+- How can forceps delivery cause malocclusion? (Answer: Injury to the temporomandibular joint area, ankylosis and a hypoplastic mandible [p103].)
+- What are Milwaukee braces used for? (Answer: Scoliosis; prolonged use can retard mandibular growth [p103].)
+- What does a condylar fracture in a child cause? (Answer: Growth retardation with marked facial asymmetry [p103].)
+- How does hypothyroidism affect eruption? (Answer: Deciduous teeth are over-retained and permanent teeth are slow to erupt [p113].)
+- Why is hyperthyroidism important to the orthodontist? (Answer: Osteoporosis contra-indicates orthodontic treatment [p113].)
+- Why do teeth become mobile in hyperparathyroidism? (Answer: Loss of cortical bone and resorption of the alveolar process [p113].)
+- Name three nutritional diseases causing malocclusion. (Answer: Rickets, scurvy and beriberi [p113].)
+- What does resting the chin on the hand cause? (Answer: Such children are observed to have mandibular deficiency, though posture is not a proved cause [p113].)
+
+
+---
+
+<a id='occ_ch08_local_factors'></a>
+## Local Etiologic Factors: Anomalies of Teeth, Frenum, Early Loss, Retention, Ankylosis and Caries
+**Category:** Occlusion and Malocclusion | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Supernumerary teeth do not resemble normal teeth; supplemental teeth do (OAS Reference, p103-104).
+- Mesiodens: maxillary midline, single or paired, usually conical (p104).
+- Congenitally missing teeth are far more common than supernumerary teeth; third molars are missing most often (p104).
+- Large teeth cause crowding, small teeth cause spacing (p107).
+- Thick labial frenum: positive blanch test and notching of the inter-dental alveolar crest (p109).
+- Loss of a deciduous second molar shifts the first permanent molar forward and blocks the second premolar (p109).
+- Retained deciduous anteriors: successors erupt lingually or palatally (p110).
+- Maxillary canines develop almost near the floor of the orbit, so are often found erupting abnormally (p111).
+- Ankylosed teeth fail to reach normal level: submerged teeth (p112).
+
+> [!TIP]
+> **Clinical Pearl:** In a midline diastema stretch the upper lip and look for blanching over the interdental papilla; confirm with a midline intra-oral periapical radiograph, which also shows an unerupted mesiodens (radiographic use for mesiodens is extra) (OAS Reference, p109).
+
+> [!NOTE]
+> **Layman's Intuition — Seats in a Full Bus:**
+> Teeth behave like passengers. An extra passenger (supernumerary) crowds everyone, an empty seat (early loss) is quickly taken by the neighbour, and someone who refuses to get down (retained tooth) forces the next one to stand in the aisle.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Enumerate the local factors causing malocclusion and describe them.
+* **Short Notes:** (a) Supernumerary teeth; (b) Abnormal labial frenum; (c) Premature loss of deciduous teeth; (d) Prolonged retention of deciduous teeth; (e) Ankylosis; (f) Dilaceration.
+* **Brief Answers:** (1) What is a mesiodens? (2) Differentiate supernumerary and supplemental teeth; (3) What is the blanch test? (4) List the commonly missing teeth in order; (5) What are submerged teeth?
+
+### Definitions *(OAS Reference)*
+> **Supernumerary teeth:** "Teeth that are extra to the normal complement are termed supernumerary teeth." *(OAS Reference, p103)*
+
+> **Supplemental teeth:** "Extra teeth that resemble normal teeth are called supplemental teeth." *(OAS Reference, p103-104)*
+
+> **Dilaceration:** "Dilaceration is described as a condition characterized by an abnormal angulation between the crown and root of a tooth or angulation within the root." *(OAS Reference, p108)*
+
+> **Premature loss of deciduous teeth:** "This refers to loss of a tooth before its permanent successor is sufficiently advanced in development and eruption to occupy its place." *(OAS Reference, p109)*
+
+> **Prolonged retention of deciduous teeth:** "This refers to a condition where there is undue retention of deciduous teeth beyond the usual eruption age of their permanent successors." *(OAS Reference, p110)*
+
+> **Ankylosis:** "Ankylosis is a condition wherein a part or whole of the root surface is directly fused to the bone with the absence of the intervening periodontal membrane." *(OAS Reference, p112)*
+
+
+#### 2. Anomalies in Number of Teeth
+
+**A. Supernumerary and supplemental teeth** *(OAS Reference, p103-104, Fig 1-3)*
+
+* **Mesiodens:** a frequently seen supernumerary tooth in the **maxillary midline**, single or as a pair, usually **conical**. Unerupted mesiodens is a cause of **midline spacing**. Others occur in the premolar or third molar regions.
+* **Supplemental teeth:** most often in the **premolar and lateral incisor** region; an extra lower incisor is not uncommon.
+
+**Effects of extra teeth**
+
+1. Non-eruption of adjacent teeth.
+2. Deflection of erupting adjacent teeth into abnormal locations.
+3. Use of arch length meant for the normal complement: **crowding and rotations**.
+4. Unerupted supernumerary teeth pose a risk of **cystic transformation**.
+
+**B. Missing teeth** *(p104, Fig 4-5)*
+
+Far more common than supernumerary teeth; either jaw. In **decreasing order of frequency**:
+
+1. Third molars
+2. Maxillary lateral incisors
+3. Mandibular second premolars
+4. Mandibular incisors
+5. Maxillary second premolars
+
+* Absence can be unilateral or sometimes bilateral, and may occur with other anomalies such as extra teeth.
+* **Effects:** spacing; migration of adjacent teeth with abnormal location and axial inclination; **over-retained deciduous teeth**. Fig 5 shows a missing upper left lateral with spacing, non coincident midlines and a microdontic right lateral.
+
+
+#### 3. Anomalies of Tooth Size and Shape
+
+**Size** *(OAS Reference, p104-107)*
+
+* Normal occlusion needs harmony between tooth size and **arch length**, and between **maxillary and mandibular** tooth size.
+* Larger teeth cause **crowding**; smaller teeth predispose to **spacing**.
+* Commonly seen: small **maxillary lateral incisors**. Size anomalies also occur in the **mandibular premolars**.
+* **Fusion** of two adjacent teeth, or of a supernumerary with a normal tooth, may predispose to malocclusion.
+* Largely genetic, with a positive **family history**.
+
+**Shape** *(p107-108, Fig 6-7)*
+
+| Anomaly | Effect |
+| :--- | :--- |
+| **Peg shaped maxillary lateral incisors** | Spacing and migration of teeth |
+| **Abnormally large cingulum** on a maxillary incisor | Prevents normal overbite and overjet; the tooth is usually in **labioversion** due to the forces of occlusion |
+| **Additional lingual cusp** on mandibular second premolars (rare) | Increases the mesio-distal dimension |
+| **Congenital syphilis** | Peg shaped laterals and mulberry molars |
+| **Developmental defects** | Amelogenesis imperfecta, hypoplasia, fusion and gemination |
+| **Dilaceration** | Usually from a **blow to a deciduous tooth** transmitted to the permanent tooth bud; the tooth fails to erupt to normal level |
+
+
+#### 4. Abnormal Labial Frenum
+
+*(OAS Reference, p109, Fig 8)*
+
+* **Before eruption:** the maxillary labial frenum is attached to the alveolar ridge, with some fibres crossing lingually to the region of the **incisive papilla**.
+* **During eruption:** alveolar bone is deposited and the attachment migrates to a more **apical** position.
+* **Abnormal:** rarely, a heavy fibrous frenum stays attached to the **interdental papilla** and prevents the two maxillary central incisors from approximating.
+
+**Diagnosis**
+
+1. **Positive blanch test:** when the upper lip is stretched for a period of time, a noticeable blanching occurs over the interdental papilla.
+2. **Midline intra-oral periapical radiograph:** notching of the inter-dental alveolar crest.
+
+**Other causes of midline diastema:** unerupted mesiodens, and anomalies of tooth size and number.
+
+
+#### 5. Premature Loss of Deciduous Teeth
+
+*(OAS Reference, p109-110, Fig 9)*
+
+* Adjacent teeth migrate into the space and can prevent eruption of the successor.
+* **Incisor:** seldom leads to malocclusion.
+* **Second molar:** marked **forward shift of the permanent first molar**, blocking the second premolar, which is impacted or deflected.
+
+**Severity depends on**
+
+1. **The tooth lost:** molars predispose to malocclusion by shifting; anteriors most often do not.
+2. **The time of loss:** the earlier before the successor is ready, the greater the possibility.
+3. **Existing arch length deficiency or crowding:** may be worsened.
+
+
+#### 6. Prolonged Retention of Deciduous Teeth
+
+*(OAS Reference, p110, Fig 10-11)*
+
+| Retained tooth | Result |
+| :--- | :--- |
+| **Anteriors** | **Lingual or palatal** eruption of the successors |
+| **Buccal teeth** | Successors erupt **buccally or lingually**, or remain **impacted** |
+| **Root fragments** away from the path of eruption | Deflect or block adjacent erupting teeth |
+
+**Reasons**
+
+1. Absence of the underlying permanent teeth.
+2. Endocrinal disturbances such as **hypothyroidism**.
+3. **Ankylosed** deciduous teeth that fail to resorb.
+4. **Non-vital** deciduous teeth that do not resorb.
+
+
+#### 7. Delayed Eruption and Abnormal Eruptive Path
+
+**Causes of delayed eruption of permanent teeth** *(OAS Reference, p111)*
+
+1. **Congenital absence** of the permanent tooth.
+2. **Supernumerary tooth** blocking it.
+3. Heavy **mucosal barrier**; a surgical incision in most cases accelerates the eruption.
+4. **Premature loss** of the deciduous tooth, with bone forming over the permanent tooth.
+5. Endocrinal disorders such as **hypothyroidism**.
+6. Unresorbed **deciduous root fragments**.
+
+**Abnormal eruptive path** *(p111, Fig 12)*
+
+* Causes: arch length deficiency, supernumerary teeth, retained root fragments, or a bony barrier.
+* **Maxillary canines** develop almost near the **floor of the orbit** and travel down to their final position, so they are most often found erupting abnormally; frequently impacted or ectopic.
+
+
+#### 8. Ankylosis
+
+*(OAS Reference, p112, Fig 13)*
+
+* Most often due to **trauma** which perforates the periodontal membrane. Also associated with certain **infections, endocrinal disorders** and congenital disorders such as **cleidocranial dysostosis**.
+* The teeth fail to erupt to the normal level: **submerged teeth**. Some are totally submerged within the jaw, so adjacent teeth migrate into the space.
+
+
+#### 9. Dental Caries and Improper Restorations
+
+**Caries** *(OAS Reference, p112)*
+
+* Premature loss of teeth causes **migration** of contiguous teeth, abnormal axial inclination and **supra-eruption** of opposing teeth.
+* Unrestored **proximal caries** lets adjacent teeth migrate, reducing **arch length**; substantial if several adjacent teeth are involved.
+
+**Improper restorations** *(p112)*
+
+| Fault | Effect |
+| :--- | :--- |
+| **Over-contoured occlusal** | Premature contacts, **functional shift** of the mandible during closure |
+| **Under-contoured occlusal** | **Supra-eruption** of the opposing dentition |
+| **Under-contoured proximal** | **Loss of arch length** as adjacent teeth drift |
+| **Poor proximal contact** | Food lodgement and periodontal weakening |
+
+
+#### 10. Must-Draw Diagram: Local Factors
+
+Draw a mesiodens between the central incisors, a thick labial frenum, loss of a deciduous second molar with forward shift of the first permanent molar, a submerged tooth and a dilacerated tooth. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Supernumerary versus Supplemental Teeth (OAS Reference, p103-104)
+
+| Feature | Supernumerary | Supplemental |
+| --- | --- | --- |
+| Form | Abnormal; does not resemble normal teeth | Resembles normal teeth |
+| Common site | Maxillary midline (mesiodens); premolar or third molar regions | Premolar and lateral incisor region |
+
+
+##### Premature Loss versus Prolonged Retention (OAS Reference, p109-110)
+
+| Feature | Premature loss | Prolonged retention |
+| --- | --- | --- |
+| Space | Lost by migration of adjacent teeth | Occupied by the deciduous tooth |
+| Anterior teeth | Seldom causes malocclusion | Successors erupt lingually or palatally |
+| Posterior teeth | First permanent molar shifts forward; premolar blocked | Successors deflected or impacted |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Mesiodens; thick labial frenum with diastema; early loss of a deciduous second molar; submerged tooth; dilaceration.
+
+
+### High-Yield Viva Voce Pearls
+- Define supernumerary teeth. (Answer: Teeth that are extra to the normal complement [p103].)
+- What is a supplemental tooth? (Answer: An extra tooth that resembles normal teeth [p103-104].)
+- What is a mesiodens? (Answer: A usually conical supernumerary tooth in the maxillary midline [p104].)
+- What risk does an unerupted supernumerary tooth carry? (Answer: Cystic transformation [p104].)
+- Which teeth are most commonly missing? (Answer: Third molars, then maxillary lateral incisors [p104].)
+- Effect of small teeth on the arch? (Answer: Spacing [p107].)
+- What is dilaceration? (Answer: Abnormal angulation between crown and root, or within the root [p108].)
+- What usually causes it? (Answer: A blow to a deciduous tooth transmitted to the permanent tooth bud [p108].)
+- How is an abnormal frenum diagnosed? (Answer: By a positive blanch test, with notching of the inter-dental alveolar crest on radiograph [p109].)
+- Loss of which deciduous tooth causes a marked forward molar shift? (Answer: The second molar [p109].)
+- Where do successors of retained deciduous anteriors erupt? (Answer: Lingually or palatally [p110].)
+- Give two reasons for prolonged retention. (Answer: Absence of the permanent tooth and ankylosis of the deciduous tooth [p110].)
+- How is a mucosal barrier managed? (Answer: A surgical incision, which in most cases accelerates the eruption [p111].)
+- Why are maxillary canines often malposed? (Answer: They develop almost near the floor of the orbit and travel a long way down [p111].)
+- What are submerged teeth? (Answer: Ankylosed teeth that fail to erupt to the normal level [p112].)
+- Effect of an over-contoured occlusal restoration? (Answer: Premature contacts and a functional shift of the mandible [p112].)
 
 
 ---
@@ -19144,7 +19748,24 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Drawbacks of Angle | 7 (a to g) | p93-94 |
 
 
-#### 10. Orthodontic Diagnosis (Chapter 11)
+#### 10. Etiology of Malocclusion (Chapter 8)
+
+| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Graber | Eight general and eleven local factors | p100 |
+| White and Gardiner | Dental base, pre-eruption, post-eruption abnormalities | p100 |
+| Moyer | Heredity, developmental defects, trauma, physical agents, habits, diseases, malnutrition | p100 |
+| Congenital syphilis | Hutchinson's incisors, mulberry molars, anterior cross bite | p102 |
+| Cleidocranial dysostosis | Absent clavicle, supernumerary teeth, over retained deciduous teeth | p102 |
+| Milwaukee braces | For scoliosis; retard mandibular growth | p103 |
+| Missing teeth, in order | Third molars, upper laterals, lower second premolars, lower incisors, upper second premolars | p104 |
+| Abnormal frenum | Positive blanch test, notched alveolar crest | p109 |
+| Early loss of deciduous second molar | Forward shift of the first permanent molar | p109 |
+| Submerged tooth | Ankylosis, most often after trauma | p112 |
+| Thyroid | Hypo: late eruption; hyper: early eruption, osteoporosis | p112-113 |
+
+
+#### 11. Orthodontic Diagnosis (Chapter 11)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19169,7 +19790,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Cineradiography | 240 frames per second | p160 |
 
 
-#### 11. Cephalometrics (Chapter 12)
+#### 12. Cephalometrics (Chapter 12)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19189,7 +19810,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |
 
 
-#### 12. Skeletal Maturity Indicators (Chapter 13)
+#### 13. Skeletal Maturity Indicators (Chapter 13)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19207,7 +19828,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |
 
 
-#### 13. Model Analysis (Chapter 14)
+#### 14. Model Analysis (Chapter 14)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19224,7 +19845,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |
 
 
-#### 14. Biology of Tooth Movement (Chapter 15)
+#### 15. Biology of Tooth Movement (Chapter 15)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19243,7 +19864,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |
 
 
-#### 15. Mechanics of Tooth Movement (Chapter 16)
+#### 16. Mechanics of Tooth Movement (Chapter 16)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19258,7 +19879,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |
 
 
-#### 16. Anchorage (Chapter 17)
+#### 17. Anchorage (Chapter 17)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19274,7 +19895,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |
 
 
-#### 17. Age Factor in Orthodontics (Chapter 18)
+#### 18. Age Factor in Orthodontics (Chapter 18)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19286,7 +19907,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |
 
 
-#### 18. Preventive Orthodontics (Chapter 19)
+#### 19. Preventive Orthodontics (Chapter 19)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19307,7 +19928,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |
 
 
-#### 19. Interceptive Orthodontics (Chapter 20)
+#### 20. Interceptive Orthodontics (Chapter 20)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19328,7 +19949,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |
 
 
-#### 20. Methods of Gaining Space (Chapter 21)
+#### 21. Methods of Gaining Space (Chapter 21)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19344,7 +19965,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |
 
 
-#### 21. Arch Expansion (Chapter 22)
+#### 22. Arch Expansion (Chapter 22)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19365,7 +19986,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |
 
 
-#### 22. Extractions (Chapter 23)
+#### 23. Extractions (Chapter 23)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19383,7 +20004,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |
 
 
-#### 23. Orthodontic Appliances: General Concepts (Chapter 24)
+#### 24. Orthodontic Appliances: General Concepts (Chapter 24)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19395,7 +20016,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |
 
 
-#### 24. Removable Appliances (Chapter 25)
+#### 25. Removable Appliances (Chapter 25)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19413,7 +20034,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |
 
 
-#### 25. Fixed Appliances (Chapter 26)
+#### 26. Fixed Appliances (Chapter 26)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19431,7 +20052,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |
 
 
-#### 26. Myofunctional Appliances (Chapter 27)
+#### 27. Myofunctional Appliances (Chapter 27)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19452,7 +20073,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |
 
 
-#### 27. Orthopaedic Appliances (Chapter 28)
+#### 28. Orthopaedic Appliances (Chapter 28)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19468,7 +20089,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |
 
 
-#### 28. Treatment Planning (Chapter 29)
+#### 29. Treatment Planning (Chapter 29)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19484,7 +20105,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |
 
 
-#### 29. Common Malocclusions (Chapter 30)
+#### 30. Common Malocclusions (Chapter 30)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19501,7 +20122,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |
 
 
-#### 30. Class II Malocclusion (Chapter 31)
+#### 31. Class II Malocclusion (Chapter 31)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19516,7 +20137,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |
 
 
-#### 31. Class III Malocclusion (Chapter 32)
+#### 32. Class III Malocclusion (Chapter 32)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19529,7 +20150,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgery | Le Fort I advancement; mandibular set back | p432 |
 
 
-#### 32. Open Bite (Chapter 33)
+#### 33. Open Bite (Chapter 33)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19544,7 +20165,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |
 
 
-#### 33. Crossbite (Chapter 34)
+#### 34. Crossbite (Chapter 34)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19560,7 +20181,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |
 
 
-#### 34. Deep Bite (Chapter 35)
+#### 35. Deep Bite (Chapter 35)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19574,7 +20195,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |
 
 
-#### 35. Cleft Lip and Palate (Chapter 36)
+#### 36. Cleft Lip and Palate (Chapter 36)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19591,7 +20212,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |
 
 
-#### 36. Surgical Orthodontics (Chapter 37)
+#### 37. Surgical Orthodontics (Chapter 37)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19607,7 +20228,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |
 
 
-#### 37. Retention and Relapse (Chapter 38)
+#### 38. Retention and Relapse (Chapter 38)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19623,7 +20244,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |
 
 
-#### 38. Lab Procedures (Chapter 39)
+#### 39. Lab Procedures (Chapter 39)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19640,7 +20261,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |
 
 
-#### 39. Genetics in Orthodontics (Chapter 40)
+#### 40. Genetics in Orthodontics (Chapter 40)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19656,7 +20277,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Commonest genetic study | Pedigree | p508 |
 
 
-#### 40. Computers in Orthodontics (Chapter 41)
+#### 41. Computers in Orthodontics (Chapter 41)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -19671,7 +20292,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | NMR | No ionizing radiation, no dye, images through bone | p519 |
 
 
-#### 41. Adult Orthodontics (Chapter 42)
+#### 42. Adult Orthodontics (Chapter 42)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |

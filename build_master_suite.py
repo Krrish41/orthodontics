@@ -43,6 +43,7 @@ from content.growth_dentition_and_occlusion import CHAPTERS as c_gr04
 from content.growth_functional_development import CHAPTERS as c_gr05
 from content.occ_occlusion_basic_concepts import CHAPTERS as c_occ06
 from content.occ_classification_of_malocclusion import CHAPTERS as c_occ07
+from content.occ_etiology_of_malocclusion import CHAPTERS as c_occ08
 from content.dx_orthodontic_diagnosis import CHAPTERS as c_dx11
 from content.dx_cephalometrics import CHAPTERS as c_dx12
 from content.dx_skeletal_maturity_indicators import CHAPTERS as c_dx13
@@ -80,7 +81,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_in01 + c_gr02 + c_gr03 + c_gr04 + c_gr05 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_bm16 + c_bm17 + c_bm18 + c_pv19 + c_pv20 + c_sp21 + c_sp22 + c_sp23 + c_ap24 + c_ap25 + c_ap26 + c_ap27 + c_ap28 + c_co29 + c_co30 + c_co31 + c_co32 + c_co33 + c_co34 + c_co35 + c_co36 + c_su37 + c_su38 + c_ms39 + c_ms40 + c_ms41 + c_ms42 + c_cheat
+ALL_CHAPTERS = c1 + c_in01 + c_gr02 + c_gr03 + c_gr04 + c_gr05 + c_occ06 + c_occ07 + c_occ08 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_bm16 + c_bm17 + c_bm18 + c_pv19 + c_pv20 + c_sp21 + c_sp22 + c_sp23 + c_ap24 + c_ap25 + c_ap26 + c_ap27 + c_ap28 + c_co29 + c_co30 + c_co31 + c_co32 + c_co33 + c_co34 + c_co35 + c_co36 + c_su37 + c_su38 + c_ms39 + c_ms40 + c_ms41 + c_ms42 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
