@@ -2559,6 +2559,73 @@ def _svg_ch35_deepbite():
     return "".join(parts)
 
 
+def _svg_ch36_classification():
+    from math import cos, sin, radians
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "CLEFT LIP AND PALATE: CLASSIFICATIONS (OAS p459-461)"),
+             _panel(24, 48, 300, 292, "KERNAHAN'S STRIPPED Y"), _panel(336, 48, 222, 292, "SCHUCHARDT AND PFEIFER"), _panel(570, 48, 226, 292, "LAHSHAL (1987)")]
+    cx, cy, r1, r2 = 174, 104, 44, 88
+    cols = {"lip": "#fda4af", "alv": "#fbbf24", "hp": "#7dd3fc", "sp": "#6ee7b7"}
+    for n, a0, a1, k in (("1", 180, 150, "lip"), ("2", 150, 120, "alv"), ("3", 120, 90, "hp"), ("6", 90, 60, "hp"), ("5", 60, 30, "alv"), ("4", 30, 0, "lip")):
+        p = [(cx + r * cos(radians(a)), cy + r * sin(radians(a))) for r, a in ((r1, a0), (r2, a0), (r2, a1), (r1, a1))]
+        parts.append(f'<path d="M{p[0][0]:.1f} {p[0][1]:.1f} L{p[1][0]:.1f} {p[1][1]:.1f} A{r2} {r2} 0 0 0 {p[2][0]:.1f} {p[2][1]:.1f} L{p[3][0]:.1f} {p[3][1]:.1f} A{r1} {r1} 0 0 1 {p[0][0]:.1f} {p[0][1]:.1f} Z" fill="#13223e" stroke="{cols[k]}" stroke-width="1.8"/>')
+        m = radians((a0 + a1) / 2)
+        parts.append(f'<text x="{cx + 66 * cos(m):.1f}" y="{cy + 66 * sin(m) + 5:.1f}" fill="{cols[k]}" font-size="14" font-weight="700" text-anchor="middle">{n}</text>')
+    for i, (n, k) in enumerate((("7", "hp"), ("8", "hp"), ("9", "sp"))):
+        parts.append(f'<rect x="{cx - 20}" y="{194 + i * 30}" width="40" height="30" fill="#13223e" stroke="{cols[k]}" stroke-width="1.8"/><text x="{cx}" y="{214 + i * 30}" fill="{cols[k]}" font-size="14" font-weight="700" text-anchor="middle">{n}</text>')
+    parts.append(f'<circle cx="{cx}" cy="192" r="5" fill="#0b1329" stroke="#e2e8f0" stroke-width="1.6"/>')
+    parts.append('<text x="108" y="94" fill="#94a3b8" font-size="10" text-anchor="middle">Right</text><text x="240" y="94" fill="#94a3b8" font-size="10" text-anchor="middle">Left</text>')
+    parts.append(_lines(204, 212, ["7, 8: hard palate", "behind the foramen"], colour=cols["hp"], size=9.8, step=14) + _lines(204, 272, ["9: soft palate"], colour=cols["sp"], size=9.8))
+    parts.append(_lines(34, 212, ["1, 4: lip"], colour=cols["lip"], size=9.8) + _lines(34, 230, ["2, 5: alveolus"], colour=cols["alv"], size=9.8) + _lines(34, 248, ["3, 6: hard palate", "before the foramen"], colour=cols["hp"], size=9.8, step=14))
+    parts.append(_lines(174, 312, ["Circle = incisive foramen level", "Shade the blocks that are cleft"], size=10, step=15, anchor="middle"))
+    for i, (t, k) in enumerate((("Lip", "lip"), ("Alveolus", "alv"), ("Hard palate", "hp"))):
+        parts.append(f'<rect x="362" y="{96 + i * 42}" width="48" height="42" fill="#13223e" stroke="{cols[k]}" stroke-width="1.8"/><rect x="410" y="{96 + i * 42}" width="48" height="42" fill="#13223e" stroke="{cols[k]}" stroke-width="1.8"/><text x="470" y="{121 + i * 42}" fill="{cols[k]}" font-size="10.5">{t}</text>')
+    parts.append(f'<path d="M362 222 L458 222 L410 274 Z" fill="#13223e" stroke="{cols["sp"]}" stroke-width="1.8"/><text x="456" y="254" fill="{cols["sp"]}" font-size="10.5">Soft palate</text><text x="386" y="88" fill="#94a3b8" font-size="10" text-anchor="middle">Left</text><text x="434" y="88" fill="#94a3b8" font-size="10" text-anchor="middle">Right</text>')
+    parts.append(_lines(447, 298, ["Simple to read, but difficult to", "write, type and communicate"], size=10, step=15, anchor="middle"))
+    for i, (ch, k) in enumerate(zip("LAHSHAL", ("lip", "alv", "hp", "sp", "hp", "alv", "lip"))):
+        parts.append(f'<rect x="{581 + i * 29}" y="96" width="27" height="34" rx="4" fill="#13223e" stroke="{cols[k]}" stroke-width="1.6"/><text x="{594.5 + i * 29}" y="119" fill="{cols[k]}" font-size="15" font-weight="700" text-anchor="middle">{ch}</text>')
+    parts.append('<text x="624" y="88" fill="#94a3b8" font-size="10" text-anchor="middle">Right</text><text x="742" y="88" fill="#94a3b8" font-size="10" text-anchor="middle">Left</text>')
+    parts.append(_lines(683, 160, ["Lip, Alveolus, Hard palate,", "Soft palate,", "Hard palate, Alveolus, Lip", "", "L--S---", "right lip and soft palate", "", "LA-S--L", "right lip, alveolus, soft palate", "and left lip"], step=17, size=10.6, anchor="middle"))
+    parts.append(_card(24, 354, 252, 148, "DAVIS AND RITCHIE (1922)", ["I. Pre alveolar: lip only", "II. Post alveolar: hard and soft palate", "up to the alveolar ridge", "III. Alveolar: palate, ridge and lip", "", "I and III: unilateral, bilateral, median"], step=18))
+    parts.append(_card(284, 354, 252, 148, "VEAU (1931)", ["1. Soft palate only", "2. Hard and soft palate, up to", "the incisive foramen", "3. Complete unilateral", "4. Complete bilateral"], step=18))
+    parts.append(_card(544, 354, 252, 148, "FOGH ANDERSEN (1942)", ["1. Lip: single or double", "2. Lip and palate: single or double", "3. Palate, up to the", "incisive foramen"], step=18))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch36_stages():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "CLEFT LIP AND PALATE: FOUR STAGE MANAGEMENT (OAS p463-466)")]
+    stages = [("STAGE ONE", "Birth to 18 months", ["Passive obturator", "Presurgical orthopaedics", "Lip closure", "Palate closure: 12-24 months"]),
+              ("STAGE TWO", "18 months to 5 years", ["Primary dentition", "Adjust the obturator", "Eruption check, hygiene,", "restorations"]),
+              ("STAGE THREE", "6 to 11 years", ["Mixed dentition", "Anterior crossbite: Z spring", "Buccal crossbite: quad helix", "or expansion screws"]),
+              ("STAGE FOUR", "12 to 18 years", ["Permanent dentition", "Fixed appliance, face mask", "Prosthesis", "Long term retention"])]
+    parts.append('<line x1="40" y1="74" x2="772" y2="74" stroke="#64748b" stroke-width="2"/>' + _arrow(760, 74, 790, 74, colour="#64748b"))
+    for i, (t, age, rows) in enumerate(stages):
+        x = 24 + i * 196
+        parts.append(f'<circle cx="{x + 92}" cy="74" r="8" fill="#6d28d9" stroke="#ddd6fe" stroke-width="1.6"/><text x="{x + 92}" y="60" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">{age}</text>')
+        parts.append(_card(x, 92, 184, 116, t, rows, step=18))
+    parts.append(_panel(24, 222, 378, 170, "PRESURGICAL ORTHOPAEDICS"))
+    seg = '<path d="{d}" fill="none" stroke="{c}" stroke-width="9" stroke-linecap="round"/>'
+    for i, t in enumerate(("Bilateral: before", "after", "Unilateral: before", "after")):
+        c = 72 + i * 94
+        if i < 2:
+            py = 264 if i == 0 else 280
+            parts.append(seg.format(d=f"M{c - 28} 346 Q{c - 30} 308 {c - 15} 292", c="#94a3b8") + seg.format(d=f"M{c + 28} 346 Q{c + 30} 308 {c + 15} 292", c="#94a3b8"))
+            parts.append(f'<ellipse cx="{c}" cy="{py}" rx="10" ry="7" fill="#fb7185"/>')
+        else:
+            d = f"M{c - 28} 346 Q{c - 34} 292 {c + 4} 268" if i == 2 else f"M{c - 28} 346 Q{c - 30} 288 {c + 2} 281"
+            parts.append(seg.format(d=d, c="#fb7185") + seg.format(d=f"M{c + 28} 346 Q{c + 30} 312 {c + 19} 292", c="#94a3b8"))
+        parts.append(f'<text x="{c}" y="368" fill="#cbd5e1" font-size="10" text-anchor="middle">{t}</text>')
+    parts.append('<text x="213" y="384" fill="#fda4af" font-size="10" text-anchor="middle">Red: displaced premaxilla or greater segment, moved back into the arch</text>')
+    parts.append(_card(418, 222, 184, 170, "LIP CLOSURE", ["Early school: within 45 days", "Late school: after the dentition", "is complete", "", "Millard's rule of ten:", "10 weeks, 10 pounds,", "10 grams% hemoglobin"], step=18, stroke="#f59e0b", colour="#fbbf24"))
+    parts.append(_card(612, 222, 184, 170, "OBTURATOR", ["False roof for suckling", "Less choking and air intake", "Prevents arch collapse", "", "Cold cure acrylic", "Clasps or wire wings with", "micropore tape"], step=18))
+    parts.append(_card(24, 406, 378, 96, "PROBLEMS", ["Dental: missing laterals, extra teeth, crossbite, crowding", "Esthetic: lip and nose deformity", "Hearing and speech: middle ear disorders", "Psychological: social and academic difficulty"], step=17))
+    parts.append(_card(418, 406, 378, 96, "WHY LONG TERM RETENTION", ["1. Inadequate bone support", "2. Absence of some teeth", "3. Stretched scar tissue"], step=19))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2709,6 +2776,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch34_appliances()
     if "corr_ch35_deep_bite" in ch_id:
         return _svg_ch35_deepbite()
+    if "corr_ch36_cleft_embryology_classification" in ch_id:
+        return _svg_ch36_classification()
+    if "corr_ch36_cleft_management" in ch_id:
+        return _svg_ch36_stages()
     return ""
 
 
@@ -3008,6 +3079,14 @@ LAYMAN_ANALOGIES = {
     "corr_ch35_deep_bite": {
         "title": "The Curtain Hiding the Window",
         "analogy": "In a deep bite the upper front teeth are a curtain drawn too far down over the lower teeth. You can shorten the curtain (intrude the front teeth) or raise the curtain rail (let the back teeth erupt). Which one to choose depends on how much curtain shows when the patient smiles and on how much slack there is at rest."
+    },
+    "corr_ch36_cleft_embryology_classification": {
+        "title": "Zips That Do Not Close",
+        "analogy": "The face forms like several zips closing toward the midline. If one zip stops early a gap remains: in the lip, the gum ridge or the palate. The palatal zip also has to wait for the tongue to drop out of the way before its two sides can meet."
+    },
+    "corr_ch36_cleft_management": {
+        "title": "A Relay Team",
+        "analogy": "Cleft care is a relay from birth to adulthood. Each runner (surgeon, orthodontist, speech pathologist and others) must take the baton at the right time: feeding plate first, lip, palate, crossbite, then final alignment. The finishing line needs lifelong guarding because scar tissue keeps pulling."
     }
 }
 
@@ -3528,5 +3607,19 @@ FLASHCARDS = {
         {"q": "Average inter-occlusal space?", "a": "2-4 mm in the premolar region (p454)."},
         {"q": "Bite plane clearance?", "a": "1.5 to 2 mm between the posteriors (p455)."},
         {"q": "Utility arch activation?", "a": "V bend in the buccal segment (p456)."}
+    ],
+    "corr_ch36_cleft_embryology_classification": [
+        {"q": "Incidence of clefts?", "a": "1 in every 600-1000 births (p457)."},
+        {"q": "Side most often involved?", "a": "Left, 70% of unilateral clefts (p457)."},
+        {"q": "Tongue descends in which week?", "a": "7th week of intra-uterine life (p458)."},
+        {"q": "Veau's group 3?", "a": "Complete unilateral clefts of soft palate, hard palate, lip and alveolar ridge (p460)."},
+        {"q": "Kernahan block 9?", "a": "Soft palate (p461)."}
+    ],
+    "corr_ch36_cleft_management": [
+        {"q": "Rule of ten?", "a": "10 weeks, 10 pounds, 10 grams% hemoglobin; Millard (p464)."},
+        {"q": "Age for palate closure?", "a": "12-24 months (p464)."},
+        {"q": "Aim of presurgical orthopaedics?", "a": "Upper arch form that conforms to the lower arch (p463)."},
+        {"q": "Stage three work?", "a": "Anterior and buccal crossbite correction in the mixed dentition (p466)."},
+        {"q": "Reasons for long term retention?", "a": "Inadequate bone, missing teeth, stretched scar tissue (p466)."}
     ],
 }

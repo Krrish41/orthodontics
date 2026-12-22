@@ -1406,18 +1406,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 31,
-    "readingTime": "31 min read",
+    "id": "cleft-lip-and-palate-incidence-embryology-etiology-and-classification",
+    "title": "Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 75,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/cleft-lip-and-palate-incidence-embryology-etiology-and-classification",
+    "order": 75,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "cleft-lip-and-palate-incidence-embryology-etiology-and-classification"
+    ]
+  },
+  {
+    "id": "cleft-lip-and-palate-problems-cleft-team-and-orthodontic-management-in-four-stages",
+    "title": "Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 76,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/cleft-lip-and-palate-problems-cleft-team-and-orthodontic-management-in-four-stages",
+    "order": 76,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "cleft-lip-and-palate-problems-cleft-team-and-orthodontic-management-in-four-stages"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 32,
+    "readingTime": "32 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 77,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 75,
+    "order": 77,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-35.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36.
 """
 
 CHAPTERS = [
@@ -514,6 +514,22 @@ CHAPTERS = [
 | Average inter-occlusal space | 2-4 mm, premolar region | p454 |
 | Anterior bite plane | Posteriors separated by 1.5 to 2 mm | p455 |
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |"""
+            },
+            {
+                "title": "30. Cleft Lip and Palate (Chapter 36)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Incidence | 1 in 600-1000; Negroid 1 in 2000; Mongoloid highest | p457 |
+| Distribution | Unilateral 80%, bilateral 20%; left 70% of unilateral | p457 |
+| Embryology | Arches 4th week; tongue descends 7th week; shelves approximate at 8 1/2 weeks | p457-458 |
+| Teratogens | Rubella, cortisone, mercaptopurine, methotrexate, Valium, Dilantin | p458 |
+| Davis and Ritchie 1922 | Pre alveolar, post alveolar, alveolar | p459 |
+| Veau 1931 | Soft; hard and soft; complete unilateral; complete bilateral | p460 |
+| Fogh Andersen 1942 | Lip; lip and palate; palate | p460 |
+| Kernahan's Y | 1, 4 lip; 2, 5 alveolus; 3, 6 anterior hard palate; 7, 8 posterior hard palate; 9 soft palate | p460-461 |
+| Stages | Birth-18 months; to 5 years; 6-11 years; 12-18 years | p463 |
+| Lip / palate closure | Within 45 days or rule of ten / 12-24 months | p464 |
+| Retention | Long term: poor bone, missing teeth, scar tissue | p466 |"""
             }
         ],
         "comparisons": [],

@@ -2562,6 +2562,76 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "corr_ch36_cleft_embryology_classification": {
+        "title": "Cleft Classification Explorer (OAS p459-461)",
+        "types": [
+            {
+                "name": "Davis and Ritchie (1922)",
+                "badge": "3 Groups",
+                "hemodynamics": "Pre Alveolar | Post Alveolar | Alveolar",
+                "summary": "Based on the location of the cleft relative to the alveolar process."
+            },
+            {
+                "name": "Veau (1931)",
+                "badge": "4 Groups",
+                "hemodynamics": "Soft | Hard and Soft | Unilateral | Bilateral",
+                "summary": "Groups 3 and 4 are complete clefts of palate, lip and alveolar ridge."
+            },
+            {
+                "name": "Fogh Andersen (1942)",
+                "badge": "3 Groups",
+                "hemodynamics": "Lip | Lip and Palate | Palate",
+                "summary": "Groups 1 and 2 are single or double."
+            },
+            {
+                "name": "Schuchardt and Pfeifer",
+                "badge": "Symbolic",
+                "hemodynamics": "Rectangles and Triangle",
+                "summary": "Simple, but difficult to write, type and communicate."
+            },
+            {
+                "name": "Kernahan's Stripped Y",
+                "badge": "Symbolic",
+                "hemodynamics": "Nine Blocks",
+                "summary": "1, 4 lip; 2, 5 alveolus; 3, 6 hard palate anterior and 7, 8 posterior to the incisive foramen; 9 soft palate."
+            },
+            {
+                "name": "LAHSHAL (1987)",
+                "badge": "Letters",
+                "hemodynamics": "Right to Left",
+                "summary": "Lip, alveolus, hard palate, soft palate, hard palate, alveolus, lip."
+            }
+        ]
+    },
+    "corr_ch36_cleft_management": {
+        "title": "Cleft Management Stage Explorer (OAS p463-466)",
+        "types": [
+            {
+                "name": "Stage One",
+                "badge": "Birth to 18 Months",
+                "hemodynamics": "Obturator | Orthopaedics | Surgery",
+                "summary": "Passive obturator, presurgical orthopaedics, lip closure and palate closure."
+            },
+            {
+                "name": "Stage Two",
+                "badge": "18 Months to 5 Years",
+                "hemodynamics": "Primary Dentition",
+                "summary": "Adjust the obturator, check eruption, hygiene, restorations; usually no orthodontic treatment."
+            },
+            {
+                "name": "Stage Three",
+                "badge": "6 to 11 Years",
+                "hemodynamics": "Mixed Dentition",
+                "summary": "Anterior crossbite with a Z spring; buccal crossbite with quad helix or screws."
+            },
+            {
+                "name": "Stage Four",
+                "badge": "12 to 18 Years",
+                "hemodynamics": "Permanent Dentition",
+                "summary": "Fixed appliance, face mask for a hypoplastic maxilla, prosthesis, long term retention."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2977,6 +3047,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Engages only the molar tube and the incisors; V bend in the buccal segment.",
         "diagnosis": "Utility arch.",
         "viva_pearl": "Intrusion, protraction or retraction of incisors (p456)."
+    },
+    {
+        "id": "spot_ch36_kernahan_y",
+        "title": "Y Shaped Chart With Nine Numbered Blocks",
+        "clue": "Shaded boxes show the areas of the cleft; a small circle marks the junction.",
+        "diagnosis": "Kernahan's stripped Y classification.",
+        "viva_pearl": "Block 9 is the soft palate; 7 and 8 the hard palate behind the incisive foramen (p460-461)."
+    },
+    {
+        "id": "spot_ch36_obturator",
+        "title": "Acrylic Plate With Wire Wings for an Infant",
+        "clue": "Fills the palatal cleft; the wings follow the cheeks and are taped.",
+        "diagnosis": "Passive maxillary obturator.",
+        "viva_pearl": "Gives a false roof for suckling and prevents arch collapse (p463)."
+    },
+    {
+        "id": "spot_ch36_strapping",
+        "title": "Tape Across the Upper Lip of an Infant With a Cleft",
+        "clue": "Strapping runs across the premaxilla to the face or a head cap.",
+        "diagnosis": "Presurgical orthopaedics by extra-oral strapping.",
+        "viva_pearl": "The premaxilla is displaced in bilateral and the greater segment in unilateral clefts (p463-464)."
     },
 ]
 
@@ -3544,6 +3635,38 @@ COMPARISON_PAIRS = [
                 "Extrude posteriors",
                 "2-3 mm incisal exposure",
                 "Increased clearance"
+            ]
+        ]
+    },
+    {
+        "id": "comp_veau_davis",
+        "title": "Veau versus Davis and Ritchie (OAS p459-460)",
+        "table": [
+            [
+                "Davis and Ritchie, 1922",
+                "Three groups",
+                "Relative to the alveolar process"
+            ],
+            [
+                "Veau, 1931",
+                "Four groups",
+                "From soft palate to complete bilateral"
+            ]
+        ]
+    },
+    {
+        "id": "comp_early_late_lip",
+        "title": "Early versus Late Lip Closure (OAS p464)",
+        "table": [
+            [
+                "Early",
+                "Within 45 days of birth",
+                "Immunity to surgical shock"
+            ],
+            [
+                "Late",
+                "After completion of dentition",
+                "More muscle mass"
             ]
         ]
     },
