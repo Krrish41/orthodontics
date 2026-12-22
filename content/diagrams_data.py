@@ -1162,6 +1162,99 @@ def _svg_ch19_fixed():
     return "".join(parts)
 
 
+def _quadrant(ox, oy, w, title, foot, out_teeth, gone):
+    """One lower buccal quadrant (mesial to the left): erupted row over the unerupted successors."""
+    p = [f'<rect x="{ox}" y="{oy}" width="{w}" height="176" fill="#101a33" stroke="#8b5cf6" stroke-width="1.5" rx="8"/>',
+         f'<text x="{ox + w / 2}" y="{oy + 20}" fill="#c4b5fd" font-size="11" font-weight="700" text-anchor="middle">{title}</text>']
+    row = [("1", 22), ("2", 20), ("C", 24), ("D", 34), ("E", 38), ("6", 44)]
+    x = ox + (w - 197) / 2
+    for lab, tw in row:
+        if lab not in gone:
+            red = lab in out_teeth
+            p.append(f'<rect x="{x}" y="{oy + 38}" width="{tw}" height="34" rx="8" fill="{"#7f1d1d" if red else "#13223e"}" stroke="{"#f87171" if red else "#e2e8f0"}" stroke-width="1.6"/>'
+                     f'<text x="{x + tw / 2}" y="{oy + 60}" fill="#f8fafc" font-size="11" text-anchor="middle">{lab}</text>')
+        x += tw + 3
+    x0 = ox + (w - 197) / 2 + 48
+    for lab, dx in (("3", 0), ("4", 32), ("5", 70)):
+        if lab in gone:
+            continue
+        red = lab in out_teeth
+        p.append(f'<rect x="{x0 + dx}" y="{oy + 88}" width="24" height="34" rx="8" fill="{"#7f1d1d" if red else "none"}" stroke="{"#f87171" if red else "#7dd3fc"}" stroke-width="1.6" stroke-dasharray="4,3"/>'
+                 f'<text x="{x0 + dx + 12}" y="{oy + 110}" fill="#f8fafc" font-size="11" text-anchor="middle">{lab}</text>')
+    p.append(_lines(ox + w / 2, oy + 144, foot, size=9.8, step=15, anchor="middle"))
+    return "".join(p)
+
+
+def _svg_ch20_serial():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">SERIAL EXTRACTION SEQUENCES (OAS p248-251)</text>']
+    parts.append(_quadrant(24, 48, 250, "DEWEL 1: extract C", ["8-9 years", "Space to align the incisors"], ["C"], []))
+    parts.append(_quadrant(286, 48, 250, "DEWEL 2: extract D", ["A year later", "Speeds eruption of 4"], ["D"], ["C"]))
+    parts.append(_quadrant(548, 48, 248, "DEWEL 3: extract erupting 4", ["Permanent canine takes its place", "Modified: enucleate 4 with D"], ["4"], ["C", "D"]))
+    parts.append(_quadrant(24, 236, 250, "TWEED 1: extract D", ["Around 8 years"], ["D"], []))
+    parts.append(_quadrant(286, 236, 250, "TWEED 2: extract 4 and C", ["Simultaneously", "Nance: similar sequence"], ["4", "C"], ["D"]))
+    parts.append(_panel(548, 236, 248, 176, "REQUIREMENTS"))
+    parts.append(_lines(566, 282, ["Deficiency not less than 5-7 mm", "Class I skeletal pattern", "Harmonious soft tissues", "Carey (lower), arch perimeter (upper),", "mixed dentition analysis, O.P.G.", "Fixed therapy usually follows"], size=9.8, step=19))
+    parts.append('<text x="410" y="436" fill="#94a3b8" font-size="10" text-anchor="middle">Red = tooth extracted at this step. Dashed = unerupted permanent canine and premolars. C, D, E = deciduous canine, first and second molars.</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch20_crossbite_regainer():
+    parts = [_SVG_OPEN.format(w=820, h=460), '<rect width="820" height="460" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">ANTERIOR CROSSBITE &amp; SPACE REGAINING (OAS p251-254)</text>',
+             _panel(24, 48, 440, 394, "TYPES OF ANTERIOR CROSSBITE"), _panel(480, 48, 316, 394, "GERBER SPACE REGAINER")]
+    rows = [("DENTO-ALVEOLAR", "Over-retained deciduous tooth;", "often a single tooth", "Tongue blade, Catalan's,", "double cantilever spring", "#38bdf8"),
+            ("FUNCTIONAL", "Occlusal prematurity; pseudo", "Class III, mandible forward", "Eliminate the", "prematurities", "#34d399"),
+            ("SKELETAL", "Maxillary deficiency or", "mandibular prognathism", "Myofunctional or", "orthopaedic appliance", "#f59e0b")]
+    for i, (n, a, b, c, d, col) in enumerate(rows):
+        y = 86 + i * 84
+        parts.append(f'<rect x="40" y="{y}" width="196" height="70" rx="6" fill="#13223e" stroke="{col}" stroke-width="1.5"/><rect x="276" y="{y}" width="172" height="70" rx="6" fill="#13223e" stroke="{col}" stroke-width="1.5"/>')
+        parts.append(f'<path d="M238 {y + 35} L264 {y + 35}" stroke="{col}" stroke-width="2.5"/><path d="M262 {y + 29} L274 {y + 35} L262 {y + 41} Z" fill="{col}"/>')
+        parts.append(_lines(138, y + 20, [n], colour=col, size=11, anchor="middle") + _lines(138, y + 40, [a, b], size=9.8, step=15, anchor="middle") + _lines(362, y + 32, [c, d], size=10, step=16, anchor="middle"))
+    # incisor sketches: upper labial of lower, then upper lingual to lower (labial to the left)
+    for x, dx, lab in ((120, -9, "Normal overjet"), (330, 12, "Crossbite")):
+        parts.append(f'<path d="M{x + dx - 7} 346 L{x + dx + 7} 346 L{x + dx + 3} 382 L{x + dx - 3} 382 Z" fill="#13223e" stroke="#f472b6" stroke-width="1.8"/>'
+                     f'<path d="M{x - 3} 374 L{x + 3} 374 L{x + 7} 408 L{x - 7} 408 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>'
+                     f'<text x="{x}" y="426" fill="#cbd5e1" font-size="10" text-anchor="middle">{lab}</text>')
+    parts.append(_lines(224, 372, ["Labial is", "to the left;", "upper pink"], colour="#94a3b8", size=9.2, step=13, anchor="middle"))
+    # Gerber: premolar at top (mesial), molar at bottom (distal)
+    parts.append('<rect x="586" y="86" width="72" height="62" rx="22" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><text x="622" y="122" fill="#f8fafc" font-size="11" text-anchor="middle">Mesial tooth</text>')
+    parts.append('<path d="M596 232 L596 152 L648 152 L648 232" fill="none" stroke="#38bdf8" stroke-width="3.5"/>')
+    parts.append('<path d="M590 262 L590 206 M602 206 L602 250 L642 250 L642 206 M654 206 L654 262" fill="none" stroke="#cbd5e1" stroke-width="2"/>')
+    for sx in (596, 648):
+        z = " ".join(f"L{sx + (8 if k % 2 else -8)} {162 + k * 5}" for k in range(9))
+        parts.append(f'<path d="M{sx} 158 {z}" fill="none" stroke="#f59e0b" stroke-width="2"/>')
+    parts.append('<rect x="572" y="262" width="100" height="84" rx="24" fill="#13223e" stroke="#f59e0b" stroke-width="3"/><text x="622" y="308" fill="#f8fafc" font-size="11" text-anchor="middle">Banded 6</text>')
+    parts.append('<path d="M708 252 L708 300" stroke="#f87171" stroke-width="3.5"/><path d="M700 298 L708 314 L716 298 Z" fill="#f87171"/><text x="708" y="332" fill="#fca5a5" font-size="10" text-anchor="middle">Distal</text>')
+    parts.append(_lines(676, 160, ["U rod: base on", "mesial tooth"], colour="#7dd3fc", size=9.5, step=13) + _lines(676, 196, ["Open coil spring"], colour="#fbbf24", size=9.5) + _lines(676, 224, ["U tube on 6"], size=9.5))
+    parts.append(_lines(638, 372, ["Best before the second molar erupts", "Also: split plate with jack screw,", "finger (cantilever) spring appliance"], size=10, step=17, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch20_skeletal():
+    parts = [_SVG_OPEN.format(w=820, h=440), '<rect width="820" height="440" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">SKELETAL INTERCEPTION &amp; SURGICAL EXPOSURE (OAS p254-256)</text>',
+             _panel(24, 48, 500, 374, "GROWTH MODULATION (Table 1)"), _panel(540, 48, 256, 212, "SURGICAL EXPOSURE"), _panel(540, 272, 256, 150, "EXERCISE NUMBERS")]
+    rows = [("Maxillary prognathism", "Headgear", 0), ("Mandibular retrognathism", "Myofunctional appliance", 0), ("Both", "Myofunctional + headgear", 0),
+            ("Mandibular prognathism", "Chin cup", 1), ("Maxillary retrognathism", "Myofunctional + face mask", 1), ("Both", "Face mask + chin cap", 1)]
+    for i, (a, b, g) in enumerate(rows):
+        y = 104 + i * 48 + g * 26
+        col = "#34d399" if g == 0 else "#f59e0b"
+        parts.append(f'<rect x="44" y="{y}" width="206" height="36" rx="6" fill="#13223e" stroke="{col}" stroke-width="1.4"/><rect x="298" y="{y}" width="206" height="36" rx="6" fill="#13223e" stroke="{col}" stroke-width="1.4"/>')
+        parts.append(f'<path d="M252 {y + 18} L284 {y + 18}" stroke="{col}" stroke-width="2.5"/><path d="M282 {y + 12} L295 {y + 18} L282 {y + 24} Z" fill="{col}"/>')
+        parts.append(f'<text x="147" y="{y + 23}" fill="#f8fafc" font-size="11" text-anchor="middle">{a}</text><text x="401" y="{y + 23}" fill="#f8fafc" font-size="11" text-anchor="middle">{b}</text>')
+    parts.append('<text x="44" y="94" fill="#6ee7b7" font-size="11" font-weight="700">SKELETAL CLASS II</text><text x="44" y="264" fill="#fbbf24" font-size="11" font-weight="700">SKELETAL CLASS III</text>')
+    parts.append('<path d="M560 112 L626 112 L626 142 L560 142 Z M710 112 L776 112 L776 142 L710 142 Z" fill="#7f1d1d" stroke="#f472b6" stroke-width="1.2"/><path d="M560 142 L626 142 L626 176 L560 176 Z M710 142 L776 142 L776 176 L710 176 Z" fill="#334155" stroke="#94a3b8" stroke-width="1.2"/>')
+    parts.append('<path d="M640 150 Q668 122 696 150 L692 176 L674 218 L662 218 L644 176 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><path d="M626 98 L710 98" stroke="#f59e0b" stroke-width="2"/><path d="M626 92 L626 104 M710 92 L710 104" stroke="#f59e0b" stroke-width="2"/>')
+    parts.append('<text x="668" y="90" fill="#fbbf24" font-size="9.5" text-anchor="middle">Slightly wider than crown</text><text x="593" y="131" fill="#f9a8d4" font-size="9.5" text-anchor="middle">Gingiva</text><text x="593" y="163" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Bone</text>')
+    parts.append('<text x="668" y="244" fill="#cbd5e1" font-size="10" text-anchor="middle">Cement dressing for 2 weeks</text>')
+    parts.append(_lines(558, 316, ["Masseter: clench, count to ten", "Button pull: 1 1/2 inch button", "Tug of war: two buttons", "Tongue: 5/16 inch elastics", "Hold pull: stretches lingual frenum"], size=10, step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1228,6 +1321,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch19_space_loss()
     if "prev_ch19_fixed_space_maintainers_planning" in ch_id:
         return _svg_ch19_fixed()
+    if "prev_ch20_interceptive_serial_extraction" in ch_id:
+        return _svg_ch20_serial()
+    if "prev_ch20_crossbite_habits_space_regaining" in ch_id:
+        return _svg_ch20_crossbite_regainer()
+    if "prev_ch20_exercises_skeletal_interception_barriers" in ch_id:
+        return _svg_ch20_skeletal()
     return ""
 
 
@@ -1359,6 +1458,18 @@ LAYMAN_ANALOGIES = {
     "prev_ch19_fixed_space_maintainers_planning": {
         "title": "Props Holding a Gap in a Wall",
         "analogy": "Each fixed maintainer is a prop suited to the gap: one missing brick needs a small strut (band and loop), several missing bricks need a beam running round the whole wall (lingual arch), and a gap at the very end, with the next block still buried, needs a guide pushed into the ground (distal shoe). Put the prop in quickly, because most of the gap closes in the first six months."
+    },
+    "prev_ch20_interceptive_serial_extraction": {
+        "title": "Thinning a Row of Seedlings",
+        "analogy": "Too many seedlings in a short tray will all grow crooked. The gardener removes some early, in a fixed order, and the rest lean naturally into the gaps. Serial extraction does the same: planned removal lets erupting teeth drift into place by themselves. Pull the wrong seedling at the wrong time and the row closes up the wrong way."
+    },
+    "prev_ch20_crossbite_habits_space_regaining": {
+        "title": "A Door Caught on the Wrong Side of Its Frame",
+        "analogy": "An upper incisor behind a lower one is a door that has swung to the wrong side of the frame: every time it closes it is pushed further wrong, so it never frees itself. You ask why it is stuck - the door itself, something wedged in the hinge, or a crooked frame - before reaching for a tool. A space regainer is the car jack that opens a gap that has already closed."
+    },
+    "prev_ch20_exercises_skeletal_interception_barriers": {
+        "title": "Training a Growing Tree",
+        "analogy": "While a tree is growing you can hold back a branch that runs ahead and stake one that lags. Headgear and chin cup are the restraining ties; myofunctional appliances and the face mask are the stakes that encourage growth. Muscle exercises keep the wind blowing evenly, and removing a barrier simply clears the paving stone lying over a shoot."
     }
 }
 
@@ -1585,5 +1696,26 @@ FLASHCARDS = {
         {"q": "Palatal arch wire?", "a": "0.036 inch hard stainless steel (p242)."},
         {"q": "Maximum space loss?", "a": "Within 6 months of extraction (p243)."},
         {"q": "Root formed at eruption, and bone rate?", "a": "3/4th of root; premolars 4-5 months per 1 mm of bone (p243)."}
+    ],
+    "prev_ch20_interceptive_serial_extraction": [
+        {"q": "Who coined serial extraction?", "a": "Kjellgren, 1929 (p246)."},
+        {"q": "Minimum arch length deficiency?", "a": "Not less than 5 - 7 mm (p247)."},
+        {"q": "Dewel's sequence?", "a": "C at 8-9 years, D a year later, then erupting 4 (p249)."},
+        {"q": "Tweed's sequence?", "a": "D around 8 years, then 4 and C simultaneously (p249-251)."},
+        {"q": "Ditching?", "a": "Space between the canine and second premolar (p247)."}
+    ],
+    "prev_ch20_crossbite_habits_space_regaining": [
+        {"q": "Best time to treat a crossbite?", "a": "The first time it is seen (p251)."},
+        {"q": "Functional anterior crossbite?", "a": "Pseudo Class III; eliminate occlusal prematurities (p251)."},
+        {"q": "Thumb sucking normal until?", "a": "2 1/2 - 3 years (p252)."},
+        {"q": "Habitual mouth breathing?", "a": "Vestibular screen (p252)."},
+        {"q": "Gerber space regainer?", "a": "U tube on banded molar, U rod, open coil springs (p254)."}
+    ],
+    "prev_ch20_exercises_skeletal_interception_barriers": [
+        {"q": "Elastic in tongue exercises?", "a": "5/16 inch (p254)."},
+        {"q": "Button pull button size?", "a": "1 1/2 inch diameter (p254)."},
+        {"q": "Class II, mandibular retrognathism?", "a": "Myofunctional appliance (p255)."},
+        {"q": "Class III, maxillary retrognathism?", "a": "Myofunctional appliance (FR III) and face mask (p255)."},
+        {"q": "Dressing after surgical exposure?", "a": "Cement dressing for 2 weeks (p256)."}
     ],
 }

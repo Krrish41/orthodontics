@@ -608,18 +608,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 14,
-    "readingTime": "14 min read",
+    "id": "interceptive-orthodontics-and-serial-extraction",
+    "title": "Interceptive Orthodontics and Serial Extraction",
+    "category": "Preventive and Interceptive Orthodontics",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 33,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/interceptive-orthodontics-and-serial-extraction",
+    "order": 33,
+    "tags": [
+      "Preventive and Interceptive Orthodontics",
+      "ortho",
+      "interceptive-orthodontics-and-serial-extraction"
+    ]
+  },
+  {
+    "id": "interception-of-developing-crossbite-and-habits-and-space-regaining",
+    "title": "Interception of Developing Crossbite and Habits, and Space Regaining",
+    "category": "Preventive and Interceptive Orthodontics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 34,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/interception-of-developing-crossbite-and-habits-and-space-regaining",
+    "order": 34,
+    "tags": [
+      "Preventive and Interceptive Orthodontics",
+      "ortho",
+      "interception-of-developing-crossbite-and-habits-and-space-regaining"
+    ]
+  },
+  {
+    "id": "muscle-exercises-interception-of-skeletal-malrelations-and-removal-of-barriers",
+    "title": "Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers",
+    "category": "Preventive and Interceptive Orthodontics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 35,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/muscle-exercises-interception-of-skeletal-malrelations-and-removal-of-barriers",
+    "order": 35,
+    "tags": [
+      "Preventive and Interceptive Orthodontics",
+      "ortho",
+      "muscle-exercises-interception-of-skeletal-malrelations-and-removal-of-barriers"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 16,
+    "readingTime": "16 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 36,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 33,
+    "order": 36,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

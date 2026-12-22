@@ -984,6 +984,123 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "prev_ch20_interceptive_serial_extraction": {
+        "title": "Serial Extraction Explorer (OAS p246-251)",
+        "types": [
+            {
+                "name": "Rationale",
+                "badge": "2 Principles",
+                "hemodynamics": "Tooth Material | Physiologic Movement",
+                "summary": "Teeth move naturally towards an extraction space."
+            },
+            {
+                "name": "Indication",
+                "badge": "5-7 mm",
+                "hemodynamics": "Class I | Straight Profile",
+                "summary": "Arch length deficiency is the most important indication."
+            },
+            {
+                "name": "Contra-indication",
+                "badge": "Skeletal II / III",
+                "hemodynamics": "Spacing | Open / Deep Bite | Diastema",
+                "summary": "Also oligodontia, dilaceration, carious 6, mild deficiency."
+            },
+            {
+                "name": "Dewel",
+                "badge": "3 Steps",
+                "hemodynamics": "C | D | 4",
+                "summary": "8-9 years, a year later, then the erupting first premolar."
+            },
+            {
+                "name": "Tweed",
+                "badge": "2 Steps",
+                "hemodynamics": "D | 4 + C",
+                "summary": "Starts around 8 years; Nance is similar."
+            },
+            {
+                "name": "Risks",
+                "badge": "2-3 Years",
+                "hemodynamics": "Tongue Thrust | Deep Bite | Ditching",
+                "summary": "Fixed therapy usually needed to finish."
+            }
+        ]
+    },
+    "prev_ch20_crossbite_habits_space_regaining": {
+        "title": "Crossbite, Habit and Regainer Explorer (OAS p251-254)",
+        "types": [
+            {
+                "name": "Dento-alveolar Crossbite",
+                "badge": "Single Tooth",
+                "hemodynamics": "Tongue Blade | Catalan | Z Spring",
+                "summary": "Caused by over-retained deciduous teeth. Double cantilever spring with posterior bite plate."
+            },
+            {
+                "name": "Functional Crossbite",
+                "badge": "Pseudo Class III",
+                "hemodynamics": "Occlusal Prematurity",
+                "summary": "Remove the prematurity."
+            },
+            {
+                "name": "Skeletal Crossbite",
+                "badge": "Growth",
+                "hemodynamics": "Myofunctional | Orthopaedic",
+                "summary": "Maxillary deficiency or mandibular prognathism."
+            },
+            {
+                "name": "Thumb Sucking",
+                "badge": "Beyond 3 1/2 - 4 Years",
+                "hemodynamics": "Habit Breaker",
+                "summary": "Normal up to 2 1/2 - 3 years."
+            },
+            {
+                "name": "Mouth Breathing",
+                "badge": "Obstructive / Habitual",
+                "hemodynamics": "Remove Cause | Vestibular Screen",
+                "summary": "Lowered mandible and tongue posture."
+            },
+            {
+                "name": "Space Regainers",
+                "badge": "Before 7 Erupts",
+                "hemodynamics": "Gerber | Jack Screw | Cantilever Spring",
+                "summary": "Move the first molar distally."
+            }
+        ]
+    },
+    "prev_ch20_exercises_skeletal_interception_barriers": {
+        "title": "Exercise and Growth Modulation Explorer (OAS p254-256)",
+        "types": [
+            {
+                "name": "Lip Exercises",
+                "badge": "Lip Seal",
+                "hemodynamics": "Paper | Water | Button | Tug of War",
+                "summary": "Button of 1 1/2 inch diameter."
+            },
+            {
+                "name": "Tongue Exercises",
+                "badge": "5/16 inch Elastic",
+                "hemodynamics": "One Elastic | Hold | Two Elastic",
+                "summary": "Hold pull stretches the lingual frenum."
+            },
+            {
+                "name": "Skeletal Class II",
+                "badge": "Headgear",
+                "hemodynamics": "Myofunctional Appliance",
+                "summary": "Restrict the maxilla, promote the mandible."
+            },
+            {
+                "name": "Skeletal Class III",
+                "badge": "Chin Cup",
+                "hemodynamics": "FR III | Face Mask",
+                "summary": "Restrict the mandible, promote the maxilla."
+            },
+            {
+                "name": "Surgical Exposure",
+                "badge": "2 Weeks",
+                "hemodynamics": "Soft Tissue | Bone",
+                "summary": "Expose the greatest diameter of the crown."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -1077,6 +1194,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Wire from banded upper molars ending in an acrylic button on the anterior palate, clear of the incisors.",
         "diagnosis": "Nance holding arch.",
         "viva_pearl": "0.036 inch hard stainless steel wire; prevents mesial migration of the upper molars (p242)."
+    },
+    {
+        "id": "spot_ch20_gerber",
+        "title": "U Shaped Wire With Coil Springs on a Banded Molar",
+        "clue": "Banded first molar with a U tube on its mesial side; a U rod with compressed open coil springs rests on the tooth in front.",
+        "diagnosis": "Gerber space regainer.",
+        "viva_pearl": "Distalizes the first molar; best before the second molar erupts (p253-254)."
+    },
+    {
+        "id": "spot_ch20_recession",
+        "title": "Crowded Mixed Dentition With Lower Incisor Recession",
+        "clue": "Early mixed dentition, crowded incisors, localized gingival recession in the lower anterior region and no physiologic spacing.",
+        "diagnosis": "Arch length deficiency: candidate for serial extraction.",
+        "viva_pearl": "Deficiency should be not less than 5 - 7 mm in a Class I skeletal pattern (p246-247)."
     },
 ]
 
@@ -1203,6 +1334,23 @@ COMPARISON_PAIRS = [
         "table": [
             ["Removable", "Easy to clean; restores function and vertical dimension", "Needs co-operation; may be lost or broken"],
             ["Fixed", "Usable in unco-operative patients; jaw growth not hampered", "Decalcification under bands; expert skill needed"]
+        ]
+    },
+    {
+        "id": "comp_dewel_tweed",
+        "title": "Dewel versus Tweed Serial Extraction (OAS p249-251)",
+        "table": [
+            ["Dewel", "C at 8-9 years, D a year later, then erupting 4", "Three steps; modified form enucleates 4 with D"],
+            ["Tweed", "D around 8 years, then 4 and C simultaneously", "Two steps; Nance method is similar"]
+        ]
+    },
+    {
+        "id": "comp_anterior_crossbites",
+        "title": "Types of Anterior Crossbite (OAS p251)",
+        "table": [
+            ["Dento-alveolar", "Over-retained deciduous tooth", "Tongue blade, Catalan's appliance, double cantilever spring"],
+            ["Functional", "Occlusal prematurity, pseudo Class III", "Eliminate prematurities"],
+            ["Skeletal", "Jaw growth discrepancy", "Myofunctional or orthopaedic appliance"]
         ]
     },
 ]

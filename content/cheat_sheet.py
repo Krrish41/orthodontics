@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapter 19.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20.
 """
 
 CHAPTERS = [
@@ -47,7 +47,9 @@ CHAPTERS = [
             "Optimum orthodontic force per Oppenheim and Schwarz? (Answer: 20-26 gm/sq. cm of root surface area [p204].)",
             "Duration of the lag phase? (Answer: 2-3 weeks, up to 10 weeks [p206].)",
             "When is maximum space lost after extraction of a deciduous tooth? (Answer: Within 6 months [p243].)",
-            "Which wire is used for palatal arch space maintainers? (Answer: 0.036 inch hard stainless steel [p242].)"
+            "Which wire is used for palatal arch space maintainers? (Answer: 0.036 inch hard stainless steel [p242].)",
+            "Give Dewel's sequence of serial extraction. (Answer: Deciduous canines, deciduous first molars, erupting first premolars [p249].)",
+            "Minimum arch length deficiency for serial extraction? (Answer: Not less than 5 - 7 mm [p247].)"
         ],
         "sections": [
             {
@@ -256,6 +258,26 @@ CHAPTERS = [
 | Distal shoe | Intra-alveolar appliance; Roche | p242 |
 | Esthetic anterior | Steffen, Miller and Johnson 1971 | p243 |
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |"""
+            },
+            {
+                "title": "14. Interceptive Orthodontics (Chapter 20)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Procedures | 7: serial extraction, crossbite, habits, space regaining, exercises, skeletal, barriers | p245 |
+| Serial extraction terms | Kjellgren 1929; Nance 1940's planned and progressive; Hotz 1970 active supervision | p246 |
+| Principles | Arch length - tooth material discrepancy; physiologic tooth movement | p246 |
+| Arch length deficiency | Not less than 5 - 7 mm | p247 |
+| Dewel | C (8-9 y), D (a year later), erupting 4; modified: enucleate 4 with D | p249 |
+| Tweed / Nance | D (around 8 y), then 4 and C | p249-251 |
+| Duration / risks | 2-3 years; tongue thrust, deep bite, ditching between 3 and 5 | p247 |
+| Anterior crossbite | Dento-alveolar, skeletal, functional (pseudo Class III) | p251 |
+| Thumb sucking | Normal up to 2 1/2 - 3 y; intercept beyond 3 1/2 - 4 y | p252 |
+| Mouth breathing | Obstructive or habitual; vestibular screen | p252 |
+| Space regainers | Gerber, jack screw, cantilever spring; before second molar erupts | p253-254 |
+| Exercises | Button 1 1/2 inch; elastics 5/16 inch; hold pull stretches lingual frenum | p254-255 |
+| Class II interception | Maxilla: headgear; mandible: myofunctional | p255 |
+| Class III interception | Mandible: chin cup; maxilla: FR III, face mask | p255 |
+| Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |"""
             }
         ],
         "comparisons": [],
