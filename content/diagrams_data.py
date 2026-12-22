@@ -3309,6 +3309,53 @@ def _svg_ch04_mixed():
     return "".join(parts)
 
 
+def _svg_ch05_swallow():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>', _title(820, "INFANTILE AND MATURE SWALLOW (OAS p67-70)"),
+             _panel(24, 48, 380, 240, "INFANTILE SWALLOW"), _panel(416, 48, 380, 240, "MATURE SWALLOW")]
+    for ox, mature in ((24, False), (416, True)):
+        # palate, soft palate; front is to the left
+        parts.append(f'<path d="M{ox + 104} 128 Q{ox + 150} 92 {ox + 240} 100 L{ox + 262} 104" fill="none" stroke="#e2e8f0" stroke-width="3"/><path d="M{ox + 262} 104 Q{ox + 296} 112 {ox + 300} 142" fill="none" stroke="#f472b6" stroke-width="6" stroke-linecap="round"/>')
+        parts.append(f'<path d="M{ox + 84} 92 Q{ox + 66} 116 {ox + 84} 138" fill="none" stroke="#fb7185" stroke-width="7" stroke-linecap="round"/><path d="M{ox + 84} {166 if mature else 184} Q{ox + 66} {190 if mature else 206} {ox + 84} {216 if mature else 228}" fill="none" stroke="#fb7185" stroke-width="7" stroke-linecap="round"/>')
+        if mature:
+            parts.append(f'<path d="M{ox + 100} 126 L{ox + 116} 122 L{ox + 108} 164 Z M{ox + 112} 206 L{ox + 126} 204 L{ox + 118} 160 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M{ox + 132} 184 Q{ox + 134} 124 {ox + 200} 112 Q{ox + 276} 108 {ox + 286} 158 Q{ox + 290} 206 {ox + 220} 212 Q{ox + 150} 214 {ox + 132} 184 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="1.6"/>')
+        else:
+            parts.append(f'<ellipse cx="{ox + 108}" cy="134" rx="13" ry="9" fill="#9d174d" stroke="#f472b6" stroke-width="1.5"/><ellipse cx="{ox + 112}" cy="196" rx="13" ry="9" fill="#9d174d" stroke="#f472b6" stroke-width="1.5"/><path d="M{ox + 80} 162 Q{ox + 96} 148 {ox + 140} 142 Q{ox + 220} 124 {ox + 270} 146 Q{ox + 292} 172 {ox + 264} 208 Q{ox + 190} 222 {ox + 146} 194 Q{ox + 122} 178 {ox + 88} 176 Q{ox + 76} 172 {ox + 80} 162 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="1.6"/>')
+        parts.append(_lines(ox + 212, 172, ["Tongue"], anchor="middle", size=11) + _lines(ox + 340, 128, ["Soft", "palate"], anchor="middle", size=10.4, step=14, colour="#f472b6") + _lines(ox + 38, 158, ["Lips"], anchor="middle", size=10.4, colour="#fb7185"))
+    parts.append(_lines(214, 252, ["Jaws apart, tongue between the gum pads", "Mandible held by VII nerve muscles and tongue"], anchor="middle", size=10.6, step=18))
+    parts.append(_lines(606, 252, ["Teeth in occlusion, tongue within the arches", "Seen after a year of life"], anchor="middle", size=10.6, step=18))
+    parts.append(_card(24, 300, 250, 162, "MASTICATION (MURPHY)", ["1. Preparatory", "2. Food contact", "3. Crushing", "4. Tooth contact", "5. Guiding", "6. Centric occlusion"], size=10.8, step=20))
+    parts.append(_card(286, 300, 250, 162, "PHASES OF DEGLUTITION", ["1. Preparatory swallow", "2. Oral", "3. Pharyngeal: from faucial pillars", "4. Oesophageal: from the", "cricopharyngeal sphincter"], size=10.8, step=23))
+    parts.append(_card(548, 300, 248, 162, "MOUTH BREATHING", ["Nasal obstruction", "Lowered mandible and tongue", "Muscular balance lost", "Narrow maxillary arch", "Posterior cross bite"], size=10.8, step=23))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch05_trajectories():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>', _title(820, "TRAJECTORIES OF FORCE AND BUCCINATOR MECHANISM (OAS p71-72)"),
+             _panel(24, 48, 470, 340, "TRAJECTORIES, SIDE VIEW (FRONT TO THE RIGHT)"), _panel(506, 48, 290, 340, "BUCCINATOR MECHANISM, FROM ABOVE")]
+    # skull outline
+    parts.append('<path d="M196 236 Q92 232 84 160 Q88 84 210 78 Q318 78 338 134 Q344 150 340 164 L366 200 L348 210 Q350 226 344 242" fill="none" stroke="#94a3b8" stroke-width="2"/><ellipse cx="312" cy="170" rx="19" ry="17" fill="none" stroke="#94a3b8" stroke-width="1.6"/>')
+    parts.append('<path d="M196 226 Q188 236 194 246 L214 318 Q222 334 250 342 L330 364 Q350 364 348 344 L346 282 L240 276 L226 236 Q218 226 212 238 Q204 222 196 226 Z" fill="#13223e" stroke="#94a3b8" stroke-width="2"/>')
+    for i in range(7):
+        x = 246 + i * 14
+        parts.append(f'<rect x="{x}" y="243" width="13" height="17" rx="3" fill="#0b1329" stroke="#e2e8f0" stroke-width="1.2"/><rect x="{x}" y="262" width="13" height="17" rx="3" fill="#0b1329" stroke="#e2e8f0" stroke-width="1.2"/>')
+    # fronto-nasal (yellow), malar-zygomatic (green), pterygoid (red), mandible (violet)
+    parts.append(_arrow(332, 240, 338, 152, colour="#fbbf24", width=2.6))
+    parts.append('<path d="M286 240 L280 212" stroke="#34d399" stroke-width="4"/>' + _arrow(280, 212, 206, 212, colour="#34d399", width=2.6) + _arrow(280, 212, 288, 146, colour="#34d399", width=2.6) + _arrow(280, 212, 328, 194, colour="#34d399", width=2.6))
+    parts.append(_arrow(253, 240, 222, 190, colour="#fb7185", width=2.6))
+    parts.append('<path d="M202 240 Q216 316 254 330 L344 354" fill="none" stroke="#a78bfa" stroke-width="2.8"/><path d="M262 282 L274 330 M286 282 L300 336 M310 282 L322 342" stroke="#a78bfa" stroke-width="1.8" stroke-dasharray="4,3"/>')
+    parts.append(_lines(376, 146, ["Fronto-nasal"], size=10.6, colour="#fbbf24") + _lines(376, 176, ["Malar-zygomatic"], size=10.6, colour="#34d399") + _lines(168, 184, ["Pterygoid"], size=10.6, colour="#fb7185") + _lines(370, 320, ["Mandibular:", "condyle to condyle", "by the symphysis"], size=10.6, step=15, colour="#a78bfa") + _lines(120, 300, ["Condyle"], size=10.4) + '<path d="M164 294 L196 250" stroke="#94a3b8" stroke-width="1.2"/>')
+    # buccinator, occlusal view
+    parts.append('<path d="M580 290 Q572 104 651 100 Q730 104 722 290" fill="none" stroke="#fb7185" stroke-width="7"/><path d="M580 290 Q590 330 651 334 Q712 330 722 290" fill="none" stroke="#fbbf24" stroke-width="7"/>')
+    parts.append('<path d="M604 270 Q600 130 651 126 Q702 130 698 270" fill="none" stroke="#e2e8f0" stroke-width="13" stroke-linecap="round" stroke-dasharray="1,16"/><path d="M622 290 Q614 156 651 152 Q688 156 680 290 Q651 304 622 290 Z" fill="#7f1d1d" stroke="#fb7185" stroke-width="1.5"/>')
+    parts.append('<circle cx="580" cy="290" r="5" fill="#34d399"/><circle cx="722" cy="290" r="5" fill="#34d399"/><circle cx="651" cy="334" r="5" fill="#a78bfa"/>')
+    parts.append(_lines(651, 226, ["Tongue"], anchor="middle", size=11) + _lines(651, 90, ["Lips"], anchor="middle", size=10.4, colour="#fb7185") + _lines(542, 200, ["Buccinator"], anchor="middle", size=10, colour="#fb7185") + _lines(544, 308, ["Pterygo-", "mandibular", "raphe"], anchor="middle", size=10, step=13, colour="#34d399") + _lines(752, 316, ["Superior", "constrictor"], anchor="middle", size=10, step=13, colour="#fbbf24") + _lines(651, 358, ["Pharyngeal tubercle"], anchor="middle", size=10.4, colour="#a78bfa"))
+    parts.append(_arrow(668, 206, 690, 206, colour="#fbbf24") + _arrow(746, 206, 730, 206, colour="#fbbf24"))
+    parts.append(_card(24, 400, 250, 104, "HORIZONTAL (MAXILLA)", ["Hard palate, palatal bones", "Orbital ridges, zygomatic arches", "Lesser wings of sphenoid"], size=10.6, step=20) + _card(286, 400, 250, 104, "BENNINGHOFF", ["Holes in a fresh skull turn", "linear on drying, along the", "bony trabeculae"], size=10.6, step=20) + _card(548, 400, 248, 104, "WOLFF'S LAW", ["Just enough bone, in the right shape", "Greatest economy of structure", "Example: the femur"], size=10.6, step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3517,6 +3564,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch04_deciduous()
     if "growth_ch04_mixed_dentition" in ch_id:
         return _svg_ch04_mixed()
+    if "growth_ch05_oral_functions" in ch_id:
+        return _svg_ch05_swallow()
+    if "growth_ch05_buccinator_trajectories" in ch_id:
+        return _svg_ch05_trajectories()
     return ""
 
 
@@ -3932,6 +3983,14 @@ LAYMAN_ANALOGIES = {
     "growth_ch04_mixed_dentition": {
         "title": "Loose Change After Shopping",
         "analogy": "Leeway space is loose change: the larger deciduous canine and molars are sold, the smaller premolars and canine are bought, and the few millimetres left over are spent by the lower molar to walk forward into Class I."
+    },
+    "growth_ch05_oral_functions": {
+        "title": "Learning to Pour Without Spilling",
+        "analogy": "The infant swallows with the mouth open and the tongue acting as a cork between the gum pads. Once teeth arrive, the doors (teeth) close first and the tongue does its work indoors, behind them."
+    },
+    "growth_ch05_buccinator_trajectories": {
+        "title": "A Tent Between Two Winds",
+        "analogy": "The teeth stand like a tent wall with wind on both sides: the buccinator band pushes in, the tongue pushes out. The tent stays where the two winds balance. The buttresses are its poles, placed exactly where the load falls."
     },
 }
 
@@ -4656,5 +4715,21 @@ FLASHCARDS = {
         {"q": "Early shift uses?", "a": "Primate space (p61)."},
         {"q": "Late shift uses?", "a": "Leeway space (p61)."},
         {"q": "Ugly duckling stage?", "a": "8 - 9 years, Broadbent (p66)."}
+    ],
+    "growth_ch05_oral_functions": [
+        {"q": "Six phases of mastication?", "a": "Preparatory, food contact, crushing, tooth contact, guiding, centric occlusion (p67-68)."},
+        {"q": "Who outlined them?", "a": "Murphy (p67)."},
+        {"q": "Infantile swallow: mandible stabilised by?", "a": "Seventh nerve muscles and the interposed tongue (p68)."},
+        {"q": "Mature swallow is seen?", "a": "After a year of life (p68)."},
+        {"q": "Pharyngeal phase starts at?", "a": "Faucial pillars (p69)."},
+        {"q": "Phonation?", "a": "Production of basic notes in the larynx (p70)."}
+    ],
+    "growth_ch05_buccinator_trajectories": [
+        {"q": "Buccinator band is anchored at?", "a": "Pharyngeal tubercle (p71)."},
+        {"q": "What opposes the buccinator mechanism?", "a": "The tongue (p71)."},
+        {"q": "Vertical buttresses of the maxilla?", "a": "Fronto-nasal, malar-zygomatic, pterygoid (p71)."},
+        {"q": "Teeth of the pterygoid buttress?", "a": "Second and third molars (p72)."},
+        {"q": "Main mandibular trajectory?", "a": "Condyle to condyle along the symphysis (p72)."},
+        {"q": "Basis of Wolff's law?", "a": "Just the quantity and shape needed, with greatest economy of structure (p72)."}
     ],
 }

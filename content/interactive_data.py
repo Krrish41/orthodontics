@@ -3577,6 +3577,76 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "growth_ch05_oral_functions": {
+        "title": "Oral Functions Explorer (OAS p67-70)",
+        "types": [
+            {
+                "name": "Infantile Swallow",
+                "badge": "Moyers",
+                "hemodynamics": "Jaws Apart | Tongue Between Gum Pads",
+                "summary": "Guided by sensory interchange between the lips and tongue."
+            },
+            {
+                "name": "Mature Swallow",
+                "badge": "After 1 Year",
+                "hemodynamics": "Teeth in Occlusion | Tongue Within Arches",
+                "summary": "Appears gradually as the buccal primary teeth erupt."
+            },
+            {
+                "name": "Mastication",
+                "badge": "Murphy",
+                "hemodynamics": "Six Phases",
+                "summary": "Preparatory, food contact, crushing, tooth contact, guiding, centric occlusion."
+            },
+            {
+                "name": "Mouth Breathing",
+                "badge": "Nasal Obstruction",
+                "hemodynamics": "Low Mandible | Low Tongue",
+                "summary": "Muscular balance is lost; maxillary arch narrows with posterior cross bite."
+            },
+            {
+                "name": "Speech",
+                "badge": "Learned",
+                "hemodynamics": "Phonation | Articulation",
+                "summary": "Speech defects are rarely a cause for malocclusion."
+            }
+        ]
+    },
+    "growth_ch05_buccinator_trajectories": {
+        "title": "Trajectories of Force Explorer (OAS p71-72)",
+        "types": [
+            {
+                "name": "Fronto-Nasal Buttress",
+                "badge": "Vertical",
+                "hemodynamics": "Incisors | Canines | First Premolar",
+                "summary": "Along the piriform aperture and nasal crest to the frontal bone."
+            },
+            {
+                "name": "Malar-Zygomatic Buttress",
+                "badge": "Vertical",
+                "hemodynamics": "Buccal Teeth | Three Pathways",
+                "summary": "Zygomatic arch; lateral orbital wall; lower orbital margin."
+            },
+            {
+                "name": "Pterygoid Buttress",
+                "badge": "Vertical",
+                "hemodynamics": "Second and Third Molars",
+                "summary": "Transmits stress to the base of the skull."
+            },
+            {
+                "name": "Mandibular Trajectory",
+                "badge": "Condyle to Condyle",
+                "hemodynamics": "Along the Symphysis",
+                "summary": "Vertical trajectories radiate below the roots; lower border and mylohyoid ridges are buttresses."
+            },
+            {
+                "name": "Buccinator Mechanism",
+                "badge": "Muscle Band",
+                "hemodynamics": "Lips | Buccinator | Superior Constrictor",
+                "summary": "Opposed from within by the tongue."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -4181,6 +4251,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Midline spacing, canines unerupted.",
         "diagnosis": "Ugly duckling stage.",
         "viva_pearl": "Self correcting; described by Broadbent (p66)."
+    },
+    {
+        "id": "spot_ch05_trajectories",
+        "title": "Skull Diagram With Arrows Rising From the Teeth",
+        "clue": "Lines run to the frontal bone, zygoma and skull base.",
+        "diagnosis": "Trajectories of force (buttresses of the maxilla).",
+        "viva_pearl": "Fronto-nasal, malar-zygomatic and pterygoid (p71-72)."
+    },
+    {
+        "id": "spot_ch05_ankyloglossia",
+        "title": "Tongue Tied to the Floor of the Mouth",
+        "clue": "Narrow maxillary arch and wide mandibular arch.",
+        "diagnosis": "Ankyloglossia.",
+        "viva_pearl": "The arch changes are due to the lowered tongue position (p70)."
     },
 ]
 
@@ -5174,6 +5258,43 @@ COMPARISON_PAIRS = [
                 "Incisal liability",
                 "Shortage",
                 "About 7 mm upper, 5 mm lower"
+            ]
+        ]
+    },
+    {
+        "id": "comp_swallows",
+        "title": "Infantile versus Mature Swallow (OAS p68)",
+        "table": [
+            [
+                "Infantile",
+                "Jaws apart",
+                "Tongue between gum pads"
+            ],
+            [
+                "Mature",
+                "Teeth in occlusion",
+                "Tongue within the arches"
+            ]
+        ]
+    },
+    {
+        "id": "comp_maxillary_buttresses",
+        "title": "Maxillary Buttresses (OAS p71-72)",
+        "table": [
+            [
+                "Fronto-nasal",
+                "Incisors, canines, first premolar",
+                "Frontal bone"
+            ],
+            [
+                "Malar-zygomatic",
+                "Buccal teeth",
+                "Three pathways"
+            ],
+            [
+                "Pterygoid",
+                "Second and third molars",
+                "Base of the skull"
             ]
         ]
     },
