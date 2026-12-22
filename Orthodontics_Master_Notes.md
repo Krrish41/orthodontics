@@ -3,96 +3,383 @@
 *Comprehensive Clinical Orthodontics Study Guide for Final-Year BDS (Year IV) Examinations based on primary references & Year IV University Blueprints*
 
 ## Curriculum Table of Contents
-1. [Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts](#occ_ch06_occlusion_terminology_curves_centric) - *Occlusion and Malocclusion*
-2. [Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion](#occ_ch06_eccentric_disclusion_andrews_keys) - *Occlusion and Malocclusion*
-3. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
-4. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
-5. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
-6. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
-7. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
-8. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
-9. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
-10. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
-11. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
-12. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
-13. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
-14. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
-15. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
-16. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
-17. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
-18. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
-19. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
-20. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
-21. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
-22. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
-23. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
-24. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
-25. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
-26. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
-27. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
-28. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
-29. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
-30. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
-31. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
-32. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
-33. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
-34. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
-35. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
-36. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
-37. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
-38. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
-39. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
-40. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
-41. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
-42. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
-43. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
-44. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
-45. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
-46. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
-47. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
-48. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
-49. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
-50. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
-51. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
-52. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
-53. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
-54. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
-55. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
-56. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
-57. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
-58. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
-59. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
-60. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
-61. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
-62. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
-63. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
-64. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
-65. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
-66. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
-67. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
-68. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
-69. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
-70. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
-71. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
-72. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
-73. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
-74. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
-75. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
-76. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
-77. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
-78. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
-79. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
-80. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
-81. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
-82. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
-83. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
-84. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
-85. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
-86. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
-87. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
-88. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
-89. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
-90. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+1. [Introduction to Orthodontics: Definition, Sequelae of Malocclusion, Aims, Scope and Services](#intro_ch01_definition_aims_scope) - *Introduction*
+2. [Brief History of Orthodontics: Pioneers and Their Contributions](#intro_ch01_history_of_orthodontics) - *Introduction*
+3. [Occlusion: Terminology, Cusps, Occlusal Curves, Centric Relation and Centric Contacts](#occ_ch06_occlusion_terminology_curves_centric) - *Occlusion and Malocclusion*
+4. [Eccentric Occlusion, Disclusion and Andrews' Six Keys to Normal Occlusion](#occ_ch06_eccentric_disclusion_andrews_keys) - *Occlusion and Malocclusion*
+5. [Types of Malocclusion: Intra-arch, Inter-arch and Skeletal](#occ_ch07_types_of_malocclusion) - *Occlusion and Malocclusion*
+6. [Angle's Classification of Malocclusion](#occ_ch07_angle_classification) - *Occlusion and Malocclusion*
+7. [Dewey, Lischer, Simon, Bennet and Ackerman-Proffit Classifications of Malocclusion](#occ_ch07_other_classifications) - *Occlusion and Malocclusion*
+8. [Orthodontic Diagnosis: Diagnostic Aids, Case History and General Examination](#dx_ch11_diagnostic_aids_case_history) - *Diagnosis*
+9. [Extra-oral and Intra-oral Examination in Orthodontic Diagnosis](#dx_ch11_extraoral_intraoral_examination) - *Diagnosis*
+10. [Functional Examination: Rest Position, Freeway Space, Path of Closure, Respiration, TMJ, Swallowing and Speech](#dx_ch11_functional_examination) - *Diagnosis*
+11. [Diagnostic Records: Study Models, Diagnostic Set-up, Photographs, Electromyography and Radiographs](#dx_ch11_records_models_radiographs) - *Diagnosis*
+12. [Recent Advances in Orthodontic Diagnostic Aids](#dx_ch11_recent_advances_diagnostic_aids) - *Diagnosis*
+13. [Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors](#dx_ch12_cephalometrics_intro_errors) - *Diagnosis*
+14. [Cephalometric Landmarks, Lines and Planes](#dx_ch12_landmarks_planes) - *Diagnosis*
+15. [Downs Analysis](#dx_ch12_downs_analysis) - *Diagnosis*
+16. [Steiner Analysis, Tweed Analysis and the Wits Appraisal](#dx_ch12_steiner_tweed_wits) - *Diagnosis*
+17. [Skeletal Maturity Indicators: Importance, Methods, Hand-Wrist Radiographs and Anatomy](#dx_ch13_maturity_hand_wrist_anatomy) - *Diagnosis*
+18. [Hand-Wrist Methods: Greulich and Pyle, Bjork Grave and Brown, Singer, Fishman, Hagg and Taranger](#dx_ch13_hand_wrist_methods) - *Diagnosis*
+19. [Cervical Vertebrae Maturation (Hassel and Farman) and Tooth Mineralization as Maturity Indicators](#dx_ch13_cervical_vertebrae_tooth_mineralization) - *Diagnosis*
+20. [Model Analysis: Carey's Analysis and Ashley Howe's Analysis](#dx_ch14_carey_ashley_howe) - *Diagnosis*
+21. [Arch Width Analyses: Pont's Analysis, Linder Harth Index and Korkhaus Analysis](#dx_ch14_pont_linder_harth_korkhaus) - *Diagnosis*
+22. [Bolton's Tooth Size Analysis and Mixed Dentition Analysis (Moyers and Radiographic Method)](#dx_ch14_bolton_mixed_dentition) - *Diagnosis*
+23. [Physiologic Tooth Movement and Histology of Orthodontic Tooth Movement (Mild and Extreme Forces)](#biomech_ch15_physiologic_histology_tooth_movement) - *Biomechanics*
+24. [Optimum Orthodontic Force, Hyalinization and Phases of Tooth Movement](#biomech_ch15_optimum_force_hyalinization_phases) - *Biomechanics*
+25. [Theories of Orthodontic Tooth Movement: Pressure Tension, Fluid Dynamic and Bone Bending / Piezoelectric](#biomech_ch15_theories_tooth_movement) - *Biomechanics*
+26. [Bone Deposition, Bone Resorption and Biochemical Reactions to Orthodontic Tooth Movement](#biomech_ch15_bone_deposition_resorption_biochemistry) - *Biomechanics*
+27. [Basic Mechanics: Force, Stress and Strain, Couple, Centre of Resistance, Moment and Centre of Rotation](#biomech_ch16_force_couple_resistance_moment) - *Biomechanics*
+28. [Types of Tooth Movement and Types of Orthodontic Force](#biomech_ch16_types_tooth_movement_force) - *Biomechanics*
+29. [Anchorage: Definitions, Sources and Classification (Moyers)](#biomech_ch17_anchorage_sources_classification) - *Biomechanics*
+30. [Types of Anchorage, Reinforcement of Anchorage and Anchorage Planning](#biomech_ch17_types_reinforcement_planning) - *Biomechanics*
+31. [Age Factor in Orthodontics: Diagnosis, Treatment Timing, Tooth Movement and Young versus Adult Patients](#biomech_ch18_age_factor) - *Biomechanics*
+32. [Preventive Orthodontics: Definition, Scope and Procedures](#prev_ch19_preventive_procedures) - *Preventive and Interceptive Orthodontics*
+33. [Space Maintenance: Classification, Requirements and Removable Space Maintainers](#prev_ch19_space_maintainers_classification_removable) - *Preventive and Interceptive Orthodontics*
+34. [Fixed Space Maintainers and Planning for Space Maintenance](#prev_ch19_fixed_space_maintainers_planning) - *Preventive and Interceptive Orthodontics*
+35. [Interceptive Orthodontics and Serial Extraction](#prev_ch20_interceptive_serial_extraction) - *Preventive and Interceptive Orthodontics*
+36. [Interception of Developing Crossbite and Habits, and Space Regaining](#prev_ch20_crossbite_habits_space_regaining) - *Preventive and Interceptive Orthodontics*
+37. [Muscle Exercises, Interception of Skeletal Malrelations and Removal of Barriers](#prev_ch20_exercises_skeletal_interception_barriers) - *Preventive and Interceptive Orthodontics*
+38. [Methods of Gaining Space and Proximal Stripping](#space_ch21_methods_proximal_stripping) - *Space Gaining*
+39. [Distalization of Molars](#space_ch21_molar_distalization) - *Space Gaining*
+40. [Rapid Maxillary Expansion: Anatomy, Indications and Effects](#space_ch22_rme_indications_effects) - *Space Gaining*
+41. [Rapid Maxillary Expansion: Appliances, Activation and Retention](#space_ch22_rme_appliances_activation) - *Space Gaining*
+42. [Slow Expansion: Jack Screws, Coffin Spring and Quad Helix](#space_ch22_slow_expansion) - *Space Gaining*
+43. [Extraction in Orthodontics: The Controversy and the Need for Extraction](#space_ch23_extraction_need_controversy) - *Space Gaining*
+44. [Choice of Teeth for Extraction: Incisors, Canines and Premolars](#space_ch23_choice_incisors_canines_premolars) - *Space Gaining*
+45. [Extraction of Molars, Balancing and Compensating Extractions](#space_ch23_molars_balancing_compensating) - *Space Gaining*
+46. [Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements](#appl_ch24_general_concepts) - *Orthodontic Appliances*
+47. [Removable Appliances: Action, Components and Clasps](#appl_ch25_action_components_clasps) - *Orthodontic Appliances*
+48. [Active Components: Labial Bows](#appl_ch25_labial_bows) - *Orthodontic Appliances*
+49. [Active Components: Springs and Canine Retractors](#appl_ch25_springs_canine_retractors) - *Orthodontic Appliances*
+50. [Screws, Elastics, Base Plate and Clinical Management of Removable Appliances](#appl_ch25_screws_baseplate_management) - *Orthodontic Appliances*
+51. [Fixed Appliances: Tooth Movements, Banding and Bonding](#appl_ch26_movements_banding_bonding) - *Orthodontic Appliances*
+52. [Passive Components of Fixed Appliances: Bands, Brackets and Attachments](#appl_ch26_passive_components) - *Orthodontic Appliances*
+53. [Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators](#appl_ch26_active_components) - *Orthodontic Appliances*
+54. [Fixed Appliance Techniques and Stages of Treatment](#appl_ch26_techniques_stages) - *Orthodontic Appliances*
+55. [Myofunctional Appliances: Classification, Principles, Action and Case Selection](#appl_ch27_functional_general_principles) - *Orthodontic Appliances*
+56. [Vestibular Screen and Lip Bumper](#appl_ch27_vestibular_screen_lip_bumper) - *Orthodontic Appliances*
+57. [Activator: Construction Bite, Fabrication and Trimming](#appl_ch27_activator) - *Orthodontic Appliances*
+58. [Modifications of the Activator](#appl_ch27_activator_modifications) - *Orthodontic Appliances*
+59. [Function Regulator of Frankel](#appl_ch27_function_regulator_frankel) - *Orthodontic Appliances*
+60. [Bionator and Twin Block Appliance](#appl_ch27_bionator_twin_block) - *Orthodontic Appliances*
+61. [Fixed Functional Appliances: Herbst Appliance and Jasper Jumper](#appl_ch27_herbst_jasper_jumper) - *Orthodontic Appliances*
+62. [Orthopaedic Forces and Head Gear: Components and Biomechanics](#appl_ch28_orthopaedic_force_head_gear) - *Orthodontic Appliances*
+63. [Head Gears: Types and Uses](#appl_ch28_head_gear_types_uses) - *Orthodontic Appliances*
+64. [Face Mask (Reverse Pull Head Gear)](#appl_ch28_face_mask) - *Orthodontic Appliances*
+65. [Chin Cup](#appl_ch28_chin_cup) - *Orthodontic Appliances*
+66. [Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship](#corr_ch29_goals_incisor_relationship) - *Corrective Orthodontics*
+67. [Planning Space, Extractions, Anchorage, Appliance Selection and Retention](#corr_ch29_space_extraction_anchorage_retention) - *Corrective Orthodontics*
+68. [Midline Diastema: Causes, Diagnosis and Management](#corr_ch30_midline_diastema) - *Corrective Orthodontics*
+69. [Spacing, Crowding and Rotations: Etiology, Diagnosis and Management](#corr_ch30_spacing_crowding_rotations) - *Corrective Orthodontics*
+70. [Class II Division 1 Malocclusion: Features, Etiology and Management](#corr_ch31_class_ii_division_1) - *Corrective Orthodontics*
+71. [Class II Division 2 Malocclusion: Features and Management](#corr_ch31_class_ii_division_2) - *Corrective Orthodontics*
+72. [Class III Malocclusion: Features, Etiology, Diagnosis and Management](#corr_ch32_class_iii_malocclusion) - *Corrective Orthodontics*
+73. [Open Bite: Anterior and Posterior - Classification, Etiology, Features and Management](#corr_ch33_open_bite) - *Corrective Orthodontics*
+74. [Crossbite: Definition, Classification and Etiology](#corr_ch34_crossbite_classification_etiology) - *Corrective Orthodontics*
+75. [Management of Anterior and Posterior Crossbite](#corr_ch34_crossbite_management) - *Corrective Orthodontics*
+76. [Deep Bite: Classification, Diagnosis and Management](#corr_ch35_deep_bite) - *Corrective Orthodontics*
+77. [Cleft Lip and Palate: Incidence, Embryology, Etiology and Classification](#corr_ch36_cleft_embryology_classification) - *Corrective Orthodontics*
+78. [Cleft Lip and Palate: Problems, Cleft Team and Orthodontic Management in Four Stages](#corr_ch36_cleft_management) - *Corrective Orthodontics*
+79. [Minor Surgical Orthodontic Procedures and the Impacted Canine](#surg_ch37_minor_procedures) - *Surgical Orthodontics and Retention*
+80. [Orthognathic Surgery: Etiology, Planning, Pre-Surgical Orthodontics and Procedures](#surg_ch37_orthognathic_surgery) - *Surgical Orthodontics and Retention*
+81. [Retention and Relapse: Schools, Causes, Theorems and Types of Retention](#surg_ch38_retention_relapse) - *Surgical Orthodontics and Retention*
+82. [Retainers and Retention of Specific Malocclusions](#surg_ch38_retainers) - *Surgical Orthodontics and Retention*
+83. [Soldering and Welding in Orthodontics](#misc_ch39_soldering_welding) - *Miscellaneous*
+84. [Orthodontic Study Models: Fabrication and Trimming](#misc_ch39_study_models) - *Miscellaneous*
+85. [Acrylization of Orthodontic Appliances](#misc_ch39_acrylization) - *Miscellaneous*
+86. [Basis of Genetics: Genes, Mutations and Chromosomal Disorders](#misc_ch40_basis_of_genetics) - *Miscellaneous*
+87. [Genetics in Orthodontics: Transmission, Butler's Field Theory and Methods of Study](#misc_ch40_genetics_in_orthodontics) - *Miscellaneous*
+88. [Computers in Orthodontics: Components and Applications](#misc_ch41_computers_applications) - *Miscellaneous*
+89. [Computerized Cephalometrics, Computer-Aided Diagnosis and Imaging](#misc_ch41_computerized_cephalometrics) - *Miscellaneous*
+90. [Adult Orthodontics: Scope, Indications and Diagnosis](#misc_ch42_adult_scope_diagnosis) - *Miscellaneous*
+91. [Adult Orthodontics: Biomechanics, Treatment and Retention](#misc_ch42_adult_treatment) - *Miscellaneous*
+92. [Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+
+---
+
+<a id='intro_ch01_definition_aims_scope'></a>
+## Introduction to Orthodontics: Definition, Sequelae of Malocclusion, Aims, Scope and Services
+**Category:** Introduction | **Standard:** Short Note Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Orthodontics: branch of dentistry concerned with prevention, interception and correction of malocclusion and other abnormalities of the dento-facial region (OAS Reference, p19).
+- Greek: orthos = correct, odontos = teeth; term first coined by le Felon (p19).
+- Classical definition: British Society for the Study of Orthodontics, 1922 (p19).
+- Seven unfavourable sequelae: facial appearance, caries, periodontal disease, psychological disturbance, trauma, abnormal function, TMJ problems (p19-20).
+- Jackson's triad: functional efficiency, structural balance, esthetic harmony (p20).
+- Three tissue systems: dentition, skeleton, facial and jaw musculature (p21).
+- Skeletal change is possible in three planes: sagittal, transverse, vertical (p21).
+- Services: preventive, interceptive, corrective, surgical (p21).
+
+> [!TIP]
+> **Clinical Pearl:** By far the most common reason for seeking orthodontic care is to improve the appearance of the teeth and face, yet esthetic harmony is only one side of Jackson's triad (OAS Reference, p20-21).
+
+> [!NOTE]
+> **Layman's Intuition — The Three-Legged Stool:**
+> Jackson's triad is a stool with three legs: function, structure and looks. A stool with one short leg may look fine in the shop but tips over in use, just as a beautiful result without muscle balance relapses.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Define orthodontics. Discuss the unfavourable sequelae of malocclusion and the aims and scope of orthodontic treatment.
+* **Short Notes:** (a) Jackson's triad; (b) Sequelae of malocclusion; (c) Scope of orthodontic treatment; (d) Services offered by the orthodontist.
+* **Brief Answers:** (1) Derivation of the word orthodontics; (2) Who coined the term? (3) Define preventive orthodontics; (4) Name the three tissue systems; (5) When is surgical orthodontics done?
+
+### Definitions *(OAS Reference)*
+> **Orthodontics (general):** "Orthodontics is that branch of dentistry concerned with prevention, interception and correction of malocclusion and other abnormalities of the dento-facial region." *(OAS Reference, p19)*
+
+> **Orthodontics (British Society for the Study of Orthodontics, 1922):** "Orthodontics includes the study of the growth and development of the jaws and face particularly, and the body generally as influencing the postion of the teeth; the study of action and reaction of internal and external influences on the development and the prevention and correction of arrested and perverted development." *(OAS Reference, p19; "postion" is a misprint for position)*
+
+> **Preventive orthodontics:** "Actions taken to preserve the integrity of what appears normal for that age." *(OAS Reference, p21-22)*
+
+> **Interceptive orthodontics:** "Interceptive orthodontics includes procedures that are undertaken at an early stage of a malocclusion to eliminate or reduce the severity of the same." *(OAS Reference, p22)*
+
+> **Corrective orthodontics:** "Orthodontic procedures undertaken to correct a fully established malocclusion." *(OAS Reference, p22)*
+
+> **Surgical orthodontics:** "They are surgical procedures that are undertaken in conjunction with or as an adjunct to orthodontic treatment." *(OAS Reference, p22)*
+
+
+#### 2. Origin of the Term and Need for Treatment
+
+*(OAS Reference, p19)*
+
+* **Derivation:** Greek **orthos** (correct) + **odontos** (teeth). First coined by **le Felon**.
+* Man recognised dentofacial deformities and the need to treat them centuries back: **crude appliances**, seemingly designed to regulate the teeth, have been excavated in **Egypt, Greece and Mexico**.
+* **Normal alignment** contributes to oral health and to the overall well being and personality of an individual.
+* **Correct tooth position** is important for **esthetics, function** and the **preservation or restoration of dental health**.
+* Most malocclusions may not adversely affect general health, but they can produce undesirable **functional and esthetic imbalances**.
+
+
+#### 3. Unfavourable Sequelae of Malocclusion
+
+*(OAS Reference, p19-20)*
+
+| Sequela | How Malocclusion Causes It |
+| :--- | :--- |
+| **1. Poor facial appearance** | Adversely affects the facial appearance of the individual |
+| **2. Risk of caries** | Malalignment makes **oral hygiene maintenance difficult** (Fig 1) |
+| **3. Predisposition to periodontal diseases** | Malocclusion with poor oral hygiene is a frequent cause; teeth in abnormal positions can cause **traumatic occlusion** with periodontal tissue damage |
+| **4. Psychological disturbances** | Unsightly teeth make the person **highly self-conscious** and an **introvert**; treatment improves mental well being and confidence |
+| **5. Risk of trauma** | **Severely proclined teeth** are at high risk of injury during play or an accidental fall (Fig 2) |
+| **6. Abnormalities of function** | Improper **deglutition**, defects in **speech**, improper **respiration** |
+| **7. Temperomandibular joint problems** | Occlusal **prematurities** and **deep bite** are believed to cause TMJ **pain and dysfunction** |
+
+
+#### 4. Aims of Orthodontic Treatment: Jackson's Triad
+
+The three main objectives were summarised by **Jackson** *(OAS Reference, p20-21, Fig 3)*.
+
+| Objective | Meaning |
+| :--- | :--- |
+| **a. Functional efficiency** | Many malocclusions affect the **stomatognathic system**; treatment should improve the functioning of the oro-facial apparatus |
+| **b. Structural balance** | The region consists of the **dento-alveolar system, skeletal tissue and soft tissue including musculature**; stable treatment is best achieved by maintaining a balance between these three |
+| **c. Esthetic harmony** | The **most common reason** for seeking care; unsightly teeth affect self image, well being and success in society |
+
+
+#### 5. Scope of Orthodontic Treatment
+
+Treatment involves three tissue systems: the **dentition**, the **skeleton** and the **facial and jaw musculature** *(OAS Reference, p21)*.
+
+| Change | Basis |
+| :--- | :--- |
+| **Alteration in tooth position** | Teeth can be **moved through the bone** to ideal locations by applying **appropriate force**; most dental malocclusions are treated in this way |
+| **Alteration in skeletal pattern** | Jaws may deviate in **size, position and relationship**; **orthopaedic forces** can **restrain, promote or redirect** skeletal growth in all three planes: **sagittal, transverse and vertical** |
+| **Alteration in soft tissue pattern** | The enveloping soft tissues are greatly influenced by the **placement of the dentition**, so favourable changes are possible |
+
+
+#### 6. Services Offered by the Orthodontist
+
+*(OAS Reference, p21-22)*
+
+| Service | Timing | Purpose |
+| :--- | :--- | :--- |
+| **a. Preventive** | **Prior to the onset**, in anticipation of a developing malocclusion | Preserve the integrity of what appears normal for that age |
+| **b. Interceptive** | **Early stage** of a malocclusion | Eliminate or reduce severity; prevents a full fledged malocclusion that may need **long term treatment** at a later age |
+| **c. Corrective** | **Fully established** malocclusion | Correction |
+| **d. Surgical** | In conjunction with, or as an adjunct to, orthodontic treatment | Remove an **etiologic factor**, or treat **very severe dento-facial deformities** that orthodontic therapy alone cannot |
+
+
+#### 7. Must-Draw Diagram: Jackson's Triad
+
+Draw a triangle with functional efficiency, structural balance and esthetic harmony at its corners, and beside it the four services placed along a line from normal to severe deformity. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Preventive versus Interceptive versus Corrective Orthodontics (OAS Reference, p21-22)
+
+| Feature | Preventive | Interceptive | Corrective |
+| --- | --- | --- | --- |
+| Stage | Before onset | Early stage | Fully established |
+| Aim | Preserve what is normal for that age | Eliminate or reduce severity | Correct the malocclusion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Jackson's triad as a triangle; the four orthodontic services from prevention to surgery.
+
+
+### High-Yield Viva Voce Pearls
+- Define orthodontics. (Answer: That branch of dentistry concerned with prevention, interception and correction of malocclusion and other abnormalities of the dento-facial region [p19].)
+- Derive the word orthodontics. (Answer: Greek orthos, correct, and odontos, teeth [p19].)
+- Who coined the term orthodontics? (Answer: le Felon [p19].)
+- Which body defined orthodontics in 1922? (Answer: The British Society for the Study of Orthodontics [p19].)
+- Name the seven unfavourable sequelae of malocclusion. (Answer: Poor facial appearance, risk of caries, periodontal disease, psychological disturbances, risk of trauma, abnormalities of function, TMJ problems [p19-20].)
+- Why does crowding predispose to caries? (Answer: It makes oral hygiene maintenance difficult [p19-20].)
+- Which teeth are at high risk of trauma? (Answer: Severely proclined teeth [p20].)
+- Which occlusal faults are linked with TMJ problems? (Answer: Occlusal prematurities and deep bite [p20].)
+- What is Jackson's triad? (Answer: Functional efficiency, structural balance and esthetic harmony [p20].)
+- Which three tissue systems must be balanced? (Answer: Dento-alveolar system, skeletal tissue, and soft tissue including musculature [p20-21].)
+- Most common reason for seeking orthodontic care? (Answer: To improve the appearance of the teeth and face [p21].)
+- What can orthopaedic forces do to skeletal growth? (Answer: Restrain, promote or redirect it [p21].)
+- In which planes can skeletal change be produced? (Answer: Sagittal, transverse and vertical [p21].)
+- Define preventive orthodontics. (Answer: Actions taken to preserve the integrity of what appears normal for that age [p21-22].)
+- When are surgical orthodontic procedures done? (Answer: To remove an etiologic factor or to treat very severe dento-facial deformities that cannot be treated by orthodontic therapy alone [p22].)
+
+
+---
+
+<a id='intro_ch01_history_of_orthodontics'></a>
+## Brief History of Orthodontics: Pioneers and Their Contributions
+**Category:** Introduction | **Standard:** Short Note Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Orthodontics is considered the oldest speciality of dentistry; treatment was attempted as early as 1000 B.C. (OAS Reference, p22).
+- Celsus (25 B.C. - A.D. 50): finger pressure, the first recorded suggestion for active treatment (p22).
+- Pierre Fauchard, 1723: Bandelette, probably the first orthodontic appliance (p22).
+- Norman Kingsley: first extra-oral force; pioneer in cleft palate treatment (p22).
+- Emerson C. Angell: opening of the mid-palatal suture, later rapid maxillary expansion (p22).
+- Henry A. Baker, 1893: Baker's anchorage, intermaxillary elastics (p23).
+- Edward H. Angle (1855 - 1930): Father of Modern Orthodontics (p23).
+- Broadbent and Hofarath, 1931: cephalometric radiography; Buonocore, 1955: acid etch (p23).
+- Robin 1902 monobloc; Anderson 1910 activator; Frankel 1969 - 1973 function regulator (p24).
+- Lawrence Andrews: Straight Wire Appliance, early seventies (p24).
+
+> [!TIP]
+> **Clinical Pearl:** The extraction debate in one line: Angle and Dewey kept all the teeth, Case and Begg advocated extraction of some teeth for stable results (OAS Reference, p23-24).
+
+> [!NOTE]
+> **Layman's Intuition — The Crowded Bus:**
+> Angle met a crowded bus by making the bus bigger (arch expansion); Case asked a few passengers to get down (extraction). The argument over which is right shaped the whole speciality.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay:** Trace the history and evolution of orthodontics.
+* **Short Notes:** (a) Contributions of E.H. Angle; (b) Calvin Case; (c) The European contribution to functional appliances; (d) Introduction of cephalometric radiography.
+* **Brief Answers:** (1) Father of Modern Orthodontics; (2) What is a Bandelette? (3) What is Baker's anchorage? (4) Who introduced acid etching and when? (5) Who first banded teeth for active movement?
+
+
+#### 2. Ancient Period
+
+Orthodontics is considered the **oldest speciality of dentistry**. Treatment of malocclusion was attempted as early as **1000 B.C.**, and primitive appliances to move teeth have been found in **Greek and Etruscan** excavations *(OAS Reference, p22)*.
+
+| Name | Contribution |
+| :--- | :--- |
+| **Hippocrates** (460 - 377 B.C.), Greek physician | Pioneer in medical science; first to base medical tradition on **facts rather than religion or fancy**; references to teeth and jaws in his writings |
+| **Aristotle** (384 - 322 B.C.), Greek philosopher | First system of **comparative anatomy**; first writer who studied human teeth and **compared them with other species** |
+| **Aulius Cornelius Celsus** (25 B.C. - A.D. 50) | First recorded suggestion for active treatment: **finger pressure** to align irregular teeth |
+
+
+#### 3. From Fauchard to Angle
+
+*(OAS Reference, p22-23)*
+
+| Name | Contribution |
+| :--- | :--- |
+| **Pierre Fauchard**, French dentist | **Founder of modern dentistry**; as early as **1723** developed probably the first orthodontic appliance, the **Bandelette**, designed to **expand the dental arch** |
+| **Norman Kingsley**, American dentist | First to use **extra-oral force** to correct protruding teeth; pioneer in **cleft palate** treatment |
+| **Emerson C. Angell** (1823 - 1903) | First advocated opening of the **mid-palatal suture**, later known as **rapid maxillary expansion** |
+| **William E. Magill** (1823 - 1896) | First person to **band teeth** for active tooth movement |
+| **Henry A. Baker**, 1893 | **Baker's anchorage**: use of **intermaxillary elastics** |
+
+### Edward H. Angle (1855 - 1930): Father of Modern Orthodontics *(p23)*
+
+1. Through his leadership orthodontics was **separated** from other branches of dentistry as a speciality.
+2. **Classification of malocclusion**.
+3. Appliances such as the **pin and tube** and the **edgewise appliance**.
+4. Started a **School of Orthodontics** at St. Louis, New London, Connecticut (place as printed), where many pioneer American orthodontists were trained.
+5. Believed the **whole complement of teeth** could be retained with good occlusion, and so advocated **arch expansion** for most patients.
+
+
+#### 4. After Angle: Extraction, Diagnosis and Bonding
+
+*(OAS Reference, p23-24)*
+
+| Name | Contribution |
+| :--- | :--- |
+| **Calvin Case** (1847 - 1923) | Facial improvement as a **guide to treatment**; also claims to be the first orthodontist to use intermaxillary elastics; critic of Angle; advocated **removal of certain teeth** for stable results and better facial esthetics |
+| **Martin Dewey** (1881 - 1933) | Ardent champion of **non-extraction**; **modified Angle's classification** |
+| **Holly Broadbent and Hofarath**, 1931 | Independently developed **cephalometric radiography**: standardised positioning of the head in relation to film and X ray source; made the cranial and facial skeleton visible |
+| **Buonocore**, 1955 | **Acid etch technique**, enabling direct bonding of attachments to enamel; greatly enhanced esthetics |
+| **Raymond Begg** of Australia | **Light wire** fixed appliance based on **differential force**; extraction of some teeth for stable results |
+| **Lawrence Andrews**, early seventies | **Straight Wire Appliance**: preadjusted, brackets pre-programmed for movement in all three planes of space with minimal wire bending |
+
+
+#### 5. The European Contribution: Removable and Functional Appliances
+
+While American orthodontists improved **fixed** appliances, their European counterparts developed **removable and functional** appliances for guidance of growth *(OAS Reference, p24)*.
+
+| Name | Year | Appliance |
+| :--- | :--- | :--- |
+| **Pierre Robin** | **1902** | **Monobloc**: protruded the mandible forward in patients with **glossoptosis** |
+| **Viggo Anderson** | **1910** | **Activator**: used the **facial musculature** to guide the growth of the jaws |
+| **Rolf Frankel** | **1969 - 1973** | **Function Regulator** for a variety of skeletal malocclusions |
+
+
+#### 6. Must-Draw Diagram: Time Line of Orthodontics
+
+Draw a time line: 1000 B.C., Celsus, Fauchard 1723, Baker 1893, Robin 1902, Anderson 1910, Broadbent and Hofarath 1931, Buonocore 1955, Frankel 1969 - 1973 and Andrews in the early seventies. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Angle versus Case (OAS Reference, p23)
+
+| Feature | Edward H. Angle | Calvin Case |
+| --- | --- | --- |
+| Years | 1855 - 1930 | 1847 - 1923 |
+| Philosophy | Retain the whole complement of teeth | Remove certain teeth |
+| Method | Arch expansion for most patients | Extraction for stability and facial esthetics |
+| Guide | Good occlusion | Facial improvement |
+
+
+##### American versus European Development (OAS Reference, p24)
+
+| Feature | American | European |
+| --- | --- | --- |
+| Interest | Fixed appliances | Removable and functional appliances |
+| Examples | Pin and tube, edgewise, straight wire | Monobloc, activator, function regulator |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time line of orthodontic pioneers from 1000 B.C. to the straight wire appliance.
+
+
+### High-Yield Viva Voce Pearls
+- Which is the oldest speciality of dentistry? (Answer: Orthodontics [p22].)
+- Who first recorded active treatment of malocclusion and how? (Answer: Aulius Cornelius Celsus, by finger pressure [p22].)
+- What did Aristotle contribute? (Answer: The first system of comparative anatomy; he compared human teeth with those of other species [p22].)
+- What is the Bandelette? (Answer: Probably the first orthodontic appliance, by Pierre Fauchard in 1723, designed to expand the dental arch [p22].)
+- Who is the founder of modern dentistry? (Answer: Pierre Fauchard [p22].)
+- Who first used extra-oral force? (Answer: Norman Kingsley [p22].)
+- Who first advocated opening the mid-palatal suture? (Answer: Emerson C. Angell [p22].)
+- Who first banded teeth for active movement? (Answer: William E. Magill [p22-23].)
+- What is Baker's anchorage? (Answer: The use of intermaxillary elastics, introduced by Henry A. Baker in 1893 [p23].)
+- Who is the Father of Modern Orthodontics? (Answer: Edward H. Angle, 1855 - 1930 [p23].)
+- Name two appliances of Angle. (Answer: Pin and tube, and edgewise [p23].)
+- How did Case differ from Angle? (Answer: He opposed arch expansion for most cases and advocated removal of certain teeth [p23].)
+- Who introduced cephalometric radiography? (Answer: Holly Broadbent and Hofarath, independently, in 1931 [p23].)
+- Who introduced acid etching? (Answer: Buonocore in 1955 [p23].)
+- What concept underlies the Begg appliance? (Answer: Differential force, with light wires [p23-24].)
+- Who introduced the monobloc and for whom? (Answer: Pierre Robin in 1902, for patients with glossoptosis [p24].)
+- Who developed the activator? (Answer: Viggo Anderson in 1910 [p24].)
+- Who introduced the Straight Wire Appliance? (Answer: Lawrence Andrews in the early seventies [p24].)
+
 
 ---
 
@@ -16389,7 +16676,24 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 
 ### Comprehensive 15-Mark Structural Monograph
 
-#### 1. Master Classification Matrix (Chapter 6)
+#### 1. Introduction to Orthodontics (Chapter 1)
+
+| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Orthos / odontos | Correct / teeth; term coined by le Felon | p19 |
+| Definition of 1922 | British Society for the Study of Orthodontics | p19 |
+| Jackson's triad | Functional efficiency, structural balance, esthetic harmony | p20 |
+| Services | Preventive, interceptive, corrective, surgical | p21 |
+| First attempts at treatment | 1000 B.C. | p22 |
+| Celsus / Fauchard | Finger pressure / Bandelette, 1723 | p22 |
+| Kingsley / Angell / Magill | Extra-oral force / mid-palatal suture opening / first bands | p22-23 |
+| Baker's anchorage | Intermaxillary elastics, 1893 | p23 |
+| Father of Modern Orthodontics | Edward H. Angle, 1855 - 1930 | p23 |
+| Cephalometrics / acid etch | Broadbent and Hofarath 1931 / Buonocore 1955 | p23 |
+| Monobloc / activator / function regulator | Robin 1902 / Anderson 1910 / Frankel 1969 - 1973 | p24 |
+
+
+#### 2. Master Classification Matrix (Chapter 6)
 
 | Grouping | Author / Source | Types | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
@@ -16401,7 +16705,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | **Six keys** | Andrews (1970s; Am J Orthod 1972) | Molar relation, angulation, inclination, no rotation, tight contacts, curve of Spee | 120 models; Spee not more than 1.5 mm |
 
 
-#### 2. Master Classification Matrix (Chapter 7)
+#### 3. Master Classification Matrix (Chapter 7)
 
 | Classification | Author | Classes / Categories | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
@@ -16414,7 +16718,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | **Ackerman-Profitt** | Ackerman and Profitt (1960 as printed) | Alignment, profile, type, class, bite depth | Venn diagram (p97) |
 
 
-#### 3. Class II Division 1 versus Division 2 (Table 1, p93)
+#### 4. Class II Division 1 versus Division 2 (Table 1, p93)
 
 | Feature | Division 1 | Division 2 |
 | :--- | :--- | :--- |
@@ -16429,7 +16733,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Malar process | Not prominent | Prominent |
 
 
-#### 4. High-Yield Numbers
+#### 5. High-Yield Numbers
 
 | Item | Value | Page |
 | :--- | :--- | :--- |
@@ -16446,7 +16750,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Drawbacks of Angle | 7 (a to g) | p93-94 |
 
 
-#### 5. Orthodontic Diagnosis (Chapter 11)
+#### 6. Orthodontic Diagnosis (Chapter 11)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16471,7 +16775,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Cineradiography | 240 frames per second | p160 |
 
 
-#### 6. Cephalometrics (Chapter 12)
+#### 7. Cephalometrics (Chapter 12)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16491,7 +16795,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |
 
 
-#### 7. Skeletal Maturity Indicators (Chapter 13)
+#### 8. Skeletal Maturity Indicators (Chapter 13)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16509,7 +16813,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Tooth mineralization | Chertkow: lower canine; Demirjian, Goldstein and Tanner | p192 |
 
 
-#### 8. Model Analysis (Chapter 14)
+#### 9. Model Analysis (Chapter 14)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16526,7 +16830,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Radiographic | Y1 = X1 x Y2 / X2 | p198 |
 
 
-#### 9. Biology of Tooth Movement (Chapter 15)
+#### 10. Biology of Tooth Movement (Chapter 15)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16545,7 +16849,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Messengers | First: PTH, prostaglandins, substance P, VIP; second: cAMP, cGMP, calcium | p210 |
 
 
-#### 10. Mechanics of Tooth Movement (Chapter 16)
+#### 11. Mechanics of Tooth Movement (Chapter 16)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16560,7 +16864,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Forces | Continuous (light wire), intermittent (removable plate), interrupted (night extra-oral, 200-300 g, 10-14 h) | p219-220 |
 
 
-#### 11. Anchorage (Chapter 17)
+#### 12. Anchorage (Chapter 17)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16576,7 +16880,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Demand | Maximum: not more than 1/4; moderate: 1/4-1/2; minimum: more than 1/2 of extraction space | p228 |
 
 
-#### 12. Age Factor in Orthodontics (Chapter 18)
+#### 13. Age Factor in Orthodontics (Chapter 18)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16588,7 +16892,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |
 
 
-#### 13. Preventive Orthodontics (Chapter 19)
+#### 14. Preventive Orthodontics (Chapter 19)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16609,7 +16913,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |
 
 
-#### 14. Interceptive Orthodontics (Chapter 20)
+#### 15. Interceptive Orthodontics (Chapter 20)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16630,7 +16934,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgical exposure | Greatest crown diameter; cement dressing 2 weeks | p255-256 |
 
 
-#### 15. Methods of Gaining Space (Chapter 21)
+#### 16. Methods of Gaining Space (Chapter 21)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16646,7 +16950,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Uprighting / derotation | Tipped and rotated posterior teeth occupy more space; force couple | p263-264 |
 
 
-#### 16. Arch Expansion (Chapter 22)
+#### 17. Arch Expansion (Chapter 22)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16667,7 +16971,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |
 
 
-#### 17. Extractions (Chapter 23)
+#### 18. Extractions (Chapter 23)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16685,7 +16989,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |
 
 
-#### 18. Orthodontic Appliances: General Concepts (Chapter 24)
+#### 19. Orthodontic Appliances: General Concepts (Chapter 24)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16697,7 +17001,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |
 
 
-#### 19. Removable Appliances (Chapter 25)
+#### 20. Removable Appliances (Chapter 25)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16715,7 +17019,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |
 
 
-#### 20. Fixed Appliances (Chapter 26)
+#### 21. Fixed Appliances (Chapter 26)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16733,7 +17037,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |
 
 
-#### 21. Myofunctional Appliances (Chapter 27)
+#### 22. Myofunctional Appliances (Chapter 27)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16754,7 +17058,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |
 
 
-#### 22. Orthopaedic Appliances (Chapter 28)
+#### 23. Orthopaedic Appliances (Chapter 28)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16770,7 +17074,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |
 
 
-#### 23. Treatment Planning (Chapter 29)
+#### 24. Treatment Planning (Chapter 29)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16786,7 +17090,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |
 
 
-#### 24. Common Malocclusions (Chapter 30)
+#### 25. Common Malocclusions (Chapter 30)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16803,7 +17107,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |
 
 
-#### 25. Class II Malocclusion (Chapter 31)
+#### 26. Class II Malocclusion (Chapter 31)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16818,7 +17122,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |
 
 
-#### 26. Class III Malocclusion (Chapter 32)
+#### 27. Class III Malocclusion (Chapter 32)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16831,7 +17135,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Surgery | Le Fort I advancement; mandibular set back | p432 |
 
 
-#### 27. Open Bite (Chapter 33)
+#### 28. Open Bite (Chapter 33)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16846,7 +17150,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |
 
 
-#### 28. Crossbite (Chapter 34)
+#### 29. Crossbite (Chapter 34)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16862,7 +17166,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |
 
 
-#### 29. Deep Bite (Chapter 35)
+#### 30. Deep Bite (Chapter 35)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16876,7 +17180,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Fixed intrusion | Anchorage bends, reverse curve of Spee, utility arch with a V bend | p455-456 |
 
 
-#### 30. Cleft Lip and Palate (Chapter 36)
+#### 31. Cleft Lip and Palate (Chapter 36)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16893,7 +17197,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Retention | Long term: poor bone, missing teeth, scar tissue | p466 |
 
 
-#### 31. Surgical Orthodontics (Chapter 37)
+#### 32. Surgical Orthodontics (Chapter 37)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16909,7 +17213,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Maxillary hypoplasia / vertical excess | Le Fort I advancement / Le Fort I impaction | p475 |
 
 
-#### 32. Retention and Relapse (Chapter 38)
+#### 33. Retention and Relapse (Chapter 38)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16925,7 +17229,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |
 
 
-#### 33. Lab Procedures (Chapter 39)
+#### 34. Lab Procedures (Chapter 39)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16942,7 +17246,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |
 
 
-#### 34. Genetics in Orthodontics (Chapter 40)
+#### 35. Genetics in Orthodontics (Chapter 40)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16958,7 +17262,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | Commonest genetic study | Pedigree | p508 |
 
 
-#### 35. Computers in Orthodontics (Chapter 41)
+#### 36. Computers in Orthodontics (Chapter 41)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |
@@ -16973,7 +17277,7 @@ Draw two single rooted teeth side by side, one with normal bone and one with red
 | NMR | No ionizing radiation, no dye, images through bone | p519 |
 
 
-#### 36. Adult Orthodontics (Chapter 42)
+#### 37. Adult Orthodontics (Chapter 42)
 
 | Item | Value / Fact | Page |
 | :--- | :--- | :--- |

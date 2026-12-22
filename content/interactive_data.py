@@ -3075,6 +3075,76 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "intro_ch01_definition_aims_scope": {
+        "title": "Orthodontic Services Explorer (OAS p21-22)",
+        "types": [
+            {
+                "name": "Preventive Orthodontics",
+                "badge": "Before Onset",
+                "hemodynamics": "Normal for That Age",
+                "summary": "Actions taken to preserve the integrity of what appears normal for that age."
+            },
+            {
+                "name": "Interceptive Orthodontics",
+                "badge": "Early Stage",
+                "hemodynamics": "Eliminate | Reduce Severity",
+                "summary": "Prevents a full fledged malocclusion that may require long term treatment later."
+            },
+            {
+                "name": "Corrective Orthodontics",
+                "badge": "Established",
+                "hemodynamics": "Fully Established Malocclusion",
+                "summary": "Procedures undertaken to correct a fully established malocclusion."
+            },
+            {
+                "name": "Surgical Orthodontics",
+                "badge": "Adjunct",
+                "hemodynamics": "Etiologic Factor | Severe Deformity",
+                "summary": "Undertaken in conjunction with or as an adjunct to orthodontic treatment."
+            }
+        ]
+    },
+    "intro_ch01_history_of_orthodontics": {
+        "title": "Pioneers of Orthodontics Explorer (OAS p22-24)",
+        "types": [
+            {
+                "name": "Pierre Fauchard",
+                "badge": "1723",
+                "hemodynamics": "Bandelette | Arch Expansion",
+                "summary": "Founder of modern dentistry; probably the first orthodontic appliance."
+            },
+            {
+                "name": "Norman Kingsley",
+                "badge": "Extra-Oral Force",
+                "hemodynamics": "Cleft Palate Pioneer",
+                "summary": "First to use extra-oral force to correct protruding teeth."
+            },
+            {
+                "name": "Edward H. Angle",
+                "badge": "1855 - 1930",
+                "hemodynamics": "Classification | Edgewise | School",
+                "summary": "Father of Modern Orthodontics; retained the whole complement of teeth."
+            },
+            {
+                "name": "Calvin Case",
+                "badge": "1847 - 1923",
+                "hemodynamics": "Extraction | Facial Improvement",
+                "summary": "Critic of Angle's philosophy of arch expansion."
+            },
+            {
+                "name": "Broadbent and Hofarath",
+                "badge": "1931",
+                "hemodynamics": "Cephalometric Radiography",
+                "summary": "Standardised the head in relation to the film and X ray source."
+            },
+            {
+                "name": "Lawrence Andrews",
+                "badge": "Early Seventies",
+                "hemodynamics": "Straight Wire Appliance",
+                "summary": "Preadjusted brackets programmed for all three planes of space."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3602,6 +3672,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "The same force on the crown now has a longer distance to the centre of resistance.",
         "diagnosis": "Apical shift of the centre of resistance in a periodontally compromised adult tooth.",
         "viva_pearl": "Reduce the force and increase the moment to force ratio (p524-525)."
+    },
+    {
+        "id": "spot_ch01_triad",
+        "title": "Triangle of Three Treatment Objectives",
+        "clue": "Function, structure and looks at the three corners.",
+        "diagnosis": "Jackson's triad.",
+        "viva_pearl": "Functional efficiency, structural balance, esthetic harmony (p20)."
+    },
+    {
+        "id": "spot_ch01_angle",
+        "title": "Portrait Labelled Father of Modern Orthodontics",
+        "clue": "Classification of malocclusion, pin and tube, edgewise appliance.",
+        "diagnosis": "Edward Hartley Angle.",
+        "viva_pearl": "1855 - 1930; advocated arch expansion for most patients (p23)."
     },
 ]
 
@@ -4409,6 +4493,43 @@ COMPARISON_PAIRS = [
                 "Comprehensive",
                 "More than six months",
                 "Similar to treatment in adolescents"
+            ]
+        ]
+    },
+    {
+        "id": "comp_services_prev_int_corr",
+        "title": "Preventive versus Interceptive versus Corrective (OAS p21-22)",
+        "table": [
+            [
+                "Preventive",
+                "Before onset",
+                "Preserve what is normal for that age"
+            ],
+            [
+                "Interceptive",
+                "Early stage",
+                "Eliminate or reduce severity"
+            ],
+            [
+                "Corrective",
+                "Fully established",
+                "Correct the malocclusion"
+            ]
+        ]
+    },
+    {
+        "id": "comp_angle_case",
+        "title": "Angle versus Case (OAS p23)",
+        "table": [
+            [
+                "Angle",
+                "Retain all teeth",
+                "Arch expansion"
+            ],
+            [
+                "Case",
+                "Remove certain teeth",
+                "Stability and facial esthetics"
             ]
         ]
     },

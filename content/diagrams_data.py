@@ -3017,6 +3017,41 @@ def _svg_ch42_resistance():
     return "".join(parts)
 
 
+def _svg_ch01_triad():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             _title(820, "JACKSON'S TRIAD AND ORTHODONTIC SERVICES (OAS p20-22)"), _panel(24, 48, 440, 260, "AIMS OF TREATMENT: JACKSON'S TRIAD")]
+    parts.append('<path d="M244 108 L122 262 L366 262 Z" fill="#2e1065" fill-opacity="0.55" stroke="#a78bfa" stroke-width="2.4"/>')
+    parts.append(_lines(244, 200, ["Balance of dentition,", "skeleton and", "soft tissue"], anchor="middle", size=10.6))
+    parts.append(_flow_box(164, 82, 160, 32, ["Functional efficiency"], fill="#4c1d95") + _flow_box(42, 258, 160, 32, ["Structural balance"], fill="#4c1d95") + _flow_box(286, 258, 160, 32, ["Esthetic harmony"], fill="#4c1d95"))
+    parts.append(_card(476, 48, 320, 260, "UNFAVOURABLE SEQUELAE OF MALOCCLUSION", ["1. Poor facial appearance", "2. Risk of caries", "3. Predisposition to periodontal diseases", "4. Psychological disturbances", "5. Risk of trauma (proclined teeth)", "6. Abnormal deglutition, speech, respiration", "7. TMJ problems"], size=10.8, step=27))
+    for i, (t, rows) in enumerate((("PREVENTIVE", ["Before the onset", "Preserve what is normal"]), ("INTERCEPTIVE", ["Early stage", "Eliminate or reduce severity"]), ("CORRECTIVE", ["Fully established", "malocclusion"]), ("SURGICAL", ["Etiologic factor or", "very severe deformity"]))):
+        x = 24 + i * 197
+        parts.append(_card(x, 330, 180, 84, t, rows, size=10.4, step=18))
+        if i:
+            parts.append(_arrow(x - 16, 372, x - 1, 372))
+    parts.append(_lines(410, 444, ["Services offered by the orthodontist: increasing severity from left to right"], anchor="middle", size=10.8))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch01_history():
+    ev = (("1000 B.C.", ["First attempts", "at treatment"]), ("25 B.C.-A.D. 50", ["Celsus:", "finger pressure"]), ("1723", ["Fauchard:", "Bandelette"]), ("1893", ["Baker: inter-", "maxillary elastics"]), ("1902", ["Robin:", "monobloc"]),
+          ("1910", ["Anderson:", "activator"]), ("1931", ["Broadbent, Hofarath:", "cephalometrics"]), ("1955", ["Buonocore:", "acid etch"]), ("1969-1973", ["Frankel: function", "regulator"]), ("Early seventies", ["Andrews:", "straight wire"]))
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>', _title(820, "TIME LINE OF ORTHODONTICS (OAS p22-24)")]
+    for r in range(2):
+        y = 110 + r * 120
+        parts.append(_arrow(30, y, 796, y, colour="#64748b"))
+        for k in range(5):
+            d, t = ev[r * 5 + k]
+            x = 98 + k * 152
+            parts.append(f'<circle cx="{x}" cy="{y}" r="7" fill="#8b5cf6" stroke="#e2e8f0" stroke-width="1.5"/>')
+            parts.append(_lines(x, y - 18, [d], colour="#fbbf24", size=11.5, anchor="middle") + _lines(x, y + 26, t, size=10.8, step=16, anchor="middle"))
+    parts.append(_card(24, 304, 380, 124, "EDWARD H. ANGLE (1855-1930)", ["Father of Modern Orthodontics", "Classification; pin and tube; edgewise", "Retain all teeth: arch expansion", "Supported on non-extraction by Dewey"], size=10.8, step=20))
+    parts.append(_card(416, 304, 380, 124, "CALVIN CASE (1847-1923)", ["Critic of Angle", "Facial improvement as the guide", "Remove certain teeth for stability", "Begg also advocated some extractions"], size=10.8, step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -3197,6 +3232,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch42_scope()
     if "misc_ch42_adult_treatment" in ch_id:
         return _svg_ch42_resistance()
+    if "intro_ch01_definition_aims_scope" in ch_id:
+        return _svg_ch01_triad()
+    if "intro_ch01_history_of_orthodontics" in ch_id:
+        return _svg_ch01_history()
     return ""
 
 
@@ -3556,6 +3595,14 @@ LAYMAN_ANALOGIES = {
     "misc_ch42_adult_treatment": {
         "title": "A Post in Shallow Soil",
         "analogy": "Push the top of a post set deep in soil and it hardly tips. Wash away half the soil and the same push tips it easily, because the pivot is now further down. Bone loss does this to a tooth, so push more gently and control the tipping."
+    },
+    "intro_ch01_definition_aims_scope": {
+        "title": "The Three-Legged Stool",
+        "analogy": "Jackson's triad is a stool with three legs: function, structure and looks. A stool with one short leg may look fine in the shop but tips over in use, just as a beautiful result without muscle balance relapses."
+    },
+    "intro_ch01_history_of_orthodontics": {
+        "title": "The Crowded Bus",
+        "analogy": "Angle met a crowded bus by making the bus bigger (arch expansion); Case asked a few passengers to get down (extraction). The argument over which is right shaped the whole speciality."
     },
 }
 
@@ -4179,5 +4226,20 @@ FLASHCARDS = {
         {"q": "Highest relapse factor?", "a": "Rotation (p524)."},
         {"q": "Profitt's three areas?", "a": "Comprehensive, adjunctive, surgical (p526)."},
         {"q": "Adjunctive procedures?", "a": "Uprighting, forced eruption, alignment (p527)."}
+    ],
+    "intro_ch01_definition_aims_scope": [
+        {"q": "Jackson's triad?", "a": "Functional efficiency, structural balance, esthetic harmony (p20)."},
+        {"q": "Who coined the term orthodontics?", "a": "le Felon (p19)."},
+        {"q": "Define preventive orthodontics.", "a": "Actions taken to preserve the integrity of what appears normal for that age (p21-22)."},
+        {"q": "Three tissue systems involved?", "a": "Dentition, skeleton, facial and jaw musculature (p21)."},
+        {"q": "Which teeth are at high risk of trauma?", "a": "Severely proclined teeth (p20)."}
+    ],
+    "intro_ch01_history_of_orthodontics": [
+        {"q": "Father of Modern Orthodontics?", "a": "Edward H. Angle, 1855 - 1930 (p23)."},
+        {"q": "Bandelette?", "a": "Fauchard, 1723; expanded the dental arch (p22)."},
+        {"q": "Baker's anchorage?", "a": "Intermaxillary elastics, 1893 (p23)."},
+        {"q": "Cephalometric radiography?", "a": "Broadbent and Hofarath, 1931 (p23)."},
+        {"q": "Acid etch technique?", "a": "Buonocore, 1955 (p23)."},
+        {"q": "Monobloc?", "a": "Pierre Robin, 1902 (p24)."}
     ],
 }
