@@ -1425,6 +1425,87 @@ def _svg_ch22_slow():
     return "".join(parts)
 
 
+def _svg_ch23_need():
+    parts = [_SVG_OPEN.format(w=820, h=420), '<rect width="820" height="420" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">WHERE TO EXTRACT: ANGLE CLASS I, II AND III (OAS p278-279)</text>']
+    data = [("CLASS I", True, True, 0, 0, ["Extract in both arches", "Growth pattern of both jaws maintained"]),
+            ("CLASS II", True, False, 16, 0, ["Extract in upper arch only", "Discourages forward growth of maxilla", "Both arches if lower crowding or", "molars not in full Class II"]),
+            ("CLASS III", False, True, 0, 16, ["Extract in lower arch, or both arches", "Discourages forward growth of mandible", "Upper alone avoided: may affect", "forward development of maxilla"])]
+    for i, (n, up, lo, du, dl, foot) in enumerate(data):
+        x = 24 + i * 262
+        parts.append(_panel(x, 48, 248, 290, n))
+        bx = x + 44
+        parts.append(f'<rect x="{bx}" y="86" width="{150 + du}" height="36" rx="5" fill="#7f1d1d" stroke="#f472b6" stroke-width="1.4"/><text x="{bx + 70}" y="109" fill="#f8fafc" font-size="11" text-anchor="middle">Maxilla</text>')
+        parts.append(f'<rect x="{bx}" y="206" width="{150 + dl}" height="36" rx="5" fill="#7f1d1d" stroke="#f472b6" stroke-width="1.4"/><text x="{bx + 70}" y="229" fill="#f8fafc" font-size="11" text-anchor="middle">Mandible</text>')
+        for y, ext, d, lab in ((126, up, du, "Upper arch"), (166, lo, dl, "Lower arch")):
+            parts.append(f'<rect x="{bx}" y="{y}" width="{150 + d}" height="36" rx="5" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/><text x="{bx + 42}" y="{y + 22}" fill="#cbd5e1" font-size="10" text-anchor="middle">{lab}</text>')
+            tx = bx + 102
+            parts.append(f'<rect x="{tx}" y="{y + 6}" width="24" height="24" rx="7" fill="none" stroke="{"#f87171" if ext else "#34d399"}" stroke-width="1.8"/>')
+            if ext:
+                parts.append(f'<path d="M{tx + 3} {y + 9} L{tx + 21} {y + 27} M{tx + 21} {y + 9} L{tx + 3} {y + 27}" stroke="#f87171" stroke-width="2.4"/>')
+        parts.append(_lines(x + 124, 268, foot, size=10, step=17, anchor="middle"))
+    parts.append(_panel(24, 350, 772, 56, ""))
+    parts.append(_lines(410, 374, ["Other needs: arch length - tooth material discrepancy; abnormal size or form of teeth; severe skeletal malrelation (with surgery)",
+                                   "Controversy: Angle (non-extraction) versus Case (extraction), 1920's; Tweed reintroduced extraction, late 1940's"], size=10.2, step=18, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch23_premolars():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">FIRST versus SECOND PREMOLAR EXTRACTION (OAS p283-284)</text>']
+    teeth = [("1", 26), ("2", 24), ("3", 28), ("4", 30), ("5", 30), ("6", 44), ("7", 42)]
+    rows = [("4", "FIRST PREMOLAR: posterior anchorage greater", 120, 30, ["Moderate to severe crowding or proclination", "More space for anterior retraction"], 48),
+            ("5", "SECOND PREMOLAR: posteriors move forward", 40, 100, ["Mild crowding; 4-5 mm anchorage loss desired", "Open bite: bite deepens. Less anterior retraction"], 244)]
+    for gone, title, la, lp, foot, y0 in rows:
+        parts.append(_panel(24, y0, 772, 184, title))
+        x = 270
+        for lab, w in teeth:
+            if lab == gone:
+                parts.append(f'<rect x="{x}" y="{y0 + 40}" width="{w}" height="42" rx="9" fill="none" stroke="#f87171" stroke-width="1.8" stroke-dasharray="4,3"/><path d="M{x + 5} {y0 + 46} L{x + w - 5} {y0 + 76} M{x + w - 5} {y0 + 46} L{x + 5} {y0 + 76}" stroke="#f87171" stroke-width="2.4"/>')
+                gx = x + w / 2
+            else:
+                parts.append(f'<rect x="{x}" y="{y0 + 40}" width="{w}" height="42" rx="9" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><text x="{x + w / 2}" y="{y0 + 66}" fill="#f8fafc" font-size="12" text-anchor="middle">{lab}</text>')
+            x += w + 5
+        ya = y0 + 102
+        parts.append(f'<path d="M{gx - 14 - la} {ya} L{gx - 16} {ya}" stroke="#34d399" stroke-width="4"/><path d="M{gx - 18} {ya - 7} L{gx - 5} {ya} L{gx - 18} {ya + 7} Z" fill="#34d399"/>')
+        parts.append(f'<path d="M{gx + 14 + lp} {ya} L{gx + 16} {ya}" stroke="#f59e0b" stroke-width="4"/><path d="M{gx + 18} {ya - 7} L{gx + 5} {ya} L{gx + 18} {ya + 7} Z" fill="#f59e0b"/>')
+        parts.append(f'<text x="236" y="{y0 + 64}" fill="#94a3b8" font-size="10" text-anchor="end">Anterior</text><text x="550" y="{y0 + 64}" fill="#94a3b8" font-size="10">Posterior</text>')
+        parts.append(_lines(410, y0 + 140, foot, size=10.5, step=18, anchor="middle"))
+    parts.append('<text x="410" y="443" fill="#94a3b8" font-size="9.5" text-anchor="middle">Green = retraction of anteriors. Amber = forward movement of posteriors. Arrow length = relative amount (schematic).</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch23_balance():
+    parts = [_SVG_OPEN.format(w=820, h=490), '<rect width="820" height="490" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">BALANCING, COMPENSATING &amp; WILKINSON EXTRACTIONS (OAS p285-286)</text>']
+
+    def arches(cx, gone):
+        out = []
+        for upper, cy in ((True, 206), (False, 236)):
+            for s, k, x, y in _arch_teeth(cx, cy, 84, 116, upper):
+                r = 7 if k < 3 else (8 if k < 5 else 10)
+                hit = (upper, s, k) in gone
+                out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{"#7f1d1d" if hit else "#13223e"}" stroke="{"#f87171" if hit else "#e2e8f0"}" stroke-width="{2 if hit else 1.4}"/>')
+                if hit:
+                    out.append(f'<path d="M{x - 6} {y - 6} L{x + 6} {y + 6} M{x + 6} {y - 6} L{x - 6} {y + 6}" stroke="#fca5a5" stroke-width="2.2"/>')
+        return "".join(out)
+    cols = [("BALANCING", {(True, -1, 3), (True, 1, 3)}, ["Opposite side of the same arch", "Prevents shift of the midline"]),
+            ("COMPENSATING", {(True, 1, 3), (False, 1, 3)}, ["Opposite jaw", "Preserves the buccal", "occlusal relationship"]),
+            ("WILKINSON", {(True, -1, 5), (True, 1, 5), (False, -1, 5), (False, 1, 5)}, ["All four first permanent molars", "at 8 1/2 - 9 1/2 years", "Limited space, tipping, lost anchorage"])]
+    for i, (n, gone, foot) in enumerate(cols):
+        x = 24 + i * 262
+        parts.append(_panel(x, 48, 248, 380, n))
+        parts.append(arches(x + 124, gone))
+        parts.append(_lines(x + 124, 384, foot, size=10, step=16, anchor="middle"))
+    parts.append('<line x1="148" y1="78" x2="148" y2="206" stroke="#34d399" stroke-width="1.8" stroke-dasharray="5,3"/><text x="148" y="222" fill="#6ee7b7" font-size="9.5" text-anchor="middle">Midline kept</text>')
+    parts.append(_lines(410, 450, ["Second molar extraction: third molars upright or not tipped mesially more than 30 degrees.  Third molars give no usable orthodontic space.",
+                                   "Driftodontics: spontaneous decrowding of lower anteriors after lower first premolar extraction (p287)."], colour="#94a3b8", size=10, step=18, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1507,6 +1588,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch22_expanders()
     if "space_ch22_slow_expansion" in ch_id:
         return _svg_ch22_slow()
+    if "space_ch23_extraction_need_controversy" in ch_id:
+        return _svg_ch23_need()
+    if "space_ch23_choice_incisors_canines_premolars" in ch_id:
+        return _svg_ch23_premolars()
+    if "space_ch23_molars_balancing_compensating" in ch_id:
+        return _svg_ch23_balance()
     return ""
 
 
@@ -1670,6 +1757,18 @@ LAYMAN_ANALOGIES = {
     "space_ch22_slow_expansion": {
         "title": "Stretching New Shoes",
         "analogy": "A shoe stretched a little each evening keeps its new shape; one forced wide in a day springs back. Slow expansion is the nightly stretch: small force, many weeks, comfortable tissues and less relapse. The quad helix has four coils of extra wire, so like a longer spring it pushes gently over a longer distance."
+    },
+    "space_ch23_extraction_need_controversy": {
+        "title": "Too Many Guests at the Table",
+        "analogy": "Angle said every guest must stay, so make the table bigger. Case said a table stretched too far wobbles, so some guests must leave. Tweed counted the tables that stayed steady and found they were the ones with four chairs removed. Today the size of the table, the guests and how the room is still growing decide each case."
+    },
+    "space_ch23_choice_incisors_canines_premolars": {
+        "title": "Tug of War Across the Gap",
+        "analogy": "Take out the first premolar and the rope runs between six front teeth and a heavy back team of three: the front is pulled back. Take out the second premolar and the front team gains a member while the back team loses one: the back slides forward. Choose the gap according to which side you want to move."
+    },
+    "space_ch23_molars_balancing_compensating": {
+        "title": "Keeping a See-saw and a Zip in Line",
+        "analogy": "Remove a child from one side of a see-saw and it tilts, so you remove one from the other side as well: that is balancing, and the midline stays level. Upper and lower teeth also mesh like the two sides of a zip: lose a tooth from one side only and the zip no longer meets, so you remove one from the other side: that is compensating."
     }
 }
 
@@ -1952,5 +2051,26 @@ FLASHCARDS = {
         {"q": "Coffin spring wire?", "a": "Omega shaped, 1.25 mm (p274)."},
         {"q": "Quad helix wire?", "a": "0.038 inch, soldered to first molar bands (p275)."},
         {"q": "Parts of the quad helix?", "a": "Two anterior and two posterior helices, anterior bridge, palatal bridges, outer arms (p275)."}
+    ],
+    "space_ch23_extraction_need_controversy": [
+        {"q": "Angle versus Case?", "a": "Angle non-extraction with arch expansion; Case extraction for esthetics and stability (p277)."},
+        {"q": "Who reintroduced extraction?", "a": "Charles Tweed, late 1940's; four first premolars (p277)."},
+        {"q": "Extraction in Class I?", "a": "Both arches (p278)."},
+        {"q": "Extraction in Class II?", "a": "Upper arch; both if lower crowding or molars not in full Class II (p278)."},
+        {"q": "Extraction in Class III?", "a": "Lower arch or both; upper alone avoided (p279)."}
+    ],
+    "space_ch23_choice_incisors_canines_premolars": [
+        {"q": "First premolar indications?", "a": "Moderate to severe anterior crowding or proclination (p283)."},
+        {"q": "Second premolar and anchorage?", "a": "When 4-5 mm of anchorage loss is deliberately desired (p284)."},
+        {"q": "Lower incisor extraction effects?", "a": "Narrow inter-canine width, retroclination, deep bite, crowding returns (p280)."},
+        {"q": "Canine extraction effect?", "a": "Flattening of face, altered expression, poor contact (p282)."},
+        {"q": "Premolar for open bite?", "a": "Second premolar: the bite deepens (p284)."}
+    ],
+    "space_ch23_molars_balancing_compensating": [
+        {"q": "Balancing extraction?", "a": "Another tooth on the opposite side of the same arch (p286)."},
+        {"q": "Compensating extraction?", "a": "Teeth in opposite jaws, preserving buccal occlusion (p286)."},
+        {"q": "Wilkinson extraction?", "a": "Four first permanent molars at 8 1/2 - 9 1/2 years (p285)."},
+        {"q": "Second molar extraction, third molar tilt?", "a": "Upright or not more than 30 degrees mesially (p286)."},
+        {"q": "Driftodontics?", "a": "Spontaneous decrowding by drifting of teeth (p287)."}
     ],
 }

@@ -1294,6 +1294,123 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "space_ch23_extraction_need_controversy": {
+        "title": "Extraction Need Explorer (OAS p277-279)",
+        "types": [
+            {
+                "name": "Angle",
+                "badge": "Non-extraction",
+                "hemodynamics": "32 Teeth | Expansion",
+                "summary": "Every patient treated with expansion of arches."
+            },
+            {
+                "name": "Case",
+                "badge": "Extraction",
+                "hemodynamics": "Esthetics | Stability",
+                "summary": "Expansion alone is unsatisfactory in the long term for many."
+            },
+            {
+                "name": "Tweed",
+                "badge": "Late 1940's",
+                "hemodynamics": "Four First Premolars",
+                "summary": "Post-treatment occlusion more stable."
+            },
+            {
+                "name": "Class I",
+                "badge": "Both Arches",
+                "hemodynamics": "Growth Pattern Kept",
+                "summary": "Sagittal relation is already normal."
+            },
+            {
+                "name": "Class II",
+                "badge": "Upper Arch",
+                "hemodynamics": "Restrain Maxilla",
+                "summary": "Both arches if lower crowding or molars not in full Class II."
+            },
+            {
+                "name": "Class III",
+                "badge": "Lower or Both",
+                "hemodynamics": "Restrain Mandible",
+                "summary": "Avoid extraction in the upper arch."
+            }
+        ]
+    },
+    "space_ch23_choice_incisors_canines_premolars": {
+        "title": "Tooth Choice Explorer (OAS p280-284)",
+        "types": [
+            {
+                "name": "Upper Incisors",
+                "badge": "Rarely",
+                "hemodynamics": "Impacted | Malformed | Dilacerated",
+                "summary": "Missing lateral: the other may go for symmetry."
+            },
+            {
+                "name": "Lower Incisors",
+                "badge": "Avoid",
+                "hemodynamics": "Inter-canine Width Falls",
+                "summary": "Accept in blocked out, poor prognosis, fanning or mild Class III cases."
+            },
+            {
+                "name": "Canines",
+                "badge": "Not Frequent",
+                "hemodynamics": "Face Flattens",
+                "summary": "Ectopic, impacted or out of arch."
+            },
+            {
+                "name": "First Premolars",
+                "badge": "Most Common",
+                "hemodynamics": "Moderate to Severe",
+                "summary": "Strong posterior anchorage for retraction."
+            },
+            {
+                "name": "Second Premolars",
+                "badge": "4-5 mm",
+                "hemodynamics": "Mild Crowding | Open Bite",
+                "summary": "Posterior teeth move forward."
+            }
+        ]
+    },
+    "space_ch23_molars_balancing_compensating": {
+        "title": "Molar and Paired Extraction Explorer (OAS p284-287)",
+        "types": [
+            {
+                "name": "First Molar",
+                "badge": "Uncommon",
+                "hemodynamics": "Gross Caries | Open Bite",
+                "summary": "Little incisor space; bite deepens; neighbours tip."
+            },
+            {
+                "name": "Wilkinson",
+                "badge": "8 1/2 - 9 1/2 Years",
+                "hemodynamics": "Four First Molars",
+                "summary": "Based on caries susceptibility; anchorage is lost."
+            },
+            {
+                "name": "Second Molar",
+                "badge": "30 Degrees",
+                "hemodynamics": "Third Molar | Second Premolar",
+                "summary": "Also helps distalization and open bite."
+            },
+            {
+                "name": "Third Molar",
+                "badge": "No Usable Space",
+                "hemodynamics": "Impacted | Malformed",
+                "summary": "Role in late crowding is not confirmed."
+            },
+            {
+                "name": "Balancing",
+                "badge": "Same Arch",
+                "hemodynamics": "Opposite Side",
+                "summary": "Protects the midline."
+            },
+            {
+                "name": "Compensating",
+                "badge": "Opposite Jaw",
+                "hemodynamics": "Buccal Occlusion",
+                "summary": "Usual in Class I."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -1436,6 +1553,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Midline screw joined by heavy wires to bands on the first premolars and first molars, palate uncovered.",
         "diagnosis": "Hyrax expander (Hygienic Rapid Expander).",
         "viva_pearl": "Tooth borne; one 90 degree turn gives 0.18 mm (p270, p272)."
+    },
+    {
+        "id": "spot_ch23_midline",
+        "title": "Midline Shifted Towards a One-sided Extraction",
+        "clue": "One premolar was removed on one side only; the dental midline has moved to that side.",
+        "diagnosis": "Unbalanced extraction.",
+        "viva_pearl": "A balancing extraction on the opposite side of the same arch prevents this (p286)."
+    },
+    {
+        "id": "spot_ch23_blocked_lateral",
+        "title": "Lower Lateral Incisor Entirely Lingual to the Arch",
+        "clue": "Lateral incisor lies fully lingual while the central incisor and canine are in good contact.",
+        "diagnosis": "Totally blocked out lower incisor: may be extracted.",
+        "viva_pearl": "Otherwise avoid lower incisor extraction, as the inter-canine width narrows and the bite deepens (p280-281)."
     },
 ]
 
@@ -1603,6 +1734,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Coffin spring", "Omega shaped 1.25 mm wire in acrylic", "Removable"],
             ["Quad helix", "0.038 inch wire with four helices", "Fixed to first molar bands; also rotates molars"]
+        ]
+    },
+    {
+        "id": "comp_first_second_premolar",
+        "title": "First versus Second Premolar Extraction (OAS p283-284)",
+        "table": [
+            ["First premolar", "Moderate to severe crowding or proclination", "Greater posterior anchorage, more anterior retraction"],
+            ["Second premolar", "Mild crowding, open bite", "4-5 mm anchorage loss desired, molars move forward"]
+        ]
+    },
+    {
+        "id": "comp_balancing_compensating",
+        "title": "Balancing versus Compensating Extraction (OAS p286)",
+        "table": [
+            ["Balancing", "Opposite side, same arch", "Prevents midline shift"],
+            ["Compensating", "Opposite jaw", "Preserves buccal occlusal relationship"]
         ]
     },
 ]

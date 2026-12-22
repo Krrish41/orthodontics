@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-22.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23.
 """
 
 CHAPTERS = [
@@ -52,7 +52,9 @@ CHAPTERS = [
             "Minimum arch length deficiency for serial extraction? (Answer: Not less than 5 - 7 mm [p247].)",
             "Maximum enamel removed in proximal stripping? (Answer: Not more than 50% of its thickness [p258].)",
             "Linear movement for one 90 degree turn of an expansion screw? (Answer: 0.18 mm [p272].)",
-            "Force in slow versus rapid expansion? (Answer: 2-4 pounds versus 10-20 pounds [p274].)"
+            "Force in slow versus rapid expansion? (Answer: 2-4 pounds versus 10-20 pounds [p274].)",
+            "Balancing versus compensating extraction? (Answer: Opposite side of the same arch versus the opposite jaw [p286].)",
+            "Age for Wilkinson's extraction? (Answer: 8 1/2 - 9 1/2 years [p285].)"
         ],
         "sections": [
             {
@@ -316,6 +318,23 @@ CHAPTERS = [
 | Retention | Not less than 3 - 6 months | p273 |
 | Slow expansion | 0.5-1 mm per week; 2-4 pounds; 2-5 months (rapid 10-20 pounds, 1-2 weeks) | p274 |
 | Coffin / quad helix | 1.25 mm omega / 0.038 inch | p274-275 |"""
+            },
+            {
+                "title": "17. Extractions (Chapter 23)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Controversy | Angle non-extraction versus Case extraction, 1920's; Tweed late 1940's | p277 |
+| By class | I both arches; II upper (or both); III lower (or both) | p278-279 |
+| Lower incisor extraction | Narrow inter-canine width, retroclination, deep bite, crowding returns | p280 |
+| Canine extraction | Flat face, altered expression, poor contact | p282 |
+| Early loss of deciduous canines | Class II lower lost: remove upper; Class III upper lost: remove lower | p283 |
+| First premolar | Moderate to severe crowding or proclination; best anchorage | p283 |
+| Second premolar | Mild crowding; 4-5 mm anchorage loss; open bite | p283-284 |
+| Wilkinson | Four first permanent molars at 8 1/2 - 9 1/2 years | p285 |
+| Second molar | Third molars upright or not more than 30 degrees mesially tipped | p286 |
+| Third molar | No usable orthodontic space | p286 |
+| Balancing / compensating | Same arch other side / opposite jaw | p286 |
+| Driftodontics | Spontaneous decrowding, lower first premolar | p287 |"""
             }
         ],
         "comparisons": [],

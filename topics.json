@@ -760,18 +760,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 18,
-    "readingTime": "18 min read",
+    "id": "extraction-in-orthodontics-the-controversy-and-the-need-for-extraction",
+    "title": "Extraction in Orthodontics: The Controversy and the Need for Extraction",
+    "category": "Space Gaining",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 41,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/extraction-in-orthodontics-the-controversy-and-the-need-for-extraction",
+    "order": 41,
+    "tags": [
+      "Space Gaining",
+      "ortho",
+      "extraction-in-orthodontics-the-controversy-and-the-need-for-extraction"
+    ]
+  },
+  {
+    "id": "choice-of-teeth-for-extraction-incisors-canines-and-premolars",
+    "title": "Choice of Teeth for Extraction: Incisors, Canines and Premolars",
+    "category": "Space Gaining",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 42,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/choice-of-teeth-for-extraction-incisors-canines-and-premolars",
+    "order": 42,
+    "tags": [
+      "Space Gaining",
+      "ortho",
+      "choice-of-teeth-for-extraction-incisors-canines-and-premolars"
+    ]
+  },
+  {
+    "id": "extraction-of-molars-balancing-and-compensating-extractions",
+    "title": "Extraction of Molars, Balancing and Compensating Extractions",
+    "category": "Space Gaining",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 43,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/extraction-of-molars-balancing-and-compensating-extractions",
+    "order": 43,
+    "tags": [
+      "Space Gaining",
+      "ortho",
+      "extraction-of-molars-balancing-and-compensating-extractions"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 19,
+    "readingTime": "19 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 44,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 41,
+    "order": 44,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",
