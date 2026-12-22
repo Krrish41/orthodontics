@@ -1798,6 +1798,281 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "appl_ch27_functional_general_principles": {
+        "title": "Functional Appliance Classification (OAS p348)",
+        "types": [
+            {
+                "name": "Tooth Borne Active",
+                "badge": "Basis I",
+                "hemodynamics": "Screws or Springs",
+                "summary": "Modified activator and bionator with intrinsic force for transverse or antero-posterior change."
+            },
+            {
+                "name": "Tooth Borne Passive",
+                "badge": "Basis I",
+                "hemodynamics": "No Intrinsic Force",
+                "summary": "Activator, bionator, Herbst; depend on soft tissue stretch and muscular activity."
+            },
+            {
+                "name": "Tissue Borne Passive",
+                "badge": "Basis I",
+                "hemodynamics": "Vestibular",
+                "summary": "Functional Regulator of Frankel; little or no contact with the dentition."
+            },
+            {
+                "name": "Myotonic / Myodynamic",
+                "badge": "Basis II",
+                "hemodynamics": "Muscle Mass | Muscle Activity",
+                "summary": "Myotonic depend on muscle mass; myodynamic on muscle activity."
+            },
+            {
+                "name": "Group I",
+                "badge": "Basis IV",
+                "hemodynamics": "Force Direct to Teeth",
+                "summary": "Oral screen and inclined planes."
+            },
+            {
+                "name": "Group II",
+                "badge": "Basis IV",
+                "hemodynamics": "Repositions Mandible",
+                "summary": "Activator and bionator."
+            },
+            {
+                "name": "Group III",
+                "badge": "Basis IV",
+                "hemodynamics": "Works in the Vestibule",
+                "summary": "Frankel appliance and vestibular screen."
+            }
+        ]
+    },
+    "appl_ch27_vestibular_screen_lip_bumper": {
+        "title": "Screen and Bumper Explorer (OAS p353-356)",
+        "types": [
+            {
+                "name": "Vestibular Screen",
+                "badge": "Newell 1912",
+                "hemodynamics": "Apply or Eliminate Force",
+                "summary": "Acrylic shield in the labial vestibule, for mouth breathing and other habits."
+            },
+            {
+                "name": "Hotz Modification",
+                "badge": "Metal Ring",
+                "hemodynamics": "Lip Exercises",
+                "summary": "Ring projects between the lips."
+            },
+            {
+                "name": "Lingual Screen",
+                "badge": "Tongue Thrust",
+                "hemodynamics": "Joined Through the Bite",
+                "summary": "Thick wire in the lateral incisor region."
+            },
+            {
+                "name": "Screen With Holes",
+                "badge": "Mouth Breather",
+                "hemodynamics": "Closed in Phases",
+                "summary": "Holes are gradually closed."
+            },
+            {
+                "name": "Lip Bumper",
+                "badge": "Removable-Fixed",
+                "hemodynamics": "0.9 mm Wire",
+                "summary": "Shields the lower lip; augments anchorage."
+            },
+            {
+                "name": "Denholtz Appliance",
+                "badge": "Maxillary",
+                "hemodynamics": "Upper Lip Bumper",
+                "summary": "Similar design in the upper arch."
+            }
+        ]
+    },
+    "appl_ch27_activator": {
+        "title": "Construction Bite Explorer (OAS p357-359)",
+        "types": [
+            {
+                "name": "Usual Bite",
+                "badge": "Most Cases",
+                "hemodynamics": "4-5 mm Forward",
+                "summary": "Opened 2-3 mm beyond the freeway space."
+            },
+            {
+                "name": "Low Bite: H Activator",
+                "badge": "Horizontal Grower",
+                "hemodynamics": "Marked Forward | Minimal Opening",
+                "summary": "Class II, division 1; opening within the inter-occlusal clearance."
+            },
+            {
+                "name": "High Bite: V Activator",
+                "badge": "Vertical Grower",
+                "hemodynamics": "3-5 mm Forward | 4-6 mm Open",
+                "summary": "Class II, division 1; or a maximum of 4 mm beyond the resting position."
+            },
+            {
+                "name": "No Forward Positioning",
+                "badge": "Vertical Problems",
+                "hemodynamics": "Deep Bite | Open Bite",
+                "summary": "Bite taken without advancing the mandible."
+            },
+            {
+                "name": "Posterior Positioning",
+                "badge": "Class III",
+                "hemodynamics": "2 mm Back | 5 mm Open",
+                "summary": "Mandible retruded and opened enough to clear the bite."
+            }
+        ]
+    },
+    "appl_ch27_activator_modifications": {
+        "title": "Activator Modification Explorer (OAS p362-366)",
+        "types": [
+            {
+                "name": "Schwarz",
+                "badge": "Bow Activator",
+                "hemodynamics": "Elastic Bow",
+                "summary": "Step wise advancement and transverse mobility."
+            },
+            {
+                "name": "Wunderer",
+                "badge": "Class III",
+                "hemodynamics": "Anterior Screw",
+                "summary": "Maxillary portion forwards, mandibular portion backwards."
+            },
+            {
+                "name": "Schmuth",
+                "badge": "Cybernator",
+                "hemodynamics": "Omega Palatal Wire",
+                "summary": "Anterior maxillary acrylic reduced."
+            },
+            {
+                "name": "Propulsor",
+                "badge": "Muhlemann, Hotz",
+                "hemodynamics": "No Wire",
+                "summary": "Hybrid of monobloc and oral screen."
+            },
+            {
+                "name": "Palate Free",
+                "badge": "Metzelder",
+                "hemodynamics": "Longer Wear",
+                "summary": "Useful in TMJ dysfunction."
+            },
+            {
+                "name": "Karwetzky",
+                "badge": "U Bow",
+                "hemodynamics": "Types I, II, III",
+                "summary": "Class II division 1, Class III, asymmetry."
+            },
+            {
+                "name": "Herren",
+                "badge": "Over-compensated",
+                "hemodynamics": "100 gm per mm",
+                "summary": "Clasped to the maxillary arch."
+            }
+        ]
+    },
+    "appl_ch27_function_regulator_frankel": {
+        "title": "Function Regulator Types (OAS p367-372)",
+        "types": [
+            {
+                "name": "FR 1a",
+                "badge": "Class I",
+                "hemodynamics": "Minor to Moderate Crowding",
+                "summary": "Also Class I deep bite; lingual bow, no lingual pad."
+            },
+            {
+                "name": "FR 1b",
+                "badge": "Class II div 1",
+                "hemodynamics": "Overjet up to 5 mm",
+                "summary": "Lingual acrylic pad and springs."
+            },
+            {
+                "name": "FR 1c",
+                "badge": "Class II div 1",
+                "hemodynamics": "Overjet over 7 mm",
+                "summary": "Split buccal shields; multiple stage advancement."
+            },
+            {
+                "name": "FR 2",
+                "badge": "Class II",
+                "hemodynamics": "Divisions 1 and 2",
+                "summary": "Most commonly used."
+            },
+            {
+                "name": "FR 3",
+                "badge": "Class III",
+                "hemodynamics": "Maxillary Retrusion",
+                "summary": "Lip pads in the upper vestibule; labial bow in the lower arch."
+            },
+            {
+                "name": "FR 4",
+                "badge": "Open Bite",
+                "hemodynamics": "Bimaxillary Protrusion",
+                "summary": "No canine loops or protrusion bow; 4 occlusal rests."
+            },
+            {
+                "name": "FR 5",
+                "badge": "Long Face",
+                "hemodynamics": "With Head Gear",
+                "summary": "Posterior bite blocks and head gear tubes."
+            }
+        ]
+    },
+    "appl_ch27_bionator_twin_block": {
+        "title": "Bionator and Twin Block Explorer (OAS p373-376)",
+        "types": [
+            {
+                "name": "Standard Bionator",
+                "badge": "Class II div 1, Class I",
+                "hemodynamics": "Narrow Arches",
+                "summary": "Slender acrylic body; anterior maxilla uncovered."
+            },
+            {
+                "name": "Class III Bionator",
+                "badge": "Reverse",
+                "hemodynamics": "Palatal Arch Reversed",
+                "summary": "Vestibular wire over the lower incisors."
+            },
+            {
+                "name": "Open Bite Bionator",
+                "badge": "Tongue Control",
+                "hemodynamics": "Anterior Acrylic",
+                "summary": "Stops the tongue thrusting between the teeth."
+            },
+            {
+                "name": "Twin Block",
+                "badge": "45 Degrees",
+                "hemodynamics": "5-7 mm Forward",
+                "summary": "Upper and lower plates with inclined bite blocks."
+            },
+            {
+                "name": "Fixed Twin Block",
+                "badge": "Bonded",
+                "hemodynamics": "Resembles Herbst",
+                "summary": "Inclined planes instead of telescopic tubes."
+            }
+        ]
+    },
+    "appl_ch27_herbst_jasper_jumper": {
+        "title": "Fixed Functional Explorer (OAS p376-380)",
+        "types": [
+            {
+                "name": "Banded Herbst",
+                "badge": "First Premolars and Molars",
+                "hemodynamics": "Pivots on Bands",
+                "summary": "Tube on the upper first molar, rod on the lower first premolar."
+            },
+            {
+                "name": "Bonded Herbst",
+                "badge": "Acrylic Splint",
+                "hemodynamics": "Wire Reinforced",
+                "summary": "Covers all teeth except the anteriors."
+            },
+            {
+                "name": "Jasper Jumper",
+                "badge": "1980",
+                "hemodynamics": "Flexible Module",
+                "summary": "Steel coil with polyurethane cover; seven sizes, 26-38 mm."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2024,6 +2299,48 @@ SPOTTER_HOTSPOTS = [
         "clue": "Coil with a short arm below and a long arm above the contact.",
         "diagnosis": "Kesling's spring separator.",
         "viva_pearl": "Breaks the contact before banding (p338)."
+    },
+    {
+        "id": "spot_ch27_screen",
+        "title": "Curved Acrylic Shield in the Vestibule",
+        "clue": "A tooth free acrylic shield that sits between the lips and teeth, with small holes in it.",
+        "diagnosis": "Vestibular screen for a mouth breather.",
+        "viva_pearl": "Newell, 1912; holes are closed in a phased manner (p353, p355)."
+    },
+    {
+        "id": "spot_ch27_lip_bumper",
+        "title": "Wire in Front of the Lower Incisors",
+        "clue": "Thick wire from molar tube to molar tube, with anterior acrylic, not touching the teeth.",
+        "diagnosis": "Lip bumper.",
+        "viva_pearl": "0.9 mm wire, 0.93 mm tubes; the upper version is the Denholtz appliance (p355-356)."
+    },
+    {
+        "id": "spot_ch27_activator",
+        "title": "Single Loose Acrylic Block With a Labial Bow",
+        "clue": "Upper and lower parts are one piece and the lower jaw must come forward to fit.",
+        "diagnosis": "Activator.",
+        "viva_pearl": "Andresen, 1908; bite usually 4-5 mm forward (p356-357)."
+    },
+    {
+        "id": "spot_ch27_frankel",
+        "title": "Large Buccal Shields and Small Lower Lip Pads",
+        "clue": "Acrylic lies in the vestibule and hardly touches the teeth.",
+        "diagnosis": "Functional regulator 2 of Frankel.",
+        "viva_pearl": "Lip pads are called Pellots; shields give periosteal pull (p367-368)."
+    },
+    {
+        "id": "spot_ch27_twin_block",
+        "title": "Two Plates With Matching Slopes",
+        "clue": "Upper and lower removable plates whose posterior blocks meet at an angle.",
+        "diagnosis": "Twin block appliance.",
+        "viva_pearl": "45 degree interlock; lower ball clasps (p375)."
+    },
+    {
+        "id": "spot_ch27_herbst",
+        "title": "Metal Tube and Rod Between the Arches",
+        "clue": "Telescopic arm from the upper first molar to the lower first premolar on each side.",
+        "diagnosis": "Herbst appliance.",
+        "viva_pearl": "Reintroduced by Pancherz, 1979; breaks most in the lower premolar area (p376, p379)."
     },
 ]
 
@@ -2296,6 +2613,46 @@ COMPARISON_PAIRS = [
             ["First order", "Bucco-lingual prominence", "Lateral inset, canine offset, molar offset"],
             ["Second order", "Mesio-distal inclination", "Tipback bends"],
             ["Third order", "Bucco-lingual root position", "Twist: torque"]
+        ]
+    },
+    {
+        "id": "comp_force_application_elimination",
+        "title": "Force Application versus Force Elimination (OAS p348-349)",
+        "table": [
+            ["Force application", "Form changes first", "Function adapts"],
+            ["Force elimination", "Function rehabilitated first", "Form changes"]
+        ]
+    },
+    {
+        "id": "comp_h_v_activator",
+        "title": "H Activator versus V Activator (OAS p358)",
+        "table": [
+            ["H activator", "Marked advancement, minimal opening", "Horizontal growth pattern"],
+            ["V activator", "3-5 mm advancement, 4-6 mm opening", "Vertical growth pattern"]
+        ]
+    },
+    {
+        "id": "comp_activator_bionator",
+        "title": "Activator versus Bionator (OAS p357-375)",
+        "table": [
+            ["Activator", "Bulky; upper labial bow", "Andresen, 1908"],
+            ["Bionator", "Less bulky, more elastic; palatal arch and vestibular wire", "Balters, early 1950's"]
+        ]
+    },
+    {
+        "id": "comp_fr2_fr3",
+        "title": "FR 2 versus FR 3 (OAS p368-372)",
+        "table": [
+            ["FR 2", "Lower lip pads; upper labial bow", "Class II"],
+            ["FR 3", "Upper lip pads; lower labial bow", "Class III, maxillary retrusion"]
+        ]
+    },
+    {
+        "id": "comp_herbst_jasper",
+        "title": "Herbst versus Jasper Jumper (OAS p376-380)",
+        "table": [
+            ["Herbst", "Rigid tube and plunger", "Lower first premolar"],
+            ["Jasper Jumper", "Flexible coil module", "Lower arch wire distal to the canine"]
         ]
     },
 ]

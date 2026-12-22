@@ -1839,6 +1839,258 @@ def _svg_ch26_bends():
     return "".join(parts)
 
 
+def _arrow(x1, y1, x2, y2, colour="#34d399", width=2.4):
+    """Straight arrow with a triangular head at (x2, y2)."""
+    dx, dy = x2 - x1, y2 - y1
+    n = (dx * dx + dy * dy) ** 0.5 or 1
+    ux, uy = dx / n, dy / n
+    bx, by = x2 - 9 * ux, y2 - 9 * uy
+    return (f'<line x1="{x1}" y1="{y1}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{colour}" stroke-width="{width}"/>'
+            f'<path d="M{x2} {y2} L{bx - 5 * uy:.1f} {by + 5 * ux:.1f} L{bx + 5 * uy:.1f} {by - 5 * ux:.1f} Z" fill="{colour}"/>')
+
+
+def _title(w, text):
+    return f'<text x="{w / 2}" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">{text}</text>'
+
+
+def _side_arches(x, y, lower_dx=0, gap=0):
+    """Side view of both arches facing right: molar, molar, premolar, premolar, canine, incisor. y is the occlusal line."""
+    out = []
+    ws = [38, 38, 26, 26, 26, 22]
+    cx = x
+    for i, w in enumerate(ws):
+        h = 34 if i != 4 else 40
+        out.append(f'<path d="M{cx + 2} {y - h} Q{cx + w / 2} {y - h - 8} {cx + w - 2} {y - h} L{cx + w - 1} {y - 8} Q{cx + w / 2} {y + 2} {cx + 1} {y - 8} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+        lx = cx + lower_dx
+        ly = y + gap
+        out.append(f'<path d="M{lx + 2} {ly + h} Q{lx + w / 2} {ly + h + 8} {lx + w - 2} {ly + h} L{lx + w - 1} {ly + 10} Q{lx + w / 2} {ly} {lx + 1} {ly + 10} Z" fill="#13223e" stroke="#94a3b8" stroke-width="1.4"/>')
+        cx += w
+    return "".join(out)
+
+
+def _svg_ch27_general():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             _title(820, "MYOFUNCTIONAL APPLIANCES: CLASSIFICATION &amp; PRINCIPLES (OAS p347-351)"),
+             '<rect x="290" y="48" width="240" height="32" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.6"/><text x="410" y="69" fill="#ddd6fe" font-size="12.5" font-weight="700" text-anchor="middle">Functional appliances</text>']
+    cols = [("I. Site and force", ["Tooth borne active:", "screws or springs", "Tooth borne passive:", "activator, Herbst", "Tissue borne passive:", "Frankel"]),
+            ("II. Muscle", ["Myotonic:", "muscle mass", "", "Myodynamic:", "muscle activity"]),
+            ("III. Removal", ["Removable:", "activator, bionator", "", "Fixed:", "Herbst, Jasper", "Jumper"]),
+            ("IV. Group", ["I: force direct to teeth", "(screen, inclined plane)", "II: repositions mandible", "(activator, bionator)", "III: works in vestibule", "(Frankel, screen)"])]
+    for i, (t, rows) in enumerate(cols):
+        x = 24 + i * 197
+        parts.append(f'<path d="M410 80 L410 92 L{x + 90} 92 L{x + 90} 104" fill="none" stroke="#64748b" stroke-width="1.4"/>')
+        parts.append(_panel(x, 104, 181, 150, t))
+        parts.append(_lines(x + 90, 148, rows, step=17, anchor="middle"))
+    parts.append(_panel(24, 270, 378, 96, "FORCE APPLICATION"))
+    parts.append(_panel(418, 270, 378, 96, "FORCE ELIMINATION"))
+    for x, a, b in ((24, "Change in form", "Adaptation in function"), (418, "Function rehabilitated", "Change in form")):
+        parts.append(f'<rect x="{x + 16}" y="306" width="152" height="40" rx="6" fill="#13223e" stroke="#f59e0b"/><text x="{x + 92}" y="322" fill="#fbbf24" font-size="9.5" text-anchor="middle">PRIMARY</text><text x="{x + 92}" y="338" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{a}</text>')
+        parts.append(_arrow(x + 172, 326, x + 206, 326))
+        parts.append(f'<rect x="{x + 210}" y="306" width="152" height="40" rx="6" fill="#13223e" stroke="#34d399"/><text x="{x + 286}" y="322" fill="#6ee7b7" font-size="9.5" text-anchor="middle">SECONDARY</text><text x="{x + 286}" y="338" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{b}</text>')
+    for i, (t, r) in enumerate((("Bite planes", "act on eruption"), ("Shields or screens", "act on tongue-lip-cheek balance"), ("Construction bite", "repositions the mandible"))):
+        x = 24 + i * 262
+        parts.append(f'<rect x="{x}" y="384" width="248" height="52" rx="8" fill="#13223e" stroke="#8b5cf6"/><text x="{x + 124}" y="405" fill="#c4b5fd" font-size="11.5" font-weight="700" text-anchor="middle">{t}</text><text x="{x + 124}" y="424" fill="#cbd5e1" font-size="10.5" text-anchor="middle">{r}</text>')
+    parts.append(_lines(410, 462, ["Actions: orthopaedic, dento-alveolar, muscular", "Best age: 10 years to the pubertal growth phase. Test the profile first: visual treatment objective"], size=10.8, step=20, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch27_screen():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             _title(820, "VESTIBULAR SCREEN &amp; LIP BUMPER (OAS p353-356)"),
+             _panel(24, 48, 378, 300, "VESTIBULAR SCREEN: sagittal section"), _panel(418, 48, 378, 300, "LIP BUMPER: lower arch")]
+    parts.append('<path d="M120 90 L176 90 Q188 120 184 146 L150 150 L120 140 Z" fill="#334155" stroke="#64748b"/><path d="M120 330 L172 330 Q186 296 182 262 L148 256 L120 266 Z" fill="#334155" stroke="#64748b"/>')
+    parts.append('<path d="M158 140 L182 140 Q196 172 190 204 Q180 208 176 198 Q160 172 158 140 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M156 264 L178 264 Q184 234 176 208 Q168 204 166 212 Q154 236 156 264 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+    parts.append('<path d="M202 104 Q220 150 216 206 Q220 260 200 312" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/>')
+    parts.append('<path d="M236 92 Q262 120 256 160 Q276 180 250 202 Q274 224 254 250 Q262 290 236 326" fill="none" stroke="#fda4af" stroke-width="2"/>')
+    parts.append(_lines(290, 124, ["Acrylic shield,", "to the sulcus depth"], colour="#fbbf24"))
+    parts.append('<line x1="286" y1="126" x2="216" y2="140" stroke="#fbbf24" stroke-width="1"/>')
+    parts.append(_lines(290, 184, ["Lips: keep sealed"], colour="#fda4af"))
+    parts.append('<line x1="286" y1="180" x2="266" y2="182" stroke="#fda4af" stroke-width="1"/>')
+    parts.append(_lines(290, 240, ["Gap = 2-3 mm", "wax relief"], colour="#7dd3fc"))
+    parts.append('<line x1="286" y1="242" x2="196" y2="248" stroke="#7dd3fc" stroke-width="1"/>')
+    parts.append(_lines(290, 300, ["Wear: night +", "2-3 hours by day"]))
+    parts.append(_lines(36, 200, ["Tongue", "force"], colour="#6ee7b7") + _arrow(82, 200, 146, 200))
+    # lower arch, incisors at the bottom
+    arch = [(607, 296, 9), (587, 292, 9), (567, 283, 11), (550, 263, 12), (538, 238, 12), (528, 206, 16), (520, 170, 16)]
+    for x, y, r in arch:
+        for xx in (x, 1214 - x) if x != 607 else (597, 617):
+            parts.append(f'<circle cx="{xx}" cy="{y}" r="{r}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>')
+    parts.append('<rect x="502" y="196" width="10" height="22" rx="2" fill="#94a3b8"/><rect x="702" y="196" width="10" height="22" rx="2" fill="#94a3b8"/>')
+    parts.append('<path d="M507 200 L507 240 Q514 316 607 324 Q700 316 707 240 L707 200" fill="none" stroke="#f59e0b" stroke-width="3"/>')
+    parts.append('<path d="M552 312 Q580 323 607 324 Q634 323 662 312" fill="none" stroke="#fb7185" stroke-width="9" stroke-linecap="round" opacity="0.85"/>')
+    parts.append(_lines(607, 100, ["0.9 mm wire in 0.93 mm round molar tubes", "Maxillary version: Denholtz appliance"], anchor="middle"))
+    parts.append(_lines(430, 262, ["Wire clear", "of the teeth"], colour="#fbbf24") + _lines(728, 296, ["Acrylic", "3 to 3"], colour="#fda4af"))
+    parts.append(_arrow(607, 240, 607, 280) + _lines(607, 214, ["Tongue tilts", "incisors forwards"], colour="#6ee7b7", step=15, anchor="middle"))
+    parts.append(_lines(410, 374, ["Screen modifications: Hotz metal ring (lip exercises) | lingual screen (tongue thrust) | holes closed in phases (mouth breathers)",
+                                   "Lip bumper: lip sucking, hyperactive mentalis, anchorage, limited molar distalization, space regaining",
+                                   "Both can apply or eliminate muscle force"], size=10.8, step=22, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch27_activator():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "ACTIVATOR: TRIMMING &amp; CONSTRUCTION BITE (OAS p357-362)")]
+    up = '<path d="M{a} 92 L{b} 92 Q{c} 130 {d} 160 Q{e} 164 {f} 152 Q{g} 122 {a} 92 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>'
+
+    def incisor(x):
+        return up.format(a=x - 14, b=x + 12, c=x + 24, d=x + 18, e=x + 8, f=x + 4, g=x - 10)
+
+    titles = ("INCISOR INTRUSION", "MOLAR INTRUSION", "PROTRUSION", "RETRUSION")
+    for i, t in enumerate(titles):
+        parts.append(_panel(24 + i * 197, 48, 181, 196, t))
+    # 1 incisal edge loaded
+    x = 120
+    parts.append(incisor(x) + f'<path d="M50 150 Q90 176 {x - 2} 164 L{x + 26} 168 L{x + 24} 184 Q80 196 50 178 Z" fill="#fb7185" opacity="0.75"/><circle cx="{x + 25}" cy="144" r="5" fill="#f59e0b"/>' + _arrow(x + 40, 150, x + 40, 104))
+    parts.append(_lines(114, 212, ["Incisal edge loaded;", "bow placed incisally"], anchor="middle", step=16))
+    # 2 molar cusp tips
+    parts.append('<path d="M266 92 L356 92 L352 132 Q340 160 326 148 Q311 134 296 148 Q282 160 270 132 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>'
+                 '<path d="M262 154 L272 154 Q284 160 296 154 L326 154 Q338 160 350 154 L360 154 L360 182 L262 182 Z" fill="#fb7185" opacity="0.75"/>'
+                 '<text x="311" y="126" fill="#7dd3fc" font-size="10" text-anchor="middle">Fossa free</text>' + _arrow(370, 150, 370, 104))
+    parts.append(_lines(311, 212, ["Only cusp tips loaded;", "fossae and fissures free"], anchor="middle", step=16))
+    # 3 protrusion
+    x = 510
+    parts.append(incisor(x) + f'<path d="M446 78 Q470 96 {x - 15} 94 Q{x - 10} 124 {x + 3} 154 L{x - 6} 176 Q470 168 440 178 Z" fill="#fb7185" opacity="0.75"/><circle cx="{x + 42}" cy="128" r="5" fill="#f59e0b"/>' + _arrow(x + 24, 106, x + 66, 106))
+    parts.append(_lines(508, 212, ["Lingual surface loaded;", "passive bow, off the tooth"], anchor="middle", step=16))
+    # 4 retrusion
+    x = 716
+    parts.append(incisor(x) + f'<path d="M640 78 Q664 96 {x - 38} 98 Q{x - 32} 128 {x - 16} 160 L{x - 20} 178 Q664 170 634 178 Z" fill="#fb7185" opacity="0.75"/><circle cx="{x + 27}" cy="132" r="5" fill="#f59e0b"/>' + _arrow(x + 62, 120, x + 28, 120))
+    parts.append(_lines(705, 212, ["Lingual acrylic trimmed;", "active bow on the tooth"], anchor="middle", step=16))
+    # Class II molars
+    parts.append(_panel(24, 260, 378, 168, "CLASS II BUCCAL SEGMENTS"))
+    parts.append('<text x="60" y="300" fill="#94a3b8" font-size="10" text-anchor="middle">Distal</text><text x="366" y="300" fill="#94a3b8" font-size="10" text-anchor="middle">Mesial</text>')
+    for cx in (150, 206, 262):
+        parts.append(f'<rect x="{cx - 24}" y="306" width="48" height="36" rx="10" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/><path d="M{cx + 6} 342 Q{cx + 22} 342 {cx + 24} 326" fill="none" stroke="#fb7185" stroke-width="5"/>')
+        parts.append(f'<rect x="{cx - 24}" y="366" width="48" height="36" rx="10" fill="#13223e" stroke="#94a3b8" stroke-width="1.5"/><path d="M{cx - 6} 366 Q{cx - 22} 366 {cx - 24} 382" fill="none" stroke="#fb7185" stroke-width="5"/>')
+    parts.append(_arrow(116, 324, 74, 324) + _arrow(296, 384, 338, 384))
+    parts.append(_lines(294, 328, ["Upper: mesio-lingual"], colour="#fda4af", size=10) + _lines(34, 388, ["Lower:", "disto-lingual"], colour="#fda4af", size=10, step=14))
+    parts.append('<text x="213" y="420" fill="#94a3b8" font-size="10" text-anchor="middle">Lingual surfaces, acrylic contact in red</text>')
+    # bites
+    parts.append(_panel(418, 260, 378, 168, "CONSTRUCTION BITE (mm)"))
+    rows = [("", "Forward", "Opening"), ("Usual", "4-5", "2-3 beyond freeway"), ("Large advance", "7-8", "2-4"), ("H activator", "marked", "minimal"), ("V activator", "3-5", "4-6"), ("Class III", "2 backward", "5")]
+    for i, (a, b, c) in enumerate(rows):
+        y = 302 + i * 22
+        col = "#c4b5fd" if i == 0 else "#e2e8f0"
+        parts.append(f'<text x="434" y="{y}" fill="#fbbf24" font-size="11">{a}</text><text x="600" y="{y}" fill="{col}" font-size="11" text-anchor="middle">{b}</text><text x="720" y="{y}" fill="{col}" font-size="11" text-anchor="middle">{c}</text>')
+    parts.append(_lines(410, 456, ["Orange dot = labial bow (0.8 or 0.9 mm wire). Red = acrylic. Green arrow = tooth movement",
+                                   "H activator: horizontal growers. V activator: vertical growers. Final trimming is done at the chair side"], size=10.8, step=22, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch27_modifications():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             _title(820, "MODIFICATIONS OF THE ACTIVATOR (OAS p362-366)")]
+    data = [("KARWETZKY TYPE I", "Class II, division 1", "Longer lower leg behind", 1), ("KARWETZKY TYPE II", "Class III", "Longer lower leg in front", -1), ("KARWETZKY TYPE III", "Asymmetric advancement", "One side each way", 0)]
+    for i, (t, use, leg, d) in enumerate(data):
+        x = 24 + i * 262
+        parts.append(_panel(x, 48, 248, 212, t))
+        parts.append(f'<text x="{x + 222}" y="90" fill="#94a3b8" font-size="9.5" text-anchor="middle">Front</text>')
+        if d:
+            parts.append(f'<rect x="{x + 34}" y="100" width="180" height="26" rx="8" fill="#fb7185" opacity="0.6"/><rect x="{x + 34}" y="150" width="180" height="26" rx="8" fill="#fb7185" opacity="0.85"/>')
+            long_x, short_x = (x + 104, x + 144) if d == 1 else (x + 144, x + 104)
+            parts.append(f'<path d="M{long_x} 168 L{long_x} 94 Q{x + 124} 74 {short_x} 94 L{short_x} 118" fill="none" stroke="#f59e0b" stroke-width="3"/>')
+            parts.append(_arrow(x + 90, 194, x + 160, 194) if d == 1 else _arrow(x + 160, 194, x + 90, 194))
+        else:
+            parts.append(f'<path d="M{x + 60} 184 Q{x + 60} 92 {x + 124} 92 Q{x + 188} 92 {x + 188} 184 L{x + 162} 184 Q{x + 162} 118 {x + 124} 118 Q{x + 86} 118 {x + 86} 184 Z" fill="#fb7185" opacity="0.7"/>')
+            parts.append(_arrow(x + 40, 178, x + 40, 118) + _arrow(x + 208, 118, x + 208, 178))
+            parts.append(f'<text x="{x + 124}" y="160" fill="#cbd5e1" font-size="10" text-anchor="middle">Occlusal view</text>')
+        parts.append(_lines(x + 124, 222, [use, leg], anchor="middle", step=18))
+    items = [("Schwarz", ["Split halves, elastic bow", "Step wise advancement"]), ("Wunderer", ["Anterior screw", "Mostly Class III"]), ("Schmuth", ["Cybernator: reduced", "anterior acrylic"]),
+             ("Propulsor", ["Muhlemann, Hotz", "No wire components"]), ("Palate free", ["Metzelder", "Longer wear, TMJ cases"]), ("Herren", ["3-4 mm past neutral", "+100 gm per mm"])]
+    for i, (t, rows) in enumerate(items):
+        x = 24 + (i % 3) * 262
+        y = 276 + (i // 3) * 80
+        parts.append(f'<rect x="{x}" y="{y}" width="248" height="68" rx="8" fill="#13223e" stroke="#8b5cf6" stroke-width="1.3"/><text x="{x + 124}" y="{y + 20}" fill="#c4b5fd" font-size="11.5" font-weight="700" text-anchor="middle">{t}</text>')
+        parts.append(_lines(x + 124, y + 39, rows, anchor="middle", step=16))
+    parts.append('<text x="410" y="452" fill="#cbd5e1" font-size="10.8" text-anchor="middle">Orange = U bow at the first permanent molar. Squeezing the bow moves the lower plate in the direction of the green arrow</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch27_frankel():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             _title(820, "FUNCTION REGULATOR 2 OF FRANKEL (OAS p366-370)"),
+             _panel(24, 48, 440, 330, "FRONT VIEW"), _panel(480, 48, 316, 330, "LOWER ARCH: occlusal view")]
+    cx = 244
+    teeth, xs = _front_teeth(cx, 130)
+    parts.append(teeth)
+    for k in range(6):
+        w = 22
+        x = cx - 66 + k * w
+        parts.append(f'<path d="M{x + 1} 214 L{x + w - 1} 214 L{x + w - 3} 258 Q{x + w / 2} 266 {x + 3} 258 Z" fill="#13223e" stroke="#94a3b8" stroke-width="1.3"/>')
+    parts.append('<path d="M112 100 Q88 96 84 130 L80 300 Q84 326 116 320 L136 300 L134 220 L126 180 Z" fill="#fb7185" opacity="0.75"/><path d="M376 100 Q400 96 404 130 L408 300 Q404 326 372 320 L352 300 L354 220 L362 180 Z" fill="#fb7185" opacity="0.75"/>')
+    parts.append('<path d="M108 140 L142 118 L172 118 L172 164 L316 164 L316 118 L346 118 L380 140" fill="none" stroke="#f59e0b" stroke-width="2.8"/>')
+    parts.append('<path d="M112 176 L140 176 Q160 168 150 154 Q138 146 130 160" fill="none" stroke="#7dd3fc" stroke-width="2.4"/><path d="M376 176 L348 176 Q328 168 338 154 Q350 146 358 160" fill="none" stroke="#7dd3fc" stroke-width="2.4"/>')
+    parts.append('<path d="M112 204 L376 204" fill="none" stroke="#a78bfa" stroke-width="2.4"/>')
+    parts.append('<ellipse cx="200" cy="306" rx="32" ry="14" fill="#fb7185" opacity="0.85"/><ellipse cx="288" cy="306" rx="32" ry="14" fill="#fb7185" opacity="0.85"/>')
+    parts.append('<path d="M110 288 L172 304 M316 304 L378 288 M212 304 L230 304 L244 286 L258 304 L276 304" fill="none" stroke="#34d399" stroke-width="2.6"/>')
+    parts.append(_lines(244, 92, ["Labial bow (passive)"], colour="#fbbf24", anchor="middle") + _lines(32, 200, ["Canine", "loop"], colour="#7dd3fc", step=14)
+                 + '<line x1="66" y1="196" x2="112" y2="178" stroke="#7dd3fc" stroke-width="1"/>' + _lines(456, 200, ["Buccal", "shield"], colour="#fda4af", step=14, anchor="end")
+                 + _lines(244, 342, ["Lip pads (Pellots) with 0.9 mm support wires,", "7 mm below the gingival margin; inverted V at the frenum"], anchor="middle"))
+    # lower occlusal view, front at the bottom
+    arch = [(616, 300, 8), (599, 293, 8), (583, 280, 10), (572, 256, 12), (564, 228, 13), (556, 192, 17), (550, 152, 17)]
+    parts.append('<path d="M594 140 L594 228 Q600 264 638 266 Q676 264 682 228 L682 140 L666 140 L664 222 Q660 244 638 246 Q616 244 612 222 L610 140 Z" fill="#fb7185" opacity="0.75"/>')
+    for x, y, r in arch:
+        for xx in ((x + 12, 1276 - x - 12) if x == 616 else (x, 1276 - x)):
+            parts.append(f'<circle cx="{xx}" cy="{y}" r="{r}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+    parts.append('<path d="M520 136 L526 250 Q528 262 538 258 L532 136 Z" fill="#fb7185" opacity="0.75"/><path d="M756 136 L750 250 Q748 262 738 258 L744 136 Z" fill="#fb7185" opacity="0.75"/>')
+    parts.append('<path d="M530 243 L600 240 M746 243 L676 240" stroke="#a78bfa" stroke-width="3" fill="none"/>')
+    parts.append('<path d="M618 262 Q612 276 624 288 M658 262 Q664 276 652 288" stroke="#34d399" stroke-width="2.4" fill="none"/>')
+    parts.append(_lines(638, 92, ["Lingual pad (red U): trains forward posture", "Lingual crossover wire (violet): 1.25 mm"], anchor="middle"))
+    parts.append(_lines(638, 336, ["Lower lingual springs (green): stop supra-eruption,", "screen tongue pressure, procline incisors"], anchor="middle"))
+    parts.append(_lines(410, 404, ["FR 1: Class I (1a), Class II division 1 (1b up to 5 mm, 1c over 7 mm overjet)  |  FR 2: Class II, divisions 1 and 2",
+                                   "FR 3: Class III, lip pads in the upper vestibule  |  FR 4: open bite, bimaxillary protrusion  |  FR 5: with head gear",
+                                   "Construction bite: not more than 2.5 to 3 mm forward. Shields and pads pull on the periosteum and hold the muscles away"], size=10.8, step=24, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch27_bionator_twin():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             _title(820, "BIONATOR &amp; TWIN BLOCK (OAS p373-376)"),
+             _panel(24, 48, 340, 300, "STANDARD BIONATOR: from above"), _panel(380, 48, 416, 300, "TWIN BLOCK: side view")]
+    parts.append('<path d="M96 300 Q86 120 194 104 Q302 120 292 300 L236 300 L236 210 Q232 150 194 146 Q156 150 152 210 L152 300 Z" fill="#fb7185" opacity="0.7"/>')
+    parts.append('<path d="M150 200 L168 214 L172 268 Q194 300 216 268 L220 214 L238 200" fill="none" stroke="#f59e0b" stroke-width="3.4"/>')
+    parts.append('<path d="M110 196 L82 196 L74 268 L66 266 L78 180 Q96 90 194 88 Q292 90 310 180 L322 266 L314 268 L306 196 L278 196" fill="none" stroke="#7dd3fc" stroke-width="2.6"/>')
+    parts.append(_lines(194, 322, ["Palatal arch 1.2 mm (orange), 1 mm off the mucosa", "Vestibular wire 0.9 mm (blue)"], anchor="middle"))
+    parts.append(_lines(194, 246, ["Distal"], colour="#fbbf24", anchor="middle", size=9.5))
+    # twin block: distal left, mesial right
+    parts.append(_side_arches(500, 176, 0, 54))
+    parts.append('<path d="M498 176 L604 176 L576 204 L576 228 L498 228 Z" fill="#fb7185" opacity="0.8"/>')
+    parts.append('<path d="M610 176 L664 196 L664 230 L580 230 L580 206 Z" fill="#f59e0b" opacity="0.8"/>')
+    parts.append(_arrow(600, 292, 668, 292) + _lines(634, 312, ["Mandible guided forwards"], colour="#6ee7b7", anchor="middle"))
+    parts.append(_lines(392, 194, ["Upper block:", "lingual cusps, to", "mesial of upper 5"], colour="#fda4af", step=15) + _lines(692, 206, ["Lower block:", "to distal", "of lower 5"], colour="#fbbf24", step=15))
+    parts.append(_lines(588, 92, ["Blocks interlock at 45 degrees; lower molars free to erupt", "Bite: 5-7 mm forward, 3-5 mm open (premolar region)"], anchor="middle"))
+    parts.append(_lines(410, 376, ["Class III bionator: palatal arch reversed, wire over lower incisors  |  Open bite bionator: anterior maxillary acrylic stops tongue thrust",
+                                   "Twin block retention: modified arrow head clasps (upper), interdental ball clasps (lower)",
+                                   "Concorde face bow: 200 grams each side for 8-10 hours a day; intermaxillary force 150 gms"], size=10.8, step=22, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch27_fixed_functional():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             _title(820, "HERBST APPLIANCE &amp; JASPER JUMPER (OAS p376-380)"),
+             _panel(24, 48, 378, 262, "HERBST: rigid telescopic"), _panel(418, 48, 378, 262, "JASPER JUMPER: flexible module")]
+    for x0 in (112, 506):
+        parts.append(_side_arches(x0, 176, 0, 4))
+        parts.append(f'<text x="{x0 - 30}" y="184" fill="#94a3b8" font-size="10" text-anchor="middle">Back</text><text x="{x0 + 206}" y="184" fill="#94a3b8" font-size="10" text-anchor="middle">Front</text>')
+    parts.append('<line x1="158" y1="154" x2="198" y2="183" stroke="#94a3b8" stroke-width="11" stroke-linecap="round"/><line x1="196" y1="181" x2="224" y2="201" stroke="#f59e0b" stroke-width="5"/><circle cx="158" cy="154" r="5" fill="#fbbf24"/><circle cx="224" cy="201" r="5" fill="#fbbf24"/>')
+    parts.append(_lines(116, 104, ["Tube: upper first molar"]) + '<line x1="164" y1="108" x2="159" y2="147" stroke="#64748b"/>' + _lines(252, 262, ["Plunger: lower first premolar"], anchor="middle") + '<line x1="236" y1="250" x2="226" y2="208" stroke="#64748b"/>')
+    parts.append('<line x1="506" y1="150" x2="682" y2="150" stroke="#cbd5e1" stroke-width="1.6"/><line x1="506" y1="202" x2="682" y2="202" stroke="#cbd5e1" stroke-width="1.6"/>')
+    parts.append('<path d="M553 150 Q574 230 632 202" fill="none" stroke="#fb7185" stroke-width="8" stroke-linecap="round" opacity="0.9"/><circle cx="553" cy="150" r="5" fill="#fbbf24"/><circle cx="634" cy="202" r="5" fill="#fbbf24"/>')
+    parts.append(_lines(500, 104, ["Ball pin in face bow tube of upper 6"]) + '<line x1="560" y1="108" x2="554" y2="143" stroke="#64748b"/>' + _lines(640, 262, ["Lexan bead on the wire, distal to lower canine"], anchor="middle", size=10) + '<line x1="640" y1="250" x2="635" y2="210" stroke="#64748b"/>')
+    parts.append(_arrow(110, 290, 64, 290) + _lines(118, 294, ["Upper: distal"], size=10) + _arrow(320, 290, 366, 290) + _lines(312, 294, ["Lower: mesial"], size=10, anchor="end"))
+    parts.append(_arrow(504, 290, 458, 290) + _lines(512, 294, ["Upper: distal"], size=10) + _arrow(714, 290, 760, 290) + _lines(706, 294, ["Lower: mesial"], size=10, anchor="end"))
+    parts.append(_lines(213, 336, ["Emil Herbst, Berlin 1905; Pancherz, 1979", "Banded or bonded; 6-8 months", "SNB increases, SNA decreases", "Risk: breakage, dual bite, posterior open bite"], anchor="middle", step=20))
+    parts.append(_lines(607, 336, ["J.J. Jasper, 1980; seven sizes, 26-38 mm", "Module = measured distance + 12 mm", "Skeletal to dento-alveolar effect 40:60", "Greater mandibular freedom than Herbst"], anchor="middle", step=20))
+    parts.append('<text x="410" y="432" fill="#94a3b8" font-size="10.5" text-anchor="middle">Both hold the mandible forwards all day: fixed, tooth borne functional appliances for Class II</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1945,6 +2197,20 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch26_elastics()
     if "appl_ch26_techniques_stages" in ch_id:
         return _svg_ch26_bends()
+    if "appl_ch27_functional_general_principles" in ch_id:
+        return _svg_ch27_general()
+    if "appl_ch27_vestibular_screen_lip_bumper" in ch_id:
+        return _svg_ch27_screen()
+    if "appl_ch27_activator_modifications" in ch_id:
+        return _svg_ch27_modifications()
+    if "appl_ch27_activator" in ch_id:
+        return _svg_ch27_activator()
+    if "appl_ch27_function_regulator_frankel" in ch_id:
+        return _svg_ch27_frankel()
+    if "appl_ch27_bionator_twin_block" in ch_id:
+        return _svg_ch27_bionator_twin()
+    if "appl_ch27_herbst_jasper_jumper" in ch_id:
+        return _svg_ch27_fixed_functional()
     return ""
 
 
@@ -2156,6 +2422,34 @@ LAYMAN_ANALOGIES = {
     "appl_ch26_techniques_stages": {
         "title": "From Hand Tailoring to Ready-made",
         "analogy": "Edgewise is a plain coat that the tailor must fold in three directions for every customer. Straight wire is a ready-made coat with the folds already sewn into the bracket. Begg first tips everyone roughly into line with a light push, then stands them upright at the end."
+    },
+    "appl_ch27_functional_general_principles": {
+        "title": "Borrowed Muscle",
+        "analogy": "A spring appliance carries its own engine. A functional appliance has none: like a sail, it only catches a force that is already there, the pull of the lips, cheeks, tongue and jaw muscles. It can pass that wind on to the teeth (force application) or shelter the teeth from it (force elimination)."
+    },
+    "appl_ch27_vestibular_screen_lip_bumper": {
+        "title": "Raincoat and Car Bumper",
+        "analogy": "The vestibular screen is a raincoat worn inside the lips: it keeps the lip and cheek pressure off the teeth, or presses only where it touches. The lip bumper is a car bumper: it stands in front of the lower teeth, takes the push of the lip, and passes that push back to the molars."
+    },
+    "appl_ch27_activator": {
+        "title": "A Shoe That Only Fits One Way",
+        "analogy": "The activator sits loosely until the lower jaw comes forwards, so the jaw keeps stepping into it. Stretched muscles then try to pull the jaw back and that pull does the work. Trimming the acrylic is like opening one side of a shoe: the teeth can move only where room is left."
+    },
+    "appl_ch27_activator_modifications": {
+        "title": "One Car, Many Models",
+        "analogy": "The basic activator is a plain car. Schwarz adds a springy joint, Wunderer adds a jack in front, Metzelder cuts the roof out for comfort, Karwetzky adds an adjustable hinge on each side, and Herren clamps the car to the garage and pushes the seat as far forward as it goes."
+    },
+    "appl_ch27_function_regulator_frankel": {
+        "title": "Scaffolding Around a Wall",
+        "analogy": "The Frankel appliance is scaffolding standing outside the wall. It hardly touches the teeth; it holds the cheeks and lips away so that the bone can grow outwards, and tugs gently on the surrounding skin of the bone. The small pad behind the lower incisors is a tap on the shoulder that reminds the jaw to stay forward."
+    },
+    "appl_ch27_bionator_twin_block": {
+        "title": "Slim Frame and Sliding Wedges",
+        "analogy": "The bionator is a slimmed down activator that is easier to live with. The twin block is two door wedges with matching slopes: each time the patient bites, the lower wedge slides forwards down the slope of the upper and takes the jaw with it."
+    },
+    "appl_ch27_herbst_jasper_jumper": {
+        "title": "Door Closer and Bendy Straw",
+        "analogy": "The Herbst is a metal door closer: a rod in a tube that holds the jaw forwards all day. The Jasper Jumper is a bendy straw that is slightly too long for its space: on biting it bows and pushes the upper teeth back and the lower teeth forward."
     }
 }
 
@@ -2522,5 +2816,54 @@ FLASHCARDS = {
         {"q": "Begg concept?", "a": "Light differential force and tipping, three stages (p340)."},
         {"q": "Straight wire?", "a": "Andrews, 1970's; programmed bracket (p341)."},
         {"q": "Sliding mechanics wire?", "a": ".018 x .025 or .019 x .025 inch stainless steel (p342)."}
+    ],
+    "appl_ch27_functional_general_principles": [
+        {"q": "Functional appliances: source of force?", "a": "The oro-facial musculature (p347)."},
+        {"q": "Two treatment principles?", "a": "Force application and force elimination (p348)."},
+        {"q": "Three basic components?", "a": "Bite planes, shields or screens, construction bite (p349)."},
+        {"q": "Optimum age?", "a": "10 years to the pubertal growth phase (p351)."},
+        {"q": "Visual treatment objective?", "a": "Bring the mandible forward; an improved profile is a positive indication (p353)."}
+    ],
+    "appl_ch27_vestibular_screen_lip_bumper": [
+        {"q": "Vestibular screen: who and when?", "a": "Newell, 1912 (p353)."},
+        {"q": "Main use of the screen?", "a": "Interception of mouth breathing (p354)."},
+        {"q": "Wax relief?", "a": "2-3 mm (p354)."},
+        {"q": "Lip bumper wire and tube?", "a": "0.9 mm wire; 0.93 mm round tubes (p355-356)."},
+        {"q": "Denholtz appliance?", "a": "A maxillary lip bumper (p356)."}
+    ],
+    "appl_ch27_activator": [
+        {"q": "Activator: who, where, when?", "a": "Viggo Andresen, Denmark, 1908 (p356)."},
+        {"q": "Usual construction bite?", "a": "4-5 mm forward, 2-3 mm open beyond the freeway space (p357)."},
+        {"q": "H versus V activator?", "a": "Marked advancement for horizontal growers; marked opening for vertical growers (p358)."},
+        {"q": "Class II trimming?", "a": "Load maxillary mesio-lingual and mandibular disto-lingual surfaces (p362)."},
+        {"q": "Viscoelastic property: who?", "a": "Harvold, Woodside and Herren (p357)."}
+    ],
+    "appl_ch27_activator_modifications": [
+        {"q": "Bow activator?", "a": "Schwarz; split halves with an elastic bow (p362-363)."},
+        {"q": "Activator for Class III?", "a": "Wunderer: anterior screw (p363)."},
+        {"q": "Modification without wire?", "a": "Propulsor (p363)."},
+        {"q": "Karwetzky types?", "a": "I: Class II division 1; II: Class III; III: asymmetric (p365)."},
+        {"q": "Herren: force per mm?", "a": "100 gm (p366)."}
+    ],
+    "appl_ch27_function_regulator_frankel": [
+        {"q": "FR 1a, 1b, 1c?", "a": "Class I; Class II div 1 up to 5 mm overjet; more than 7 mm (p367)."},
+        {"q": "FR 3 lip pads?", "a": "In the maxillary vestibule, larger, teardrop shaped (p370)."},
+        {"q": "Lingual crossover wire?", "a": "1.25 mm (p369)."},
+        {"q": "Frankel's maximum advancement?", "a": "2.5 to 3 mm (p372)."},
+        {"q": "Wear time?", "a": "2-4 hours, then 4-6 hours after 3 weeks, full time after 2 months (p373)."}
+    ],
+    "appl_ch27_bionator_twin_block": [
+        {"q": "Bionator: who and when?", "a": "Balters, early 1950's (p373)."},
+        {"q": "Bionator wires?", "a": "Palatal arch 1.2 mm; vestibular wire 0.9 mm (p374)."},
+        {"q": "Twin block angle?", "a": "45 degrees (p375)."},
+        {"q": "Twin block bite?", "a": "5-7 mm forward, 3-5 mm open (p375)."},
+        {"q": "Concorde face bow forces?", "a": "200 grams a side for 8-10 hours; 150 gms intermaxillary (p375-376)."}
+    ],
+    "appl_ch27_herbst_jasper_jumper": [
+        {"q": "Who reintroduced the Herbst?", "a": "Hans Pancherz, 1979 (p376)."},
+        {"q": "Tube and plunger sites?", "a": "Upper first molar; lower first premolar (p377)."},
+        {"q": "Common site of breakage?", "a": "Lower premolar area (p379)."},
+        {"q": "Jasper module length?", "a": "Measured distance plus 12 mm (p379)."},
+        {"q": "Jasper effect ratio?", "a": "Skeletal to dento-alveolar 40:60 (p380)."}
     ],
 }

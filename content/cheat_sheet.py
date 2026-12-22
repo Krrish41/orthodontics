@@ -380,6 +380,26 @@ CHAPTERS = [
 | Begg | Three stages; light differential force | p340 |
 | Straight wire / lingual | Andrews, 1970's / Kurz, 1976 | p341 |
 | Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |"""
+            },
+            {
+                "title": "21. Myofunctional Appliances (Chapter 27)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Principles | Force application; force elimination | p348-349 |
+| Basic components | Bite planes; shields or screens; construction bite | p349 |
+| Best age / test | 10 years to pubertal growth phase / visual treatment objective | p351, p353 |
+| Vestibular screen | Newell 1912; wax relief 2-3 mm; night + 2-3 hours by day | p353-354 |
+| Lip bumper | 0.9 mm wire; 0.93 mm tubes; upper: Denholtz | p355-356 |
+| Activator | Andresen 1908; 4-5 mm forward, 2-3 mm open beyond freeway space; bow 0.8 or 0.9 mm | p356-359 |
+| H / V activator | Horizontal, marked forward / vertical, 3-5 mm forward and 4-6 mm open | p358 |
+| Class III bite | 5 mm open, about 2 mm back | p359 |
+| Modifications | Schwarz bow; Wunderer screw; Schmuth cybernator; propulsor; palate free; Karwetzky U bow; Herren 100 gm per mm | p362-366 |
+| Frankel types | FR 1a Class I; 1b up to 5 mm; 1c over 7 mm; FR 2 Class II; FR 3 Class III; FR 4 open bite; FR 5 head gear | p367-368 |
+| Frankel wires / bite | Crossover 1.25 mm; support 0.9 mm / 2.5 to 3 mm forward | p369-372 |
+| Bionator | Balters, early 1950's; palatal arch 1.2 mm; vestibular wire 0.9 mm | p373-374 |
+| Twin block | 45 degrees; 5-7 mm forward; 3-5 mm open; Concorde 200 grams a side, 150 gms intermaxillary | p375-376 |
+| Herbst | 1905; Pancherz 1979; 6-8 months; SNB up, SNA down | p376-377 |
+| Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |"""
             }
         ],
         "comparisons": [],

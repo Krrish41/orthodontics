@@ -54,12 +54,13 @@ from content.space_extractions import CHAPTERS as c_sp23
 from content.appl_general_concepts import CHAPTERS as c_ap24
 from content.appl_removable_appliances import CHAPTERS as c_ap25
 from content.appl_fixed_appliances import CHAPTERS as c_ap26
+from content.appl_myofunctional_appliances import CHAPTERS as c_ap27
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_bm16 + c_bm17 + c_bm18 + c_pv19 + c_pv20 + c_sp21 + c_sp22 + c_sp23 + c_ap24 + c_ap25 + c_ap26 + c_cheat
+ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_bm16 + c_bm17 + c_bm18 + c_pv19 + c_pv20 + c_sp21 + c_sp22 + c_sp23 + c_ap24 + c_ap25 + c_ap26 + c_ap27 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
