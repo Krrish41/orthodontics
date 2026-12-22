@@ -2764,6 +2764,99 @@ def _svg_ch38_retainers():
     return "".join(parts)
 
 
+def _svg_ch39_joining():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             _title(820, "SOLDERING AND SPOT WELDING (OAS p491-495)"), _panel(24, 48, 378, 236, "SOLDER JOINTS"), _panel(418, 48, 378, 236, "SPOT WELDING CIRCUIT")]
+    w = 'fill="none" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"'
+    for i, (t, col) in enumerate((("Point contact", "#fb7185"), ("Wrapped wire", "#34d399"), ("Long joint", "#34d399"))):
+        c = 86 + i * 126
+        parts.append(f'<path d="M{c - 42} 150 L{c + 42} 150" {w}/>')
+        if i == 0:
+            parts.append(f'<path d="M{c} 94 L{c} 146" {w}/><circle cx="{c}" cy="148" r="7" fill="#f59e0b" opacity="0.85"/>')
+        elif i == 1:
+            parts.append(f'<path d="M{c - 12} 94 L{c - 12} 150 Q{c - 12} 164 {c - 5} 158 L{c - 3} 144 Q{c + 1} 136 {c + 4} 146 L{c + 6} 158 Q{c + 11} 164 {c + 13} 148" {w}/><rect x="{c - 20}" y="140" width="40" height="20" rx="8" fill="#f59e0b" opacity="0.5"/>')
+        else:
+            parts.append(f'<path d="M{c - 30} 94 L{c - 30} 130 Q{c - 30} 143 {c - 18} 143 L{c + 34} 143" {w}/><rect x="{c - 24}" y="138" width="60" height="16" rx="6" fill="#f59e0b" opacity="0.5"/>')
+        parts.append(f'<text x="{c}" y="190" fill="{col}" font-size="11" font-weight="700" text-anchor="middle">{t}</text>')
+        parts.append(_lines(c, 208, [["Inadequate", "strength"], ["Best type", "of joint"], ["Longer area,", "stronger"]][i], anchor="middle", size=10.2, step=14))
+    parts.append(_lines(213, 252, ["Assembly gap about 0.5 mm; investment gap about 0.13 mm", "Orange = solder"], anchor="middle", size=10.4, step=16))
+    parts.append(_flow_box(434, 128, 56, 44, ["A/C", "supply"]) + _arrow(491, 150, 511, 150) + _flow_box(513, 120, 100, 60, ["Step-down", "transformer:", "low V, high A"], fill="#2e1065", colour="#ddd6fe"))
+    parts.append('<path d="M613 132 L640 132 L640 88 L712 88 L712 100 M613 168 L640 168 L640 212 L712 212 L712 200" fill="none" stroke="#7dd3fc" stroke-width="2"/>')
+    parts.append('<path d="M696 100 L728 100 L728 126 L718 142 L706 142 L696 126 Z" fill="#b45309" stroke="#fbbf24" stroke-width="1.4"/><path d="M696 200 L728 200 L728 174 L718 158 L706 158 L696 174 Z" fill="#b45309" stroke="#fbbf24" stroke-width="1.4"/>')
+    parts.append('<rect x="660" y="143" width="104" height="7" fill="#cbd5e1"/><rect x="660" y="150" width="104" height="7" fill="#94a3b8"/><ellipse cx="712" cy="150" rx="8" ry="5" fill="#fb7185"/>')
+    parts.append(_arrow(748, 104, 748, 132) + _arrow(748, 196, 748, 168) + '<text x="756" y="114" fill="#6ee7b7" font-size="9.6">Press</text>')
+    parts.append(_lines(607, 244, ["Copper electrodes (orange) heat, hold, press and cool", "Current: not more than 1/10th of a second", "Longer: carbides precipitate, weld decay"], anchor="middle", size=10.4, step=15))
+    parts.append(_card(24, 298, 252, 184, "FLUX AND ANTI-FLUX", ["Borax glass 55%", "Boric acid 35%", "Silica 10%", "Fluoride flux: boric acid and", "potassium fluoride 1:1", "Anti-flux: lead pencil, graphite,", "iron rouge"], step=20))
+    parts.append(_card(284, 298, 252, 184, "SEVEN STEPS OF SOLDERING", ["1. Clean the surfaces", "2. Assemble", "3. Select solder and flux", "4. Select the joint", "5. Apply flux", "6. Heat, add solder", "7. Quench in water"], step=20))
+    parts.append(_card(544, 298, 252, 184, "REMEMBER", ["Below 450 C: soldering", "Above 450 C: brazing", "Reducing flame", "Never polish the joint", "Broad electrode: thin material", "Narrow electrode: thick material"], step=22))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch39_models():
+    import math
+    parts = [_SVG_OPEN.format(w=820, h=540), '<rect width="820" height="540" fill="#0b1329" rx="12"/>',
+             _title(820, "TRIMMED STUDY MODELS (OAS p496-499)"), _panel(24, 48, 378, 330, "MAXILLARY CAST"), _panel(418, 48, 378, 330, "MANDIBULAR CAST")]
+    # back edge at y=330; buccal cuts drawn at the true angle to the back
+    for upper, cx, ang in ((True, 213, 65), (False, 607, 60)):
+        run = 150 / math.tan(math.radians(ang))
+        hb = 138                      # half width where the buccal cut would meet the back
+        ph = 34                       # height of the posterior cut
+        # posterior cut: 115 degrees to the back (interior angle at the heel)
+        hx = hb - ph / math.tan(math.radians(ang)) - ph / math.tan(math.radians(65)) + 2
+        yb = 330
+        cut_x, cut_y = hb - ph / math.tan(math.radians(ang)), yb - ph
+        fx, fy = hb - run, yb - 150
+        if upper:
+            tip = fy - fx * math.tan(math.radians(30))
+            front = f'L{cx - fx:.1f} {fy} L{cx} {tip:.1f} L{cx + fx:.1f} {fy}'
+        else:
+            tip = fy - 42
+            front = f'L{cx - fx:.1f} {fy} Q{cx} {fy - 84} {cx + fx:.1f} {fy}'
+        parts.append(f'<path d="M{cx - hx:.1f} {yb} L{cx - cut_x:.1f} {cut_y} {front} L{cx + cut_x:.1f} {cut_y} L{cx + hx:.1f} {yb} Z" fill="#101a33" stroke="#e2e8f0" stroke-width="2"/>')
+        parts.append(f'<path d="M{cx + cut_x:.1f} {cut_y} L{cx + hb} {yb} L{cx + hx:.1f} {yb}" fill="none" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>')
+        parts.append(f'<g transform="translate({cx},{tip + 26:.1f}) scale(0.92,1.14) translate({-cx},0)">' + _ret_arch(cx, 0)[0] + '</g>')
+        parts.append(f'<line x1="{cx}" y1="{tip:.1f}" x2="{cx}" y2="{yb}" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>')
+        parts.append(f'<text x="{cx + 122}" y="{yb - 64}" fill="#fbbf24" font-size="12" font-weight="700">{ang}&#176;</text><path d="M{cx + 120} {yb - 60} L{cx + hb - 13} {yb - 8}" stroke="#fbbf24" stroke-width="1"/>')
+        if upper:
+            parts.append(f'<text x="{cx + 62}" y="{tip + 6:.1f}" fill="#fbbf24" font-size="12" font-weight="700">30&#176; to the back</text>')
+            parts.append(_lines(cx, 354, ["Anterior cuts meet at the midline and reach the midline", "of the canine; posterior cuts flush with the lower"], anchor="middle", size=10.2, step=14))
+        else:
+            parts.append(f'<text x="{cx + 62}" y="{tip + 2:.1f}" fill="#fbbf24" font-size="12" font-weight="700">Curve, 5-6 mm</text><text x="{cx - 166}" y="{yb - 60}" fill="#fbbf24" font-size="12" font-weight="700">115&#176;</text><path d="M{cx - 150} {yb - 55} L{cx - hx + 4:.1f} {yb - 4}" stroke="#fbbf24" stroke-width="1"/>')
+            parts.append(_lines(cx, 354, ["Posterior cut 13-15 mm; 5 mm of plaster behind the last tooth", "Back perpendicular to the midline, 90 degrees to the base"], anchor="middle", size=10.2, step=14))
+    parts.append(_card(24, 390, 252, 134, "PARTS", ["Anatomic: teeth and soft tissue", "Artistic: plaster base", "Ratio 3:1", "Bases parallel to the occlusal plane"], step=22))
+    parts.append(_card(284, 390, 252, 134, "IMPRESSION", ["High flange tray, 3 mm clearance", "Alginate; patient upright", "Hard palate, not soft palate", "Disinfect, then rinse"], step=22))
+    parts.append(_card(544, 390, 252, 134, "FINISH", ["Base sets 30-60 minutes", "Fine sand paper, keep the edges", "Soap solution one hour", "Warm rinse, dry, buff"], step=22))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch39_acrylic():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             _title(820, "ACRYLIZATION OF THE BASE PLATE (OAS p500-502)")]
+    top = (["Trim nodules,", "fill pores"], ["Soak the cast", "10-15 minutes"], ["Cold mould seal,", "camel hair brush"], ["Fix wires: sticky", "wax or plaster"])
+    for i, t in enumerate(top):
+        x = 24 + i * 196
+        parts.append(_flow_box(x, 50, 172, 44, t, size=11))
+        if i < 3:
+            parts.append(_arrow(x + 173, 72, x + 194, 72))
+    parts.append(_elbow(698, 94, 213, 116) + _elbow(698, 94, 607, 116))
+    parts.append(_panel(24, 116, 378, 190, "SALT AND PEPPER METHOD") + _panel(418, 116, 378, 190, "SINGLE MIX METHOD"))
+    parts.append('<path d="M50 286 L58 216 Q72 152 124 150 Q176 152 190 216 L198 286 Z" fill="#101a33" stroke="#e2e8f0" stroke-width="1.8"/><path d="M124 150 L124 286 M55 224 L193 224" stroke="#8b5cf6" stroke-width="1.6" stroke-dasharray="5,3"/>')
+    for n, x, y in ((1, 96, 200), (2, 152, 200), (3, 90, 260), (4, 158, 260)):
+        parts.append(f'<text x="{x}" y="{y}" fill="#fbbf24" font-size="15" font-weight="700" text-anchor="middle">{n}</text>')
+    parts.append(_lines(214, 162, ["Four segments, one at a time", "Segment parallel to the floor", "Powder, then monomer until", "saturated; repeat", "", "Uneven thickness, slow,", "high risk of porosity"], size=10.6, step=18))
+    parts.append('<path d="M446 196 Q500 262 554 196 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><path d="M462 206 Q500 240 538 206 Z" fill="#2e1065" stroke="#a78bfa" stroke-width="1.3"/><path d="M514 206 L556 148" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>')
+    parts.append(_lines(500, 262, ["Polymer and monomer", "in a porcelain cup"], anchor="middle", size=10.4, step=15))
+    parts.append(_lines(584, 162, ["Mix to a stringy consistency", "Transfer to the cast", "Adapt with a finger moistened", "with monomer", "Remove excess with a", "Lecron's carver"], size=10.6, step=18))
+    parts.append(_elbow(213, 306, 112, 330) + _elbow(607, 306, 112, 330))
+    parts.append(_flow_box(24, 330, 176, 50, ["Pressure pot 10 minutes or more", "(or hot water 20 minutes)"], stroke="#34d399", colour="#6ee7b7") + _arrow(201, 355, 221, 355) + _flow_box(223, 330, 176, 50, ["Trim, keeping it wet", "to avoid heat distortion"], stroke="#34d399", colour="#6ee7b7") + _arrow(400, 355, 420, 355) + _flow_box(422, 330, 176, 50, ["Fine sand paper"], stroke="#34d399", colour="#6ee7b7") + _arrow(599, 355, 619, 355) + _flow_box(621, 330, 175, 50, ["French chalk and pumice", "on a rag wheel"], stroke="#34d399", colour="#6ee7b7"))
+    parts.append(_card(24, 392, 378, 64, "HEAT CURE", ["More stable, minimal porosity; time consuming", "Wax up, flask, dewax, acrylize"], step=15))
+    parts.append(_card(418, 392, 378, 64, "THERMOPLASTIC SHEET", ["Biostar machine, 220 degrees C, vacuum", "Uniform thickness, minimum polishing"], step=15))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2926,6 +3019,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch38_relapse()
     if "surg_ch38_retainers" in ch_id:
         return _svg_ch38_retainers()
+    if "misc_ch39_soldering_welding" in ch_id:
+        return _svg_ch39_joining()
+    if "misc_ch39_study_models" in ch_id:
+        return _svg_ch39_models()
+    if "misc_ch39_acrylization" in ch_id:
+        return _svg_ch39_acrylic()
     return ""
 
 
@@ -3249,6 +3348,18 @@ LAYMAN_ANALOGIES = {
     "surg_ch38_retainers": {
         "title": "The Plaster Cast After the Fracture",
         "analogy": "A retainer does no moving. Like a cast on a set bone, it only holds the position while the tissues heal around it. A removable retainer is a splint you can take off to wash; a bonded wire is a cast that stays on."
+    },
+    "misc_ch39_soldering_welding": {
+        "title": "Glue Versus Clay",
+        "analogy": "Soldering is gluing two sticks: the glue (filler) runs into the gap and sets, and the sticks never melt. Welding is pressing two pieces of soft clay together until they are one, with no glue at all. Flux is wiping the sticks clean so that the glue will hold."
+    },
+    "misc_ch39_study_models": {
+        "title": "A Portrait in a Frame",
+        "analogy": "The anatomic portion is the portrait and must not be altered. The artistic portion is the frame: it adds no information, but only a square, symmetrical frame shows at once whether the picture inside is crooked."
+    },
+    "misc_ch39_acrylization": {
+        "title": "Icing a Cake",
+        "analogy": "Salt and pepper is dusting sugar and dripping water on it, part by part, so the thickness is uneven and bubbles stay inside. Single mix is making the icing in a bowl first and spreading it. A thermoplastic sheet is ready-rolled icing laid over the cake."
     },
 }
 
@@ -3811,5 +3922,25 @@ FLASHCARDS = {
         {"q": "Kesling positioner: drawbacks?", "a": "Difficulty in speech and TMJ problems (p486)."},
         {"q": "Retainer for a single derotated tooth?", "a": "Band and spur retainer (p488)."},
         {"q": "Retention of a mild Class III?", "a": "Reverse activator, FR 3 or Class III bionator (p490)."}
+    ],
+    "misc_ch39_soldering_welding": [
+        {"q": "Soldering versus brazing?", "a": "Filler fuses below or above 450 degrees C (p491)."},
+        {"q": "Composition of flux?", "a": "Borax glass 55%, boric acid 35%, silica 10% (p492)."},
+        {"q": "Three anti-fluxes?", "a": "Lead pencil markings, graphite lines, iron rouge (p492)."},
+        {"q": "Maximum welding time?", "a": "1/10th of a second (p495)."},
+        {"q": "Electrode for thick material?", "a": "Narrow (p495)."}
+    ],
+    "misc_ch39_study_models": [
+        {"q": "Anatomic to artistic ratio?", "a": "3:1 (p496)."},
+        {"q": "Tray clearance?", "a": "Around 3 mm (p497)."},
+        {"q": "Buccal cuts: lower and upper?", "a": "60 and 65 degrees to the back (p499)."},
+        {"q": "Lower posterior cuts?", "a": "115 degrees, 13-15 mm (p499)."},
+        {"q": "Upper anterior cuts?", "a": "30 degrees, meeting at the midline (p499)."}
+    ],
+    "misc_ch39_acrylization": [
+        {"q": "Why soak the cast?", "a": "To prevent monomer being absorbed into dry plaster (p501)."},
+        {"q": "Disadvantages of salt and pepper?", "a": "Uneven thickness, time consuming, high risk of porosity (p502)."},
+        {"q": "Pressure pot time?", "a": "Not less than 10 minutes (p502)."},
+        {"q": "Thermoplastic sheet temperature?", "a": "220 degrees C (p502)."}
     ],
 }

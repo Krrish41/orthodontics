@@ -1520,18 +1520,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 34,
-    "readingTime": "34 min read",
+    "id": "soldering-and-welding-in-orthodontics",
+    "title": "Soldering and Welding in Orthodontics",
+    "category": "Miscellaneous",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 81,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/soldering-and-welding-in-orthodontics",
+    "order": 81,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "soldering-and-welding-in-orthodontics"
+    ]
+  },
+  {
+    "id": "orthodontic-study-models-fabrication-and-trimming",
+    "title": "Orthodontic Study Models: Fabrication and Trimming",
+    "category": "Miscellaneous",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 82,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/orthodontic-study-models-fabrication-and-trimming",
+    "order": 82,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "orthodontic-study-models-fabrication-and-trimming"
+    ]
+  },
+  {
+    "id": "acrylization-of-orthodontic-appliances",
+    "title": "Acrylization of Orthodontic Appliances",
+    "category": "Miscellaneous",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 83,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/acrylization-of-orthodontic-appliances",
+    "order": 83,
+    "tags": [
+      "Miscellaneous",
+      "ortho",
+      "acrylization-of-orthodontic-appliances"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 35,
+    "readingTime": "35 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 84,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 81,
+    "order": 84,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapter 39.
 """
 
 CHAPTERS = [
@@ -560,6 +560,22 @@ CHAPTERS = [
 | Permanent retention | Diastema, severe rotation, expansion without good occlusion, cleft arches | p484 |
 | Hawley / Kesling positioner | 1920 / 1945 | p484, p486 |
 | Class II / Class III retention | Headgear, activator, bionator / chin cap, reverse activator, FR 3 | p489-490 |"""
+            },
+            {
+                "title": "33. Lab Procedures (Chapter 39)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Soldering / brazing | Filler fuses below / above 450 degrees C | p491 |
+| Solder fusion temperature | 50-100 degrees C below the parts | p491 |
+| Flux | Borax glass 55%, boric acid 35%, silica 10% | p492 |
+| Gap | 0.13 mm in investment; 0.5 mm when assembling | p492-493 |
+| Spot welding | Heat and pressure; not more than 1/10th of a second | p494-495 |
+| Electrodes | Broad for thin, narrow for thick material | p495 |
+| Study model | Anatomic to artistic 3:1; tray clearance 3 mm | p496-497 |
+| Lower cast angles | Buccal 60, posterior 115 degrees (13-15 mm); curved front | p499 |
+| Upper cast angles | Buccal 65, anterior 30 degrees; pointed front | p499 |
+| Self cure acrylic | Soak 10-15 min; pressure pot at least 10 min or hot water 20 min | p501-502 |
+| Thermoplastic sheet | Biostar, 220 degrees C, vacuum | p502 |"""
             }
         ],
         "comparisons": [],

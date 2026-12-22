@@ -2790,6 +2790,99 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "misc_ch39_soldering_welding": {
+        "title": "Joining Metals Explorer (OAS p491-495)",
+        "types": [
+            {
+                "name": "Soldering",
+                "badge": "Below 450 C",
+                "hemodynamics": "Filler Metal | Capillary Flow",
+                "summary": "Filler with a substantially lower fusion temperature; reducing flame, flux and quenching."
+            },
+            {
+                "name": "Brazing",
+                "badge": "Above 450 C",
+                "hemodynamics": "Same Procedure",
+                "summary": "Differs from soldering only in the fusion temperature of the filler."
+            },
+            {
+                "name": "Cold Welding",
+                "badge": "Pressure Only",
+                "hemodynamics": "Hammering",
+                "summary": "Example: gold foil filling."
+            },
+            {
+                "name": "Spot Welding",
+                "badge": "Orthodontic",
+                "hemodynamics": "Heat and Pressure",
+                "summary": "Low voltage, high amperage current through copper electrodes for not more than 1/10th of a second."
+            }
+        ]
+    },
+    "misc_ch39_study_models": {
+        "title": "Model Trimming Explorer (OAS p499)",
+        "types": [
+            {
+                "name": "Lower Buccal Cut",
+                "badge": "60 Degrees",
+                "hemodynamics": "5-6 mm From the Teeth",
+                "summary": "Angle measured to the back of the model."
+            },
+            {
+                "name": "Lower Anterior",
+                "badge": "Curve",
+                "hemodynamics": "5-6 mm From the Labial Surface",
+                "summary": "Follows the curvature of the lower anterior teeth."
+            },
+            {
+                "name": "Lower Posterior Cut",
+                "badge": "115 Degrees",
+                "hemodynamics": "13-15 mm Long",
+                "summary": "The upper posterior cuts are trimmed flush with it."
+            },
+            {
+                "name": "Upper Buccal Cut",
+                "badge": "65 Degrees",
+                "hemodynamics": "5 mm From the Teeth",
+                "summary": "Measured from the most posterior teeth."
+            },
+            {
+                "name": "Upper Anterior Cut",
+                "badge": "30 Degrees",
+                "hemodynamics": "Meets at the Midline",
+                "summary": "Equal cuts from the midline to the midline of each canine."
+            }
+        ]
+    },
+    "misc_ch39_acrylization": {
+        "title": "Acrylization Explorer (OAS p500-502)",
+        "types": [
+            {
+                "name": "Heat Cure",
+                "badge": "Stable",
+                "hemodynamics": "Minimal Porosity | Time Consuming",
+                "summary": "Wax up, flask, dewax and acrylize like a prosthesis. Not routine."
+            },
+            {
+                "name": "Salt and Pepper",
+                "badge": "Self Cure",
+                "hemodynamics": "Powder Then Monomer",
+                "summary": "Four segments of the cast. Uneven thickness and high risk of porosity."
+            },
+            {
+                "name": "Single Mix",
+                "badge": "Self Cure",
+                "hemodynamics": "Stringy Stage",
+                "summary": "Mixed first, then adapted with a finger moistened with monomer."
+            },
+            {
+                "name": "Thermoplastic Sheet",
+                "badge": "Biostar",
+                "hemodynamics": "220 C | Vacuum",
+                "summary": "Uniform thickness and minimum polishing."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -3268,6 +3361,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Spans the inter-occlusal space and part of the gingiva.",
         "diagnosis": "Kesling tooth positioner.",
         "viva_pearl": "1945; speech difficulty and TMJ risk (p486)."
+    },
+    {
+        "id": "spot_ch39_spot_welder",
+        "title": "Machine With Two Opposed Copper Electrodes",
+        "clue": "Joins brackets and tubes to bands without a filler metal.",
+        "diagnosis": "Orthodontic spot welder.",
+        "viva_pearl": "Current for not more than 1/10th of a second (p495)."
+    },
+    {
+        "id": "spot_ch39_study_model",
+        "title": "Upper Cast With a Pointed Front, Lower Cast With a Curved Front",
+        "clue": "The backs are flush and the bases are parallel to the occlusal plane.",
+        "diagnosis": "Trimmed orthodontic study models.",
+        "viva_pearl": "Anatomic to artistic portion 3:1 (p496)."
+    },
+    {
+        "id": "spot_ch39_base_former",
+        "title": "Rubber Mould Filled With Plaster",
+        "clue": "The poured impression is inverted into it.",
+        "diagnosis": "Rubber base former.",
+        "viva_pearl": "The base sets for 30-60 minutes (p497)."
     },
 ]
 
@@ -3931,6 +4045,54 @@ COMPARISON_PAIRS = [
                 "Begg",
                 "Wire to the last erupted molar",
                 "No cross-over wire"
+            ]
+        ]
+    },
+    {
+        "id": "comp_soldering_welding",
+        "title": "Soldering versus Welding (OAS p491-495)",
+        "table": [
+            [
+                "Soldering",
+                "Filler metal",
+                "Torch, reducing flame"
+            ],
+            [
+                "Welding",
+                "No filler",
+                "Heat and pressure, up to 1/10th of a second"
+            ]
+        ]
+    },
+    {
+        "id": "comp_upper_lower_trim",
+        "title": "Upper versus Lower Cast (OAS p499)",
+        "table": [
+            [
+                "Upper",
+                "Buccal 65, anterior 30 degrees",
+                "Pointed front"
+            ],
+            [
+                "Lower",
+                "Buccal 60, posterior 115 degrees",
+                "Curved front"
+            ]
+        ]
+    },
+    {
+        "id": "comp_salt_pepper_mix",
+        "title": "Salt and Pepper versus Single Mix (OAS p501-502)",
+        "table": [
+            [
+                "Salt and pepper",
+                "Alternate powder and monomer",
+                "Porosity, uneven thickness"
+            ],
+            [
+                "Single mix",
+                "Mixed to a stringy stage",
+                "Adapted with a moist finger"
             ]
         ]
     },
