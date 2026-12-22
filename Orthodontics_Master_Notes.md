@@ -13472,7 +13472,7 @@ Draw side views of normal, incomplete and complete overbite; then the anterior b
 
 ### Comprehensive 15-Mark Structural Monograph
 
-#### 1. Likely Exam Questions and Incidence
+#### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay:** Discuss the embryology, etiology and classification of cleft lip and palate.
@@ -13668,7 +13668,7 @@ Draw Kernahan's stripped Y with blocks 1 to 9 (right side 1, 2, 3; left side 4, 
 - Permanent dentition: fixed appliance, face mask for a hypoplastic maxilla, prosthesis, long term retention (p466).
 
 > [!TIP]
-> **Clinical Pearl:** Correct the anterior crossbite in the mixed dentition: a locked-in maxilla stops growing and the mandible is displaced functionally (OAS Reference, p466).
+> **Clinical Pearl:** Correct the anterior crossbite in the mixed dentition: a locked-in maxilla has retarded growth and the mandible is displaced functionally (OAS Reference, p466).
 
 > [!NOTE]
 > **Layman's Intuition — A Relay Team:**

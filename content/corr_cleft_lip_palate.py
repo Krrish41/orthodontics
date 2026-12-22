@@ -41,7 +41,7 @@ CHAPTERS = [
         "clinical_pearl": "In LAHSHAL the letters run from the patient's right to left: L-A-H on the right, S for the single soft palate, H-A-L on the left. So 'LA-S--L' reads as cleft of the right lip and alveolus, the soft palate and the left lip (OAS Reference, p461).",
         "sections": [
             {
-                "title": "1. Likely Exam Questions and Incidence",
+                "title": "1. Likely Exam Questions, Definitions & Terminology",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay:** Discuss the embryology, etiology and classification of cleft lip and palate.
 * **Short Notes:** (a) Etiology of cleft lip and palate; (b) Veau's classification; (c) Kernahan's stripped Y classification; (d) LAHSHAL classification; (e) Development of the palate.
@@ -227,7 +227,7 @@ Boxes are shaded where the cleft has occurred.
             "Mixed dentition: correct anterior crossbite (Z spring) and buccal crossbite (quad helix, screws) (p466).",
             "Permanent dentition: fixed appliance, face mask for a hypoplastic maxilla, prosthesis, long term retention (p466)."
         ],
-        "clinical_pearl": "Correct the anterior crossbite in the mixed dentition: a locked-in maxilla stops growing and the mandible is displaced functionally (OAS Reference, p466).",
+        "clinical_pearl": "Correct the anterior crossbite in the mixed dentition: a locked-in maxilla has retarded growth and the mandible is displaced functionally (OAS Reference, p466).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
