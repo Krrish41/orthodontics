@@ -1273,18 +1273,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 27,
-    "readingTime": "27 min read",
+    "id": "class-ii-division-1-malocclusion-features-etiology-and-management",
+    "title": "Class II Division 1 Malocclusion: Features, Etiology and Management",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 68,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/class-ii-division-1-malocclusion-features-etiology-and-management",
+    "order": 68,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "class-ii-division-1-malocclusion-features-etiology-and-management"
+    ]
+  },
+  {
+    "id": "class-ii-division-2-malocclusion-features-and-management",
+    "title": "Class II Division 2 Malocclusion: Features and Management",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 69,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/class-ii-division-2-malocclusion-features-and-management",
+    "order": 69,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "class-ii-division-2-malocclusion-features-and-management"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 28,
+    "readingTime": "28 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 70,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 68,
+    "order": 70,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

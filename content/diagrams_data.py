@@ -2350,6 +2350,70 @@ def _svg_ch30_rotations():
     return "".join(parts)
 
 
+def _jaw_profile(x, y, mx=0, md=0, s=1.0):
+    """Lower face in side view facing right with maxilla and mandible blocks; mx and md shift each jaw forward (+) or back (-)."""
+    c1 = "#f59e0b" if mx else "#94a3b8"
+    c2 = "#f59e0b" if md else "#94a3b8"
+    return (f'<g transform="translate({x},{y}) scale({s})">'
+            f'<path d="M96 0 L112 30 Q114 36 104 38 Q{106 + mx} 44 {112 + mx} 52 Q{108 + mx} 58 {104 + mx} 60 Q{104 + md} 64 {108 + md} 70 Q{102 + md} 78 {106 + md} 92 Q{104 + md} 106 {88 + md} 106 L40 100" fill="none" stroke="#e2e8f0" stroke-width="1.7"/>'
+            f'<path d="M30 30 L{92 + mx} 30 L{98 + mx} 44 L{94 + mx} 56 L34 54 Z" fill="#13223e" stroke="{c1}" stroke-width="1.7"/>'
+            f'<path d="M16 34 L28 36 L34 62 L{92 + md} 62 L{98 + md} 76 L{94 + md} 98 L38 94 Q22 90 16 34 Z" fill="#13223e" stroke="{c2}" stroke-width="1.7"/></g>')
+
+
+def _flow_box(x, y, w, h, text, fill="#13223e", stroke="#8b5cf6", colour="#e2e8f0", size=10.2):
+    """Rounded box with centred lines; text is a list."""
+    y0 = y + h / 2 - (len(text) - 1) * 6.5 + 3.5
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="7" fill="{fill}" stroke="{stroke}" stroke-width="1.3"/>' + _lines(x + w / 2, y0, text, colour=colour, size=size, step=13, anchor="middle")
+
+
+def _elbow(x1, y1, x2, y2, colour="#64748b"):
+    m = (y1 + y2) / 2
+    return f'<path d="M{x1} {y1} L{x1} {m} L{x2} {m} L{x2} {y2}" fill="none" stroke="{colour}" stroke-width="1.4"/>'
+
+
+def _svg_ch31_flow():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "CLASS II MALOCCLUSION: TREATMENT FLOWCHART (OAS p417-423)")]
+    for (a, b, c, d) in ((410, 80, 210, 100), (410, 80, 610, 100), (210, 130, 140, 150), (210, 130, 356, 150), (610, 130, 464, 150), (610, 130, 684, 150),
+                         (140, 178, 62, 206), (140, 178, 160, 206), (140, 178, 258, 206), (684, 178, 562, 206), (684, 178, 710, 206),
+                         (62, 252, 62, 276), (160, 252, 160, 276), (258, 252, 258, 276), (356, 178, 410, 276), (464, 178, 410, 276), (562, 252, 562, 276), (710, 252, 660, 276), (710, 252, 758, 276)):
+        parts.append(_elbow(a, b, c, d))
+    hot = dict(fill="#2e1065", colour="#ddd6fe")
+    ans = dict(stroke="#34d399", colour="#6ee7b7")
+    parts += [_flow_box(320, 50, 180, 30, ["Class II malocclusion"], size=12, **hot),
+              _flow_box(140, 100, 140, 30, ["Growing patient"], size=11.5, **hot), _flow_box(540, 100, 140, 30, ["Non growing patient"], size=11.5, **hot),
+              _flow_box(90, 150, 100, 28, ["Skeletal Class II"]), _flow_box(308, 150, 96, 28, ["Dental Class II"]), _flow_box(416, 150, 96, 28, ["Dental Class II"]), _flow_box(634, 150, 100, 28, ["Skeletal Class II"]),
+              _flow_box(16, 206, 92, 46, ["Maxillary", "prognathism"]), _flow_box(114, 206, 92, 46, ["Both"]), _flow_box(212, 206, 92, 46, ["Mandibular", "retrognathism"]),
+              _flow_box(510, 206, 104, 46, ["Mild to", "moderate"]), _flow_box(658, 206, 104, 46, ["Severe"]),
+              _flow_box(16, 276, 92, 60, ["Headgear to", "restrict", "maxillary", "growth"], **ans), _flow_box(114, 276, 92, 60, ["Headgear and", "myofunctional", "therapy"], **ans), _flow_box(212, 276, 92, 60, ["Myofunctional", "therapy"], **ans),
+              _flow_box(356, 276, 108, 60, ["Orthodontic", "treatment", "as needed"], **ans), _flow_box(510, 276, 100, 60, ["Orthodontic", "camouflage by", "extraction"], **ans),
+              _flow_box(616, 276, 92, 60, ["Prognathic", "maxilla:", "surgical", "setback"], **ans), _flow_box(714, 276, 94, 60, ["Retrognathic", "mandible:", "surgical", "advancement"], **ans)]
+    for i, (t, mx, md) in enumerate((("Maxillary protrusion", 14, 0), ("Mandibular retrusion", 0, -16), ("Both", 14, -16))):
+        x = 24 + i * 172
+        parts.append(f'<rect x="{x}" y="352" width="162" height="150" rx="8" fill="#101a33" stroke="#8b5cf6" stroke-width="1.3"/>' + _jaw_profile(x + 14, 362, mx, md) + f'<text x="{x + 81}" y="490" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">{t}</text>')
+    parts.append(_card(544, 352, 252, 150, "CAMOUFLAGE NEEDS", ["Too old for growth modification", "Mild to moderate skeletal Class II", "Reasonably well aligned teeth", "Good vertical proportions", "", "First premolars usually extracted"], step=17))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch31_div2():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             _title(820, "CLASS II: DIVISION 1 VERSUS DIVISION 2 (OAS p415-424)"),
+             _panel(24, 48, 250, 250, "DIVISION 1"), _panel(286, 48, 250, 250, "DIVISION 2"), _panel(548, 48, 248, 250, "DIVISION 2: front view")]
+    parts.append(_incisor_pair(130, 152, up=(-34, 26), low=(-10, -14), s=0.72))
+    parts.append('<path d="M212 88 Q236 98 226 126 Q218 138 208 132" fill="none" stroke="#fda4af" stroke-width="2.4"/><path d="M146 172 Q142 154 158 158 Q176 168 172 198 Q176 220 166 240" fill="none" stroke="#fda4af" stroke-width="2.4"/>')
+    parts.append(_lines(200, 214, ["Lip trap"], colour="#fda4af"))
+    parts.append(_lines(149, 262, ["Proclined upper incisor, increased overjet", "Convex profile, short upper lip"], anchor="middle", step=17))
+    parts.append(_incisor_pair(406, 146, up=(18, -4), low=(0, -2), s=0.72).replace("translate(8,-52)", "translate(12,-30)"))
+    parts.append(_lines(411, 262, ["Retroclined upper incisor, deep bite", "Straight profile, deep mentolabial sulcus"], anchor="middle", step=17))
+    parts.append('<g transform="translate(672,0)">' + "".join(_front_crown(a, 110, 30, 66) for a in (-31, 1)) + _front_crown(-58, 108, 34, 56, rot=-9, colour="#fbbf24") + _front_crown(24, 108, 34, 56, rot=9, colour="#fbbf24") + _front_crown(-92, 110, 28, 62) + _front_crown(64, 110, 28, 62) + '</g>')
+    parts.append(_lines(672, 206, ["Laterals (yellow) overlap the", "retroclined centrals", "", "Severe: trauma to the upper palatal", "and lower labial gingiva"], anchor="middle", step=17))
+    parts.append(_card(24, 312, 378, 136, "DIVISION 1: muscles and arch", ["Abnormal buccinator activity: narrow upper arch", "Posterior crossbite tendency", "Hyperactive mentalis", "Lip seal often lacking", "Treat: growth modification, camouflage or surgery"], step=18))
+    parts.append(_card(418, 312, 378, 136, "DIVISION 2: treatment", ["Anterior bite plane, anchor bends or reverse curve of Spee", "Torquing springs: roots lingually, crowns buccally", "Mixed dentition: procline incisors to resemble division 1,", "then a functional appliance", "Broad square face, backward path of closure"], step=18))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2486,6 +2550,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch30_diastema()
     if "corr_ch30_spacing_crowding_rotations" in ch_id:
         return _svg_ch30_rotations()
+    if "corr_ch31_class_ii_division_1" in ch_id:
+        return _svg_ch31_flow()
+    if "corr_ch31_class_ii_division_2" in ch_id:
+        return _svg_ch31_div2()
     return ""
 
 
@@ -2757,6 +2825,14 @@ LAYMAN_ANALOGIES = {
     "corr_ch30_spacing_crowding_rotations": {
         "title": "Seats in a Row",
         "analogy": "Spacing is a bench with too few people, crowding a bench with too many: you either fill the gaps or make room first. A person sitting sideways (a rotated front tooth) takes less bench, so turning them to face forward needs more room; a broad person sitting sideways (a rotated molar) takes more, so turning them frees some."
+    },
+    "corr_ch31_class_ii_division_1": {
+        "title": "The Drawer That Sticks Out",
+        "analogy": "In Class II division 1 the upper drawer is pulled out too far or the lower one is pushed in too deep. While the cabinet is still being built (growth) you can adjust the rails; once it is finished you either rearrange the contents to hide the mismatch (camouflage) or rebuild the rails (surgery)."
+    },
+    "corr_ch31_class_ii_division_2": {
+        "title": "A Door Shut Too Tight",
+        "analogy": "In division 2 the upper front teeth have folded back like a door hiding the gap behind it, so the face looks fine but the lower jaw is trapped behind. Open the door first (procline the incisors), then bring the lower jaw forward."
     }
 }
 
@@ -3228,5 +3304,19 @@ FLASHCARDS = {
         {"q": "Fibres causing relapse of rotation?", "a": "Supra-alveolar and transeptal gingival fibres (p414)."},
         {"q": "Pericision?", "a": "Circumferential supracrestal fibrotomy: gingival fibres incised to prevent relapse (p414)."},
         {"q": "Best for generalized spacing?", "a": "Fixed appliance with elastic chain or thread (p410)."}
+    ],
+    "corr_ch31_class_ii_division_1": [
+        {"q": "Define Class II division 1.", "a": "A condition exhibiting Class II molar relationship with proclined maxillary anterior teeth (p415)."},
+        {"q": "Lip trap?", "a": "Lower lip placed against the palatal surface of the upper incisors (p415)."},
+        {"q": "Three approaches to skeletal Class II?", "a": "Growth modification, camouflage, surgical correction (p418-419)."},
+        {"q": "Late growth, mandibular deficiency?", "a": "Herbst appliance or Jasper Jumper (p420)."},
+        {"q": "Teeth most often extracted for camouflage?", "a": "First premolars (p420)."}
+    ],
+    "corr_ch31_class_ii_division_2": [
+        {"q": "Define Class II division 2.", "a": "Class II molar relationship with retroclined upper centrals that are overlapped by the lateral incisors (p423)."},
+        {"q": "Profile and face?", "a": "Pleasing straight profile, broad square face (p423)."},
+        {"q": "Path of closure?", "a": "Backward (p423)."},
+        {"q": "Torquing springs do what?", "a": "Move upper incisor roots lingually and crowns buccally (p424)."},
+        {"q": "Before a functional appliance?", "a": "Procline the maxillary incisors to resemble division 1 (p424)."}
     ],
 }

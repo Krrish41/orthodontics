@@ -2311,6 +2311,76 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "corr_ch31_class_ii_division_1": {
+        "title": "Class II Treatment Explorer (OAS p418-423)",
+        "types": [
+            {
+                "name": "Growing: Maxillary Prognathism",
+                "badge": "Headgear",
+                "hemodynamics": "Restrict Maxillary Growth",
+                "summary": "Face bow with headgear."
+            },
+            {
+                "name": "Growing: Mandibular Retrognathism",
+                "badge": "Myofunctional",
+                "hemodynamics": "Activator | Functional Regulator",
+                "summary": "At the end of growth: Herbst appliance or Jasper Jumper."
+            },
+            {
+                "name": "Growing: Both",
+                "badge": "Combined",
+                "hemodynamics": "Activator With Headgear",
+                "summary": "Restricts maxillary and promotes mandibular growth."
+            },
+            {
+                "name": "Not Growing: Mild to Moderate",
+                "badge": "Camouflage",
+                "hemodynamics": "Extraction of Some Teeth",
+                "summary": "Usually first premolars; the skeletal discrepancy itself is not addressed."
+            },
+            {
+                "name": "Not Growing: Severe",
+                "badge": "Surgery",
+                "hemodynamics": "Maxillary Set Back | Mandibular Advancement",
+                "summary": "Undertaken after the completion of growth."
+            },
+            {
+                "name": "Dental Class II",
+                "badge": "Any Age",
+                "hemodynamics": "Orthodontic Treatment as Needed",
+                "summary": "No skeletal discrepancy."
+            }
+        ]
+    },
+    "corr_ch31_class_ii_division_2": {
+        "title": "Class II Division 2 Explorer (OAS p423-424)",
+        "types": [
+            {
+                "name": "Classical Type",
+                "badge": "Laterals Overlap",
+                "hemodynamics": "Retroclined Centrals",
+                "summary": "Retroclined upper centrals overlapped by the lateral incisors."
+            },
+            {
+                "name": "Variations",
+                "badge": "Less Common",
+                "hemodynamics": "Laterals | Very Rarely Canines",
+                "summary": "Retroclined laterals, and very rarely canines, along with the centrals."
+            },
+            {
+                "name": "Severe Form",
+                "badge": "Gingival Trauma",
+                "hemodynamics": "Very Deep Bite",
+                "summary": "Periodontal trauma on the upper palatal and lower labial aspects."
+            },
+            {
+                "name": "Mixed Dentition Plan",
+                "badge": "Convert to Division 1",
+                "hemodynamics": "Procline, Then Functional Appliance",
+                "summary": "The maxillary incisors are proclined first and a functional appliance follows."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2649,6 +2719,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Placed on one side of the bracket.",
         "diagnosis": "Rotation wedge.",
         "viva_pearl": "Other methods: resilient wire, elastic thread, couple, derotation spring in a vertical slot (p414)."
+    },
+    {
+        "id": "spot_ch31_lip_trap",
+        "title": "Lower Lip Resting Behind the Upper Incisors",
+        "clue": "Proclined upper incisors, short upper lip, puckered chin.",
+        "diagnosis": "Lip trap in Class II division 1.",
+        "viva_pearl": "Lip seal must be restored to keep the corrected position (p415)."
+    },
+    {
+        "id": "spot_ch31_div2_front",
+        "title": "Laterals Overlapping Retroclined Centrals",
+        "clue": "Deep bite, square face, pleasing straight profile.",
+        "diagnosis": "Class II division 2 malocclusion.",
+        "viva_pearl": "Backward path of closure; no abnormal muscle activity (p423)."
     },
 ]
 
@@ -3056,6 +3140,38 @@ COMPARISON_PAIRS = [
                 "Posterior",
                 "Occupies more space",
                 "Derotation gains space"
+            ]
+        ]
+    },
+    {
+        "id": "comp_class2_div1_div2_ch31",
+        "title": "Class II Division 1 versus Division 2: Clinical Picture (OAS p415-423)",
+        "table": [
+            [
+                "Division 1",
+                "Proclined, convex profile",
+                "Abnormal buccinator and mentalis activity"
+            ],
+            [
+                "Division 2",
+                "Retroclined centrals, straight profile",
+                "No abnormal muscle activity"
+            ]
+        ]
+    },
+    {
+        "id": "comp_camouflage_surgery",
+        "title": "Camouflage versus Surgery in Class II (OAS p420-423)",
+        "table": [
+            [
+                "Camouflage",
+                "Mild to moderate, beyond growth",
+                "Tooth movement into extraction space"
+            ],
+            [
+                "Surgery",
+                "Severe, after growth",
+                "Maxillary set back or mandibular advancement"
             ]
         ]
     },

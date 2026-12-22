@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-30.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-31.
 """
 
 CHAPTERS = [
@@ -446,6 +446,20 @@ CHAPTERS = [
 | Rotations | Anterior: need space; posterior: give space | p412 |
 | Derotation | Z spring; wedge; resilient wire; elastic thread; couple; derotation spring | p414 |
 | Relapse of rotation | Supra-alveolar and transeptal fibres; pericision | p414 |"""
+            },
+            {
+                "title": "25. Class II Malocclusion (Chapter 31)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Division 1 | Proclined upper anteriors, convex profile, lip trap, hyperactive mentalis | p415-416 |
+| Division 2 | Retroclined centrals, laterals overlap, straight profile, square face, backward closure | p423 |
+| Skeletal patterns | Maxillary protrusion, mandibular retrusion, both | p417 |
+| Growing, mandible deficient | Activator, functional regulator; late: Herbst, Jasper Jumper | p420 |
+| Growing, maxilla prognathic | Face bow with headgear; both: activator with headgear | p420 |
+| Camouflage | Beyond growth, mild to moderate, aligned teeth, good vertical proportions | p420 |
+| Extractions | First premolars; second premolars in minimum anchorage | p420 |
+| Surgery | Maxillary set back or mandibular advancement, after growth | p423 |
+| Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |"""
             }
         ],
         "comparisons": [],
