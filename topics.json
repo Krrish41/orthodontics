@@ -551,18 +551,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 13,
-    "readingTime": "13 min read",
+    "id": "preventive-orthodontics-definition-scope-and-procedures",
+    "title": "Preventive Orthodontics: Definition, Scope and Procedures",
+    "category": "Preventive and Interceptive Orthodontics",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 30,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/preventive-orthodontics-definition-scope-and-procedures",
+    "order": 30,
+    "tags": [
+      "Preventive and Interceptive Orthodontics",
+      "ortho",
+      "preventive-orthodontics-definition-scope-and-procedures"
+    ]
+  },
+  {
+    "id": "space-maintenance-classification-requirements-and-removable-space-maintainers",
+    "title": "Space Maintenance: Classification, Requirements and Removable Space Maintainers",
+    "category": "Preventive and Interceptive Orthodontics",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 31,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/space-maintenance-classification-requirements-and-removable-space-maintainers",
+    "order": 31,
+    "tags": [
+      "Preventive and Interceptive Orthodontics",
+      "ortho",
+      "space-maintenance-classification-requirements-and-removable-space-maintainers"
+    ]
+  },
+  {
+    "id": "fixed-space-maintainers-and-planning-for-space-maintenance",
+    "title": "Fixed Space Maintainers and Planning for Space Maintenance",
+    "category": "Preventive and Interceptive Orthodontics",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 32,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/fixed-space-maintainers-and-planning-for-space-maintenance",
+    "order": 32,
+    "tags": [
+      "Preventive and Interceptive Orthodontics",
+      "ortho",
+      "fixed-space-maintainers-and-planning-for-space-maintenance"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 14,
+    "readingTime": "14 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 33,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 30,
+    "order": 33,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

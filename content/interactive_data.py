@@ -861,6 +861,129 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "prev_ch19_preventive_procedures": {
+        "title": "Preventive Procedure Explorer (OAS p233-237)",
+        "types": [
+            {
+                "name": "Parent Education",
+                "badge": "Before Birth",
+                "hemodynamics": "Nutrition | Nursing | Nipple",
+                "summary": "Physiologic nipple permits suckling; avoid prolonged pacifier use."
+            },
+            {
+                "name": "Caries Control",
+                "badge": "Arch Length",
+                "hemodynamics": "Bitewing | Restore",
+                "summary": "Proximal caries lets adjacent teeth move into the space."
+            },
+            {
+                "name": "Shedding Time Table",
+                "badge": "3 Months",
+                "hemodynamics": "Quadrant vs Quadrant",
+                "summary": "Delay: retained roots, supernumerary, cyst, overhang, fibrosis, ankylosis."
+            },
+            {
+                "name": "Ankylosed Tooth",
+                "badge": "No PDL",
+                "hemodynamics": "Submerged | Surgical Removal",
+                "summary": "Does not resorb; blocks or deflects the permanent tooth."
+            },
+            {
+                "name": "Frenal Attachments",
+                "badge": "Blanch Test",
+                "hemodynamics": "Diastema | Tongue Tie",
+                "summary": "Interdental bone notching on a periapical film confirms a thick frenum."
+            },
+            {
+                "name": "Locked First Molar",
+                "badge": "Distal Slicing",
+                "hemodynamics": "Deciduous Second Molar",
+                "summary": "Prominent distal bulge prevents eruption of the 6."
+            }
+        ]
+    },
+    "prev_ch19_space_maintainers_classification_removable": {
+        "title": "Space Maintainer Classification Explorer (OAS p238-240)",
+        "types": [
+            {
+                "name": "Hitchcock",
+                "badge": "5 Groups",
+                "hemodynamics": "Removable / Fixed | Bands | Function",
+                "summary": "Also active or passive, and combinations."
+            },
+            {
+                "name": "Thurow",
+                "badge": "3 Groups",
+                "hemodynamics": "Removable | Complete Arch | Individual",
+                "summary": "Complete arch: lingual arch, extra-oral anchorage."
+            },
+            {
+                "name": "Hinrichsen Fixed",
+                "badge": "Class I and II",
+                "hemodynamics": "Bar, Loop, Pontic, Lingual Arch | Cantilever",
+                "summary": "Class II: distal shoe, band and loop."
+            },
+            {
+                "name": "Acrylic Partial Denture",
+                "badge": "Removable",
+                "hemodynamics": "Multiple Extractions",
+                "summary": "Adjustable for erupting teeth; clasps on deciduous canines and molars."
+            },
+            {
+                "name": "Complete Denture",
+                "badge": "Pre-school Child",
+                "hemodynamics": "Rampant Caries",
+                "summary": "Posterior border at the mesial surface of the unerupted 6."
+            },
+            {
+                "name": "Removable Distal Shoe",
+                "badge": "Immediate",
+                "hemodynamics": "Acrylic Extension Into Alveolus",
+                "summary": "Deciduous second molar lost shortly before eruption of the 6."
+            }
+        ]
+    },
+    "prev_ch19_fixed_space_maintainers_planning": {
+        "title": "Fixed Space Maintainer Explorer (OAS p241-243)",
+        "types": [
+            {
+                "name": "Band and Loop",
+                "badge": "Single Posterior Tooth",
+                "hemodynamics": "Unilateral",
+                "summary": "Band on the distal tooth; loop touches the mesial tooth."
+            },
+            {
+                "name": "Crown and Loop",
+                "badge": "Damaged Abutment",
+                "hemodynamics": "Carious | Hypoplastic | Pulpotomized",
+                "summary": "Stainless steel crown replaces the band."
+            },
+            {
+                "name": "Lingual Arch",
+                "badge": "Most Effective, Lower",
+                "hemodynamics": "Multiple Primary Molars",
+                "summary": "Prevents molar drift and lingual collapse of incisors."
+            },
+            {
+                "name": "Nance Holding Arch",
+                "badge": "Acrylic Button",
+                "hemodynamics": "0.036 inch Wire",
+                "summary": "Does not touch the anterior teeth."
+            },
+            {
+                "name": "Transpalatal Arch",
+                "badge": "One Side Intact",
+                "hemodynamics": "6 to 6",
+                "summary": "Best when several teeth are missing on one side only."
+            },
+            {
+                "name": "Distal Shoe",
+                "badge": "Intra-alveolar",
+                "hemodynamics": "Roche",
+                "summary": "Guides the unerupted first permanent molar."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -933,6 +1056,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Upper acrylic plate with an inclined plane behind the incisors and acrylic covering the incisal edges; mandible glides forward on closure.",
         "diagnosis": "Sved appliance - reinforcement of maxillary anchorage.",
         "viva_pearl": "Stretched mandibular retractors push the mandible against the plane, giving a distal force on the maxillary teeth (p226)."
+    },
+    {
+        "id": "spot_ch19_submerged",
+        "title": "Deciduous Second Molar Below the Occlusal Level",
+        "clue": "Lower deciduous second molar sits below its neighbours and does not shed; no periodontal ligament space on the radiograph.",
+        "diagnosis": "Ankylosed (submerged) deciduous molar.",
+        "viva_pearl": "It does not resorb and blocks or deflects the premolar; remove surgically at an appropriate time (p236-237)."
+    },
+    {
+        "id": "spot_ch19_band_loop",
+        "title": "Band on a Molar With a Wire Loop Crossing the Gap",
+        "clue": "Banded tooth distal to a single-tooth space with a thick soldered wire loop resting on the tooth mesial to it.",
+        "diagnosis": "Band and loop space maintainer.",
+        "viva_pearl": "Unilateral, posterior, single tooth lost; use a crown if the abutment is carious, hypoplastic or pulpotomized (p241)."
+    },
+    {
+        "id": "spot_ch19_nance",
+        "title": "Palatal Wire With an Acrylic Button",
+        "clue": "Wire from banded upper molars ending in an acrylic button on the anterior palate, clear of the incisors.",
+        "diagnosis": "Nance holding arch.",
+        "viva_pearl": "0.036 inch hard stainless steel wire; prevents mesial migration of the upper molars (p242)."
     },
 ]
 
@@ -1043,6 +1187,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Child", "Growth present; vascular cellular PDL; wide apical foramen", "Orthopaedic and myofunctional appliances; tolerates appliances"],
             ["Adult", "No growth; dense bone; narrow foramen; periodontal problems", "Tooth movement or surgery; esthetic appliances; better motivated"]
+        ]
+    },
+    {
+        "id": "comp_preventive_interceptive",
+        "title": "Preventive versus Interceptive Orthodontics (OAS p233, p245)",
+        "table": [
+            ["Preventive", "In anticipation; dentition and occlusion normal", "Eliminates factors that may lead to malocclusion"],
+            ["Interceptive", "Malocclusion has developed or is developing", "Stops it progressing into a more severe one"]
+        ]
+    },
+    {
+        "id": "comp_removable_fixed_sm",
+        "title": "Removable versus Fixed Space Maintainers (OAS p238-241)",
+        "table": [
+            ["Removable", "Easy to clean; restores function and vertical dimension", "Needs co-operation; may be lost or broken"],
+            ["Fixed", "Usable in unco-operative patients; jaw growth not hampered", "Decalcification under bands; expert skill needed"]
         ]
     },
 ]

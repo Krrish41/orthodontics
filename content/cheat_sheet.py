@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapter 19.
 """
 
 CHAPTERS = [
@@ -45,7 +45,9 @@ CHAPTERS = [
             "Bolton overall and anterior ratios? (Answer: 91.3% and 77.2% [p197].)",
             "Pont's divisors for premolar and molar width? (Answer: 80 and 64 [p196].)",
             "Optimum orthodontic force per Oppenheim and Schwarz? (Answer: 20-26 gm/sq. cm of root surface area [p204].)",
-            "Duration of the lag phase? (Answer: 2-3 weeks, up to 10 weeks [p206].)"
+            "Duration of the lag phase? (Answer: 2-3 weeks, up to 10 weeks [p206].)",
+            "When is maximum space lost after extraction of a deciduous tooth? (Answer: Within 6 months [p243].)",
+            "Which wire is used for palatal arch space maintainers? (Answer: 0.036 inch hard stainless steel [p242].)"
         ],
         "sections": [
             {
@@ -234,6 +236,26 @@ CHAPTERS = [
 | Late treatment | No growth; tooth movement and surgery; compromise; orthognathic cases after growth | p230 |
 | Adult tooth movement | Less vascular and cellular, narrow apical foramen (non-vitality, resorption, ankylosis), dense bone (slower) | p230-231 |
 | Adult patient | Dormant pathosis, perio problems (poor anchorage), less appliance tolerance, better motivation and appreciation | p231-232 |"""
+            },
+            {
+                "title": "13. Preventive Orthodontics (Chapter 19)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Preventive vs interceptive | Anticipation of a problem vs problem already manifested | p233 |
+| Procedures | 12 listed; largely the general dentist's responsibility | p233 |
+| Shedding time table | Not more than 3 months difference between quadrants | p236 |
+| Ankylosed deciduous tooth | No PDL, no resorption; remove surgically | p236-237 |
+| Milwaukee brace | Scoliosis; retards mandibular growth; soft positioner or functional appliance | p237 |
+| Locked first permanent molar | Slice distal of deciduous second molar | p237 |
+| Space maintainer classifications | Hitchcock; Raymond C. Thurow; Hinrichsen (Class I, Class II cantilever) | p238 |
+| Requirements | 8: full mesio-distal space, function, simple, strong, no stress, hygiene, growth, other functions | p238 |
+| Removable: contraindications | No co-operation, acrylic allergy, uncontrolled epilepsy | p239 |
+| Band and loop / crown and loop | Single posterior tooth / damaged abutment | p241 |
+| Lingual arch | Most effective in lower arch; multiple loss of primary molars | p241-242 |
+| Palatal arch | 0.036 inch hard stainless steel; Nance has acrylic button | p242 |
+| Distal shoe | Intra-alveolar appliance; Roche | p242 |
+| Esthetic anterior | Steffen, Miller and Johnson 1971 | p243 |
+| Planning numbers | Max loss within 6 months; eruption at 3/4 root; 4-5 months per 1 mm bone; loss before 7 years delays premolar | p243 |"""
             }
         ],
         "comparisons": [],

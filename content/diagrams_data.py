@@ -1048,6 +1048,120 @@ def _svg_ch18_age():
     return "".join(parts)
 
 
+def _side_molar(x, y, w=46, colour="#e2e8f0", fill="#13223e", dash=False):
+    """Side view of a molar: crown top at y, roots below."""
+    d = ' stroke-dasharray="4,3"' if dash else ''
+    return (f'<path d="M{x} {y + 6} Q{x + w * 0.25} {y - 4} {x + w * 0.5} {y + 5} Q{x + w * 0.75} {y - 4} {x + w} {y + 6} L{x + w - 3} {y + 32} '
+            f'L{x + w - 8} {y + 70} L{x + w * 0.56} {y + 40} L{x + w * 0.44} {y + 40} L{x + 8} {y + 70} L{x + 3} {y + 32} Z" fill="{fill}" stroke="{colour}" stroke-width="1.6"{d}/>')
+
+
+def _side_single(x, y, w=26, colour="#e2e8f0", fill="#13223e", dash=False):
+    """Side view of a single-rooted tooth: crown top at y, root below."""
+    d = ' stroke-dasharray="4,3"' if dash else ''
+    return (f'<path d="M{x} {y + 8} Q{x + w / 2} {y - 8} {x + w} {y + 8} L{x + w - 2} {y + 32} L{x + w / 2 + 3} {y + 74} L{x + w / 2 - 3} {y + 74} L{x + 2} {y + 32} Z" '
+            f'fill="{fill}" stroke="{colour}" stroke-width="1.6"{d}/>')
+
+
+def _svg_ch19_preventive():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">PREVENTIVE ORTHODONTICS: TIMING &amp; KEY PROCEDURES (OAS p233-237)</text>',
+             _panel(24, 48, 772, 120, "TIMING DECIDES THE NAME (p233)")]
+    parts.append('<line x1="60" y1="112" x2="760" y2="112" stroke="#94a3b8" stroke-width="2"/><line x1="410" y1="80" x2="410" y2="146" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5,3"/>')
+    parts.append('<text x="410" y="160" fill="#fbbf24" font-size="10" text-anchor="middle">Signs of malocclusion appear</text>')
+    parts.append(_lines(224, 100, ["PREVENTIVE: in anticipation"], colour="#6ee7b7", size=11, anchor="middle"))
+    parts.append(_lines(224, 134, ["Supernumerary removed before it displaces teeth"], size=10, anchor="middle"))
+    parts.append(_lines(596, 100, ["INTERCEPTIVE: already manifested"], colour="#fca5a5", size=11, anchor="middle"))
+    parts.append(_lines(596, 134, ["Supernumerary removed after displacement"], size=10, anchor="middle"))
+    parts.append(_panel(24, 182, 250, 250, "CARIES: ARCH LENGTH LOST"))
+    parts.append(_side_single(50, 250) + _side_molar(86, 250, 42) + _side_molar(136, 250, 46) + _side_molar(200, 250, 50))
+    parts.append('<path d="M116 250 Q136 262 126 286 Q112 274 116 250 Z" fill="#f87171"/><path d="M196 238 L166 238" stroke="#f59e0b" stroke-width="2.5"/><path d="M168 232 L156 238 L168 244 Z" fill="#f59e0b"/>')
+    parts.append(_lines(106, 340, ["D"], size=10, anchor="middle") + _lines(159, 340, ["E"], size=10, anchor="middle") + _lines(225, 340, ["6"], size=10, anchor="middle"))
+    parts.append(_lines(149, 372, ["Proximal caries of D: E moves mesially", "Restore at once; bitewings to detect"], size=10, anchor="middle"))
+    parts.append(_panel(286, 182, 250, 250, "SUBMERGED ANKYLOSED E"))
+    parts.append(_side_molar(306, 240, 44) + _side_molar(362, 262, 46, colour="#f87171") + _side_molar(420, 240, 50))
+    parts.append(_side_single(372, 340, 26, dash=True))
+    parts.append('<line x1="300" y1="240" x2="480" y2="240" stroke="#475569" stroke-dasharray="4,3"/>')
+    parts.append(_lines(494, 266, ["Infra-", "occlusion"], size=9, step=12, anchor="middle"))
+    parts.append(_lines(440, 366, ["Premolar", "blocked"], size=9.5, step=13))
+    parts.append('<text x="411" y="424" fill="#cbd5e1" font-size="9.8" text-anchor="middle">No PDL, no resorption: remove surgically</text>')
+    parts.append(_panel(548, 182, 248, 250, "LOCKED FIRST PERMANENT MOLAR"))
+    parts.append(_side_molar(590, 240, 50) + f'<g transform="rotate(-14 690 300)">{_side_molar(652, 268, 54, dash=True)}</g>')
+    parts.append('<line x1="634" y1="226" x2="634" y2="290" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5,3"/><text x="634" y="220" fill="#fbbf24" font-size="10" text-anchor="middle">Slice distal of E</text>')
+    parts.append(_lines(672, 372, ["Prominent distal bulge of E blocks 6;", "slicing guides its eruption"], size=10, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch19_space_loss():
+    parts = [_SVG_OPEN.format(w=820, h=450), '<rect width="820" height="450" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">EARLY LOSS OF DECIDUOUS SECOND MOLAR &amp; HINRICHSEN CLASSIFICATION (OAS p237-238)</text>',
+             _panel(24, 48, 340, 186, "BEFORE LOSS OF E"), _panel(24, 246, 340, 186, "AFTER: 6 DRIFTS MESIALLY")]
+    parts.append(_side_single(56, 90) + _side_molar(96, 90, 44) + _side_molar(150, 90, 50) + _side_molar(212, 90, 56) + _side_single(162, 152, 26, dash=True))
+    parts.append(_lines(118, 84, ["D"], size=9.5, anchor="middle") + _lines(175, 84, ["E"], size=9.5, anchor="middle") + _lines(240, 84, ["6"], size=9.5, anchor="middle") + _lines(290, 200, ["5 unerupted"], size=9.5, anchor="middle"))
+    parts.append(_side_single(56, 288) + _side_molar(96, 288, 44) + f'<g transform="rotate(-12 190 320)">{_side_molar(160, 288, 56, colour="#f87171")}</g>' + _side_single(146, 350, 26, dash=True))
+    parts.append('<path d="M266 300 L236 300" stroke="#f59e0b" stroke-width="3"/><path d="M238 293 L225 300 L238 307 Z" fill="#f59e0b"/>')
+    parts.append(_lines(282, 366, ["5 impacted or", "deflected"], size=9.8, step=14, anchor="middle"))
+    parts.append(_panel(380, 48, 416, 384, "HINRICHSEN (Table 1)"))
+
+    def box(x, y, w, t, col="#8b5cf6"):
+        return (f'<rect x="{x}" y="{y}" width="{w}" height="28" rx="5" fill="#13223e" stroke="{col}" stroke-width="1.4"/>'
+                f'<text x="{x + w / 2}" y="{y + 18}" fill="#f8fafc" font-size="10" text-anchor="middle">{t}</text>')
+    parts.append('<path d="M588 116 L588 126 M490 126 L700 126 M490 126 L490 138 M700 126 L700 138 M490 166 L490 178 M446 178 L570 178 M446 178 L446 190 M570 178 L570 190 '
+                 'M446 218 L446 230 M416 230 L476 230 M416 230 L416 242 M570 218 L570 242 M700 166 L700 190" fill="none" stroke="#64748b" stroke-width="1.4"/>')
+    parts.append('<path d="M476 230 L476 306" fill="none" stroke="#64748b" stroke-width="1.4"/>')
+    parts.append(box(498, 88, 180, "Space maintainers") + box(440, 138, 100, "1. Fixed") + box(640, 138, 120, "2. Removable"))
+    parts.append(box(396, 190, 100, "Class I", "#34d399") + box(512, 190, 116, "Class II cantilever", "#f59e0b") + box(636, 190, 144, "Acrylic partial dentures", "#38bdf8"))
+    parts.append(box(390, 242, 76, "Non-funct.") + box(512, 242, 116, "Distal shoe, band+loop", "#f59e0b") + box(432, 306, 88, "Functional"))
+    parts.append(_lines(396, 288, ["Bar, loop"], size=9.8) + _lines(432, 352, ["Pontic, lingual arch"], size=9.8))
+    parts.append(_lines(588, 390, ["Loss of anteriors: little change. Loss of D: anteriors shift laterally.", "Loss of E: first permanent molar moves mesially."], size=9.8, step=16, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _mini_arch(cx, top, upper, extra, label, sub):
+    """Small occlusal view with wire drawing supplied by the caller."""
+    cy = top + 128 if upper else top + 22
+    out = []
+    for side, k, x, y in _arch_teeth(cx, cy, 82, 118, upper):
+        if k in (3, 4):
+            continue
+        r = 7 if k < 3 else 11
+        col = "#f59e0b" if k == 5 else "#e2e8f0"
+        if k == 6:
+            continue
+        out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#13223e" stroke="{col}" stroke-width="1.6"/>')
+    out.append(extra)
+    out.append(_lines(cx, top + 168, [label], colour="#f8fafc", size=11, anchor="middle"))
+    out.append(_lines(cx, top + 184, [sub], size=9.6, anchor="middle"))
+    return "".join(out)
+
+
+def _svg_ch19_fixed():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">FIXED SPACE MAINTAINERS (OAS p241-243)</text>',
+             _panel(24, 48, 250, 214, ""), _panel(286, 48, 250, 214, ""), _panel(548, 48, 248, 214, "")]
+    # lingual arch (lower), Nance and TPA (upper); banded molars amber
+    lx, ly = _tooth_xy(149, 80, 82, 118, -1, 5, upper=False)
+    rx, ry = _tooth_xy(149, 80, 82, 118, 1, 5, upper=False)
+    parts.append(_mini_arch(149, 58, False, f'<path d="M{lx + 10} {ly} Q98 186 149 186 Q200 186 {rx - 10} {ry}" fill="none" stroke="#38bdf8" stroke-width="2.4"/>', "Lingual arch", "Wire on lingual of 4 lower incisors"))
+    lx, ly = _tooth_xy(411, 186, 82, 118, -1, 5)
+    rx, ry = _tooth_xy(411, 186, 82, 118, 1, 5)
+    parts.append(_mini_arch(411, 58, True, f'<path d="M{lx + 10} {ly} Q366 112 394 102 M{rx - 10} {ry} Q456 112 428 102" fill="none" stroke="#38bdf8" stroke-width="2.4"/><ellipse cx="411" cy="102" rx="22" ry="10" fill="#f472b6" opacity="0.8"/>', "Nance holding arch", "Acrylic button on anterior palate"))
+    lx, ly = _tooth_xy(672, 186, 82, 118, -1, 5)
+    rx, ry = _tooth_xy(672, 186, 82, 118, 1, 5)
+    parts.append(_mini_arch(672, 58, True, f'<path d="M{lx + 10} {ly} L660 {ly} Q660 {ly + 18} 672 {ly + 18} Q684 {ly + 18} 684 {ly} L{rx - 10} {ry}" fill="none" stroke="#38bdf8" stroke-width="2.4"/>', "Transpalatal arch", "Joins first permanent molars"))
+    parts.append(_panel(24, 274, 250, 190, "BAND AND LOOP") + _panel(286, 274, 250, 190, "DISTAL SHOE") + _panel(548, 274, 248, 190, "BAND AND BAR"))
+    parts.append(_side_single(64, 316) + _side_molar(168, 316, 52) + '<rect x="167" y="328" width="54" height="16" fill="#f59e0b" opacity="0.75"/><path d="M168 332 L96 330 Q88 336 96 342 L168 341" fill="none" stroke="#38bdf8" stroke-width="2.4"/>')
+    parts.append(_lines(149, 424, ["Band on tooth distal to space;", "loop touches tooth mesial to it"], size=9.8, step=15, anchor="middle"))
+    parts.append(_side_molar(318, 316, 46) + '<rect x="317" y="318" width="48" height="30" rx="4" fill="#f59e0b" opacity="0.75"/><path d="M365 332 L428 332 L428 372" fill="none" stroke="#38bdf8" stroke-width="3"/>' + _side_molar(434, 348, 52, dash=True))
+    parts.append('<line x1="300" y1="350" x2="524" y2="350" stroke="#f472b6" stroke-dasharray="3,3"/><text x="516" y="344" fill="#f9a8d4" font-size="9" text-anchor="end">Gingiva</text>')
+    parts.append(_lines(411, 436, ["Intra-alveolar: guides the", "unerupted first permanent molar"], size=9.8, step=15, anchor="middle"))
+    parts.append(_side_single(588, 316, 30) + _side_molar(712, 316, 52) + '<rect x="587" y="328" width="32" height="16" fill="#f59e0b" opacity="0.75"/><rect x="711" y="328" width="54" height="16" fill="#f59e0b" opacity="0.75"/><rect x="619" y="332" width="92" height="7" fill="#38bdf8"/>')
+    parts.append(_lines(672, 424, ["Both abutments banded, joined by", "a bar; with crowns: crown and bar"], size=9.8, step=15, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1108,6 +1222,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch17_types()
     if "biomech_ch18_age_factor" in ch_id:
         return _svg_ch18_age()
+    if "prev_ch19_preventive_procedures" in ch_id:
+        return _svg_ch19_preventive()
+    if "prev_ch19_space_maintainers_classification_removable" in ch_id:
+        return _svg_ch19_space_loss()
+    if "prev_ch19_fixed_space_maintainers_planning" in ch_id:
+        return _svg_ch19_fixed()
     return ""
 
 
@@ -1228,6 +1348,18 @@ LAYMAN_ANALOGIES = {
         "title": "Shaping a Sapling Versus Moving a Grown Tree",
         "analogy": "A sapling can be guided with a stake while it grows - its growth does much of the work, and its soft wood bends easily. A grown tree can only have its branches moved, slowly, or be cut and re-set (surgery). Some childhood bends straighten by themselves, and an old tree with weak roots moves easily but holds nothing else in place."
     },
+    "prev_ch19_preventive_procedures": {
+        "title": "Servicing the Car Before It Breaks Down",
+        "analogy": "Preventive orthodontics is routine servicing: clean the teeth, repair the small holes, take out the spare part that does not belong, and check that every quadrant is running to the same timetable. Interceptive orthodontics is pulling over when the warning light has already come on. The garage and the tools are often the same; only the timing differs."
+    },
+    "prev_ch19_space_maintainers_classification_removable": {
+        "title": "A Coat on the Cinema Seat",
+        "analogy": "A deciduous molar keeps the seat for its premolar. If it leaves early and nobody puts a coat on the seat, the big neighbour behind - the first permanent molar - slides across, and the premolar arrives to find no place. A space maintainer is that coat; a removable one can be lifted off and cleaned, but it only works if the child keeps it there."
+    },
+    "prev_ch19_fixed_space_maintainers_planning": {
+        "title": "Props Holding a Gap in a Wall",
+        "analogy": "Each fixed maintainer is a prop suited to the gap: one missing brick needs a small strut (band and loop), several missing bricks need a beam running round the whole wall (lingual arch), and a gap at the very end, with the next block still buried, needs a guide pushed into the ground (distal shoe). Put the prop in quickly, because most of the gap closes in the first six months."
+    }
 }
 
 FLASHCARDS = {
@@ -1432,5 +1564,26 @@ FLASHCARDS = {
         {"q": "Benefits of early treatment?", "a": "Growth modification, prevention and interception, natural growth forces, less psychological distress (p230)."},
         {"q": "Adult apical foramen risk?", "a": "Narrow: non-vitality, root resorption, ankylosis (p231)."},
         {"q": "Periodontally involved teeth?", "a": "Move more readily, offer poor anchorage (p231)."}
+    ],
+    "prev_ch19_preventive_procedures": [
+        {"q": "Preventive versus interceptive?", "a": "In anticipation of a problem versus after it has manifested (p233)."},
+        {"q": "Permissible quadrant difference in shedding?", "a": "Not more than 3 months (p236)."},
+        {"q": "Management of ankylosed deciduous teeth?", "a": "Surgical removal at an appropriate time (p237)."},
+        {"q": "Milwaukee brace?", "a": "Corrects scoliosis; retards mandibular growth; protect with functional appliances or soft positioners (p237)."},
+        {"q": "Deeply locked first permanent molar?", "a": "Slice the distal surface of the second deciduous molar (p237)."}
+    ],
+    "prev_ch19_space_maintainers_classification_removable": [
+        {"q": "Space maintainer?", "a": "A device used to maintain the space created by the loss of a deciduous tooth (p238)."},
+        {"q": "Three authors of space maintainer classifications?", "a": "Hitchcock, Raymond C. Thurow, Hinrichsen (p238)."},
+        {"q": "Hinrichsen Class II?", "a": "Cantilever type: distal shoe, band and loop (p238)."},
+        {"q": "Contraindications of removable maintainers?", "a": "Poor co-operation, acrylic allergy, uncontrolled epilepsy (p239)."},
+        {"q": "Early loss of deciduous second molar?", "a": "Mesial migration of 6; second premolar impacted or deflected (p238)."}
+    ],
+    "prev_ch19_fixed_space_maintainers_planning": [
+        {"q": "Band and loop indication?", "a": "Unilateral, posterior, single tooth lost (p241)."},
+        {"q": "Most effective lower arch maintainer?", "a": "Lingual arch (p241)."},
+        {"q": "Palatal arch wire?", "a": "0.036 inch hard stainless steel (p242)."},
+        {"q": "Maximum space loss?", "a": "Within 6 months of extraction (p243)."},
+        {"q": "Root formed at eruption, and bone rate?", "a": "3/4th of root; premolars 4-5 months per 1 mm of bone (p243)."}
     ],
 }
