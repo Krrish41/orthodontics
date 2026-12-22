@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-26.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-29.
 """
 
 CHAPTERS = [
@@ -415,6 +415,21 @@ CHAPTERS = [
 | Face mask | Hickham 1972; Delaire; 450 gms per side; 15-20 degrees downward; 12-14 hrs | p389-390 |
 | Face mask types | Hickham 15:85; Delaire frame; Tubinger two rods; Petit one rod | p392-393 |
 | Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |"""
+            },
+            {
+                "title": "23. Treatment Planning (Chapter 29)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Goals | Esthetics, function, stability | p395 |
+| Problem list | Decreasing order of priority | p396 |
+| Class II div 1 incisors | Class I base: retrocline; mild: retrocline or bodily; severe: growth modification or surgery | p396-398 |
+| Class II div 2 incisors | Palatal root torque; severe: procline to a div 1 pattern first | p398 |
+| Class III incisors | Pseudo: procline upper; severe: procline upper, retrocline lower | p398 |
+| Crowding / proclination | 1 mm per mm / 2 mm per mm | p398 |
+| Anchorage loss | Almost 40% of extraction space | p399 |
+| Upper-only / lower-only extraction | Class II molar / Class III molar; canine Class I in both | p399 |
+| Anchorage demand | Number, type of teeth, type of movement, duration | p399-401 |
+| Relapse factors | Stretched periodontal ligament, unstable occlusion, continued growth | p402 |"""
             }
         ],
         "comparisons": [],

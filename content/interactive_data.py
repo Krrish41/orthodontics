@@ -2177,6 +2177,70 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "corr_ch29_goals_incisor_relationship": {
+        "title": "Final Interincisal Relation Explorer (OAS p396-398)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Maintain",
+                "hemodynamics": "Relation Satisfactory",
+                "summary": "Make provision in the plan to preserve the existing relation."
+            },
+            {
+                "name": "Class II Division 1",
+                "badge": "By Skeletal Severity",
+                "hemodynamics": "Retrocline | Bodily | Growth or Surgery",
+                "summary": "Class I base: retroclination. Mild Class II: retroclination or bodily lingual movement, often with extraction. Severe: growth modification or surgery."
+            },
+            {
+                "name": "Class II Division 2",
+                "badge": "Torque or Procline",
+                "hemodynamics": "Palatal Root Torque",
+                "summary": "Class I or mild Class II base: palatal root torque. Severe: procline to a division 1 pattern, then growth modification or surgery."
+            },
+            {
+                "name": "Class III",
+                "badge": "Postural or Severe",
+                "hemodynamics": "Procline Upper | Retrocline Lower",
+                "summary": "Postural: procline the upper incisors. Severe: also retrocline the lower incisors. Very severe: surgery may be considered."
+            }
+        ]
+    },
+    "corr_ch29_space_extraction_anchorage_retention": {
+        "title": "Extraction Planning Explorer (OAS p399-401)",
+        "types": [
+            {
+                "name": "Class I: Both Arches",
+                "badge": "Molar Class I",
+                "hemodynamics": "Canine Class I",
+                "summary": "Extraction in both arches maintains the buccal occlusal relationship."
+            },
+            {
+                "name": "Class II: Upper Only",
+                "badge": "Molar Class II",
+                "hemodynamics": "Canine Class I",
+                "summary": "Reduces upper proclination and discourages forward development of the upper arch."
+            },
+            {
+                "name": "Class II: Both Arches",
+                "badge": "Molar Class I",
+                "hemodynamics": "Canine Class I",
+                "summary": "Used with lower crowding or when molars are not in full Class II occlusion."
+            },
+            {
+                "name": "Class III: Lower Only",
+                "badge": "Molar Class III",
+                "hemodynamics": "Canine Class I",
+                "summary": "Upper extraction is avoided because it may retard forward development of the maxilla."
+            },
+            {
+                "name": "Class III: Both Arches",
+                "badge": "Molar Class I",
+                "hemodynamics": "Canine Class I",
+                "summary": "Alternative plan with a Class I molar and canine relation at the end."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2473,6 +2537,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "No attachment to the teeth; strap runs up and back.",
         "diagnosis": "Occipital pull chin cup.",
         "viva_pearl": "150-300 grams, raised to 450-700 grams per side (p393-394)."
+    },
+    {
+        "id": "spot_ch29_root_torque",
+        "title": "Upper Incisor Uprighted by Moving the Root Palatally",
+        "clue": "A retroclined upper incisor in Class II division 2 on a mild skeletal base; the root apex moves palatally.",
+        "diagnosis": "Palatal root torque.",
+        "viva_pearl": "In a severe Class II base the incisors are first proclined to a division 1 pattern (p398)."
+    },
+    {
+        "id": "spot_ch29_class2_molar_finish",
+        "title": "Finished Case: Class II Molar, Class I Canine",
+        "clue": "Upper premolar missing on each side, lower arch complete.",
+        "diagnosis": "Class II treated with upper-only extraction.",
+        "viva_pearl": "Lower-only extraction in Class III gives a Class III molar and Class I canine (p399)."
     },
 ]
 
@@ -2817,6 +2895,38 @@ COMPARISON_PAIRS = [
         "table": [
             ["Occipital pull", "Occipital region", "Class III, mild to moderate prognathism"],
             ["Vertical pull", "Parietal region", "Steep mandibular plane, long anterior face"]
+        ]
+    },
+    {
+        "id": "comp_div1_div2_incisor_plan",
+        "title": "Class II Division 1 versus Division 2 Incisor Plan (OAS p396-398)",
+        "table": [
+            [
+                "Division 1",
+                "Retroclination or bodily lingual movement",
+                "Severe: growth modification or surgery"
+            ],
+            [
+                "Division 2",
+                "Palatal root torque",
+                "Severe: procline to division 1 pattern first"
+            ]
+        ]
+    },
+    {
+        "id": "comp_upper_lower_only_extraction",
+        "title": "Upper-only versus Lower-only Extraction (OAS p399)",
+        "table": [
+            [
+                "Upper only",
+                "Class II cases",
+                "Molar Class II, canine Class I"
+            ],
+            [
+                "Lower only",
+                "Class III cases",
+                "Molar Class III, canine Class I"
+            ]
         ]
     },
 ]

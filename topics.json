@@ -1197,18 +1197,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 25,
-    "readingTime": "25 min read",
+    "id": "treatment-planning-goals-objectives-growth-etiology-and-the-final-interincisal-relationship",
+    "title": "Treatment Planning: Goals, Objectives, Growth, Etiology and the Final Interincisal Relationship",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 64,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/treatment-planning-goals-objectives-growth-etiology-and-the-final-interincisal-relationship",
+    "order": 64,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "treatment-planning-goals-objectives-growth-etiology-and-the-final-interincisal-relationship"
+    ]
+  },
+  {
+    "id": "planning-space-extractions-anchorage-appliance-selection-and-retention",
+    "title": "Planning Space, Extractions, Anchorage, Appliance Selection and Retention",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 65,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/planning-space-extractions-anchorage-appliance-selection-and-retention",
+    "order": 65,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "planning-space-extractions-anchorage-appliance-selection-and-retention"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 26,
+    "readingTime": "26 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 66,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 64,
+    "order": 66,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

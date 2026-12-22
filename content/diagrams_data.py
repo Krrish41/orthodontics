@@ -2208,6 +2208,73 @@ def _svg_ch28_chincup():
     return "".join(parts)
 
 
+def _card(x, y, w, h, title, rows, size=10.2, step=16, stroke="#8b5cf6", colour="#c4b5fd"):
+    """Titled box with centred text rows."""
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="#13223e" stroke="{stroke}" stroke-width="1.3"/>'
+            f'<text x="{x + w / 2}" y="{y + 20}" fill="{colour}" font-size="11.5" font-weight="700" text-anchor="middle">{title}</text>'
+            + _lines(x + w / 2, y + 39, rows, size=size, step=step, anchor="middle"))
+
+
+def _incisor_pair(x, y, up=(0, 0), up_plan=None, low=(0, 0), low_plan=None, s=0.8):
+    """Upper and lower incisor in side view facing right. Each position is (angle, dx); a plan is drawn dashed green."""
+    out = [f'<g transform="translate({x},{y}) scale({s})">']
+    for sign, now, plan, dx0 in ((1, up, up_plan, 8), (-1, low, low_plan, -8)):
+        g = f'<g transform="translate({dx0},{-52 if sign == 1 else 52}) scale(1,{sign})">'
+        out.append(g + _side_incisor(now[1], 0, now[0]))
+        if plan:
+            out.append(_side_incisor(plan[1], 0, plan[0], dash=True, colour="#34d399", py=plan[2] if len(plan) > 2 else 0))
+        out.append('</g>')
+    out.append('</g>')
+    return "".join(out)
+
+
+def _svg_ch29_incisors():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "PLANNING THE FINAL INTERINCISAL RELATION (OAS p396-398)")]
+    cells = [("A. Class I", dict(up=(-12, 0), low=(-12, 0)), ["Maintain the relation"]),
+             ("B. Class II div 1", dict(up=(-32, 18), up_plan=(-10, 2), low=(-12, 0)), ["Class I base:", "retrocline upper"]),
+             ("C. Class II div 1, mild", dict(up=(-28, 26), up_plan=(-12, 0), low=(-12, 0)), ["Retrocline and move", "bodily, fixed appliance"]),
+             ("D. Class II div 1, severe", dict(up=(-20, 14), low=(-12, -20), low_plan=(-12, 6)), ["Growth modification", "or surgery"]),
+             ("E. Class II div 2, mild", dict(up=(14, 2), up_plan=(-10, 0, 40), low=(-8, 0)), ["Palatal root torque", "of upper incisors"]),
+             ("F. Class II div 2, severe", dict(up=(14, -4), up_plan=(-18, 12), low=(-8, -18), low_plan=(-8, 6)), ["Procline upper, then growth", "modification or surgery"]),
+             ("G. Pseudo Class III", dict(up=(-6, -10), up_plan=(-26, 10), low=(-12, 6)), ["Procline upper incisors"]),
+             ("H. Class III, severe", dict(up=(-8, -8), up_plan=(-26, 12), low=(-20, 14), low_plan=(-2, 0)), ["Procline upper,", "retrocline lower"])]
+    for i, (t, kw, rows) in enumerate(cells):
+        x, y = 24 + (i % 4) * 196, 48 + (i // 4) * 218
+        parts.append(_panel(x, y, 184, 206, t))
+        parts.append(_incisor_pair(x + 92, y + 98, s=0.62, **kw))
+        parts.append(_lines(x + 92, y + 180, rows, anchor="middle", step=15, size=10.2))
+    parts.append(_lines(410, 498, ["White = present position. Dashed green = planned position. Labial side is to the right"], anchor="middle", size=10.8))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch29_extraction():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "SPACE, EXTRACTION AND ANCHORAGE PLANNING (OAS p398-402)")]
+    names = ["6", "5", "4", "3", "2", "1"]
+    ws = [26, 18, 18, 18, 16, 18]
+    cases = [("Class I", 1, 1, "Class I", 0), ("Class II", 1, 0, "Class II", -13), ("Class II", 1, 1, "Class I", -10), ("Class III", 0, 1, "Class III", 13), ("Class III", 1, 1, "Class I", 10)]
+    for i, (c, up, lo, mol, dx) in enumerate(cases):
+        x = 24 + i * 156
+        parts.append(_panel(x, 48, 148, 212, c))
+        for row, ext, y, off in ((0, up, 92, 0), (1, lo, 128, dx)):
+            cx = x + 17 + off
+            for n, w in zip(names, ws):
+                gone = ext and n == "4"
+                col = "#fb7185" if gone else "#e2e8f0"
+                parts.append(f'<rect x="{cx + 1}" y="{y}" width="{w - 2}" height="28" rx="5" fill="{"none" if gone else "#0f1b38"}" stroke="{col}" stroke-width="1.3"{" stroke-dasharray=" + chr(34) + "3,3" + chr(34) if gone else ""}/><text x="{cx + w / 2}" y="{y + 18}" fill="{col}" font-size="10" text-anchor="middle">{"x" if gone else n}</text>')
+                cx += w
+        parts.append(_lines(x + 74, 182, ["Extract: " + ("both arches" if up and lo else "upper only" if up else "lower only"), "Final molar: " + mol, "Final canine: Class I"], anchor="middle", step=20, size=10.8))
+        parts.append(f'<text x="{x + 74}" y="248" fill="#6ee7b7" font-size="10" text-anchor="middle">{["Keeps buccal occlusion", "Most Class II cases", "Lower crowding", "Spares the maxilla", "Alternative"][i]}</text>')
+    parts.append(_card(24, 276, 378, 122, "SPACE LEDGER", ["Crowding: 1 mm for every mm", "Proclination: 2 mm for every 1 mm of reduction", "Rotated anteriors and levelling the curve of Spee need space", "Molar correction", "Anchorage loss: almost 40% of extraction space"]))
+    parts.append(_card(418, 276, 378, 122, "ANCHORAGE DEMAND RISES WITH", ["More teeth being moved", "Multi-rooted posterior teeth", "Bodily movement (tipping is less demanding)", "Long treatment duration", "Grades: maximum, moderate, minimum"]))
+    parts.append(_card(24, 412, 378, 88, "APPLIANCE", ["Growing skeletal case: growth modulating appliance", "Simple tipping: removable", "Bodily, root, rotation, axial movement: fixed"]))
+    parts.append(_card(418, 412, 378, 88, "RELAPSE FACTORS", ["Stretched periodontal ligament (gingival fibres)", "Unstable occlusion", "Continuation of the growth pattern"]))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2336,6 +2403,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch28_facemask()
     if "appl_ch28_chin_cup" in ch_id:
         return _svg_ch28_chincup()
+    if "corr_ch29_goals_incisor_relationship" in ch_id:
+        return _svg_ch29_incisors()
+    if "corr_ch29_space_extraction_anchorage_retention" in ch_id:
+        return _svg_ch29_extraction()
     return ""
 
 
@@ -2591,6 +2662,14 @@ LAYMAN_ANALOGIES = {
     "appl_ch28_chin_cup": {
         "title": "Hand on a Growing Branch",
         "analogy": "A chin cup is a steady hand that holds back a branch while it is still growing. Held from behind it slows forward growth; held from above it controls a face that is growing too long. It works only while there is growth and only if held for enough hours."
+    },
+    "corr_ch29_goals_incisor_relationship": {
+        "title": "Planning a Journey",
+        "analogy": "A treatment plan is a route map: first fix the destination (esthetics, function, stability), list the obstacles by importance, check the vehicle (is there growth left?), and remove the cause of the breakdown. Then re-check the map along the way."
+    },
+    "corr_ch29_space_extraction_anchorage_retention": {
+        "title": "Balancing a Budget",
+        "analogy": "Space is money. Add up every expense (crowding, rotations, curve of Spee, retraction, molar correction), allow for leakage (anchorage loss of almost 40%), and only then decide where the income comes from: stripping, expansion, distalization or extraction."
     }
 }
 
@@ -3034,5 +3113,19 @@ FLASHCARDS = {
         {"q": "Vertical pull indication?", "a": "Steep mandibular plane angle, excessive anterior facial height (p394)."},
         {"q": "Force at delivery?", "a": "150-300 grams per side (p394)."},
         {"q": "Final force?", "a": "450-700 grams per side (p394)."}
+    ],
+    "corr_ch29_goals_incisor_relationship": [
+        {"q": "Define treatment plan.", "a": "An outline of all the measures that can be best instituted for a patient so as to offer maximum, long term benefits (p395)."},
+        {"q": "Three goals?", "a": "Esthetics, function, stability (p395)."},
+        {"q": "Incisor plan in mild Class II division 2?", "a": "Palatal root torque (p398)."},
+        {"q": "Pseudo Class III: incisor plan?", "a": "Procline the maxillary incisors (p398)."},
+        {"q": "Adult treatment options?", "a": "Tooth movement and surgery (p396)."}
+    ],
+    "corr_ch29_space_extraction_anchorage_retention": [
+        {"q": "Space for 1 mm of retraction?", "a": "2 mm (p398)."},
+        {"q": "Anchorage loss in extraction cases?", "a": "Almost 40% of the space (p399)."},
+        {"q": "Upper-only extraction: final relation?", "a": "Class II molar, Class I canine (p399)."},
+        {"q": "Lower-only extraction: final relation?", "a": "Class III molar, Class I canine (p399)."},
+        {"q": "Three relapse factors?", "a": "Stretched periodontal ligament, unstable occlusion, continued growth pattern (p402)."}
     ],
 }
