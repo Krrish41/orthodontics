@@ -190,18 +190,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
+    "id": "cephalometrics-history-types-of-cephalograms-applications-cephalostat-and-errors",
+    "title": "Cephalometrics: History, Types of Cephalograms, Applications, Cephalostat and Errors",
+    "category": "Diagnosis",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 11,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/cephalometrics-history-types-of-cephalograms-applications-cephalostat-and-errors",
+    "order": 11,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "cephalometrics-history-types-of-cephalograms-applications-cephalostat-and-errors"
+    ]
+  },
+  {
+    "id": "cephalometric-landmarks-lines-and-planes",
+    "title": "Cephalometric Landmarks, Lines and Planes",
+    "category": "Diagnosis",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 12,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/cephalometric-landmarks-lines-and-planes",
+    "order": 12,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "cephalometric-landmarks-lines-and-planes"
+    ]
+  },
+  {
+    "id": "downs-analysis",
+    "title": "Downs Analysis",
+    "category": "Diagnosis",
     "readMinutes": 5,
     "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
-    "chapter": 11,
+    "chapter": 13,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/downs-analysis",
+    "order": 13,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "downs-analysis"
+    ]
+  },
+  {
+    "id": "steiner-analysis-tweed-analysis-and-the-wits-appraisal",
+    "title": "Steiner Analysis, Tweed Analysis and the Wits Appraisal",
+    "category": "Diagnosis",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 14,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/steiner-analysis-tweed-analysis-and-the-wits-appraisal",
+    "order": 14,
+    "tags": [
+      "Diagnosis",
+      "ortho",
+      "steiner-analysis-tweed-analysis-and-the-wits-appraisal"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 15,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 11,
+    "order": 15,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

@@ -292,6 +292,122 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "dx_ch12_cephalometrics_intro_errors": {
+        "title": "Cephalometrics Basics Explorer (OAS p161-163, p177)",
+        "types": [
+            {
+                "name": "History",
+                "badge": "1895 | 1922 | 1931",
+                "hemodynamics": "Roentgen | Paccini | Broadbent and Hofrath",
+                "summary": "Craniometry on skulls of dead persons came first; Paccini placed subjects 2 m from the tube; the cephalostat came in 1931."
+            },
+            {
+                "name": "Cephalostat",
+                "badge": "5 Feet (152.4 cm)",
+                "hemodynamics": "Ear Rods | Orbital Pointer | Forehead Clamp",
+                "summary": "Ear rods stop horizontal movement, the orbital pointer on the lower border of the left orbit gives vertical stability, the forehead clamp supports the upper face."
+            },
+            {
+                "name": "Projection Errors",
+                "badge": "Magnification and Distortion",
+                "hemodynamics": "Long Focus-Object | Midpoint of Dual Images",
+                "summary": "Beams not parallel to all points magnify; bilateral structures give dual images; head rotation distorts - standardize orientation."
+            },
+            {
+                "name": "Identification Errors",
+                "badge": "Image, Definition, Bias",
+                "hemodynamics": "Grids | Same Tracer | Double Blind",
+                "summary": "Fast films, motion blur, scatter fog and poor contrast; poorly defined points like porion; operator variation and expectation bias."
+            }
+        ]
+    },
+    "dx_ch12_landmarks_planes": {
+        "title": "Landmarks and Planes Explorer (OAS p163-167)",
+        "types": [
+            {
+                "name": "Cranial Base Points",
+                "badge": "S, N, Ba, Bo, Ar",
+                "hemodynamics": "SN = Anterior Cranial Base",
+                "summary": "Sella is a constructed midpoint of the pituitary fossa; nasion is on the fronto-nasal suture; basion at the anterior margin of the foramen magnum."
+            },
+            {
+                "name": "Maxillary Points",
+                "badge": "A, ANS, PNS, Ptm",
+                "hemodynamics": "Subspinale | Palatal Plane",
+                "summary": "Point A is deepest between ANS and the upper alveolar crest; PNS marks the distal limit of the maxilla; prosthion is supradentale."
+            },
+            {
+                "name": "Mandibular Points",
+                "badge": "B, Pog, Gn, Me, Go",
+                "hemodynamics": "Supramentale | Constructed Go and Gn",
+                "summary": "Gnathion is the most antero-inferior symphysis point, constructed from the Me-Pog line; gonion joins the ramal and mandibular planes."
+            },
+            {
+                "name": "Planes",
+                "badge": "Horizontal and Vertical",
+                "hemodynamics": "SN | FH | Palatal | Occlusal | Mandibular | N-Pog | E",
+                "summary": "Mandibular plane: tangent (Tweed), Go-Gn (Steiner), Go-Me (Downs); E plane joins soft tissue nose and chin."
+            }
+        ]
+    },
+    "dx_ch12_downs_analysis": {
+        "title": "Downs Analysis Explorer (OAS p169-172)",
+        "types": [
+            {
+                "name": "Facial Angle",
+                "badge": "87.8 (82-95)",
+                "hemodynamics": "N-Pog to FH",
+                "summary": "Increases in skeletal Class III with prominent chin, decreases in skeletal Class II."
+            },
+            {
+                "name": "Convexity and A-B",
+                "badge": "0 and -4.6",
+                "hemodynamics": "N-A-Pog | A-B to N-Pog",
+                "summary": "Positive convexity = prominent maxillary base; A-B usually negative, may be positive in Class II."
+            },
+            {
+                "name": "Mandibular Plane and Y Axis",
+                "badge": "21.9 and 59 / 59.4",
+                "hemodynamics": "MP to FH | S-Gn to FH",
+                "summary": "Increased MP angle = vertical grower; Y axis above normal = vertical growth, below = horizontal growth."
+            },
+            {
+                "name": "Dental Parameters",
+                "badge": "9.3 | 135.4 | 14.5 | 1.4 | 2.7 mm",
+                "hemodynamics": "Cant | Inter-incisal | L1-OP | L1-MP | U1-APog",
+                "summary": "Inter-incisal angle falls in bimaxillary protrusion and Class II div 1, rises in Class II div 2."
+            }
+        ]
+    },
+    "dx_ch12_steiner_tweed_wits": {
+        "title": "Steiner, Tweed and Wits Explorer (OAS p171-178)",
+        "types": [
+            {
+                "name": "Steiner Skeletal",
+                "badge": "SNA 82 | SNB 80 | ANB 2",
+                "hemodynamics": "SN-GoGn 32 | Occlusal 14.5",
+                "summary": "Large SNA = prognathic maxilla (Class II); large SNB = prognathic mandible (Class III); large ANB = Class II tendency."
+            },
+            {
+                "name": "Steiner Dental and S Line",
+                "badge": "22/4 | 25/4 | 131",
+                "hemodynamics": "U1-NA | L1-NB | S Line",
+                "summary": "Lips should touch the line from soft tissue chin to the middle of the nose 'S'; ahead = protrusive, behind = retrusive."
+            },
+            {
+                "name": "Tweed Triangle",
+                "badge": "25 | 90 | 65",
+                "hemodynamics": "FMPA | IMPA | FMIA",
+                "summary": "FH, mandibular plane and lower incisor axis; objectives are lower incisor position and prognosis."
+            },
+            {
+                "name": "Wits Appraisal",
+                "badge": "AO and BO",
+                "hemodynamics": "Functional Occlusal Plane",
+                "summary": "Males BO 1 mm ahead of AO, females coincide; Class II positive, Class III negative; used when ANB is unreliable."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -336,6 +452,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Double-sided mirror held between nose and mouth fogs on the oral side; anterior marginal gingivitis from open lip posture.",
         "diagnosis": "Mouth breathing.",
         "viva_pearl": "Other tests: cotton (butterfly), water retention, observation of external nares (p147)."
+    },
+    {
+        "id": "spot_ch12_wits_class2",
+        "title": "BO Behind AO on the Functional Occlusal Plane",
+        "clue": "Perpendiculars from points A and B meet the occlusal plane through the overlapping premolar and molar cusps with BO lying behind AO.",
+        "diagnosis": "Positive Wits reading: skeletal Class II tendency.",
+        "viva_pearl": "Normal: males BO 1 mm ahead of AO, females coincide (p178)."
     },
 ]
 
@@ -397,6 +520,14 @@ COMPARISON_PAIRS = [
         "table": [
             ["IOPA", "Localized, excellent clarity, low dose", "Many films; not with gag reflex or trismus"],
             ["Panoramic", "Both arches, low exposure, no mouth opening needed", "Distortion; anterior inclination not seen; expensive"]
+        ]
+    },
+    {
+        "id": "comp_anb_wits",
+        "title": "ANB Angle versus Wits Appraisal (OAS p172, p176-178)",
+        "table": [
+            ["ANB", "Norm 2 deg; measured at nasion", "Affected by nasion position and jaw rotation"],
+            ["Wits", "Males BO 1 mm ahead of AO; females coincide", "Uses the functional occlusal plane; Class II positive, Class III negative"]
         ]
     },
 ]

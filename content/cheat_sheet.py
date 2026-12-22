@@ -36,7 +36,10 @@ CHAPTERS = [
             "Name Simon's three planes. (Answer: Frankfort horizontal, orbital and mid-sagittal [p95].)",
             "What is Bennet's classification based on? (Answer: Etiology [p96].)",
             "What is the normal freeway space? (Answer: 3 mm in the canine region [p146].)",
-            "Who proposed the diagnostic set-up? (Answer: H.D. Kesling [p148].)"
+            "Who proposed the diagnostic set-up? (Answer: H.D. Kesling [p148].)",
+            "Give Steiner's SNA, SNB and ANB norms. (Answer: 82, 80 and 2 degrees [p172].)",
+            "Give the Tweed triangle norms. (Answer: FMPA 25, IMPA 90, FMIA 65 degrees [p176].)",
+            "What is the cephalostat source to mid-sagittal plane distance? (Answer: 5 feet, 152.4 cm [p163].)"
         ],
         "sections": [
             {
@@ -115,6 +118,25 @@ CHAPTERS = [
 | Digi Graph | 14 analyses | p157 |
 | Photocephalometry | Thomas 1978 | p160 |
 | Cineradiography | 240 frames per second | p160 |"""
+            },
+            {
+                "title": "6. Cephalometrics (Chapter 12)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| History | Roentgen 1895; Paccini 1922 (2 m); Broadbent and Hofrath 1931 (cephalostat) | p161 |
+| Cephalostat | Ear rods (horizontal), orbital pointer on lower border of left orbit (vertical), forehead clamp | p162-163 |
+| Source to mid-sagittal plane | 5 feet (152.4 cm) | p163 |
+| Point A / B / prosthion | Subspinale / supramentale / supradentale | p165-166 |
+| Constructed points | Sella, gonion, gnathion | p165-166 |
+| Mandibular planes | Tweed: tangent; Steiner: Go-Gn; Downs: Go-Me | p167 |
+| Downs sample | 20 Caucasians, 12-17 years, both sexes; 10 parameters (5 + 5) | p169 |
+| Downs skeletal | Facial 87.8 (82-95); convexity 0 (-8.5 to 10); A-B -4.6 (-9 to 0); MP 21.9 (17-28); Y axis 59 text / 59.4 table (53-66) | p169, p172 |
+| Downs dental | Occlusal cant 9.3; inter-incisal 135.4; L1-OP 14.5; L1-MP 1.4; U1-APog 2.7 mm | p169-172 |
+| Steiner skeletal | SNA 82; SNB 80; ANB 2; SN-GoGn 32; occlusal 14.5 | p172 |
+| Steiner dental | U1-NA 22 deg / 4 mm; L1-NB 25 deg / 4 mm; inter-incisal 130-131 text / 131 table | p175 |
+| Tweed | FMPA 25 (16-35); IMPA 90 (85-95); FMIA 65 (60-75) | p176 |
+| Wits | Males BO 1 mm ahead of AO; females coincide; Class II positive, Class III negative | p178 |
+| Errors | Projection, measuring system, landmark identification; porion hard to identify | p177 |"""
             }
         ],
         "comparisons": [],

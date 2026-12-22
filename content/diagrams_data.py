@@ -448,6 +448,143 @@ def _svg_ch11_advances():
     return "".join(parts)
 
 
+_CEPH_PTS = {
+    "S": (170, 150), "N": (330, 128), "O": (298, 166), "P": (118, 168), "Ba": (132, 232), "Ar": (152, 214),
+    "ANS": (348, 214), "PNS": (214, 220), "A": (338, 240), "B": (322, 322), "Pog": (330, 350),
+    "Gn": (322, 364), "Me": (304, 372), "Go": (176, 330),
+}
+
+
+def _ceph_outline(ox, oy, labels=True, only=None):
+    """Original schematic lateral skull outline with cephalometric points, offset by (ox, oy)."""
+    t = lambda x, y: (x + ox, y + oy)
+    out = [f'<path d="M{t(120,120)[0]} {t(120,120)[1]} Q{t(200,60)[0]} {t(200,60)[1]} {t(318,96)[0]} {t(318,96)[1]} '
+           f'Q{t(336,110)[0]} {t(336,110)[1]} {t(330,128)[0]} {t(330,128)[1]} L{t(352,196)[0]} {t(352,196)[1]} '
+           f'L{t(348,214)[0]} {t(348,214)[1]} Q{t(336,226)[0]} {t(336,226)[1]} {t(338,240)[0]} {t(338,240)[1]} '
+           f'L{t(342,262)[0]} {t(342,262)[1]}" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>',
+           f'<path d="M{t(330,300)[0]} {t(330,300)[1]} Q{t(318,312)[0]} {t(318,312)[1]} {t(322,322)[0]} {t(322,322)[1]} '
+           f'Q{t(336,336)[0]} {t(336,336)[1]} {t(330,350)[0]} {t(330,350)[1]} Q{t(326,366)[0]} {t(326,366)[1]} {t(304,372)[0]} {t(304,372)[1]} '
+           f'Q{t(230,360)[0]} {t(230,360)[1]} {t(176,330)[0]} {t(176,330)[1]} L{t(152,214)[0]} {t(152,214)[1]}" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>',
+           f'<path d="M{t(150,160)[0]} {t(150,160)[1]} Q{t(170,175)[0]} {t(170,175)[1]} {t(190,160)[0]} {t(190,160)[1]}" fill="none" stroke="#94a3b8" stroke-width="1.4"/>',
+           f'<path d="M{t(336,262)[0]} {t(336,262)[1]} L{t(350,292)[0]} {t(350,292)[1]} L{t(340,292)[0]} {t(340,292)[1]} Z" fill="#13223e" stroke="#cbd5e1"/>',
+           f'<path d="M{t(330,300)[0]} {t(330,300)[1]} L{t(338,282)[0]} {t(338,282)[1]} L{t(330,282)[0]} {t(330,282)[1]} Z" fill="#13223e" stroke="#cbd5e1"/>']
+    for k, (x, y) in _CEPH_PTS.items():
+        if only and k not in only:
+            continue
+        X, Y = t(x, y)
+        out.append(f'<circle cx="{X}" cy="{Y}" r="3.5" fill="#f59e0b"/>')
+        if labels:
+            out.append(f'<text x="{X + 6}" y="{Y - 5}" fill="#fbbf24" font-size="9.5">{k}</text>')
+    return "".join(out)
+
+
+def _pt(k, ox, oy):
+    x, y = _CEPH_PTS[k]
+    return x + ox, y + oy
+
+
+def _ln(a, b, ox, oy, colour, dash=False, width=1.6):
+    (x1, y1), (x2, y2) = _pt(a, ox, oy), _pt(b, ox, oy)
+    d = ' stroke-dasharray="5,4"' if dash else ""
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{colour}" stroke-width="{width}"{d}/>'
+
+
+def _svg_ch12_cephalostat():
+    return (_SVG_OPEN.format(w=820, h=430) + '''
+            <rect width="820" height="430" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">CEPHALOSTAT SET-UP &amp; SOURCES OF ERROR (OAS p161-163, p177)</text>''' +
+            _panel(24, 48, 470, 364, "TOP VIEW: SOURCE, HEAD HOLDER, FILM") + '''
+            <rect x="44" y="200" width="60" height="40" rx="6" fill="#4c1d95" stroke="#a78bfa"/><text x="74" y="224" fill="#f8fafc" font-size="10" text-anchor="middle">X-ray</text>
+            <ellipse cx="360" cy="220" rx="46" ry="58" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>
+            <text x="360" y="224" fill="#94a3b8" font-size="9.5" text-anchor="middle">Head</text>
+            <line x1="360" y1="150" x2="360" y2="290" stroke="#64748b" stroke-dasharray="4,3"/><text x="360" y="304" fill="#94a3b8" font-size="9" text-anchor="middle">mid-sagittal plane</text>
+            <rect x="308" y="214" width="8" height="12" fill="#10b981"/><rect x="404" y="214" width="8" height="12" fill="#10b981"/>
+            <text x="300" y="206" fill="#34d399" font-size="9.5" text-anchor="end">Ear rod</text><text x="420" y="206" fill="#34d399" font-size="9.5">Ear rod</text>
+            <rect x="452" y="150" width="12" height="140" fill="#10b981"/><text x="458" y="140" fill="#34d399" font-size="10" text-anchor="middle">Film</text>
+            <line x1="104" y1="220" x2="314" y2="220" stroke="#f59e0b" stroke-width="2"/>
+            <path d="M104 250 L360 250" stroke="#fbbf24" stroke-width="1.2"/><path d="M104 246 L104 254 M360 246 L360 254" stroke="#fbbf24"/>
+            <text x="232" y="268" fill="#fbbf24" font-size="10.5" text-anchor="middle">5 feet (152.4 cm) source to mid-sagittal plane</text>''' +
+            _lines(44, 330, ["Ear rods: stop movement in the horizontal plane", "Orbital pointer: lower border of LEFT orbit - vertical stabilization",
+                             "Forehead clamp: above the nasal bridge - supports upper face", "Constant head position and distance: serial films comparable"], size=10, step=18) +
+            _panel(510, 48, 286, 364, "ERRORS (TABLE 4) AND FIXES") +
+            _lines(526, 92, ["1. Projection", "  Magnification: long focus-object,", "  short object-film, angular measures",
+                             "  Dual images: take the midpoint", "  Rotation: ear rods, orbital pointer,", "  forehead rest",
+                             "2. Measuring system", "  Computer plotters, digitizers",
+                             "3. Landmark identification", "  Image: recommended films, grids,", "  stabilize; too high kV = poor contrast",
+                             "  Definition: porion hard to find;", "  average multiple identifications", "  Bias: same tracer; randomize;",
+                             "  double blind"], size=9.8, step=19) +
+            '</svg>')
+
+
+def _svg_ch12_landmarks():
+    ox, oy = 20, 20
+    return (_SVG_OPEN.format(w=820, h=450) + '''
+            <rect width="820" height="450" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">LATERAL CEPHALOMETRIC LANDMARKS &amp; PLANES (OAS p163-167)</text>''' +
+            _panel(24, 48, 470, 384, "SCHEMATIC TRACING (not to scale)") +
+            _ln("S", "N", ox, oy, "#a78bfa") + _ln("P", "O", ox, oy, "#10b981") + _ln("PNS", "ANS", ox, oy, "#38bdf8") +
+            _ln("Go", "Me", ox, oy, "#ef4444") + _ln("N", "Pog", ox, oy, "#f472b6", dash=True) + _ln("Ba", "N", ox, oy, "#64748b", dash=True) +
+            _ln("S", "Gn", ox, oy, "#fbbf24", dash=True, width=1.2) +
+            _ceph_outline(ox, oy) +
+            _panel(510, 48, 286, 384, "KEY") +
+            _lines(526, 92, ["SN (violet): anterior cranial base", "FH Po-Or (green)", "Palatal ANS-PNS (blue)",
+                             "Mandibular Go-Me (red) - Downs", "  Go-Gn Steiner; tangent Tweed", "Facial plane N-Pog (pink, dashed)",
+                             "Ba-N (grey, dashed): cranial base", "S-Gn (amber, dashed): Y axis", "A = subspinale; B = supramentale",
+                             "Prosthion = supradentale", "Constructed: S, Go, Gn", "E plane: soft tissue nose to chin",
+                             "Facial axis: Ptm to Gn", "Bolton plane: Bolton point to N"], size=9.8, step=21) +
+            '</svg>')
+
+
+def _svg_ch12_downs():
+    ox, oy = 20, 20
+    return (_SVG_OPEN.format(w=820, h=450) + '''
+            <rect width="820" height="450" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">DOWNS ANALYSIS: SKELETAL &amp; DENTAL ANGLES (OAS p169-172)</text>''' +
+            _panel(24, 48, 470, 384, "ANGLES ON THE TRACING") +
+            _ln("P", "O", ox, oy, "#10b981", width=2) + _ln("N", "Pog", ox, oy, "#f472b6", width=2) +
+            _ln("N", "A", ox, oy, "#38bdf8") + _ln("A", "Pog", ox, oy, "#38bdf8") + _ln("Go", "Me", ox, oy, "#ef4444", width=2) +
+            _ln("S", "Gn", ox, oy, "#fbbf24", dash=True) +
+            _ceph_outline(ox, oy, only=["S", "N", "O", "P", "A", "B", "Pog", "Gn", "Me", "Go"]) +
+            '<text x="150" y="410" fill="#94a3b8" font-size="9.5">FH green; facial plane pink; N-A-Pog blue; MP red; Y axis amber</text>' +
+            _panel(510, 48, 286, 384, "NORMS (mean, range)") +
+            _lines(526, 92, ["SKELETAL", "Facial angle 87.8 (82 to 95)", "Convexity 0 (-8.5 to 10)", "A-B plane -4.6 (-9 to 0)",
+                             "Mandibular plane 21.9 (17 to 28)", "Y axis 59 text / 59.4 table (53-66)",
+                             "DENTAL", "Cant of occlusal plane 9.3 (1.5-14)", "Inter-incisal 135.4 (130-150.5)",
+                             "L1 to occlusal plane 14.5 (3.5-20)", "L1 to MP 1.4 (-8.5 or -8.7 to 7)", "U1 to A-Pog 2.7 mm (-1 to 5)",
+                             "Sample: 20 Caucasians, 12-17 yr", "5 skeletal + 5 dental"], size=9.8, step=21) +
+            '</svg>')
+
+
+def _svg_ch12_tweed_wits():
+    return (_SVG_OPEN.format(w=820, h=430) + '''
+            <rect width="820" height="430" fill="#0b1329" rx="12"/>
+            <text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">STEINER, TWEED TRIANGLE &amp; WITS APPRAISAL (OAS p172-178)</text>''' +
+            _panel(24, 48, 250, 364, "STEINER AT NASION") + '''
+            <circle cx="70" cy="110" r="4" fill="#f59e0b"/><text x="56" y="104" fill="#fbbf24" font-size="10">S</text>
+            <circle cx="220" cy="100" r="4" fill="#f59e0b"/><text x="228" y="98" fill="#fbbf24" font-size="10">N</text>
+            <circle cx="212" cy="230" r="4" fill="#f59e0b"/><text x="222" y="234" fill="#fbbf24" font-size="10">A</text>
+            <circle cx="196" cy="320" r="4" fill="#f59e0b"/><text x="206" y="324" fill="#fbbf24" font-size="10">B</text>
+            <line x1="70" y1="110" x2="220" y2="100" stroke="#a78bfa" stroke-width="2"/>
+            <line x1="220" y1="100" x2="212" y2="230" stroke="#38bdf8" stroke-width="2"/>
+            <line x1="220" y1="100" x2="196" y2="320" stroke="#ef4444" stroke-width="2"/>''' +
+            _lines(40, 352, ["SNA 82 | SNB 80 | ANB 2", "SN-GoGn 32 | occlusal 14.5", "U1-NA 22 deg, 4 mm", "L1-NB 25 deg, 4 mm"], size=10, step=15) +
+            _panel(286, 48, 250, 364, "TWEED TRIANGLE") + '''
+            <line x1="300" y1="120" x2="524" y2="120" stroke="#10b981" stroke-width="2"/><text x="304" y="112" fill="#34d399" font-size="9.5">FH</text>
+            <line x1="300" y1="120" x2="470" y2="320" stroke="#ef4444" stroke-width="2"/><text x="330" y="200" fill="#fca5a5" font-size="9.5">Mandibular plane</text>
+            <line x1="470" y1="320" x2="500" y2="120" stroke="#f59e0b" stroke-width="2"/><text x="500" y="240" fill="#fbbf24" font-size="9.5">L1 axis</text>
+            <text x="340" y="138" fill="#e2e8f0" font-size="10">FMPA 25</text><text x="470" y="138" fill="#e2e8f0" font-size="10">FMIA 65</text>
+            <text x="452" y="302" fill="#e2e8f0" font-size="10">IMPA 90</text>''' +
+            _lines(300, 352, ["FMPA 25 (16-35)", "IMPA 90 (85-95)", "FMIA 65 (60-75)", "Lower incisor position; prognosis"], size=10, step=15) +
+            _panel(548, 48, 248, 364, "WITS APPRAISAL") + '''
+            <line x1="560" y1="220" x2="784" y2="220" stroke="#a78bfa" stroke-width="2"/><text x="566" y="212" fill="#c4b5fd" font-size="9">Functional occlusal plane</text>
+            <circle cx="700" cy="140" r="4" fill="#f59e0b"/><text x="708" y="138" fill="#fbbf24" font-size="10">A</text>
+            <circle cx="676" cy="300" r="4" fill="#f59e0b"/><text x="684" y="304" fill="#fbbf24" font-size="10">B</text>
+            <line x1="700" y1="140" x2="700" y2="220" stroke="#38bdf8" stroke-dasharray="4,3"/><line x1="676" y1="300" x2="676" y2="220" stroke="#38bdf8" stroke-dasharray="4,3"/>
+            <text x="704" y="236" fill="#e2e8f0" font-size="10">AO</text><text x="652" y="236" fill="#e2e8f0" font-size="10">BO</text>''' +
+            _lines(562, 340, ["Males: BO 1 mm ahead of AO", "Females: AO and BO coincide", "Class II: BO behind AO (+)", "Class III: BO ahead of AO (-)"], size=9.8, step=16) +
+            '</svg>')
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -470,6 +607,14 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch11_records()
     if "dx_ch11_recent_advances_diagnostic_aids" in ch_id:
         return _svg_ch11_advances()
+    if "dx_ch12_cephalometrics_intro_errors" in ch_id:
+        return _svg_ch12_cephalostat()
+    if "dx_ch12_landmarks_planes" in ch_id:
+        return _svg_ch12_landmarks()
+    if "dx_ch12_downs_analysis" in ch_id:
+        return _svg_ch12_downs()
+    if "dx_ch12_steiner_tweed_wits" in ch_id:
+        return _svg_ch12_tweed_wits()
     return ""
 
 
@@ -513,6 +658,22 @@ LAYMAN_ANALOGIES = {
     "dx_ch11_recent_advances_diagnostic_aids": {
         "title": "Upgrading the Camera",
         "analogy": "Each advance fixes one limit of the plain film: xeroradiography sharpens the outlines, the Digi Graph measures without any X-rays, subtraction shows only what changed between two pictures, holography adds depth, photocephalometry overlays the face on the skull, and cineradiography turns the still picture into a movie of swallowing."
+    },
+    "dx_ch12_cephalometrics_intro_errors": {
+        "title": "The Fixed Tripod Photograph",
+        "analogy": "A cephalostat is a tripod bolted to the floor with the subject's head clamped at the same spot every visit: ear rods stop it turning, the orbital pointer stops it nodding, and the camera always stands 5 feet away. Only then can this year's picture be laid over last year's and every change be trusted as real growth or treatment, not a change of pose."
+    },
+    "dx_ch12_landmarks_planes": {
+        "title": "Survey Pegs and String Lines",
+        "analogy": "Landmarks are survey pegs knocked into the skull outline; planes are the strings stretched between two pegs. A good peg is easy to find and lands in the same place every time - porion is the peg that keeps getting lost, while sella and gnathion are pegs the surveyor has to construct by measurement."
+    },
+    "dx_ch12_downs_analysis": {
+        "title": "Measuring the Face Against a Level Floor",
+        "analogy": "Downs lays a spirit level along the Frankfort plane and measures how the chin, the jaw floor, the growth axis and the bite slope lean against it - like judging a house by how its walls and roof tilt from level ground. Every reading has its normal tilt, and a lean one way or the other names the problem."
+    },
+    "dx_ch12_steiner_tweed_wits": {
+        "title": "Three Rulers for One Question",
+        "analogy": "Steiner measures from a fixed lamp post at nasion; but if that post is itself set too far forward or back the readings mislead, so Wits drops two plumb lines onto the bite plane instead and simply asks which lands further forward. Tweed builds a triangle on the floor (FH), the jaw base and the lower incisor, and asks whether the incisor stands upright enough for a stable result."
     },
 }
 
@@ -585,5 +746,33 @@ FLASHCARDS = {
         {"q": "Two contraindications or limits of MRI?", "a": "Cardiac pacemaker; useless in bony lesions (p157)."},
         {"q": "What does subtraction radiography remove?", "a": "Structured noise - all anatomic structures that have not changed between examinations (p159)."},
         {"q": "Photocephalometry?", "a": "Thomas 1978; three radio-opaque markers; photographs superimposed on cephalometric tracings (p160)."}
+    ],
+    "dx_ch12_cephalometrics_intro_errors": [
+        {"q": "Define cephalometrics (OAS).", "a": "The term used to describe the analysis and measurements made on the cephalometric radiographs (p161)."},
+        {"q": "Who introduced the cephalostat, and when?", "a": "Broadbent (U.S.A.) and Hofrath (Germany), simultaneously, 1931 (p161)."},
+        {"q": "Source to mid-sagittal plane distance?", "a": "5 feet (152.4 cm) (p163)."},
+        {"q": "Orbital pointer contacts?", "a": "The lower border of the left orbit - vertical stabilization (p162-163)."},
+        {"q": "Minimize magnification error?", "a": "Long focus-object, short object-film distance; angular rather than linear measurements (p177)."}
+    ],
+    "dx_ch12_landmarks_planes": [
+        {"q": "Requirements of a landmark?", "a": "Easily seen; uniform in outline and reproducible; permits valid measurement of lines and angles (p163, p165)."},
+        {"q": "Point A and B synonyms?", "a": "Subspinale and supramentale (p165)."},
+        {"q": "Define gnathion.", "a": "Most antero-inferior point on the symphysis; constructed by a perpendicular to the Me-Pog line (p166)."},
+        {"q": "Three mandibular planes?", "a": "Tangent to lower border (Tweed); Go-Gn (Steiner); Go-Me (Downs) (p167)."},
+        {"q": "What does SN represent?", "a": "The anterior cranial base (p166)."}
+    ],
+    "dx_ch12_downs_analysis": [
+        {"q": "Downs sample?", "a": "20 Caucasians, 12-17 years, both sexes; 5 skeletal + 5 dental parameters (p169)."},
+        {"q": "Facial angle norm and meaning?", "a": "87.8 deg (82-95); mandible to upper face; up in Class III, down in Class II (p169)."},
+        {"q": "A-B plane angle norm?", "a": "-4.6 deg (-9 to 0); positive may be found in Class II (p169)."},
+        {"q": "Y axis norm?", "a": "59 deg in text, 59.4 deg in Table 1 (53-66); larger = vertical growth (p169, p172)."},
+        {"q": "Inter-incisal angle (Downs)?", "a": "135.4 deg (130-150.5); increased in Class II div 2 (p169)."}
+    ],
+    "dx_ch12_steiner_tweed_wits": [
+        {"q": "SNA, SNB, ANB norms?", "a": "82, 80 and 2 degrees (p172)."},
+        {"q": "Steiner dental norms?", "a": "U1-NA 22 deg / 4 mm; L1-NB 25 deg / 4 mm; inter-incisal 131 deg (p175)."},
+        {"q": "Steiner S line?", "a": "Soft tissue chin to the middle of the 'S' of the lower border of the nose; lips should touch it (p175)."},
+        {"q": "Tweed norms?", "a": "FMPA 25 (16-35), IMPA 90 (85-95), FMIA 65 (60-75) deg (p176)."},
+        {"q": "Wits norm?", "a": "Males BO 1 mm ahead of AO; females coincide; Class II positive, Class III negative (p178)."}
     ],
 }
