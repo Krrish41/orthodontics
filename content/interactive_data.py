@@ -2451,6 +2451,82 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "corr_ch34_crossbite_classification_etiology": {
+        "title": "Crossbite Type Explorer (OAS p441-443)",
+        "types": [
+            {
+                "name": "Skeletal",
+                "badge": "Jaw Size",
+                "hemodynamics": "Inherited | Embryological Defect",
+                "summary": "Anterior: retarded or backwardly placed maxilla, or excessive mandibular growth. Posterior: narrow upper arch."
+            },
+            {
+                "name": "Dental",
+                "badge": "Localized",
+                "hemodynamics": "Eruption Path | Trauma | Supernumerary",
+                "summary": "One or more teeth abnormally related to the opposing arch; crowding may displace upper teeth lingually."
+            },
+            {
+                "name": "Functional",
+                "badge": "Mandibular Deviation",
+                "hemodynamics": "Occlusal Interference | Muscular Reflex",
+                "summary": "Unilateral posterior crossbite, or anterior crossbite in pseudo Class III."
+            },
+            {
+                "name": "Buccal Non-occlusion",
+                "badge": "Scissors Bite",
+                "hemodynamics": "Upper Posteriors Buccal",
+                "summary": "Maxillary posteriors occlude entirely on the buccal aspect of the mandibular posteriors."
+            },
+            {
+                "name": "Lingual Non-occlusion",
+                "badge": "Posterior",
+                "hemodynamics": "Upper Posteriors Lingual",
+                "summary": "Maxillary posteriors occlude entirely on the lingual aspect of the mandibular posteriors."
+            }
+        ]
+    },
+    "corr_ch34_crossbite_management": {
+        "title": "Crossbite Appliance Explorer (OAS p446-448)",
+        "types": [
+            {
+                "name": "Tongue Blade",
+                "badge": "Developing, Single Tooth",
+                "hemodynamics": "1-2 Hours | About 2 Weeks",
+                "summary": "Rests on the lower tooth as a fulcrum and presses the palatal aspect of the upper tooth."
+            },
+            {
+                "name": "Catlan's Appliance",
+                "badge": "45 Degrees",
+                "hemodynamics": "Acrylic or Cast Metal | Up to 6 Weeks",
+                "summary": "Lower inclined plane for palatally displaced maxillary incisors with adequate space."
+            },
+            {
+                "name": "Z Spring",
+                "badge": "One or Two Teeth",
+                "hemodynamics": "Posterior Bite Plane in Deep Bite",
+                "summary": "Double cantilever spring; needs adequate space for labialization."
+            },
+            {
+                "name": "Crossbite Elastics",
+                "badge": "Single Molar",
+                "hemodynamics": "Upper Palatal to Lower Buccal | Six Weeks",
+                "summary": "Worn day and night; can extrude the teeth."
+            },
+            {
+                "name": "Coffin Spring and Quad Helix",
+                "badge": "Dento-alveolar",
+                "hemodynamics": "1.25 mm Omega | Four Helices",
+                "summary": "Skeletal changes are possible in young patients."
+            },
+            {
+                "name": "Rapid Maxillary Expansion",
+                "badge": "Bilateral Skeletal",
+                "hemodynamics": "Mid-palatal Suture",
+                "summary": "For a deep palate, nasal obstruction and narrow maxilla."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2831,6 +2907,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Local posterior open bite around one tooth.",
         "diagnosis": "Ankylosed (submerged) tooth in infraocclusion.",
         "viva_pearl": "Best treated with a crown to restore the occlusal level (p439-440)."
+    },
+    {
+        "id": "spot_ch34_scissors_bite",
+        "title": "Upper Posteriors Completely Buccal to the Lowers",
+        "clue": "No occlusal contact between the upper and lower posterior teeth on that side.",
+        "diagnosis": "Buccal non-occlusion (scissors bite).",
+        "viva_pearl": "Lingual non-occlusion is the reverse (p442)."
+    },
+    {
+        "id": "spot_ch34_catlan",
+        "title": "Acrylic Slope Cemented on the Lower Incisors",
+        "clue": "The upper incisor in crossbite slides on a 45 degree plane.",
+        "diagnosis": "Catlan's appliance (lower anterior inclined plane).",
+        "viva_pearl": "Beyond 6 weeks: anterior open bite from posterior supra-eruption (p447)."
+    },
+    {
+        "id": "spot_ch34_quad_helix",
+        "title": "Palatal Wire With Four Helices",
+        "clue": "Expansion of the molar and premolar region.",
+        "diagnosis": "Quad helix appliance.",
+        "viva_pearl": "Dento-alveolar; skeletal in younger patients (p448)."
     },
 ]
 
@@ -3334,6 +3431,38 @@ COMPARISON_PAIRS = [
                 "Posterior",
                 "No contact in centric occlusion",
                 "Lateral tongue spikes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_skeletal_dental_crossbite",
+        "title": "Skeletal versus Dental Crossbite (OAS p442-443)",
+        "table": [
+            [
+                "Skeletal",
+                "Jaw size discrepancy",
+                "Usually inherited"
+            ],
+            [
+                "Dental",
+                "Tooth malposition",
+                "Localized; eruption path, trauma, crowding"
+            ]
+        ]
+    },
+    {
+        "id": "comp_coffin_quadhelix",
+        "title": "Coffin Spring versus Quad Helix (OAS p448)",
+        "table": [
+            [
+                "Coffin spring",
+                "Omega wire, 1.25 mm",
+                "Removable"
+            ],
+            [
+                "Quad helix",
+                "Four helices",
+                "Expands molar and premolar region"
             ]
         ]
     },

@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-33.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-34.
 """
 
 CHAPTERS = [
@@ -486,6 +486,21 @@ CHAPTERS = [
 | Adult skeletal | Surgery | p436 |
 | Posterior open bite | Ankylosis, obstacles, or failure of eruption | p438-439 |
 | Its treatment | Lateral tongue spikes; extrusion; crowns on ankylosed teeth | p440 |"""
+            },
+            {
+                "title": "28. Crossbite (Chapter 34)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Location | Anterior: single tooth, segmental; posterior: unilateral, bilateral | p441 |
+| Nature | Skeletal, dental, functional | p441 |
+| Scissors bite | Buccal non-occlusion: upper posteriors entirely buccal | p442 |
+| Tongue blade | 1-2 hours for about 2 weeks | p446 |
+| Catlan's appliance | 45 degrees; not beyond 6 weeks | p447 |
+| Z spring | One or two teeth; posterior bite plane in deep bite | p447 |
+| Crossbite elastics | Upper palatal to lower buccal; day and night; maximum six weeks | p447-448 |
+| Coffin spring / quad helix | Omega wire 1.25 mm / four helices | p448 |
+| Rapid maxillary expansion | Bilateral skeletal; splits the mid-palatal suture | p448 |
+| Unilateral split plate | Small segment at the crossbite; large segment for anchorage | p448 |"""
             }
         ],
         "comparisons": [],

@@ -61,12 +61,13 @@ from content.corr_common_malocclusions import CHAPTERS as c_co30
 from content.corr_class_ii_malocclusion import CHAPTERS as c_co31
 from content.corr_class_iii_malocclusion import CHAPTERS as c_co32
 from content.corr_open_bite import CHAPTERS as c_co33
+from content.corr_crossbite import CHAPTERS as c_co34
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_bm16 + c_bm17 + c_bm18 + c_pv19 + c_pv20 + c_sp21 + c_sp22 + c_sp23 + c_ap24 + c_ap25 + c_ap26 + c_ap27 + c_ap28 + c_co29 + c_co30 + c_co31 + c_co32 + c_co33 + c_cheat
+ALL_CHAPTERS = c1 + c_occ06 + c_occ07 + c_dx11 + c_dx12 + c_dx13 + c_dx14 + c_bm15 + c_bm16 + c_bm17 + c_bm18 + c_pv19 + c_pv20 + c_sp21 + c_sp22 + c_sp23 + c_ap24 + c_ap25 + c_ap26 + c_ap27 + c_ap28 + c_co29 + c_co30 + c_co31 + c_co32 + c_co33 + c_co34 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

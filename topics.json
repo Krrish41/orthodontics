@@ -1349,18 +1349,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 29,
-    "readingTime": "29 min read",
+    "id": "crossbite-definition-classification-and-etiology",
+    "title": "Crossbite: Definition, Classification and Etiology",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 72,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/crossbite-definition-classification-and-etiology",
+    "order": 72,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "crossbite-definition-classification-and-etiology"
+    ]
+  },
+  {
+    "id": "management-of-anterior-and-posterior-crossbite",
+    "title": "Management of Anterior and Posterior Crossbite",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 73,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/management-of-anterior-and-posterior-crossbite",
+    "order": 73,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "management-of-anterior-and-posterior-crossbite"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 30,
+    "readingTime": "30 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 74,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 72,
+    "order": 74,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

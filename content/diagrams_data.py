@@ -2477,6 +2477,59 @@ def _svg_ch33_openbite():
     return "".join(parts)
 
 
+def _molar_front(x, y, upper=True, colour="#e2e8f0"):
+    """Posterior crown in frontal section, centred on x with cusps at y."""
+    s = 1 if upper else -1
+    return (f'<path d="M{x - 15} {y - 30 * s} L{x - 17} {y - 10 * s} L{x - 9} {y} L{x} {y - 9 * s} L{x + 9} {y} L{x + 17} {y - 10 * s} L{x + 15} {y - 30 * s}" fill="#13223e" stroke="{colour}" stroke-width="1.7"/>'
+            f'<path d="M{x - 17} {y - 24 * s} Q{x} {y - 30 * s} {x + 17} {y - 24 * s}" fill="none" stroke="{colour}" stroke-width="1"/>')
+
+
+def _svg_ch34_types():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>',
+             _title(820, "CROSSBITE: TRANSVERSE RELATIONS (OAS p441-443)")]
+    hot = "#f59e0b"
+    for i, (t, l, r, rows) in enumerate((("A. NORMAL", 9, -9, ["Lower buccal cusps in", "the upper central fossae"]), ("B. UNILATERAL", 9, 9, ["One side: lower buccal", "cusps buccal to the upper"]), ("C. BILATERAL", -9, 9, ["Both sides", "in crossbite"]),
+                                         ("D. BUCCAL NON-OCCL.", 34, -34, ["Scissors bite: uppers", "entirely buccal"]), ("E. LINGUAL NON-OCCL.", -34, 34, ["Uppers entirely lingual", "to the lowers"]))):
+        x = 16 + i * 159
+        c = x + 76
+        parts.append(_panel(x, 48, 152, 218, t))
+        ux = lx = (40, 40, 40, 50, 26)[i]
+        parts.append(f'<path d="M{c - ux + 15} 122 Q{c} 74 {c + ux - 15} 122" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>')
+        parts.append(_molar_front(c - ux, 152) + _molar_front(c + ux, 152))
+        yl = 150 if i > 2 else 146
+        parts.append(_molar_front(c - lx + l * (0.9 if i > 2 else 1), yl, False, hot if i in (2, 3, 4) else "#94a3b8") + _molar_front(c + lx + r * (0.9 if i > 2 else 1), yl, False, hot if i in (1, 2, 3, 4) else "#94a3b8"))
+        parts.append(_lines(c, 222, rows, anchor="middle", step=16, size=10.2))
+    parts.append(_card(24, 282, 252, 176, "SKELETAL", ["Jaw size discrepancy", "Inherited or embryological", "", "Anterior: retarded or backward", "maxilla, or excess mandible", "Posterior: narrow upper arch"], step=20))
+    parts.append(_card(284, 282, 252, 176, "DENTAL", ["Localized to one or more teeth", "", "Lingual eruption path", "Trauma displacing tooth buds", "Delayed deciduous eruption", "Supernumerary teeth, crowding"], step=20))
+    parts.append(_card(544, 282, 252, 176, "FUNCTIONAL", ["Occlusal interference deviates", "the mandible on closure", "", "Unilateral posterior crossbite", "Pseudo Class III: anterior crossbite", "Acquired muscular reflex"], step=20))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch34_appliances():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "MANAGEMENT OF CROSSBITE (OAS p446-448)"),
+             _panel(24, 48, 184, 240, "TONGUE BLADE"), _panel(220, 48, 184, 240, "INCLINED PLANE"), _panel(416, 48, 184, 240, "CROSSBITE ELASTIC"), _panel(612, 48, 184, 240, "SPLIT PLATE")]
+    parts.append(_incisor_pair(100, 150, up=(8, -14), low=(-8, 18), s=0.62))
+    parts.append('<path d="M84 142 L90 135 L192 196 L186 205 Z" fill="#a16207" stroke="#fbbf24" stroke-width="1.2"/>' + _arrow(186, 190, 180, 160))
+    parts.append(_lines(116, 246, ["Lower tooth is the fulcrum", "1-2 hours, about 2 weeks"], anchor="middle", step=17))
+    parts.append(_incisor_pair(306, 144, up=(6, -18), low=(-6, 16), s=0.55).replace("translate(-8,52)", "translate(-8,82)"))
+    parts.append('<path d="M286 152 L330 196 L330 210 Q312 206 300 214 Z" fill="#2e1065" stroke="#a78bfa" stroke-width="1.8"/>' + _arrow(300, 146, 330, 174))
+    parts.append(_lines(312, 246, ["Catlan's appliance: 45 degrees", "Not more than 6 weeks"], anchor="middle", step=17))
+    parts.append(_molar_front(490, 148) + _molar_front(512, 156, False))
+    parts.append('<path d="M474 122 Q500 152 530 182" fill="none" stroke="#34d399" stroke-width="2.6"/><circle cx="474" cy="122" r="4" fill="#fb7185"/><circle cx="530" cy="182" r="4" fill="#fb7185"/>')
+    parts.append(_lines(508, 206, ["Buccal is to the right"], colour="#94a3b8", size=9.6, anchor="middle"))
+    parts.append(_lines(508, 238, ["Upper palatal to lower buccal", "Day and night; maximum", "six weeks (extrudes teeth)"], anchor="middle", step=16))
+    parts.append('<path d="M650 206 Q642 104 704 92 Q766 104 758 206 Q738 214 726 198 Q704 176 682 198 Q670 214 650 206 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M724 97 L716 184" stroke="#0b1329" stroke-width="5"/><path d="M702 142 L740 146" stroke="#f59e0b" stroke-width="7"/>')
+    parts.append(_lines(682, 164, ["Large:"], size=9.6, anchor="middle") + _lines(682, 176, ["anchorage"], size=9.6, anchor="middle") + _lines(742, 170, ["Small"], size=9.6, anchor="middle", colour="#fbbf24") + _arrow(752, 130, 780, 130))
+    parts.append(_lines(704, 238, ["Jack screw joins the segments;", "small segment lies next to", "the crossbite"], anchor="middle", step=16))
+    parts.append(_card(24, 302, 252, 200, "ANTERIOR CROSSBITE", ["Developing single tooth: tongue blade", "Palatal incisor with space: Catlan's", "One or two teeth: Z spring", "Deep bite: add a posterior bite plane", "Fixed: multilooped archwires", "", "Growing skeletal: face mask (maxilla)", "or chin cap (mandible)"], step=19))
+    parts.append(_card(284, 302, 252, 200, "POSTERIOR CROSSBITE", ["Single molar: crossbite elastics", "Coffin spring: omega wire 1.25 mm", "Quad helix: four helices", "Both mainly dento-alveolar", "", "Bilateral skeletal:", "rapid maxillary expansion", "Unilateral: split plate or fixed"], step=19))
+    parts.append(_card(544, 302, 252, 200, "INCLINED PLANE: DRAWBACKS", ["1. Speech problems", "2. Dietary restrictions", "3. Over 6 weeks: anterior open bite", "from supra-eruption of posteriors", "4. Frequent recementation"], step=22, stroke="#f59e0b", colour="#fbbf24"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2621,6 +2674,10 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch32_flow()
     if "corr_ch33_open_bite" in ch_id:
         return _svg_ch33_openbite()
+    if "corr_ch34_crossbite_classification_etiology" in ch_id:
+        return _svg_ch34_types()
+    if "corr_ch34_crossbite_management" in ch_id:
+        return _svg_ch34_appliances()
     return ""
 
 
@@ -2908,6 +2965,14 @@ LAYMAN_ANALOGIES = {
     "corr_ch33_open_bite": {
         "title": "The Gate That Will Not Meet",
         "analogy": "Two gate leaves that do not meet may have something wedged between them (a thumb or tongue) or hinges set at the wrong angle (skeletal rotation). Remove the wedge and light springs can bring the leaves together; if the hinges are wrong, pulling on the leaves is useless and the frame itself must be corrected."
+    },
+    "corr_ch34_crossbite_classification_etiology": {
+        "title": "The Lid and the Box, Side to Side",
+        "analogy": "The upper arch should overlap the lower all round, like a lid on a box. In crossbite one edge, or both edges, of the lid slip inside the box. The lid may be too small (skeletal), one corner may be bent (dental), or it may simply be put on crooked each time (functional)."
+    },
+    "corr_ch34_crossbite_management": {
+        "title": "Freeing a Stuck Drawer",
+        "analogy": "A single tooth in crossbite is a drawer caught behind its frame: a small lever (tongue blade) or a ramp (inclined plane) slips it over if there is room. If the whole cabinet is too narrow, you must widen the frame with an expander."
     }
 }
 
@@ -3407,5 +3472,19 @@ FLASHCARDS = {
         {"q": "Functional appliances for skeletal open bite?", "a": "FR IV or modified activator with posterior bite blocks (p436)."},
         {"q": "Box elastics do what?", "a": "Extrude the upper and lower anteriors (p436)."},
         {"q": "Submerged teeth?", "a": "Ankylosed teeth in infraocclusion (p439)."}
+    ],
+    "corr_ch34_crossbite_classification_etiology": [
+        {"q": "Define crossbite.", "a": "Abnormal occlusion in the transverse plane; also reverse overjet of one or more anterior teeth (p441)."},
+        {"q": "Scissors bite?", "a": "Buccal non-occlusion: maxillary posteriors entirely buccal to the mandibular posteriors (p442)."},
+        {"q": "Three types by nature?", "a": "Skeletal, dental, functional (p441)."},
+        {"q": "Functional crossbite: cause?", "a": "Occlusal interferences deviating the mandible during closure (p443)."},
+        {"q": "Low tongue position leads to?", "a": "Narrow upper arch and posterior crossbite (p443)."}
+    ],
+    "corr_ch34_crossbite_management": [
+        {"q": "Tongue blade duration?", "a": "1-2 hours for about 2 weeks (p446)."},
+        {"q": "Catlan's appliance angle?", "a": "45 degrees (p447)."},
+        {"q": "Danger after 6 weeks of an inclined plane?", "a": "Anterior open bite from supra-eruption of the posteriors (p447)."},
+        {"q": "Coffin spring wire?", "a": "1.25 mm omega shaped (p448)."},
+        {"q": "Bilateral skeletal crossbite?", "a": "Rapid maxillary expansion (p448)."}
     ],
 }
