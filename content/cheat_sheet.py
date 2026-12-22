@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-25.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-26.
 """
 
 CHAPTERS = [
@@ -363,6 +363,23 @@ CHAPTERS = [
 | Canine retractors | U loop 0.6-0.7; helical 0.6; palatal 0.6; buccal 0.5 supported or 0.7 self supported | p310-312 |
 | Base plate | 1.5 - 2 mm | p316 |
 | Bite planes | Anterior: deep bite; posterior: crossbite | p317 |"""
+            },
+            {
+                "title": "20. Fixed Appliances (Chapter 26)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Acid etching | Buonocore 1955; 30-50% phosphoric acid; 45-60 s; 20-25 microns | p325-327 |
+| Active / passive components | Wires, springs, elastics, separators / bands, brackets, tubes, lingual attachments, lock pins, ligatures | p327 |
+| Band sizes (inch) | Incisor 0.003 x 0.125; canine 0.003 x 0.150; premolar 0.004 x 0.150; molar 0.005-0.006 x 0.180 | p327 |
+| Brackets | Edgewise: horizontal slot; ribbon arch: vertical slot, Begg | p328 |
+| Ligature wire / lock pins | 0.009 to 0.011 inch / brass | p330-331 |
+| Nitinol / T.M.A. / Optiflex | Superelastic, no weld / weldable / optical fiber, 1992 | p333 |
+| Class II / III elastics | Lower 6 to upper front / upper 6 to lower front | p334 |
+| Angle's appliances | E arch; pin and tube 1912; ribbon arch 1925; edgewise 1928 | p338-339 |
+| Edgewise | 0.022 x 0.028 inch; first, second, third order bends | p339 |
+| Begg | Three stages; light differential force | p340 |
+| Straight wire / lingual | Andrews, 1970's / Kurz, 1976 | p341 |
+| Stages | Levelling and alignment, over bite, overjet and space, final positioning | p341-346 |"""
             }
         ],
         "comparisons": [],

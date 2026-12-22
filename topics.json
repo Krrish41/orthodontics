@@ -912,18 +912,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 21,
-    "readingTime": "21 min read",
+    "id": "fixed-appliances-tooth-movements-banding-and-bonding",
+    "title": "Fixed Appliances: Tooth Movements, Banding and Bonding",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 49,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/fixed-appliances-tooth-movements-banding-and-bonding",
+    "order": 49,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "fixed-appliances-tooth-movements-banding-and-bonding"
+    ]
+  },
+  {
+    "id": "passive-components-of-fixed-appliances-bands-brackets-and-attachments",
+    "title": "Passive Components of Fixed Appliances: Bands, Brackets and Attachments",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 50,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/passive-components-of-fixed-appliances-bands-brackets-and-attachments",
+    "order": 50,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "passive-components-of-fixed-appliances-bands-brackets-and-attachments"
+    ]
+  },
+  {
+    "id": "active-components-of-fixed-appliances-arch-wires-elastics-springs-and-separators",
+    "title": "Active Components of Fixed Appliances: Arch Wires, Elastics, Springs and Separators",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 51,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/active-components-of-fixed-appliances-arch-wires-elastics-springs-and-separators",
+    "order": 51,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "active-components-of-fixed-appliances-arch-wires-elastics-springs-and-separators"
+    ]
+  },
+  {
+    "id": "fixed-appliance-techniques-and-stages-of-treatment",
+    "title": "Fixed Appliance Techniques and Stages of Treatment",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 52,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/fixed-appliance-techniques-and-stages-of-treatment",
+    "order": 52,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "fixed-appliance-techniques-and-stages-of-treatment"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 22,
+    "readingTime": "22 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 53,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 49,
+    "order": 53,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

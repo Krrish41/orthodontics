@@ -1628,6 +1628,176 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "appl_ch26_movements_banding_bonding": {
+        "title": "Movement and Attachment Explorer (OAS p319-327)",
+        "types": [
+            {
+                "name": "Tipping",
+                "badge": "Simplest",
+                "hemodynamics": "Single Force on Crown",
+                "summary": "Apex moves in the opposite direction."
+            },
+            {
+                "name": "Bodily",
+                "badge": "Crown = Root",
+                "hemodynamics": "Same Direction",
+                "summary": "Equal movement of crown and root."
+            },
+            {
+                "name": "Torquing",
+                "badge": "Root",
+                "hemodynamics": "Labial or Lingual",
+                "summary": "Root movement labio-lingually."
+            },
+            {
+                "name": "Uprighting",
+                "badge": "Root",
+                "hemodynamics": "Mesio-distal",
+                "summary": "Finer detailing of the roots."
+            },
+            {
+                "name": "Banding",
+                "badge": "24 Hours Separation",
+                "hemodynamics": "Cemented Steel Strip",
+                "summary": "Posterior teeth, head gear, crowned teeth."
+            },
+            {
+                "name": "Bonding",
+                "badge": "1955 Buonocore",
+                "hemodynamics": "30-50% Acid | 45-60 s",
+                "summary": "Esthetic; etched depth 20-25 microns."
+            }
+        ]
+    },
+    "appl_ch26_passive_components": {
+        "title": "Bracket and Attachment Explorer (OAS p327-331)",
+        "types": [
+            {
+                "name": "Edgewise Bracket",
+                "badge": "Horizontal Slot",
+                "hemodynamics": "Rectangular Wire",
+                "summary": "Does not permit tipping; ligated."
+            },
+            {
+                "name": "Ribbon Arch Bracket",
+                "badge": "Vertical Slot",
+                "hemodynamics": "Round Wire",
+                "summary": "Begg appliance; lock pins."
+            },
+            {
+                "name": "Metallic",
+                "badge": "Least Friction",
+                "hemodynamics": "Can Corrode",
+                "summary": "Recycled and sterilized; not esthetic."
+            },
+            {
+                "name": "Ceramic",
+                "badge": "Late 1980's",
+                "hemodynamics": "Aluminum or Zirconium Oxide",
+                "summary": "Brittle, bulky, more friction."
+            },
+            {
+                "name": "Plastic",
+                "badge": "Polycarbonate",
+                "hemodynamics": "Very High Friction",
+                "summary": "Discolors; slot distorts."
+            },
+            {
+                "name": "Buccal Tube",
+                "badge": "Molars",
+                "hemodynamics": "Single | Double | Triple",
+                "summary": "Extra tubes for wires and face bow."
+            }
+        ]
+    },
+    "appl_ch26_active_components": {
+        "title": "Arch Wire and Elastic Explorer (OAS p331-338)",
+        "types": [
+            {
+                "name": "Stainless Steel",
+                "badge": "18/8",
+                "hemodynamics": "Adequate All-round",
+                "summary": "Biocompatible and economical."
+            },
+            {
+                "name": "Nitinol",
+                "badge": "1971",
+                "hemodynamics": "Superelastic | Shape Memory",
+                "summary": "No bends, loops, solder or weld."
+            },
+            {
+                "name": "Beta Titanium",
+                "badge": "T.M.A.",
+                "hemodynamics": "Formable | Weldable",
+                "summary": "Goldberg and Burstone."
+            },
+            {
+                "name": "Optiflex",
+                "badge": "1992",
+                "hemodynamics": "Clear Optical Fiber",
+                "summary": "Esthetic; no sharp bends."
+            },
+            {
+                "name": "Class II Elastic",
+                "badge": "Lower 6 to Upper Front",
+                "hemodynamics": "Intermaxillary",
+                "summary": "Reduces upper proclination."
+            },
+            {
+                "name": "Class III Elastic",
+                "badge": "Upper 6 to Lower Front",
+                "hemodynamics": "Intermaxillary",
+                "summary": "Retracts lower anteriors."
+            },
+            {
+                "name": "Box Elastic",
+                "badge": "Open Bite",
+                "hemodynamics": "Forced Eruption",
+                "summary": "Upper and lower anteriors."
+            }
+        ]
+    },
+    "appl_ch26_techniques_stages": {
+        "title": "Technique Explorer (OAS p338-346)",
+        "types": [
+            {
+                "name": "Pin and Tube",
+                "badge": "1912",
+                "hemodynamics": "Vertical Tube | Soldered Pins",
+                "summary": "Angle."
+            },
+            {
+                "name": "Ribbon Arch",
+                "badge": "1925",
+                "hemodynamics": "First True Bracket",
+                "summary": "Angle; gold wires and lock pins."
+            },
+            {
+                "name": "Edgewise",
+                "badge": "1928",
+                "hemodynamics": "0.022 x 0.028 inch",
+                "summary": "Control in all three planes; heavy forces."
+            },
+            {
+                "name": "Begg",
+                "badge": "Three Stages",
+                "hemodynamics": "Light Differential Force",
+                "summary": "Tipping, then uprighting and torquing."
+            },
+            {
+                "name": "Straight Wire",
+                "badge": "1970's",
+                "hemodynamics": "Programmed Bracket",
+                "summary": "Andrews; little wire bending."
+            },
+            {
+                "name": "Lingual",
+                "badge": "1976",
+                "hemodynamics": "Craven Kurz",
+                "summary": "Esthetic; poor access, speech, hygiene."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -1826,6 +1996,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Lower incisors bite on the plate and the molars are held apart.",
         "diagnosis": "Anterior bite plane.",
         "viva_pearl": "Treats deep bite by selective eruption of the posterior teeth (p317)."
+    },
+    {
+        "id": "spot_ch26_etched_enamel",
+        "title": "Dull White Patch on a Dried Incisor",
+        "clue": "After 45-60 seconds of acid and washing, the enamel looks matte and lightly frosted.",
+        "diagnosis": "Properly etched enamel, ready for sealant.",
+        "viva_pearl": "30-50% phosphoric acid; Buonocore, 1955; depth 20-25 microns (p325-327)."
+    },
+    {
+        "id": "spot_ch26_ribbon_bracket",
+        "title": "Bracket With a Vertical Slot and Brass Pin",
+        "clue": "Narrow bracket holding a round wire with a small pin instead of a ligature.",
+        "diagnosis": "Ribbon arch bracket with lock pin (Begg appliance).",
+        "viva_pearl": "Permits labio-lingual and mesio-distal tipping (p328, p331)."
+    },
+    {
+        "id": "spot_ch26_class2_elastic",
+        "title": "Elastic From Lower Molar to Upper Canine Region",
+        "clue": "Intermaxillary latex elastic running upwards and forwards.",
+        "diagnosis": "Class II elastic.",
+        "viva_pearl": "Reduces upper anterior proclination and moves the lower molars mesially (p334)."
+    },
+    {
+        "id": "spot_ch26_kesling",
+        "title": "Small Steel Spring Around a Contact",
+        "clue": "Coil with a short arm below and a long arm above the contact.",
+        "diagnosis": "Kesling's spring separator.",
+        "viva_pearl": "Breaks the contact before banding (p338)."
     },
 ]
 
@@ -2057,6 +2255,47 @@ COMPARISON_PAIRS = [
         "table": [
             ["Anterior", "Behind the maxillary anteriors", "Deep bite: posteriors erupt"],
             ["Posterior", "Over the occlusal surfaces", "Crossbite: interference removed"]
+        ]
+    },
+    {
+        "id": "comp_banding_bonding",
+        "title": "Banding versus Bonding (OAS p321-327)",
+        "table": [
+            ["Banding", "Posterior teeth, heavy forces", "Separation needed; caries under loose bands"],
+            ["Bonding", "Esthetic, better hygiene", "Weaker; enamel loss and fracture risk"]
+        ]
+    },
+    {
+        "id": "comp_edgewise_ribbon",
+        "title": "Edgewise versus Ribbon Arch Bracket (OAS p328)",
+        "table": [
+            ["Edgewise", "Horizontal labial slot, rectangular wire", "No tipping"],
+            ["Ribbon arch", "Vertical slot, round wire", "Tipping; Begg appliance"]
+        ]
+    },
+    {
+        "id": "comp_class2_class3_elastics",
+        "title": "Class II versus Class III Elastics (OAS p334)",
+        "table": [
+            ["Class II", "Lower molars to upper anteriors", "Lower molars move mesially"],
+            ["Class III", "Upper molars to lower anteriors", "Upper buccal teeth move mesially"]
+        ]
+    },
+    {
+        "id": "comp_edgewise_begg",
+        "title": "Edgewise versus Begg Technique (OAS p339-340)",
+        "table": [
+            ["Edgewise", "Heavy force, more friction", "Extraoral anchorage needed"],
+            ["Begg", "Light differential force, minimal friction", "No extraoral force needed"]
+        ]
+    },
+    {
+        "id": "comp_order_bends",
+        "title": "First, Second and Third Order Bends (OAS p339)",
+        "table": [
+            ["First order", "Bucco-lingual prominence", "Lateral inset, canine offset, molar offset"],
+            ["Second order", "Mesio-distal inclination", "Tipback bends"],
+            ["Third order", "Bucco-lingual root position", "Twist: torque"]
         ]
     },
 ]

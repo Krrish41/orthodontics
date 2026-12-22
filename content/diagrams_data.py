@@ -1705,6 +1705,140 @@ def _svg_ch25_baseplate():
     return "".join(parts)
 
 
+def _side_incisor(x, y, ang=0, dash=False, colour="#e2e8f0", px=0, py=0):
+    """Upper incisor in side view, apex up, about 118 units tall; rotated about (x + px, y + py)."""
+    d = f'M{x} {y - 58} Q{x + 12} {y - 40} {x + 15} {y + 10} Q{x + 22} {y + 34} {x + 6} {y + 60} Q{x - 6} {y + 40} {x - 14} {y + 18} L{x - 8} {y - 30} Q{x - 6} {y - 56} {x} {y - 58} Z M{x - 14} {y + 18} Q{x + 2} {y + 14} {x + 15} {y + 10}'
+    extra = ' stroke-dasharray="4,3"' if dash else ''
+    return f'<path d="{d}" fill="none" stroke="{colour}" stroke-width="1.8"{extra} transform="rotate({ang} {x + px} {y + py})"/>'
+
+
+def _svg_ch26_movements():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">TOOTH MOVEMENTS WITH FIXED APPLIANCES (OAS p319-321)</text>']
+    data = [("TIPPING", "Single force on the crown; apex moves opposite"), ("BODILY MOVEMENT", "Crown and root move equally"), ("TORQUING", "Root moves labially or lingually"),
+            ("INTRUSION", "Vertical, along the long axis"), ("EXTRUSION", "Vertical, along the long axis"), ("UPRIGHTING", "Root moves mesio-distally")]
+    new = "#fbbf24"
+    for i, (n, foot) in enumerate(data):
+        x = 24 + (i % 3) * 262
+        y = 48 + (i // 3) * 214
+        c, m = x + 124, y + 104
+        parts.append(_panel(x, y, 248, 200, n))
+        if i == 0:
+            parts.append(_side_incisor(c + 10, m) + _side_incisor(c + 10, m, 24, True, new, 0, -40))
+            parts.append(f'<path d="M{c + 74} {m + 40} L{c + 44} {m + 40}" stroke="#34d399" stroke-width="3"/><path d="M{c + 46} {m + 34} L{c + 34} {m + 40} L{c + 46} {m + 46} Z" fill="#34d399"/>')
+        elif i == 1:
+            parts.append(_side_incisor(c + 28, m) + _side_incisor(c - 20, m, 0, True, new))
+            parts.append(f'<path d="M{c + 82} {m} L{c + 60} {m}" stroke="#34d399" stroke-width="3"/><path d="M{c + 62} {m - 6} L{c + 50} {m} L{c + 62} {m + 6} Z" fill="#34d399"/>')
+        elif i == 2:
+            parts.append(_side_incisor(c + 6, m) + _side_incisor(c + 6, m, -24, True, new, 6, 50))
+            parts.append(f'<path d="M{c + 4} {m - 66} Q{c - 18} {m - 74} {c - 34} {m - 62}" fill="none" stroke="#34d399" stroke-width="3"/><path d="M{c - 30} {m - 70} L{c - 42} {m - 56} L{c - 26} {m - 56} Z" fill="#34d399"/>')
+        elif i in (3, 4):
+            s = -1 if i == 3 else 1
+            parts.append(_side_incisor(c, m) + _side_incisor(c, m + 12 * s, 0, True, new))
+            parts.append(f'<path d="M{c + 50} {m - 16 * s} L{c + 50} {m + 14 * s}" stroke="#34d399" stroke-width="3"/><path d="M{c + 44} {m + 12 * s} L{c + 50} {m + 24 * s} L{c + 56} {m + 12 * s} Z" fill="#34d399"/>')
+        else:
+            t = f'M{c} {m - 58} Q{c + 10} {m - 20} {c + 15} {m + 14} L{c + 18} {m + 52} Q{c} {m + 60} {c - 18} {m + 52} L{c - 15} {m + 14} Q{c - 10} {m - 20} {c} {m - 58} Z M{c - 15} {m + 14} Q{c} {m + 2} {c + 15} {m + 14}'
+            parts.append(f'<path d="{t}" fill="none" stroke="#e2e8f0" stroke-width="1.8" transform="rotate(20 {c} {m + 40})"/><path d="{t}" fill="none" stroke="{new}" stroke-width="1.8" stroke-dasharray="4,3"/>')
+            parts.append(f'<path d="M{c + 40} {m - 60} Q{c + 26} {m - 70} {c + 14} {m - 66}" fill="none" stroke="#34d399" stroke-width="3"/><path d="M{c + 17} {m - 73} L{c + 4} {m - 64} L{c + 18} {m - 59} Z" fill="#34d399"/>')
+        parts.append(f'<text x="{c}" y="{y + 188}" fill="#cbd5e1" font-size="10" text-anchor="middle">{foot}</text>')
+    parts.append(_lines(410, 488, ["White = original position. Amber dashed = after movement. Green = direction of movement.",
+                                   "Bonding: 30-50% phosphoric acid, 45-60 seconds, depth 20-25 microns (Buonocore, 1955). Banding: separate for 24 hours or more."], size=10, step=18, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch26_brackets():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">BRACKETS &amp; ATTACHMENTS (OAS p327-331)</text>',
+             _panel(24, 48, 248, 250, "EDGEWISE BRACKET"), _panel(286, 48, 248, 250, "RIBBON ARCH BRACKET"), _panel(548, 48, 248, 250, "BUCCAL TUBE (TRIPLE)")]
+    parts.append('<rect x="92" y="96" width="112" height="104" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><rect x="92" y="138" width="112" height="20" fill="#0b1329" stroke="#e2e8f0" stroke-width="1.4"/><rect x="46" y="141" width="204" height="14" fill="#f59e0b"/><path d="M108 88 L108 96 M188 88 L188 96 M108 200 L108 208 M188 200 L188 208" stroke="#e2e8f0" stroke-width="8"/>')
+    parts.append(_lines(148, 236, ["Horizontal slot facing labially", "Rectangular wire; held by ligature", "Tipping not permitted"], size=10, step=18, anchor="middle"))
+    parts.append('<rect x="372" y="92" width="76" height="112" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><rect x="398" y="92" width="24" height="112" fill="#0b1329" stroke="#e2e8f0" stroke-width="1.4"/><path d="M308 150 L512 150" stroke="#f59e0b" stroke-width="6"/><path d="M410 84 L410 210 L418 216" fill="none" stroke="#34d399" stroke-width="4"/><circle cx="410" cy="82" r="5" fill="#34d399"/><text x="428" y="86" fill="#6ee7b7" font-size="10">Brass lock pin</text>')
+    parts.append(_lines(410, 236, ["Vertical slot, occlusal or gingival", "Round wire; labio-lingual and", "mesio-distal tipping (Begg)"], size=10, step=18, anchor="middle"))
+    parts.append('<rect x="598" y="190" width="150" height="10" rx="4" fill="#94a3b8"/><rect x="604" y="152" width="60" height="38" rx="4" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><rect x="612" y="164" width="16" height="14" fill="#0b1329" stroke="#fbbf24" stroke-width="1.6"/><rect x="638" y="164" width="16" height="14" fill="#0b1329" stroke="#fbbf24" stroke-width="1.6"/><circle cx="700" cy="150" r="36" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/><circle cx="700" cy="150" r="18" fill="#0b1329" stroke="#34d399" stroke-width="2"/>')
+    parts.append('<text x="634" y="142" fill="#fbbf24" font-size="10" text-anchor="middle">Arch wires</text><text x="700" y="104" fill="#6ee7b7" font-size="10" text-anchor="middle">Face bow</text>')
+    parts.append(_lines(672, 236, ["Molars; weldable or bondable", "Round or rectangular", "Single, double or triple"], size=10, step=18, anchor="middle"))
+    parts.append(_panel(24, 312, 378, 152, "BRACKET MATERIALS"))
+    parts.append(_lines(44, 358, ["Metal: least friction; can corrode; not esthetic", "Ceramic: aluminum or zirconium oxide; brittle, bulky", "Plastic: polycarbonate; discolors, slot distorts,", "very high friction"], size=10.5, step=23))
+    parts.append(_panel(418, 312, 378, 152, "BAND SIZES (inches): THICKNESS x WIDTH"))
+    parts.append(_lines(438, 358, ["Incisor 0.003 x 0.125", "Canine 0.003 x 0.150", "Premolar 0.004 x 0.150", "Molar 0.005 or 0.006 x 0.180"], size=10.5, step=23))
+    parts.append(_lines(620, 358, ["Ligature wire 0.009 to 0.011", "Lingual attachments: button,", "cleat, eyelet, ball end hook"], colour="#94a3b8", size=10, step=23))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch26_elastics():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">ELASTICS &amp; COIL SPRINGS (OAS p333-336)</text>']
+    names = [("CLASS I ELASTIC (intra-arch)", "Space closure and retraction"), ("CLASS II ELASTIC", "Lower molar to upper anteriors"), ("CLASS III ELASTIC", "Upper molar to lower anteriors")]
+    widths = [40, 26, 26, 28, 22, 24]
+    for i, (n, foot) in enumerate(names):
+        x = 24 + i * 262
+        parts.append(_panel(x, 48, 248, 210, n))
+        pos = []
+        tx = x + 24
+        for w in widths:
+            pos.append(tx + w / 2)
+            for yy in (88, 150):
+                parts.append(f'<rect x="{tx}" y="{yy}" width="{w}" height="44" rx="8" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/><rect x="{tx + w / 2 - 5}" y="{yy + 17}" width="10" height="10" fill="#94a3b8"/>')
+            tx += w + 6
+        parts.append(f'<path d="M{x + 20} 110 L{tx} 110 M{x + 20} 172 L{tx} 172" stroke="#94a3b8" stroke-width="1.6"/>')
+        a, b = pos[0], pos[3]
+        segs = [((a, 110, b, 110), (a, 172, b, 172)), ((a, 172, b, 110),), ((a, 110, b, 172),)][i]
+        for x1, y1, x2, y2 in segs:
+            parts.append(f'<path d="M{x1} {y1 - 4} L{x2} {y2 - 4} M{x1} {y1 + 4} L{x2} {y2 + 4}" stroke="#f472b6" stroke-width="2.6"/>')
+        parts.append(f'<text x="{x + 24}" y="216" fill="#94a3b8" font-size="9.5">Molar</text><text x="{x + 224}" y="216" fill="#94a3b8" font-size="9.5" text-anchor="end">Anterior</text><text x="{x + 124}" y="240" fill="#cbd5e1" font-size="10.5" text-anchor="middle">{foot}</text>')
+    parts.append(_panel(24, 272, 248, 176, "BOX ELASTIC") + _panel(286, 272, 248, 176, "CROSSBITE ELASTIC") + _panel(548, 272, 248, 176, "COIL SPRINGS"))
+    for k in range(6):
+        parts.append(f'<rect x="{62 + k * 29}" y="{308 - (2 if k in (2, 3) else 0)}" width="26" height="34" rx="7" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/><rect x="{62 + k * 29}" y="372" width="26" height="34" rx="7" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+    parts.append('<rect x="74" y="324" width="148" height="66" fill="none" stroke="#f472b6" stroke-width="2.6"/><text x="148" y="432" fill="#cbd5e1" font-size="10.5" text-anchor="middle">Anterior open bite: forced eruption</text>')
+    parts.append('<rect x="394" y="306" width="56" height="42" rx="9" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><rect x="370" y="364" width="56" height="42" rx="9" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M450 322 Q462 356 412 356 Q354 356 370 392" fill="none" stroke="#f472b6" stroke-width="2.8"/><text x="468" y="318" fill="#7dd3fc" font-size="9.5">Palatal</text><text x="360" y="386" fill="#7dd3fc" font-size="9.5" text-anchor="end">Buccal</text><text x="410" y="432" fill="#cbd5e1" font-size="10.5" text-anchor="middle">Through the bite, molar crossbite</text>')
+    for yy, lab, n, d1 in ((308, "Open coil: compressed, opens space", 9, 1), (364, "Closed coil: stretched, closes space", 18, -1)):
+        parts.append(f'<rect x="586" y="{yy}" width="28" height="32" rx="7" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/><rect x="730" y="{yy}" width="28" height="32" rx="7" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+        step = 116 / n
+        parts.append("".join(f'<path d="M{614 + j * step:.1f} {yy + 24} L{614 + (j + 0.5) * step:.1f} {yy + 8} L{614 + (j + 1) * step:.1f} {yy + 24}" fill="none" stroke="#38bdf8" stroke-width="1.8"/>' for j in range(n)))
+        for s, ax in ((-1, 574), (1, 770)):
+            t = s * d1
+            parts.append(f'<path d="M{ax - 5 * t} {yy + 10} L{ax + 7 * t} {yy + 16} L{ax - 5 * t} {yy + 22} Z" fill="#34d399"/>')
+        parts.append(f'<text x="672" y="{yy + 48}" fill="#cbd5e1" font-size="10" text-anchor="middle">{lab}</text>')
+    parts.append('<text x="672" y="436" fill="#94a3b8" font-size="9.5" text-anchor="middle">Green = direction of tooth movement</text>')
+    parts.append(_lines(410, 474, ["Arch wires: gold, stainless steel 18/8, Nitinol (no bends, solder or weld), beta titanium T.M.A. (weldable), Elgiloy, Optiflex 1992.",
+                                   "Ideal wire: high spring back, low stiffness, high formability, high resilience, least friction."], size=10, step=18, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch26_bends():
+    parts = [_SVG_OPEN.format(w=820, h=500), '<rect width="820" height="500" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">EDGEWISE BENDS &amp; STAGES OF TREATMENT (OAS p339-346)</text>',
+             _panel(24, 48, 248, 230, "FIRST ORDER (in-out)"), _panel(286, 48, 248, 230, "SECOND ORDER (tipback)"), _panel(548, 48, 248, 230, "THIRD ORDER (torque)")]
+    for tx, ty, r1, r2, lab in ((224, 118, 24, 17, "1"), (176, 134, 18, 14, "2"), (130, 134, 22, 18, "3"), (76, 160, 26, 22, "6")):
+        parts.append(f'<ellipse cx="{tx}" cy="{ty + 14}" rx="{r1 - 4}" ry="{r2}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/><text x="{tx}" y="{ty + 18}" fill="#cbd5e1" font-size="10" text-anchor="middle">{lab}</text>')
+    parts.append('<path d="M250 104 L200 104 L196 122 L156 122 L152 104 L108 112 L102 122 L44 134" fill="none" stroke="#f59e0b" stroke-width="2.6"/>')
+    parts.append('<text x="176" y="96" fill="#fbbf24" font-size="9.5" text-anchor="middle">Lateral inset</text><text x="112" y="100" fill="#fbbf24" font-size="9.5" text-anchor="middle">Canine offset</text><text x="60" y="118" fill="#fbbf24" font-size="9.5" text-anchor="middle">Molar offset</text>')
+    parts.append(_lines(148, 228, ["Compensates for bucco-lingual", "prominence of the teeth"], size=10.5, step=18, anchor="middle"))
+    for k, (tx, ang) in enumerate(((330, 0), (390, 0), (446, -14), (498, -14))):
+        parts.append(f'<g transform="rotate({ang} {tx} 150)"><rect x="{tx - 21}" y="104" width="42" height="76" rx="12" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/><rect x="{tx - 9}" y="136" width="18" height="14" fill="#94a3b8"/></g>')
+    parts.append('<path d="M298 143 L412 143 L418 152 L462 141 L468 152 L522 139" fill="none" stroke="#f59e0b" stroke-width="2.6"/>')
+    parts.append('<text x="472" y="94" fill="#fbbf24" font-size="9.5" text-anchor="middle">Posterior segment</text>')
+    parts.append(_lines(410, 228, ["Corrects mesio-distal", "axial inclination"], size=10.5, step=18, anchor="middle"))
+    parts.append(_side_incisor(660, 146, -20))
+    parts.append('<rect x="688" y="166" width="16" height="22" fill="#94a3b8" transform="rotate(-20 696 177)"/><rect x="706" y="166" width="16" height="11" fill="#f59e0b" transform="rotate(20 714 172)"/><path d="M736 184 Q748 164 728 152" fill="none" stroke="#34d399" stroke-width="2.6"/><path d="M732 146 L720 150 L730 160 Z" fill="#34d399"/><text x="756" y="140" fill="#6ee7b7" font-size="9.5" text-anchor="middle">Twist</text>')
+    parts.append(_lines(672, 228, ["Twisted wire moves the root", "bucco-lingually"], size=10.5, step=18, anchor="middle"))
+    steps = [("1. Levelling &amp; alignment", ["Light round NiTi or", "braided steel wires", "Rotations corrected"]), ("2. Over bite reduction", ["Intrude anteriors or", "extrude posteriors", "Before overjet"]),
+             ("3. Overjet &amp; space", ["Sliding: .018 x .025 or", ".019 x .025 steel", "Loops: T, omega, others"]), ("4. Final positioning", [".016 steel or", "rectangular beta titanium", "Settling elastics"])]
+    for i, (t, rows) in enumerate(steps):
+        x = 24 + i * 197
+        parts.append(f'<rect x="{x}" y="296" width="181" height="122" rx="8" fill="#13223e" stroke="#8b5cf6" stroke-width="1.4"/><text x="{x + 90}" y="320" fill="#c4b5fd" font-size="11" font-weight="700" text-anchor="middle">{t}</text>')
+        parts.append(_lines(x + 90, 346, rows, size=10.2, step=20, anchor="middle"))
+        if i < 3:
+            parts.append(f'<path d="M{x + 184} 352 L{x + 194} 358 L{x + 184} 364 Z" fill="#34d399"/>')
+    parts.append(_lines(410, 446, ["E arch (late 1800's) - Pin and tube (1912) - Ribbon arch (1925) - Edgewise (1928, slot 0.022 x 0.028 inch): all by Angle",
+                                   "Begg: light wire differential force, 3 stages  |  Straight wire: Andrews, 1970's  |  Lingual: Craven Kurz, 1976"], size=10.5, step=22, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1803,6 +1937,14 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch25_springs()
     if "appl_ch25_screws_baseplate_management" in ch_id:
         return _svg_ch25_baseplate()
+    if "appl_ch26_movements_banding_bonding" in ch_id:
+        return _svg_ch26_movements()
+    if "appl_ch26_passive_components" in ch_id:
+        return _svg_ch26_brackets()
+    if "appl_ch26_active_components" in ch_id:
+        return _svg_ch26_elastics()
+    if "appl_ch26_techniques_stages" in ch_id:
+        return _svg_ch26_bends()
     return ""
 
 
@@ -1998,6 +2140,22 @@ LAYMAN_ANALOGIES = {
     "appl_ch25_screws_baseplate_management": {
         "title": "The Chassis of a Car",
         "analogy": "The base plate is the chassis: engine (springs and screws) and seat belts (clasps) are useless until they are fixed to it. Make it too thick and nobody wants the car, too thin and it cracks. Bite planes are a jack placed under one end so that the wheels at the other end hang free and can move."
+    },
+    "appl_ch26_movements_banding_bonding": {
+        "title": "Wallpaper and Hoops",
+        "analogy": "Banding is a steel hoop hammered around a barrel: strong, but you must first make room between the barrels. Bonding is wallpaper on a wall: quick and neat, but only if the wall is roughened and dry first. Acid etching is the sandpaper that lets the paste grip."
+    },
+    "appl_ch26_passive_components": {
+        "title": "Door Handles",
+        "analogy": "A bracket is a door handle: it does no work itself, it only gives the hand (the arch wire) something to push. A rectangular key in a rectangular keyhole turns the door in every direction, which is the edgewise bracket; a round rod in a loose slot only lets the door swing, which is the ribbon arch bracket."
+    },
+    "appl_ch26_active_components": {
+        "title": "The Bent Ruler",
+        "analogy": "Bend a plastic ruler and it springs back pushing gently all the way: that is Nitinol. Bend a paper clip and it stays bent: that is formability, which lets you make loops. No wire is best at both, so the orthodontist changes wires as the job changes. Class II and Class III elastics are rubber bands named after the bite they correct."
+    },
+    "appl_ch26_techniques_stages": {
+        "title": "From Hand Tailoring to Ready-made",
+        "analogy": "Edgewise is a plain coat that the tailor must fold in three directions for every customer. Straight wire is a ready-made coat with the folds already sewn into the bracket. Begg first tips everyone roughly into line with a light push, then stands them upright at the end."
     }
 }
 
@@ -2336,5 +2494,33 @@ FLASHCARDS = {
         {"q": "Posterior bite plane?", "a": "Crossbite: removes interference (p317)."},
         {"q": "Hours of wear?", "a": "24 hours, meals included (p317)."},
         {"q": "Three screw movements?", "a": "Expansion; buccal or labial; distal or mesial (p312)."}
+    ],
+    "appl_ch26_movements_banding_bonding": [
+        {"q": "Acid etching: who and when?", "a": "Buonocore, 1955 (p325)."},
+        {"q": "Etchant, time, depth?", "a": "30-50% phosphoric acid; 45-60 seconds; 20-25 microns (p325, p327)."},
+        {"q": "Torquing versus uprighting?", "a": "Root labio-lingual versus root mesio-distal (p320)."},
+        {"q": "Steps in banding?", "a": "Separation, selection, pinching, fixing attachments, cementation (p321)."},
+        {"q": "Disadvantages of bonding?", "a": "Bond failure, enamel loss, enamel fracture (p327)."}
+    ],
+    "appl_ch26_passive_components": [
+        {"q": "Passive components?", "a": "Bands, brackets, buccal tubes, lingual attachments, lock pins, ligature wire (p327)."},
+        {"q": "Molar band size?", "a": "0.005 or 0.006 x 0.180 inch (p327)."},
+        {"q": "Edgewise slot?", "a": "Horizontal, facing labially (p328)."},
+        {"q": "Ceramic brackets: material?", "a": "Aluminum oxide or zirconium oxide (p329)."},
+        {"q": "Ligature wire diameter?", "a": "0.009 to 0.011 inch (p330)."}
+    ],
+    "appl_ch26_active_components": [
+        {"q": "Nitinol drawbacks?", "a": "No bends, loops, soldering or welding (p333)."},
+        {"q": "T.M.A.?", "a": "Beta titanium: Goldberg and Burstone; weldable (p333)."},
+        {"q": "Class II elastics?", "a": "Lower molars to upper anteriors (p334)."},
+        {"q": "Class III elastics?", "a": "Upper molars to lower anteriors (p334)."},
+        {"q": "Brass separating wire?", "a": "0.5 or 0.6 mm (p337)."}
+    ],
+    "appl_ch26_techniques_stages": [
+        {"q": "Edgewise year and slot?", "a": "1928; 0.022 x 0.028 inch (p339)."},
+        {"q": "Three orders of bends?", "a": "In-out; tipback; torque (p339)."},
+        {"q": "Begg concept?", "a": "Light differential force and tipping, three stages (p340)."},
+        {"q": "Straight wire?", "a": "Andrews, 1970's; programmed bracket (p341)."},
+        {"q": "Sliding mechanics wire?", "a": ".018 x .025 or .019 x .025 inch stainless steel (p342)."}
     ],
 }
