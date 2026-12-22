@@ -1506,6 +1506,30 @@ def _svg_ch23_balance():
     return "".join(parts)
 
 
+def _svg_ch24_tree():
+    parts = [_SVG_OPEN.format(w=820, h=480), '<rect width="820" height="480" fill="#0b1329" rx="12"/>',
+             '<text x="410" y="32" fill="#a78bfa" font-size="15" font-weight="700" text-anchor="middle">CLASSIFICATION OF ORTHODONTIC APPLIANCES (OAS p289-293)</text>',
+             '<rect x="290" y="48" width="240" height="34" rx="8" fill="#4c1d95" stroke="#a78bfa"/>',
+             '<text x="410" y="70" fill="#f8fafc" font-size="12" font-weight="700" text-anchor="middle">Orthodontic appliances</text>',
+             '<path d="M410 82 L410 98 M213 112 L213 98 L607 98 L607 112" fill="none" stroke="#a78bfa" stroke-width="1.6"/>']
+    groups = [(24, "MECHANICAL: springs, elastics, screws", [("Removable", ["Hawley's with Z springs", "Plate with expansion screw"]), ("Fixed", ["Fixed mechanical appliance", "Hyrax, quad helix"])]),
+              (418, "MYOFUNCTIONAL: oro-facial muscle force", [("Removable", ["Activator"]), ("Fixed", ["Herbst appliance", "Jasper jumper"])])]
+    for x, title, kids in groups:
+        parts.append(_panel(x, 112, 378, 170, title))
+        parts.append(f'<path d="M{x + 189} 142 L{x + 189} 154 M{x + 98} 168 L{x + 98} 154 L{x + 280} 154 L{x + 280} 168" fill="none" stroke="#94a3b8" stroke-width="1.4"/>')
+        for i, (k, ex) in enumerate(kids):
+            bx = x + 12 + i * 182
+            parts.append(f'<rect x="{bx}" y="168" width="172" height="96" rx="7" fill="#13223e" stroke="#e2e8f0" stroke-width="1.3"/>')
+            parts.append(f'<text x="{bx + 86}" y="190" fill="#fbbf24" font-size="11.5" font-weight="700" text-anchor="middle">{k}</text>')
+            parts.append(_lines(bx + 86, 216, ex, size=10.5, step=20, anchor="middle"))
+    parts.append(_panel(24, 300, 378, 160, "ACTIVE versus PASSIVE"))
+    parts.append(_lines(44, 350, ["Active: exerts force, moves teeth", "Passive: mostly retains moved teeth", "Fixed passive: bonded or banded retainer", "Removable passive: Hawley's retainer"], size=11, step=25))
+    parts.append(_panel(418, 300, 378, 160, "IDEAL REQUIREMENTS"))
+    parts.append(_lines(438, 350, ["Biologic: desired movement, no pathologic change", "Mechanical: simple, strong, controlled force", "Hygienic: self-cleansing or easy to clean", "Esthetic: as inconspicuous as possible"], size=11, step=25))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -1594,6 +1618,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch23_premolars()
     if "space_ch23_molars_balancing_compensating" in ch_id:
         return _svg_ch23_balance()
+    if "appl_ch24_general_concepts" in ch_id:
+        return _svg_ch24_tree()
     return ""
 
 
@@ -1769,6 +1795,10 @@ LAYMAN_ANALOGIES = {
     "space_ch23_molars_balancing_compensating": {
         "title": "Keeping a See-saw and a Zip in Line",
         "analogy": "Remove a child from one side of a see-saw and it tilts, so you remove one from the other side as well: that is balancing, and the midline stays level. Upper and lower teeth also mesh like the two sides of a zip: lose a tooth from one side only and the zip no longer meets, so you remove one from the other side: that is compensating."
+    },
+    "appl_ch24_general_concepts": {
+        "title": "Push the Trolley or Steer the River",
+        "analogy": "A mechanical appliance is a hand pushing a trolley: its own spring or screw supplies the push. A myofunctional appliance is a gate placed in a river: it makes no force of its own, it only guides the current of the cheek, lip and tongue muscles where you want it. A passive retainer is the wheel stop that keeps the trolley parked."
     }
 }
 
@@ -2072,5 +2102,12 @@ FLASHCARDS = {
         {"q": "Wilkinson extraction?", "a": "Four first permanent molars at 8 1/2 - 9 1/2 years (p285)."},
         {"q": "Second molar extraction, third molar tilt?", "a": "Upright or not more than 30 degrees mesially (p286)."},
         {"q": "Driftodontics?", "a": "Spontaneous decrowding by drifting of teeth (p287)."}
+    ],
+    "appl_ch24_general_concepts": [
+        {"q": "Define orthodontic appliance.", "a": "A device by means of which mild pressure may be applied to teeth and supporting structures to bring about bone changes which allow tooth movement (p289)."},
+        {"q": "Two broad groups?", "a": "Mechanical and myofunctional; each removable or fixed (p289)."},
+        {"q": "Major limitation of removable appliances?", "a": "Only tipping movements (p290)."},
+        {"q": "Most important disadvantage of fixed appliances?", "a": "Oral hygiene maintenance (p292)."},
+        {"q": "Four headings of ideal requirements?", "a": "Biologic, mechanical, esthetic, hygienic (p293)."}
     ],
 }

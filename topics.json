@@ -817,18 +817,37 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 19,
-    "readingTime": "19 min read",
+    "id": "orthodontic-appliances-classification-removable-versus-fixed-and-ideal-requirements",
+    "title": "Orthodontic Appliances: Classification, Removable versus Fixed and Ideal Requirements",
+    "category": "Orthodontic Appliances",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 44,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/orthodontic-appliances-classification-removable-versus-fixed-and-ideal-requirements",
+    "order": 44,
+    "tags": [
+      "Orthodontic Appliances",
+      "ortho",
+      "orthodontic-appliances-classification-removable-versus-fixed-and-ideal-requirements"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 20,
+    "readingTime": "20 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 45,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 44,
+    "order": 45,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

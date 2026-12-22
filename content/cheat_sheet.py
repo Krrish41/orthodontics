@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapter 24.
 """
 
 CHAPTERS = [
@@ -335,6 +335,17 @@ CHAPTERS = [
 | Third molar | No usable orthodontic space | p286 |
 | Balancing / compensating | Same arch other side / opposite jaw | p286 |
 | Driftodontics | Spontaneous decrowding, lower first premolar | p287 |"""
+            },
+            {
+                "title": "18. Orthodontic Appliances: General Concepts (Chapter 24)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Classification | Mechanical and myofunctional; each removable or fixed; active or passive | p289, p292 |
+| Mechanical | Active components: springs, elastics, screws | p289 |
+| Myofunctional | Loose fitting or passive; oro-facial muscle forces; growth modification | p289-290 |
+| Removable | Only tipping; cooperation vital; trained general practitioner can use | p290 |
+| Fixed | All movements, simultaneous; hygiene is the main disadvantage | p292 |
+| Ideal requirements | Biologic, mechanical, hygienic, esthetic | p293-294 |"""
             }
         ],
         "comparisons": [],

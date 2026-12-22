@@ -1411,6 +1411,41 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "appl_ch24_general_concepts": {
+        "title": "Appliance Type Explorer (OAS p289-293)",
+        "types": [
+            {
+                "name": "Mechanical Removable",
+                "badge": "Tipping Only",
+                "hemodynamics": "Springs | Elastics | Screws",
+                "summary": "Hawley's appliance with Z springs; expansion plate with screw."
+            },
+            {
+                "name": "Mechanical Fixed",
+                "badge": "All Movements",
+                "hemodynamics": "Bodily | Rotation | Intrusion",
+                "summary": "Hyrax expander, quad helix; removed only by the operator."
+            },
+            {
+                "name": "Myofunctional Removable",
+                "badge": "Loose Fitting",
+                "hemodynamics": "Oro-facial Muscle Force",
+                "summary": "Activator; used for growth modification."
+            },
+            {
+                "name": "Myofunctional Fixed",
+                "badge": "Fixed",
+                "hemodynamics": "Oro-facial Muscle Force",
+                "summary": "Herbst appliance and Jasper jumper."
+            },
+            {
+                "name": "Passive",
+                "badge": "Retention",
+                "hemodynamics": "Holds Moved Teeth",
+                "summary": "Bonded and banded retainers (fixed); Hawley's retainer (removable)."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -1567,6 +1602,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Lateral incisor lies fully lingual while the central incisor and canine are in good contact.",
         "diagnosis": "Totally blocked out lower incisor: may be extracted.",
         "viva_pearl": "Otherwise avoid lower incisor extraction, as the inter-canine width narrows and the bite deepens (p280-281)."
+    },
+    {
+        "id": "spot_ch24_bonded_retainer",
+        "title": "Wire Bonded Behind the Front Teeth",
+        "clue": "A thin wire fixed to the lingual surfaces of aligned anterior teeth, exerting no force.",
+        "diagnosis": "Bonded retainer: a fixed passive appliance.",
+        "viva_pearl": "Passive appliances mostly retain teeth moved to ideal location (p292-293)."
+    },
+    {
+        "id": "spot_ch24_activator",
+        "title": "Loose Acrylic Block With No Springs",
+        "clue": "One-piece loose fitting removable appliance without active components, used in a growing child.",
+        "diagnosis": "Activator: a removable myofunctional appliance.",
+        "viva_pearl": "It harnesses the natural forces of the oro-facial musculature (p289, p293)."
     },
 ]
 
@@ -1750,6 +1799,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Balancing", "Opposite side, same arch", "Prevents midline shift"],
             ["Compensating", "Opposite jaw", "Preserves buccal occlusal relationship"]
+        ]
+    },
+    {
+        "id": "comp_removable_fixed",
+        "title": "Removable versus Fixed Appliances (OAS p290-292)",
+        "table": [
+            ["Removable", "Only tipping; needs patient cooperation", "Easy hygiene, cheaper, less conspicuous"],
+            ["Fixed", "All tooth movements, several at once", "Hygiene difficult: most important disadvantage"]
+        ]
+    },
+    {
+        "id": "comp_mechanical_myofunctional",
+        "title": "Mechanical versus Myofunctional Appliances (OAS p289-290)",
+        "table": [
+            ["Mechanical", "Springs, elastics, screws", "Pre-determined direction of pressure"],
+            ["Myofunctional", "Natural oro-facial muscle forces", "Loose fitting or passive; growth modification"]
         ]
     },
 ]
