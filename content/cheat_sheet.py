@@ -2,7 +2,7 @@
 """
 Orthodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
-Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-31.
+Current coverage: Section 3, Chapters 6-7; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-32.
 """
 
 CHAPTERS = [
@@ -460,6 +460,18 @@ CHAPTERS = [
 | Extractions | First premolars; second premolars in minimum anchorage | p420 |
 | Surgery | Maxillary set back or mandibular advancement, after growth | p423 |
 | Division 2 treatment | Reduce overbite, torque roots lingually; mixed dentition: procline then functional | p424 |"""
+            },
+            {
+                "title": "26. Class III Malocclusion (Chapter 32)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Molar relation | Upper 6 mesio-buccal cusp between lower 6 and 7 | p425 |
+| Incidence | Highest in Japan and Korea | p425 |
+| Features | Concave profile, narrow crowded upper arch, broad spaced lower arch, crossbites | p425 |
+| Pseudo Class III | Prematurities, forward path of closure; remove the cause | p427, p432 |
+| Growing patient | Frankel III, reverse activator, chin cup with high pull head gear, face mask | p432 |
+| Extractions | Lower first premolars with Class III elastics; both arches if both are deficient | p432 |
+| Surgery | Le Fort I advancement; mandibular set back | p432 |"""
             }
         ],
         "comparisons": [],

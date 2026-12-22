@@ -1311,18 +1311,37 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 28,
-    "readingTime": "28 min read",
+    "id": "class-iii-malocclusion-features-etiology-diagnosis-and-management",
+    "title": "Class III Malocclusion: Features, Etiology, Diagnosis and Management",
+    "category": "Corrective Orthodontics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "ortho",
     "portalName": "Orthodontics Pro",
     "paper": "Year IV \u00b7 Orthodontics",
     "chapter": 70,
+    "type": "essay",
+    "url": "https://krrish41.github.io/orthodontics/#/topic/class-iii-malocclusion-features-etiology-diagnosis-and-management",
+    "order": 70,
+    "tags": [
+      "Corrective Orthodontics",
+      "ortho",
+      "class-iii-malocclusion-features-etiology-diagnosis-and-management"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+    "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 29,
+    "readingTime": "29 min read",
+    "portal": "ortho",
+    "portalName": "Orthodontics Pro",
+    "paper": "Year IV \u00b7 Orthodontics",
+    "chapter": 71,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/orthodontics/#/topic/rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
-    "order": 70,
+    "order": 71,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "ortho",

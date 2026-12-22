@@ -2414,6 +2414,31 @@ def _svg_ch31_div2():
     return "".join(parts)
 
 
+def _svg_ch32_flow():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "CLASS III MALOCCLUSION: TREATMENT FLOWCHART (OAS p427-432)")]
+    for (a, b, c, d) in ((410, 80, 210, 100), (410, 80, 610, 100), (210, 130, 140, 150), (210, 130, 356, 150), (610, 130, 464, 150), (610, 130, 684, 150),
+                         (140, 178, 62, 206), (140, 178, 160, 206), (140, 178, 258, 206), (684, 178, 562, 206), (684, 178, 710, 206),
+                         (62, 252, 62, 276), (160, 252, 160, 276), (258, 252, 258, 276), (356, 178, 410, 276), (464, 178, 410, 276), (562, 252, 562, 276), (710, 252, 660, 276), (710, 252, 758, 276)):
+        parts.append(_elbow(a, b, c, d))
+    hot = dict(fill="#2e1065", colour="#ddd6fe")
+    ans = dict(stroke="#34d399", colour="#6ee7b7")
+    parts += [_flow_box(320, 50, 180, 30, ["Class III malocclusion"], size=12, **hot),
+              _flow_box(140, 100, 140, 30, ["Growing patient"], size=11.5, **hot), _flow_box(540, 100, 140, 30, ["Non-growing patient"], size=11.5, **hot),
+              _flow_box(90, 150, 100, 28, ["Skeletal Class III"]), _flow_box(308, 150, 96, 28, ["Dental Class III"]), _flow_box(416, 150, 96, 28, ["Dental Class III"]), _flow_box(634, 150, 100, 28, ["Skeletal Class III"]),
+              _flow_box(16, 206, 92, 46, ["Maxillary", "retrognathism"]), _flow_box(114, 206, 92, 46, ["Both"]), _flow_box(212, 206, 92, 46, ["Mandibular", "prognathism"]),
+              _flow_box(510, 206, 104, 46, ["Mild to", "moderate"]), _flow_box(658, 206, 104, 46, ["Severe"]),
+              _flow_box(16, 276, 92, 60, ["Face mask", "to protract", "maxilla"], **ans), _flow_box(114, 276, 92, 60, ["Face mask, then", "chin cap or", "myofunctional"], **ans), _flow_box(212, 276, 92, 60, ["Chin cup", "therapy"], **ans),
+              _flow_box(356, 276, 108, 60, ["Orthodontic", "treatment", "as needed"], **ans), _flow_box(510, 276, 100, 60, ["Orthodontic", "camouflage by", "extraction"], **ans),
+              _flow_box(616, 276, 92, 60, ["Deficient", "maxilla:", "surgical", "advancement"], **ans), _flow_box(714, 276, 94, 60, ["Prognathic", "mandible:", "surgical", "set back"], **ans)]
+    for i, (t, mx, md) in enumerate((("Maxillary deficiency", -14, 0), ("Mandibular excess", 0, 16), ("Both", -12, 14))):
+        x = 24 + i * 172
+        parts.append(f'<rect x="{x}" y="352" width="162" height="150" rx="8" fill="#101a33" stroke="#8b5cf6" stroke-width="1.3"/>' + _jaw_profile(x + 14, 362, mx, md) + f'<text x="{x + 81}" y="490" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">{t}</text>')
+    parts.append(_card(544, 352, 252, 150, "WHY TREAT EARLY", ["Skeletal pattern can be intercepted", "Anterior crossbite locks the maxilla", "Upper incisors push the lower forward,", "so the mandible keeps growing", "", "Pseudo Class III: remove the cause"], step=17))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2554,6 +2579,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch31_flow()
     if "corr_ch31_class_ii_division_2" in ch_id:
         return _svg_ch31_div2()
+    if "corr_ch32_class_iii_malocclusion" in ch_id:
+        return _svg_ch32_flow()
     return ""
 
 
@@ -2833,6 +2860,10 @@ LAYMAN_ANALOGIES = {
     "corr_ch31_class_ii_division_2": {
         "title": "A Door Shut Too Tight",
         "analogy": "In division 2 the upper front teeth have folded back like a door hiding the gap behind it, so the face looks fine but the lower jaw is trapped behind. Open the door first (procline the incisors), then bring the lower jaw forward."
+    },
+    "corr_ch32_class_iii_malocclusion": {
+        "title": "The Lid Inside the Box",
+        "analogy": "Normally the upper arch is a lid that fits over the lower box. In Class III the lid has slipped inside the box: it can no longer grow outward, and it pushes the box forward each time it closes. Free the lid early and both can grow properly."
     }
 }
 
@@ -3318,5 +3349,12 @@ FLASHCARDS = {
         {"q": "Path of closure?", "a": "Backward (p423)."},
         {"q": "Torquing springs do what?", "a": "Move upper incisor roots lingually and crowns buccally (p424)."},
         {"q": "Before a functional appliance?", "a": "Procline the maxillary incisors to resemble division 1 (p424)."}
+    ],
+    "corr_ch32_class_iii_malocclusion": [
+        {"q": "Class III molar relation?", "a": "Mesio-buccal cusp of the upper first molar occludes between the mandibular first and second molars (p425)."},
+        {"q": "Profile in Class III?", "a": "Concave (p425)."},
+        {"q": "Pseudo Class III: cause?", "a": "Occlusal prematurities with habitual forward positioning of the mandible (p425-427)."},
+        {"q": "Growing patient, maxillary retrusion?", "a": "Frankel III; face mask if severe (p432)."},
+        {"q": "Surgery after growth?", "a": "Le Fort I advancement or mandibular set back (p432)."}
     ],
 }

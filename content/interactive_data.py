@@ -2381,6 +2381,47 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "corr_ch32_class_iii_malocclusion": {
+        "title": "Class III Treatment Explorer (OAS p428-432)",
+        "types": [
+            {
+                "name": "Growing: Maxillary Retrognathism",
+                "badge": "Face Mask",
+                "hemodynamics": "Protract Maxilla",
+                "summary": "Frankel III can intercept maxillary skeletal retrusion; severe cases need reverse head gear or a face mask."
+            },
+            {
+                "name": "Growing: Mandibular Prognathism",
+                "badge": "Chin Cup",
+                "hemodynamics": "With High Pull Head Gear",
+                "summary": "Intercepts Class III due to mandibular prognathism."
+            },
+            {
+                "name": "Growing: Both",
+                "badge": "Combined",
+                "hemodynamics": "Face Mask, Then Chin Cap or Myofunctional",
+                "summary": "Face mask followed by chin cap or myofunctional appliances for Class III."
+            },
+            {
+                "name": "Not Growing: Mild to Moderate",
+                "badge": "Camouflage",
+                "hemodynamics": "Extraction of Some Teeth",
+                "summary": "Lower first premolars with Class III elastics when the lower arch is deficient."
+            },
+            {
+                "name": "Not Growing: Severe",
+                "badge": "Surgery",
+                "hemodynamics": "Le Fort I | Mandibular Set Back",
+                "summary": "Maxillary advancement for deficiency; mandibular set back for prognathism."
+            },
+            {
+                "name": "Pseudo Class III",
+                "badge": "Remove Cause",
+                "hemodynamics": "Occlusal Prematurity | Forward Closure",
+                "summary": "Improves on removal of the cause."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2733,6 +2774,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Deep bite, square face, pleasing straight profile.",
         "diagnosis": "Class II division 2 malocclusion.",
         "viva_pearl": "Backward path of closure; no abnormal muscle activity (p423)."
+    },
+    {
+        "id": "spot_ch32_class3_profile",
+        "title": "Concave Profile With a Prominent Chin",
+        "clue": "Anterior crossbite, crowded upper arch and spaced lower arch.",
+        "diagnosis": "Skeletal Class III malocclusion.",
+        "viva_pearl": "Upper first molar mesio-buccal cusp lies between the lower first and second molars (p425)."
+    },
+    {
+        "id": "spot_ch32_pseudo",
+        "title": "Mandible Slides Forward on Closing",
+        "clue": "Occlusal prematurities with habitual forward positioning of the mandible.",
+        "diagnosis": "Pseudo Class III malocclusion.",
+        "viva_pearl": "Caused by occlusal prematurities; improves when the cause is removed (p427, p432)."
     },
 ]
 
@@ -3172,6 +3227,38 @@ COMPARISON_PAIRS = [
                 "Surgery",
                 "Severe, after growth",
                 "Maxillary set back or mandibular advancement"
+            ]
+        ]
+    },
+    {
+        "id": "comp_true_pseudo_class3_ch32",
+        "title": "True versus Pseudo Class III: Cause and Treatment (OAS p427-432)",
+        "table": [
+            [
+                "True",
+                "Skeletal, usually inherited",
+                "Growth modulation, camouflage or surgery"
+            ],
+            [
+                "Pseudo",
+                "Occlusal prematurity, forward closure",
+                "Remove the cause"
+            ]
+        ]
+    },
+    {
+        "id": "comp_facemask_chincup_ch32",
+        "title": "Face Mask versus Chin Cup in Class III (OAS p428-432)",
+        "table": [
+            [
+                "Face mask",
+                "Maxillary retrusion",
+                "Protracts the maxilla"
+            ],
+            [
+                "Chin cup",
+                "Mandibular prognathism",
+                "Used with high pull head gear"
             ]
         ]
     },
