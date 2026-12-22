@@ -2091,6 +2091,123 @@ def _svg_ch27_fixed_functional():
     return "".join(parts)
 
 
+def _svg_ch28_facebow():
+    parts = [_SVG_OPEN.format(w=820, h=460), '<rect width="820" height="460" fill="#0b1329" rx="12"/>',
+             _title(820, "FACE BOW &amp; LINE OF FORCE ON THE MOLAR (OAS p383-386)"),
+             _panel(24, 48, 320, 300, "FACE BOW: from above"), _panel(360, 48, 436, 300, "CENTRE OF RESISTANCE OF THE MOLAR")]
+    arch = [(174, 148, 9), (157, 154, 10), (143, 167, 11), (132, 186, 12), (125, 210, 12), (119, 238, 16)]
+    for x, y, r in arch:
+        for xx in (x, 368 - x):
+            parts.append(f'<circle cx="{xx}" cy="{y}" r="{r}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+    parts.append('<path d="M99 250 L99 220 Q100 112 184 110 Q268 112 269 220 L269 250" fill="none" stroke="#7dd3fc" stroke-width="2.8"/>')
+    parts.append('<rect x="94" y="230" width="10" height="18" rx="2" fill="#94a3b8"/><rect x="264" y="230" width="10" height="18" rx="2" fill="#94a3b8"/><circle cx="99" cy="224" r="4" fill="#34d399"/><circle cx="269" cy="224" r="4" fill="#34d399"/>')
+    parts.append('<path d="M66 262 Q54 262 56 250 Q56 128 184 102 Q312 128 312 250 Q314 262 302 262" fill="none" stroke="#f59e0b" stroke-width="3.6"/><rect x="170" y="99" width="28" height="13" rx="4" fill="#fb7185"/>')
+    parts.append('<text x="184" y="90" fill="#fda4af" font-size="10.5" text-anchor="middle">Junction (midline)</text>')
+    parts.append(_lines(184, 284, ["Outer bow 1.5 mm (orange), hook at its end", "Inner bow 1.25 mm (blue), in the molar tubes", "Green = stops, mesial to the tubes"], anchor="middle", step=19))
+    for i, (t, y, e, rot, dx) in enumerate((("THROUGH", 134, "Bodily movement", 0, 0), ("BELOW", 164, "Distal crown tipping", 14, 0), ("ABOVE", 104, "Distal root tipping", -14, 0))):
+        x = 382 + i * 138
+        parts.append(f'<g transform="rotate({rot} {x + 62} 134)" opacity="0.55"><path d="M{x + 42} 172 L{x + 46} 108 Q{x + 50} 94 {x + 56} 108 L{x + 62} 146 L{x + 68} 108 Q{x + 74} 94 {x + 78} 108 L{x + 82} 172 Q{x + 62} 194 {x + 42} 172 Z" fill="none" stroke="#34d399" stroke-width="1.6" stroke-dasharray="4,3" transform="translate({-12 if rot == 0 else 0},0)"/></g>')
+        parts.append(f'<path d="M{x + 42} 172 L{x + 46} 108 Q{x + 50} 94 {x + 56} 108 L{x + 62} 146 L{x + 68} 108 Q{x + 74} 94 {x + 78} 108 L{x + 82} 172 Q{x + 62} 194 {x + 42} 172 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
+        parts.append(f'<circle cx="{x + 62}" cy="134" r="5" fill="#fb7185"/>' + _arrow(x + 118, y, x + 6, y, colour="#f59e0b"))
+        parts.append(f'<text x="{x + 62}" y="226" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">{t}</text><text x="{x + 62}" y="246" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{e}</text>')
+    parts.append(_lines(578, 278, ["Red dot = centre of resistance, mid-root. Distal is to the left", "Maxilla: posterosuperior aspect of the zygomaticomaxillary suture", "Dental arch: between the premolar roots"], anchor="middle", step=20))
+    parts.append(_lines(410, 378, ["Orthodontic force: 50-100 grams, moves teeth  |  Orthopaedic force: over 400 grams, changes skeletal tissue",
+                                   "Wear 12-14 hours a day: minimum tooth movement, maximum skeletal change",
+                                   "Change the line of force by the length of the outer bow or its angle to the inner bow"], size=10.8, step=24, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _head_profile(x, y):
+    """Head in side view facing right; about 170 wide and 200 tall from (x, y)."""
+    return (f'<path d="M{x + 44} {y + 200} L{x + 40} {y + 160} Q{x + 2} {y + 128} {x + 4} {y + 78} Q{x + 8} {y + 6} {x + 84} {y + 2} Q{x + 146} {y + 4} {x + 150} {y + 62} '
+            f'L{x + 164} {y + 96} L{x + 152} {y + 102} L{x + 156} {y + 114} L{x + 150} {y + 122} L{x + 154} {y + 132} Q{x + 156} {y + 154} {x + 138} {y + 156} L{x + 104} {y + 158} L{x + 100} {y + 200}" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>'
+            f'<ellipse cx="{x + 66}" cy="{y + 96}" rx="7" ry="12" fill="none" stroke="#94a3b8" stroke-width="1.4"/><circle cx="{x + 134}" cy="{y + 66}" r="3" fill="#94a3b8"/>')
+
+
+def _svg_ch28_headgear():
+    parts = [_SVG_OPEN.format(w=820, h=520), '<rect width="820" height="520" fill="#0b1329" rx="12"/>',
+             _title(820, "HEAD GEARS: TYPES &amp; ROTATION (OAS p386-389)")]
+    for i, (t, rows) in enumerate((("CERVICAL", ["Down and distal", "Extrudes upper molars", "Low mandibular angle"]), ("OCCIPITAL", ["Up and distal"]), ("COMBINATION", ["Equal pulls: distal and", "slightly upward"]))):
+        x = 24 + i * 174
+        parts.append(_panel(x, 48, 164, 290, t))
+        parts.append(f'<g transform="translate({x + 8},78) scale(0.86)">' + _head_profile(0, 0) + '</g>')
+        hx, hy = x + 96, 186
+        parts.append(f'<path d="M{x + 138} 180 L{hx} {hy}" stroke="#f59e0b" stroke-width="3" fill="none"/>')
+        if i != 1:
+            parts.append(_arrow(hx, hy, x + 46, 206))
+        if i != 0:
+            parts.append(f'<path d="M{x + 13} 134 L{x + 56} 128 L{x + 72} 80" fill="none" stroke="#fb7185" stroke-width="6"/>' + _arrow(hx, hy, x + 58, 134))
+        parts.append(_lines(x + 82, 284, rows, anchor="middle", step=18, size=10.2))
+    parts.append(_panel(552, 48, 244, 290, "FORCE AND ROTATION"))
+    for k, (oy, lab, y1, y2, dent) in enumerate(((78, "A", 118, 124, "Dentition: clockwise"), (208, "B", 62, 84, "Dentition: anticlockwise"))):
+        parts.append(f'<path d="M596 {oy + 14} Q650 {oy} 706 {oy + 22} L716 {oy + 84} L586 {oy + 84} Z" fill="#13223e" stroke="#64748b" stroke-width="1.4"/><rect x="586" y="{oy + 84}" width="130" height="16" rx="5" fill="#13223e" stroke="#e2e8f0" stroke-width="1.4"/>')
+        parts.append(f'<circle cx="612" cy="{oy + 34}" r="5" fill="#fb7185"/><circle cx="672" cy="{oy + 74}" r="5" fill="#7dd3fc"/>')
+        ya, yb = (oy + 108, oy + 112) if k == 0 else (oy + 52, oy + 62)
+        parts.append(_arrow(726, ya, 562, yb, colour="#f59e0b"))
+        parts.append(f'<text x="564" y="{oy + 22}" fill="#c4b5fd" font-size="13" font-weight="700">{lab}</text>')
+        parts.append(_lines(730, oy + 34, ["Maxilla:", "clock-", "wise"], size=9.5, step=13, colour="#fda4af"))
+        parts.append(_lines(730, oy + 78, ["Teeth:", "clockwise" if k == 0 else "anti-", "" if k == 0 else "clockwise"], size=9.5, step=13, colour="#7dd3fc"))
+    parts.append(_lines(410, 362, ["A: force below both centres of resistance. B: force below that of the maxilla (red) but above that of the dentition (blue). Front is to the right"], size=10.5, anchor="middle"))
+    for i, (t, a, b) in enumerate((("Orthopaedic", "350-450 gms / side", "12-14 hrs / day"), ("Anchorage", "300 gms / side", "about 10 hrs / day"), ("Distalization", "force not stated", "at least 14 hrs / day"), ("Space maintenance", "force not stated", "about 8 hrs / day"))):
+        x = 24 + i * 197
+        parts.append(f'<rect x="{x}" y="380" width="181" height="76" rx="8" fill="#13223e" stroke="#8b5cf6" stroke-width="1.3"/><text x="{x + 90}" y="402" fill="#c4b5fd" font-size="11.5" font-weight="700" text-anchor="middle">{t}</text>')
+        parts.append(_lines(x + 90, 422, [a, b], anchor="middle", step=19))
+    parts.append(_lines(410, 482, ["Unilateral distalization: more force on the side of the longer outer bow", "Line of force through the centre of resistance: no rotation"], size=10.8, step=20, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch28_facemask():
+    parts = [_SVG_OPEN.format(w=820, h=470), '<rect width="820" height="470" fill="#0b1329" rx="12"/>',
+             _title(820, "FACE MASK: REVERSE PULL HEAD GEAR (OAS p389-393)")]
+    for i, t in enumerate(("DELAIRE", "TUBINGER", "PETIT")):
+        x = 24 + i * 172
+        c = x + 80
+        parts.append(_panel(x, 48, 160, 268, t))
+        parts.append(f'<path d="M{c - 50} 140 Q{c - 52} 84 {c} 82 Q{c + 52} 84 {c + 50} 140 Q{c + 48} 212 {c} 236 Q{c - 48} 212 {c - 50} 140 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/><circle cx="{c - 20}" cy="142" r="3" fill="#94a3b8"/><circle cx="{c + 20}" cy="142" r="3" fill="#94a3b8"/><path d="M{c} 150 L{c - 6} 174 L{c + 6} 174" fill="none" stroke="#94a3b8" stroke-width="1.3"/><path d="M{c - 15} 192 Q{c} 199 {c + 15} 192" fill="none" stroke="#fda4af" stroke-width="2"/>')
+        parts.append(f'<rect x="{c - 24}" y="100" width="48" height="18" rx="6" fill="#fb7185"/><path d="M{c - 28} 220 Q{c} 204 {c + 28} 220 Q{c} 248 {c - 28} 220 Z" fill="#fb7185"/>')
+    c = 104
+    parts.append(f'<path d="M{c - 24} 108 L{c - 60} 108 L{c - 60} 196 L{c - 28} 220 M{c + 24} 108 L{c + 60} 108 L{c + 60} 196 L{c + 28} 220 M{c - 60} 196 L{c + 60} 196" fill="none" stroke="#f59e0b" stroke-width="3"/>')
+    c = 276
+    parts.append(f'<path d="M{c - 8} 118 L{c - 8} 144 L{c - 20} 160 L{c - 20} 216 M{c + 8} 118 L{c + 8} 144 L{c + 20} 160 L{c + 20} 216 M{c - 36} 196 L{c + 36} 196" fill="none" stroke="#f59e0b" stroke-width="3"/>')
+    c = 448
+    parts.append(f'<path d="M{c} 118 L{c} 212 M{c - 34} 196 L{c + 34} 196" fill="none" stroke="#f59e0b" stroke-width="3"/>')
+    for c, rows in ((104, ["Squarish wire frame,", "away from the face"]), (276, ["Two midline rods;", "sliding cap and bar"]), (448, ["Single midline rod;", "cap, cup, bar adjust"])):
+        parts.append(_lines(c, 270, rows, anchor="middle", step=18))
+    parts.append(_panel(544, 48, 252, 268, "DIRECTION OF PULL"))
+    parts.append(_side_arches(560, 178, 0, 4))
+    parts.append('<line x1="556" y1="180" x2="786" y2="180" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>')
+    parts.append(_arrow(660, 164, 782, 203, colour="#34d399"))
+    parts.append('<text x="766" y="172" fill="#94a3b8" font-size="9.5" text-anchor="middle">Occlusal</text>')
+    parts.append(_lines(670, 104, ["15-20 degrees downward:", "pure forward translation"], colour="#6ee7b7", anchor="middle"))
+    parts.append(_lines(670, 256, ["Parallel pull: forward translation", "with upward rotation of the maxilla"], anchor="middle"))
+    parts.append(_lines(410, 344, ["Hickham type: chin and top of the head, 15% head and 85% chin; long arms end behind the ears; unilateral force possible",
+                                   "Force: about 450 gms (1 pound) per side, 12-14 hours a day  |  250 gm/side: 13 months  |  1600-3000 gms: 4-21 days",
+                                   "Anchorage: chin alone may alter mandibular growth; forehead alone is uncomfortable in sleep; both spread the load",
+                                   "Use: growing patient with a retrusive maxilla and prognathic mandible"], size=10.8, step=25, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_ch28_chincup():
+    parts = [_SVG_OPEN.format(w=820, h=430), '<rect width="820" height="430" fill="#0b1329" rx="12"/>',
+             _title(820, "CHIN CUP: OCCIPITAL &amp; VERTICAL PULL (OAS p393-394)"),
+             _panel(24, 48, 378, 276, "OCCIPITAL PULL"), _panel(418, 48, 378, 276, "VERTICAL PULL")]
+    for x in (54, 448):
+        parts.append(_head_profile(x, 88))
+        parts.append(f'<path d="M{x + 118} 246 Q{x + 122} 226 {x + 156} 218 Q{x + 164} 244 {x + 140} 250 Z" fill="#fb7185"/>')
+    parts.append('<path d="M60 150 L132 146 L142 92" fill="none" stroke="#fb7185" stroke-width="7"/>' + _arrow(182, 232, 134, 156))
+    parts.append('<path d="M534 90 L548 160" fill="none" stroke="#fb7185" stroke-width="7"/><path d="M454 170 L548 160" fill="none" stroke="#fb7185" stroke-width="5" opacity="0.6"/>' + _arrow(576, 230, 549, 116))
+    parts.append(_lines(236, 116, ["Most commonly used", "Class III: mild to moderate", "mandibular prognathism", "", "Best if incisors can come", "close to edge to edge", "", "Lower incisors tip lingually"], step=18))
+    parts.append(_lines(630, 116, ["Anchorage: parietal region", "", "Steep mandibular", "plane angle", "", "Excessive anterior facial", "height, open bite"], step=18))
+    parts.append(_lines(410, 354, ["Force at delivery: 150-300 grams per side. Raised over two months to 450-700 grams per side. Wear: 12-14 hours a day",
+                                   "Purpose: restrict forward and downward growth of the mandible",
+                                   "Custom made from a chin impression in self cure acrylic, or pre-fabricated"], size=10.8, step=24, anchor="middle"))
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "occ_ch06_occlusion_terminology_curves_centric" in ch_id:
@@ -2211,6 +2328,14 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch27_bionator_twin()
     if "appl_ch27_herbst_jasper_jumper" in ch_id:
         return _svg_ch27_fixed_functional()
+    if "appl_ch28_orthopaedic_force_head_gear" in ch_id:
+        return _svg_ch28_facebow()
+    if "appl_ch28_head_gear_types_uses" in ch_id:
+        return _svg_ch28_headgear()
+    if "appl_ch28_face_mask" in ch_id:
+        return _svg_ch28_facemask()
+    if "appl_ch28_chin_cup" in ch_id:
+        return _svg_ch28_chincup()
     return ""
 
 
@@ -2450,6 +2575,22 @@ LAYMAN_ANALOGIES = {
     "appl_ch27_herbst_jasper_jumper": {
         "title": "Door Closer and Bendy Straw",
         "analogy": "The Herbst is a metal door closer: a rod in a tube that holds the jaw forwards all day. The Jasper Jumper is a bendy straw that is slightly too long for its space: on biting it bows and pushes the upper teeth back and the lower teeth forward."
+    },
+    "appl_ch28_orthopaedic_force_head_gear": {
+        "title": "Pushing a Cupboard by Its Handle",
+        "analogy": "Push a drawer handle gently and only the drawer slides: that is orthodontic force on a tooth. Push the same handle hard and the drawer jams, so the whole cupboard moves: that is orthopaedic force on the jaw. Push at the middle of the cupboard and it slides straight; push at the top or bottom and it tips."
+    },
+    "appl_ch28_head_gear_types_uses": {
+        "title": "Towing a Trailer",
+        "analogy": "The upper jaw is a trailer and the strap is the tow rope. A rope from the neck pulls back and down, a rope from the back of the head pulls back and up, and two ropes together let you choose any direction in between."
+    },
+    "appl_ch28_face_mask": {
+        "title": "Rowing Machine in Reverse",
+        "analogy": "To pull the upper jaw forwards you must brace against something in front of it. The face mask braces on the forehead and chin, like feet against a wall, while elastics draw the upper jaw towards the frame."
+    },
+    "appl_ch28_chin_cup": {
+        "title": "Hand on a Growing Branch",
+        "analogy": "A chin cup is a steady hand that holds back a branch while it is still growing. Held from behind it slows forward growth; held from above it controls a face that is growing too long. It works only while there is growth and only if held for enough hours."
     }
 }
 
@@ -2865,5 +3006,33 @@ FLASHCARDS = {
         {"q": "Common site of breakage?", "a": "Lower premolar area (p379)."},
         {"q": "Jasper module length?", "a": "Measured distance plus 12 mm (p379)."},
         {"q": "Jasper effect ratio?", "a": "Skeletal to dento-alveolar 40:60 (p380)."}
+    ],
+    "appl_ch28_orthopaedic_force_head_gear": [
+        {"q": "Orthopaedic force?", "a": "Over 400 grams (p383)."},
+        {"q": "Hours of wear?", "a": "12-14 hours a day (p383)."},
+        {"q": "Face bow wires?", "a": "Outer 1.5 mm; inner 1.25 mm (p384)."},
+        {"q": "Centre of resistance of the maxilla?", "a": "Posterosuperior aspect of the zygomaticomaxillary suture (p385)."},
+        {"q": "Force above the molar's centre of resistance?", "a": "Distal root tipping (p385)."}
+    ],
+    "appl_ch28_head_gear_types_uses": [
+        {"q": "Types of head gear?", "a": "Cervical, occipital, combination (p386)."},
+        {"q": "Cervical head gear indication?", "a": "Low mandibular angle cases (p386)."},
+        {"q": "Anchorage force and wear?", "a": "300 gms/side; about 10 hrs/day (p388)."},
+        {"q": "Distalization wear?", "a": "At least 14 hrs/day (p388)."},
+        {"q": "Unilateral distalization?", "a": "Longer outer bow on the side needing more force (p388)."}
+    ],
+    "appl_ch28_face_mask": [
+        {"q": "Direction of pull?", "a": "15-20 degrees downward to the occlusal plane (p390)."},
+        {"q": "Force per side?", "a": "About 1 pound, 450 gms (p390)."},
+        {"q": "Hickham distribution?", "a": "15% head, 85% chin (p392)."},
+        {"q": "Petit mask frame?", "a": "Single midline rod (p393)."},
+        {"q": "Chin only anchorage: drawback?", "a": "May alter mandibular growth (p390)."}
+    ],
+    "appl_ch28_chin_cup": [
+        {"q": "Two types of chin cup?", "a": "Occipital pull and vertical pull (p393)."},
+        {"q": "Commonest type?", "a": "Occipital pull (p393)."},
+        {"q": "Vertical pull indication?", "a": "Steep mandibular plane angle, excessive anterior facial height (p394)."},
+        {"q": "Force at delivery?", "a": "150-300 grams per side (p394)."},
+        {"q": "Final force?", "a": "450-700 grams per side (p394)."}
     ],
 }

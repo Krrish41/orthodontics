@@ -2073,6 +2073,110 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "appl_ch28_orthopaedic_force_head_gear": {
+        "title": "Head Gear Assembly Explorer (OAS p384)",
+        "types": [
+            {
+                "name": "Outer Bow",
+                "badge": "1.5 mm",
+                "hemodynamics": "Short | Medium | Long",
+                "summary": "Contoured around the face; hook takes the force element."
+            },
+            {
+                "name": "Inner Bow",
+                "badge": "1.25 mm",
+                "hemodynamics": "Buccal Tubes of Upper 6",
+                "summary": "Stops mesial to the tubes."
+            },
+            {
+                "name": "Junction",
+                "badge": "Midline",
+                "hemodynamics": "Soldered or Welded",
+                "summary": "Shifted from the midline for asymmetric force."
+            },
+            {
+                "name": "Force Element",
+                "badge": "Active Part",
+                "hemodynamics": "Springs | Elastics",
+                "summary": "Connects the face bow to the head cap or neck strap."
+            },
+            {
+                "name": "Head Cap or Cervical Strap",
+                "badge": "Anchorage",
+                "hemodynamics": "Skull | Neck",
+                "summary": "Chosen according to the patient's needs."
+            }
+        ]
+    },
+    "appl_ch28_head_gear_types_uses": {
+        "title": "Head Gear Type Explorer (OAS p386-387)",
+        "types": [
+            {
+                "name": "Cervical",
+                "badge": "Nape of Neck",
+                "hemodynamics": "Inferior and Distal",
+                "summary": "Extrudes upper molars; low mandibular angle cases."
+            },
+            {
+                "name": "Occipital",
+                "badge": "Back of Head",
+                "hemodynamics": "Superior and Distal",
+                "summary": "Distal and superior force on the maxilla and teeth."
+            },
+            {
+                "name": "Combination",
+                "badge": "Both",
+                "hemodynamics": "Distal, Slightly Upward",
+                "summary": "Resultant altered by the proportion of the two forces."
+            }
+        ]
+    },
+    "appl_ch28_face_mask": {
+        "title": "Face Mask Explorer (OAS p392-393)",
+        "types": [
+            {
+                "name": "Hickham",
+                "badge": "Chin and Top of Head",
+                "hemodynamics": "15% Head | 85% Chin",
+                "summary": "Long arms end behind the ears; unilateral force possible."
+            },
+            {
+                "name": "Delaire",
+                "badge": "Chin and Forehead",
+                "hemodynamics": "Squarish Frame",
+                "summary": "Wire in front of the mouth for elastics."
+            },
+            {
+                "name": "Tubinger",
+                "badge": "Modified Delaire",
+                "hemodynamics": "Two Midline Rods",
+                "summary": "Forehead cap and cross bar slide along the rods."
+            },
+            {
+                "name": "Petit",
+                "badge": "Modified Delaire",
+                "hemodynamics": "Single Midline Rod",
+                "summary": "Forehead cap, chin cup and cross bar adjustable."
+            }
+        ]
+    },
+    "appl_ch28_chin_cup": {
+        "title": "Chin Cup Explorer (OAS p393-394)",
+        "types": [
+            {
+                "name": "Occipital Pull",
+                "badge": "Commonest",
+                "hemodynamics": "Occipital Anchorage",
+                "summary": "Class III with mild to moderate mandibular prognathism."
+            },
+            {
+                "name": "Vertical Pull",
+                "badge": "Long Face",
+                "hemodynamics": "Parietal Anchorage",
+                "summary": "Steep mandibular plane angle, excessive anterior facial height."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -2341,6 +2445,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Telescopic arm from the upper first molar to the lower first premolar on each side.",
         "diagnosis": "Herbst appliance.",
         "viva_pearl": "Reintroduced by Pancherz, 1979; breaks most in the lower premolar area (p376, p379)."
+    },
+    {
+        "id": "spot_ch28_face_bow",
+        "title": "Two Joined Metal Bows",
+        "clue": "A thick outer wire with hooks, joined at the midline to a thinner inner wire with stops.",
+        "diagnosis": "Face bow of a head gear.",
+        "viva_pearl": "Outer 1.5 mm, inner 1.25 mm; the inner bow fits the upper first molar tubes (p384)."
+    },
+    {
+        "id": "spot_ch28_cervical_headgear",
+        "title": "Strap Around the Back of the Neck",
+        "clue": "Elastic strap at the nape attached to the outer bow.",
+        "diagnosis": "Cervical head gear.",
+        "viva_pearl": "Extrudes upper molars; for low mandibular angle cases (p386)."
+    },
+    {
+        "id": "spot_ch28_petit",
+        "title": "Forehead Pad, Chin Cup and One Midline Rod",
+        "clue": "A cross bar at mouth level carries elastics.",
+        "diagnosis": "Petit type of face mask.",
+        "viva_pearl": "Pull 15-20 degrees downward; about 450 gms per side (p390, p393)."
+    },
+    {
+        "id": "spot_ch28_chin_cup",
+        "title": "Cup on the Chin With a Strap to the Head Cap",
+        "clue": "No attachment to the teeth; strap runs up and back.",
+        "diagnosis": "Occipital pull chin cup.",
+        "viva_pearl": "150-300 grams, raised to 450-700 grams per side (p393-394)."
     },
 ]
 
@@ -2653,6 +2785,38 @@ COMPARISON_PAIRS = [
         "table": [
             ["Herbst", "Rigid tube and plunger", "Lower first premolar"],
             ["Jasper Jumper", "Flexible coil module", "Lower arch wire distal to the canine"]
+        ]
+    },
+    {
+        "id": "comp_orthodontic_orthopaedic_force",
+        "title": "Orthodontic versus Orthopaedic Force (OAS p383)",
+        "table": [
+            ["Orthodontic", "50-100 grams", "Moves teeth"],
+            ["Orthopaedic", "Over 400 grams", "Changes skeletal tissue"]
+        ]
+    },
+    {
+        "id": "comp_cervical_occipital",
+        "title": "Cervical versus Occipital Head Gear (OAS p385-387)",
+        "table": [
+            ["Cervical", "Inferior and distal force", "Extrudes molars"],
+            ["Occipital", "Superior and distal force", "Anchorage from the back of the head"]
+        ]
+    },
+    {
+        "id": "comp_headgear_facemask",
+        "title": "Head Gear versus Face Mask (OAS p384-390)",
+        "table": [
+            ["Head gear", "Distal force", "Anchorage from neck or skull"],
+            ["Face mask", "Forward force", "Anchorage from chin or forehead"]
+        ]
+    },
+    {
+        "id": "comp_chin_cup_types",
+        "title": "Occipital versus Vertical Pull Chin Cup (OAS p393-394)",
+        "table": [
+            ["Occipital pull", "Occipital region", "Class III, mild to moderate prognathism"],
+            ["Vertical pull", "Parietal region", "Steep mandibular plane, long anterior face"]
         ]
     },
 ]

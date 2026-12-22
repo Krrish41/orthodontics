@@ -400,6 +400,21 @@ CHAPTERS = [
 | Twin block | 45 degrees; 5-7 mm forward; 3-5 mm open; Concorde 200 grams a side, 150 gms intermaxillary | p375-376 |
 | Herbst | 1905; Pancherz 1979; 6-8 months; SNB up, SNA down | p376-377 |
 | Jasper Jumper | 1980; 26-38 mm, seven sizes; distance + 12 mm; 40:60 | p379-380 |"""
+            },
+            {
+                "title": "22. Orthopaedic Appliances (Chapter 28)",
+                "content": """| Item | Value / Fact | Page |
+| :--- | :--- | :--- |
+| Orthodontic / orthopaedic force | 50-100 grams / over 400 grams | p383 |
+| Wear | 12-14 hours a day: minimum tooth movement, maximum skeletal change | p383 |
+| Face bow | Outer 1.5 mm; inner 1.25 mm; junction at the midline | p384 |
+| Centres of resistance | Molar: mid-root; maxilla: posterosuperior, zygomaticomaxillary suture; arch: between premolar roots | p385 |
+| Molar response | Through: bodily; below: distal crown; above: distal root | p385 |
+| Head gear types | Cervical (low angle, extrudes molars); occipital (up and distal); combination | p386-387 |
+| Head gear force and wear | Orthopaedic 350-450 gms, 12-14 hrs; anchorage 300 gms, 10 hrs; distalization 14 hrs; space maintenance 8 hrs | p387-388 |
+| Face mask | Hickham 1972; Delaire; 450 gms per side; 15-20 degrees downward; 12-14 hrs | p389-390 |
+| Face mask types | Hickham 15:85; Delaire frame; Tubinger two rods; Petit one rod | p392-393 |
+| Chin cup | Occipital or vertical pull; 150-300 then 450-700 grams per side; 12-14 hrs | p393-394 |"""
             }
         ],
         "comparisons": [],
