@@ -1,7 +1,7 @@
 {
-  "name": "Orthodontics Pro \u2014 University Exam Monograph | BDS Clinical Vault",
+  "name": "Orthodontics Pro | BDS Clinical Vault",
   "short_name": "Orthodontics Pro",
-  "description": "Year IV \u00b7 Orthodontics: Orthodontics University Exam Preparation Suite & Clinical Monograph",
+  "description": "Growth and development, Angle's classification, cephalometric analysis, anchorage and tooth movement, and removable, functional, and fixed appliances.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -13,6 +13,22 @@
       "src": "./favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

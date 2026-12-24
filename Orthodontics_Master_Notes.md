@@ -2,6 +2,12 @@
 
 *Comprehensive Clinical Orthodontics Study Guide for Final-Year BDS (Year IV) Examinations based on primary references & Year IV University Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- **OAS** = Orthodontics: The Art and Science, 3rd edition (SI Bhalajhi). Printed page = page shown minus 18.
+
 ## Curriculum Table of Contents
 1. [Introduction to Orthodontics: Definition, Sequelae of Malocclusion, Aims, Scope and Services](#intro_ch01_definition_aims_scope) - *Introduction*
 2. [Brief History of Orthodontics: Pioneers and Their Contributions](#intro_ch01_history_of_orthodontics) - *Introduction*
@@ -146,7 +152,7 @@
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define orthodontics. Discuss the unfavourable sequelae of malocclusion and the aims and scope of orthodontic treatment.
 * **Short Notes:** (a) Jackson's triad; (b) Sequelae of malocclusion; (c) Scope of orthodontic treatment; (d) Services offered by the orthodontist.
 * **Brief Answers:** (1) Derivation of the word orthodontics; (2) Who coined the term? (3) Define preventive orthodontics; (4) Name the three tissue systems; (5) When is surgical orthodontics done?
@@ -291,7 +297,7 @@ Draw a triangle with functional efficiency, structural balance and esthetic harm
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Trace the history and evolution of orthodontics.
 * **Short Notes:** (a) Contributions of E.H. Angle; (b) Calvin Case; (c) The European contribution to functional appliances; (d) Introduction of cephalometric radiography.
 * **Brief Answers:** (1) Father of Modern Orthodontics; (2) What is a Bandelette? (3) What is Baker's anchorage? (4) Who introduced acid etching and when? (5) Who first banded teeth for active movement?
@@ -432,7 +438,7 @@ Draw a time line: 1000 B.C., Celsus, Fauchard 1723, Baker 1893, Robin 1902, Ande
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define growth and development. Discuss the factors affecting physical growth and the concepts of growth.
 * **Short Notes:** (a) Growth spurts; (b) Scammon's curve of growth; (c) Cephalo-caudal gradient of growth; (d) Rhythm of growth; (e) Factors affecting growth.
 * **Brief Answers:** (1) Moyers' definition of growth; (2) What is catch-up growth? (3) What are secular trends? (4) Define differentiation; (5) Which tissue reaches 200% of adult size?
@@ -633,7 +639,7 @@ Draw the axes (percentage of adult size against age: birth, 10 years, 20 years) 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the methods of studying growth and development.
 * **Short Notes:** (a) Longitudinal versus cross sectional studies; (b) Vital staining; (c) Implants in growth study; (d) Radioisotopes; (e) Types of growth data.
 * **Brief Answers:** (1) Who introduced implants? (2) Size and metal of implants; (3) Name four vital dyes; (4) What are natural markers? (5) What is derived data?
@@ -798,7 +804,7 @@ Draw the front of the maxilla, the palate and the right side of the mandible, an
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the mechanisms of bone growth and add a note on osteogenesis.
 * **Short Notes:** (a) Cortical drift; (b) Primary and secondary displacement; (c) Endochondral bone formation; (d) Intra-membranous bone formation; (e) Bone remodeling.
 * **Brief Answers:** (1) Define cortical drift; (2) What is primary displacement? (3) What are primary areolae? (4) Role of alkaline phosphatase; (5) What are osteocytes?
@@ -951,7 +957,7 @@ Draw a cortical plate moving towards its depositing surface, the maxilla displac
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the theories of growth. Discuss in detail the functional matrix concept of Moss.
 * **Short Notes:** (a) Sutural theory; (b) Cartilaginous theory; (c) Functional matrix; (d) van Limborgh's theory; (e) Enlow's expanding V principle; (f) Enlow's counterpart principle; (g) Neurotrophism.
 * **Brief Answers:** (1) Who proposed the sutural theory? (2) Pacemaker for growth of the naso-maxillary complex; (3) Periosteal versus capsular matrix; (4) What is a micro-skeletal unit? (5) Name van Limborgh's five factors.
@@ -1168,7 +1174,7 @@ Draw the flow chart: functional cranial component, dividing into skeletal unit (
 
 #### 1. Likely Exam Questions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the prenatal and post-natal growth of the cranial base.
 * **Short Notes:** (a) Spheno-occipital synchondrosis; (b) Flexure of the cranial base; (c) Synchondroses of the cranial base; (d) Chondro-cranial ossification; (e) Periods of pre-natal life.
 * **Brief Answers:** (1) What is the ectomenix? (2) Name the four regions of chondrification; (3) Age of fusion of the spheno-occipital synchondrosis; (4) What is a synchondrosis? (5) Percentage of adult cranial base size at birth.
@@ -1367,7 +1373,7 @@ Draw the cartilages of the cranial base from above, the change in direction of t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the prenatal development of the maxilla and palate.
 * **Short Notes:** (a) Development of palate; (b) Elevation of palatal shelves; (c) Fronto-nasal process; (d) Development of maxillary sinus; (e) Ossification of palate.
 * **Brief Answers:** (1) What is the stomodeum? (2) What are nasal placodes? (3) What forms the premaxillary region? (4) When does the mid-palatal suture ossify? (5) Name the first branchial arch.
@@ -1494,7 +1500,7 @@ Draw the embryonic face with the fronto-nasal, medial and lateral nasal, maxilla
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the prenatal development of the mandible.
 * **Short Notes:** (a) Meckel's cartilage; (b) Condylar cartilage; (c) Remnants of Meckel's cartilage; (d) Endochondral ossification in the mandible; (e) Pharyngeal arches.
 * **Brief Answers:** (1) From which arch is Meckel's cartilage derived? (2) First structure in the lower jaw primordium; (3) Where and when does the mandible begin to ossify? (4) Name the three endochondral areas; (5) Fate of the coronoid cartilage.
@@ -1621,7 +1627,7 @@ Draw Meckel's cartilage from the otic capsule to the symphysis with the inferior
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the post-natal growth of the maxilla (naso-maxillary complex).
 * **Short Notes:** (a) Displacement of the maxilla; (b) Sutures of the maxilla; (c) Surface remodeling of the naso-maxillary complex; (d) Role of the maxillary tuberosity.
 * **Brief Answers:** (1) Name the sutures attaching the maxilla; (2) Why are they parallel? (3) How does the palate descend? (4) How does the face widen? (5) How does the antrum enlarge?
@@ -1736,7 +1742,7 @@ Draw the maxilla against the cranial base with the parallel sutures and the arro
 
 #### 1. Likely Exam Questions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the post-natal growth of the mandible. Discuss the role of the condyle.
 * **Short Notes:** (a) Remodeling of the ramus; (b) Role of the condyle in mandibular growth; (c) Lingual tuberosity; (d) Growth of the chin; (e) Coronoid process and the V principle.
 * **Brief Answers:** (1) What is the carry away phenomenon? (2) What is point B? (3) How is space made for the lower third molar? (4) When does condylar growth peak? (5) What is the lingual fossa?
@@ -1886,7 +1892,7 @@ Draw the mandible in side view with plus signs on the posterior border of the ra
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the development of occlusion from birth to the permanent dentition (with the next two topics).
 * **Short Notes:** (a) Gum pads; (b) Bell stage; (c) Dental lamina; (d) Natal and neonatal teeth; (e) Hertwig's epithelial root sheath.
 * **Brief Answers:** (1) What is the lateral sulcus? (2) What is infantile open bite? (3) What does the dental sac form? (4) Define natal teeth; (5) Name the periods of occlusal development.
@@ -2056,7 +2062,7 @@ Draw the bud, cap and bell stages with labels, and the upper gum pad with its de
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the deciduous dentition period and the features of normal deciduous occlusion.
 * **Short Notes:** (a) Primate spaces; (b) Physiological spaces; (c) Eruption sequence; (d) Chronology of the permanent dentition; (e) Deep bite of the deciduous dentition.
 * **Brief Answers:** (1) First deciduous tooth to erupt; (2) Sequence of deciduous eruption; (3) Location of primate spaces; (4) When is the deciduous dentition complete? (5) Eruption age of the maxillary canine.
@@ -2218,7 +2224,7 @@ Draw the deciduous teeth in occlusion with the primate spaces marked mesial to t
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the mixed dentition period. Add a note on the terminal planes and their effect on the permanent molar relation.
 * **Short Notes:** (a) Leeway space of Nance; (b) Incisal liability; (c) Ugly duckling stage; (d) Terminal planes; (e) Early and late mesial shift.
 * **Brief Answers:** (1) Values of leeway space; (2) Values of incisal liability; (3) Who described the ugly duckling stage? (4) What does a mesial step lead to? (5) What is late shift?
@@ -2384,7 +2390,7 @@ Draw the three terminal planes with a vertical line at the distal surface of the
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the functions of the oro-facial region and their role in its development.
 * **Short Notes:** (a) Infantile swallow; (b) Mature swallow; (c) Phases of deglutition; (d) Murphy's phases of mastication; (e) Role of respiration in oro-facial development.
 * **Brief Answers:** (1) Name the six phases of mastication; (2) Which nerve supplies the muscles that stabilise the mandible in the infantile swallow? (3) When is the mature swallow seen? (4) What is phonation? (5) What is articulation?
@@ -2580,7 +2586,7 @@ Draw the infantile swallow with the jaws apart and the tongue between the gum pa
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the trajectories of force in the maxilla and mandible. Add a note on Wolff's law.
 * **Short Notes:** (a) Buccinator mechanism; (b) Benninghoff's lines; (c) Trajectories of the maxilla; (d) Trajectories of the mandible; (e) Wolff's law of transformation of bone.
 * **Brief Answers:** (1) State the trajectorial theory; (2) Name the vertical trajectories of the maxilla; (3) List its horizontal trajectories; (4) What opposes the buccinator mechanism? (5) Where does the superior constrictor originate?
@@ -2743,7 +2749,7 @@ Draw the side view of the skull with the fronto-nasal, malar-zygomatic and ptery
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define occlusion. Describe the terminology of occlusion, the types of cusps, the curves of occlusion and the concept of centric relation and centric occlusion.
 * **Short Notes:** (a) Curve of Spee, curve of Wilson and curve of Monson; (b) Centric relation versus centric occlusion; (c) Centric holding cusps and non-supporting cusps; (d) Cusp-fossa and cusp-embrasure occlusion.
 * **Brief Answers:** (1) Define ideal occlusion; (2) Define physiologic occlusion; (3) What is trauma from occlusion? (4) What are stamp cusps? (5) What is a tri-poded contact?
@@ -2951,7 +2957,7 @@ Draw (a) a lateral view of the mandibular arch with an arc from the lower canine
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe Andrews' six keys to normal occlusion. Add a note on eccentric occlusion and disclusion.
 * **Short Notes:** (a) Andrews' six keys to normal occlusion; (b) Canine guided occlusion and group function; (c) Condylar guidance and anterior guidance; (d) Crown angulation and crown inclination.
 * **Brief Answers:** (1) Define eccentric occlusion; (2) What is disclusion? (3) What is positive crown inclination? (4) Maximum depth of curve of Spee according to Andrews; (5) How many models did Andrews study?
@@ -3138,7 +3144,7 @@ Draw six small panels: (1) upper first molar mesio-buccal cusp in the buccal gro
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify malocclusion. Describe intra-arch, inter-arch and skeletal malocclusions with suitable diagrams.
 * **Short Notes:** (a) Individual tooth malpositions; (b) Skeletal malocclusions in the sagittal plane; (c) Advantages of classifying malocclusion; (d) Crossbite.
 * **Brief Answers:** (1) Define retroclination; (2) What is transposition? (3) Pre-normal versus post-normal occlusion; (4) What is prognathism? (5) What is infraversion?
@@ -3371,7 +3377,7 @@ Draw a grid of single teeth with the normal long axis dashed and the malposed ax
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe Angle's classification of malocclusion. Add a note on its drawbacks.
 * **Short Notes:** (a) Class II division 1 malocclusion; (b) Class II division 2 malocclusion; (c) True versus pseudo Class III; (d) Drawbacks of Angle's classification; (e) Differences between Class II division 1 and division 2.
 * **Brief Answers:** (1) Year of Angle's classification; (2) What is lip trap? (3) What is Class II subdivision? (4) Causes of pseudo Class III; (5) Key to occlusion according to Angle.
@@ -3592,7 +3598,7 @@ Draw the upper and lower first permanent molars in buccal view for each class: C
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify malocclusion. Describe Simon's classification and the Ackerman-Proffit system, and list the modifications of Angle's classification.
 * **Short Notes:** (a) Simon's classification; (b) Ackerman-Proffit classification; (c) Dewey's modification of Angle's classification; (d) Lischer's classification; (e) Bennet's classification.
 * **Brief Answers:** (1) Simon's Law of Canine; (2) Define attraction and abstraction; (3) What is torsiversion? (4) Dewey Class I type 5; (5) Five steps of Ackerman-Proffit.
@@ -3800,7 +3806,7 @@ Draw a lateral face outline with the Frankfort horizontal plane (upper margin of
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify the etiology of malocclusion. Describe the general factors, or the local factors, in detail (with the next two topics).
 * **Short Notes:** (a) Graber's classification of etiology; (b) Role of heredity in malocclusion; (c) White and Gardiner's classification; (d) Moyer's classification.
 * **Brief Answers:** (1) Differentiate local and general factors; (2) List the traits influenced by genes according to Lundstrom; (3) Name the craniofacial parameters under genetic influence.
@@ -3991,7 +3997,7 @@ Draw Graber's classification as a chart with general factors on one side and loc
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the general factors in the etiology of malocclusion.
 * **Short Notes:** (a) Congenital defects causing malocclusion; (b) Congenital syphilis; (c) Cleidocranial dysostosis; (d) Endocrine imbalance and malocclusion; (e) Prenatal and postnatal factors.
 * **Brief Answers:** (1) Dental features of congenital syphilis; (2) Effect of Milwaukee braces; (3) Dental signs of hypothyroidism; (4) Why is hyperthyroidism a contra-indication to orthodontic treatment? (5) Effect of posture.
@@ -4168,7 +4174,7 @@ Draw a chart leading from each general factor to its effect on the jaws and teet
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the local factors causing malocclusion and describe them.
 * **Short Notes:** (a) Supernumerary teeth; (b) Abnormal labial frenum; (c) Premature loss of deciduous teeth; (d) Prolonged retention of deciduous teeth; (e) Ankylosis; (f) Dilaceration.
 * **Brief Answers:** (1) What is a mesiodens? (2) Differentiate supernumerary and supplemental teeth; (3) What is the blanch test? (4) List the commonly missing teeth in order; (5) What are submerged teeth?
@@ -4403,7 +4409,7 @@ Draw a mesiodens between the central incisors, a thick labial frenum, loss of a 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify oral habits. Describe the etiology, effects and management of thumb sucking.
 * **Short Notes:** (a) Classification of habits; (b) Phases of thumb sucking; (c) Effects of thumb sucking; (d) Habit breakers; (e) Beta hypothesis.
 * **Brief Answers:** (1) Define habit; (2) What is the trident of factors? (3) What is the rooting reflex? (4) Name three chemicals used to discourage thumb sucking; (5) Compulsive versus non-compulsive habits.
@@ -4590,7 +4596,7 @@ Draw the thumb between the incisors with proclined upper and lingually tipped lo
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define tongue thrust. Discuss its etiology, classification, clinical features and management.
 * **Short Notes:** (a) Simple versus complex tongue thrust; (b) Etiology of tongue thrust; (c) Management of tongue thrust; (d) Classification of tongue thrust by James S. Braner and Holt.
 * **Brief Answers:** (1) Define tongue thrust; (2) What is non-deforming tongue thrust? (3) Which conditions mechanically predispose to it? (4) Name its psychogenic cause.
@@ -4748,7 +4754,7 @@ Draw the simple thrust with posterior teeth in contact and the tongue in an ante
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the etiology, clinical features, diagnosis and management of mouth breathing.
 * **Short Notes:** (a) Adenoid facies; (b) Classification of mouth breathers; (c) Rhinomanometry; (d) Management of mouth breathing.
 * **Brief Answers:** (1) Who is an anatomic mouth breather? (2) List the causes of nasal obstruction; (3) Name the tests for mouth breathing; (4) What posture changes occur?
@@ -4890,7 +4896,7 @@ Draw a flow chart from nasal obstruction through the three posture changes to th
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate oral habits. Add a note on bruxism and its management.
 * **Short Notes:** (a) Bruxism; (b) Lip biting; (c) Nail biting; (d) Night guards.
 * **Brief Answers:** (1) Define bruxism; (2) What is bruxomania? (3) What is the nut notch? (4) How does a lip bumper act?
@@ -5032,7 +5038,7 @@ Draw the lower lip trapped behind the maxillary incisors, attrition in bruxism a
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the epidemiology of malocclusion. Describe the indices used to measure it.
 * **Short Notes:** (a) HLD index; (b) Treatment Priority Index; (c) Requirements of an ideal orthodontic index; (d) Prevalence of malocclusion in India.
 * **Brief Answers:** (1) Define an index; (2) Who developed the HLD index? (3) What score is a physical handicap? (4) Give the TPI ranges; (5) What are the three planes used in the HLD index?
@@ -5252,7 +5258,7 @@ Draw the HLD scoring chart and the TPI scale of low, middle and high ranges. Vie
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the indices of malocclusion and describe any two (with the previous topic).
 * **Short Notes:** (a) Occlusal Index of Summers; (b) Malalignment Index; (c) Handicapping Malocclusion Assessment Record; (d) Malocclusion Severity Estimate.
 * **Brief Answers:** (1) Features measured in the Occlusal Feature Index; (2) Limits used in the Malalignment Index; (3) Name the three parts of Salzmann's record; (4) Author and year of the Occlusal Index.
@@ -5349,7 +5355,7 @@ Occlusion features measured and scored according to defined criteria *(OAS Refer
 6. Maxillary collapse syndrome
 7. Congenitally missing incisors
 
-**Source note:** the text on p130 gives **10** manifestations for this index, and Table 2 gives **11** measurements. Both are kept.
+**Source note:** the text on p130 gives **10** manifestations for this index, and Table 2 gives **11** measurements. **Answer: ten manifestations.**
 
 
 #### 6. Handicapping Malocclusion Assessment Record: Salzmann (1968)
@@ -5444,7 +5450,7 @@ Draw a timeline from 1951 to 1968 with the author and index at each year. View t
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define orthodontic diagnosis. Classify diagnostic aids and describe the case history and general examination of an orthodontic patient.
 * **Short Notes:** (a) Essential versus supplemental diagnostic aids; (b) Case history in orthodontics; (c) Body build and its relation to dental arches; (d) Pre-natal and post-natal history.
 * **Brief Answers:** (1) Define orthodontic diagnosis; (2) Why is the sex of the patient recorded? (3) Name Sheldon's body types; (4) Which drug may impede tooth movement? (5) Why is forceps delivery significant?
@@ -5658,7 +5664,7 @@ Draw a flowchart: Orthodontic diagnosis -> diagnostic aids -> two branches, esse
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the extra-oral examination of an orthodontic patient.
 * **Short Notes:** (a) Facial profile; (b) Facial divergence; (c) Classification of lips; (d) Nasolabial angle; (e) Intra-oral examination in orthodontics; (f) Blanch test.
 * **Brief Answers:** (1) What is a leptoprosopic face? (2) Normal nasolabial angle? (3) What is a potentially incompetent lip? (4) Which ruga lies in line with the canine? (5) How is a long tongue identified?
@@ -5888,7 +5894,7 @@ Draw a soft tissue profile with (a) the forehead to soft tissue point A line and
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the functional examination of an orthodontic patient.
 * **Short Notes:** (a) Postural rest position and freeway space - methods of recording and measuring; (b) Path of closure; (c) Tests for mode of respiration; (d) Infantile swallow.
 * **Brief Answers:** (1) Normal freeway space? (2) Normal mouth opening? (3) What is the mirror test? (4) Which malocclusion shows a backward path of closure? (5) Signs of persisting infantile swallow?
@@ -6070,7 +6076,7 @@ Draw (a) a lateral view of the jaws at rest showing the 3 mm inter-occlusal gap 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the diagnostic aids used in orthodontics with emphasis on study models and radiographs.
 * **Short Notes:** (a) Uses of study models; (b) Diagnostic set-up; (c) Electromyography in orthodontics; (d) Panoramic radiograph - uses, advantages, disadvantages; (e) Uses of radiographs in orthodontics.
 * **Brief Answers:** (1) What are gnathostatic models? (2) Who proposed the diagnostic set-up? (3) Resting membrane potential of a muscle fibre? (4) Which periapical technique is preferred? (5) What is a cephalostat?
@@ -6294,7 +6300,7 @@ Draw (a) paralleling technique: film parallel to the tooth long axis with the ce
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Write on recent advances in orthodontic diagnostic aids.
 * **Short Notes:** (a) Xeroradiography; (b) Digi Graph; (c) Laser holography; (d) Digital subtraction radiography; (e) Occlusograms; (f) Photocephalometry.
 * **Brief Answers:** (1) Who invented xeroradiography? (2) How many times can a selenium plate be reused? (3) Expand LASER; (4) Who developed photocephalometry? (5) Frame rate in cineradiography?
@@ -6483,7 +6489,7 @@ Draw (a) an X-ray tube above and a film below moving in opposite directions abou
 
 #### 1. Likely Exam Questions, Definitions & History
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What is cephalometrics? Describe the cephalostat, the applications of cephalometrics in orthodontics and the sources of error in cephalometry.
 * **Short Notes:** (a) Cephalostat; (b) Applications of cephalometrics; (c) Errors in cephalometry and how to minimize them; (d) History of cephalometrics.
 * **Brief Answers:** (1) Who introduced the cephalostat and when? (2) What is the source to mid-sagittal plane distance? (3) Name the two types of cephalograms; (4) What is craniometry? (5) How is magnification error minimized?
@@ -6631,7 +6637,7 @@ Draw the X-ray source on one side, the patient's head held by ear rods, the orbi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify cephalometric landmarks. Define the important hard and soft tissue landmarks and the lines and planes used in cephalometrics.
 * **Short Notes:** (a) Requirements of a cephalometric landmark; (b) Point A and point B; (c) Frankfort horizontal plane; (d) Mandibular planes used in different analyses; (e) E plane.
 * **Brief Answers:** (1) Define nasion; (2) What is sella and why is it a constructed point? (3) Define gnathion; (4) What does SN plane represent? (5) What is the Broadbent registration point?
@@ -6815,7 +6821,7 @@ Draw an outline lateral tracing and mark S, N, O, P, Ba, ANS, PNS, A, B, Pog, Gn
 
 #### 1. Likely Exam Questions & Background
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the Downs analysis with its skeletal and dental parameters, their norms and significance.
 * **Short Notes:** (a) Facial angle; (b) Y axis (growth axis); (c) Angle of convexity; (d) A-B plane angle; (e) Inter-incisal angle.
 * **Brief Answers:** (1) Downs' sample; (2) Normal facial angle; (3) What does an increased mandibular plane angle suggest? (4) Normal inter-incisal angle (Downs); (5) Upper incisor to A-Pog norm.
@@ -6946,7 +6952,7 @@ Draw FH, the facial plane N-Pog (facial angle), N-A and A-Pog (angle of convexit
 
 #### 1. Likely Exam Questions & Background
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the Steiner analysis. Add a note on the Tweed triangle and the Wits appraisal.
 * **Short Notes:** (a) SNA, SNB and ANB angles; (b) Tweed's diagnostic triangle; (c) Wits appraisal; (d) Steiner's S line.
 * **Brief Answers:** (1) Normal ANB; (2) Normal FMIA; (3) Why is the Wits appraisal used? (4) Which mandibular plane does Steiner use? (5) Wits reading in males and females.
@@ -7126,7 +7132,7 @@ Draw the Tweed triangle formed by FH, the mandibular plane and the long axis of 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What are skeletal maturity indicators? Discuss the importance of assessing skeletal maturity and describe the hand-wrist radiograph with the anatomy of the hand-wrist region.
 * **Short Notes:** (a) Indications of hand-wrist radiographs; (b) Stages of ossification of phalanges; (c) Sesamoid bone; (d) Methods of assessing skeletal maturity.
 * **Brief Answers:** (1) Name the carpal bones; (2) Why is chronological age unreliable? (3) Which metacarpal has a proximal secondary centre? (4) Name the hand-wrist methods; (5) Where is the sesamoid bone?
@@ -7286,7 +7292,7 @@ Draw an outline hand-wrist with radius, ulna, the two carpal rows, five metacarp
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the methods of assessing skeletal maturity from hand-wrist radiographs. Add a note on Fishman's skeletal maturity indicators.
 * **Short Notes:** (a) Bjork, Grave and Brown stages; (b) Fishman's SMI; (c) Hagg and Taranger method; (d) Singer's method; (e) Greulich and Pyle atlas.
 * **Brief Answers:** (1) Which stage heralds the peak of the pubertal growth spurt? (2) What is SMI 4? (3) Who gave ages for Bjork's stages? (4) Which Bjork stage marks the end of skeletal growth? (5) What is MP3-FG?
@@ -7313,7 +7319,7 @@ They divided skeletal development into **9 stages**, each representing a level o
 | **8** | 15.9 y / 13.9 y | Fusion between epiphysis and diaphysis of the **middle phalanx of the middle finger**. | - |
 | **9** | 18.5 y / 16.0 y | Fusion of epiphysis and diaphysis of the **radius**. | Last stage; **end of skeletal growth**. |
 
-*Source note:* the female age for stage 5 is printed as "1.0 y" and stage 2 female age repeats stage 1 (8.1 y); both are kept exactly as printed and not corrected.
+*Source note:* the female age for stage 5 is printed as "1.0 y" and stage 2 female age repeats stage 1 (8.1 y); both are misprints, so do not quote these two ages.
 
 
 #### 4. Singer's Method of Assessment
@@ -7483,7 +7489,7 @@ Draw a growth velocity curve and mark Bjork stage 1 (three years before peak), s
 
 #### 1. Likely Exam Questions & Background
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the assessment of skeletal maturity using cervical vertebrae.
 * **Short Notes:** (a) Hassel and Farman stages; (b) Tooth mineralization as a maturity indicator.
 * **Brief Answers:** (1) Which vertebral bodies change shape? (2) Name the six CVMI stages; (3) Growth expected at initiation; (4) Who used the lower canine? (5) Shape of C3 at completion.
@@ -7598,7 +7604,7 @@ Draw C2, C3 and C4 at six stages: wedge shaped bodies with flat lower borders at
 
 #### 1. Likely Exam Questions & Introduction
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What is model analysis? Describe Carey's analysis and Ashley Howe's analysis with their inferences.
 * **Short Notes:** (a) Carey's analysis; (b) Premolar basal arch width percentage; (c) Arch perimeter analysis.
 * **Brief Answers:** (1) On which cast is Carey's analysis done? (2) Carey's inference for a 4 mm discrepancy; (3) Where is PMBAW measured if the canine fossa is not seen? (4) Ashley Howe's ideal PMBAW %; (5) What is TTM?
@@ -7738,7 +7744,7 @@ Draw a lower arch with the brass wire from the mesial of one first molar over th
 
 #### 1. Likely Exam Questions & Principle
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe Pont's analysis. How do the Linder Harth index and Korkhaus analysis differ from it?
 * **Short Notes:** (a) Pont's index; (b) Linder Harth index; (c) Korkhaus analysis.
 * **Brief Answers:** (1) Year of Pont's analysis; (2) Formula for CPV; (3) Where is MPV measured? (4) Inference when measured value is less than calculated; (5) What does an increased Korkhaus distance mean?
@@ -7858,7 +7864,7 @@ Draw an upper arch with the four incisors bracketed (S.I.), a line between the d
 
 #### 1. Likely Exam Questions & Bolton's Principle
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe Bolton's analysis. Add a note on mixed dentition analysis.
 * **Short Notes:** (a) Bolton's overall and anterior ratio; (b) Moyers mixed dentition analysis; (c) Radiographic method of mixed dentition analysis.
 * **Brief Answers:** (1) Normal overall ratio; (2) Normal anterior ratio; (3) Which teeth predict 3, 4, 5 in Moyers? (4) Which probability level is reliable? (5) Write the radiographic formula.
@@ -8063,7 +8069,7 @@ Draw the mandibular arch with the four incisors bracketed, the space from the di
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the histological changes seen during orthodontic tooth movement following the application of mild and extreme forces.
 * **Short Notes:** (a) Theories of tooth eruption; (b) Secondary remodeling changes; (c) Frontal versus undermining resorption; (d) Physiologic tooth movement.
 * **Brief Answers:** (1) What are Howship's lacunae? (2) What is frontal resorption? (3) Name the physiologic tooth movements; (4) Who proposed the hammock ligament theory? (5) To what extent is the PDL compressed with a mild force?
@@ -8259,7 +8265,7 @@ Draw a tooth in its socket with an arrow for the orthodontic force: the PDL narr
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define optimum orthodontic force. Describe hyalinization and the phases of tooth movement.
 * **Short Notes:** (a) Optimum orthodontic force; (b) Hyalinization of the periodontal ligament; (c) Phases of tooth movement; (d) Lag phase.
 * **Brief Answers:** (1) Value of optimum force per Oppenheim and Schwarz; (2) Is PDL hyalinization reversible? (3) Duration of the lag phase; (4) Who described the phases? (5) Where does hyalinization occur in bodily movement?
@@ -8422,7 +8428,7 @@ Draw the tooth movement versus time graph with the three phases (initial rapid r
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the theories of orthodontic tooth movement.
 * **Short Notes:** (a) Pressure tension theory; (b) Fluid dynamic (blood flow) theory; (c) Piezoelectric theory; (d) Squeeze film effect.
 * **Brief Answers:** (1) Who proposed the blood flow theory? (2) Who first noted bone bending? (3) Sources of piezoelectricity; (4) Charge at areas of concavity; (5) Year of the pressure tension theory.
@@ -8581,7 +8587,7 @@ Draw three panels: (1) pressure tension - tooth with resorption ahead and deposi
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the cellular and biochemical events of bone deposition and resorption during orthodontic tooth movement.
 * **Short Notes:** (a) Osteoblast histogenesis; (b) Osteoclasts; (c) First and second messengers; (d) Stages of new bone formation.
 * **Brief Answers:** (1) Enzyme degrading bone matrix; (2) Name the second messengers; (3) Origin of osteoclasts; (4) Three stages of new bone; (5) What is transduction?
@@ -8741,7 +8747,7 @@ Draw the flow chart from orthodontic force through bio-physical reactions, first
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and explain the following: force, couple, centre of resistance, moment and centre of rotation. Add a note on their clinical significance.
 * **Short Notes:** (a) Centre of resistance; (b) Couple; (c) Moment of a force; (d) Centre of rotation.
 * **Brief Answers:** (1) Unit of moment; (2) Centre of resistance of a molar; (3) Define stress and strain; (4) What does a couple produce? (5) Centre of rotation in translation.
@@ -8931,7 +8937,7 @@ Draw (1) a couple of two 50 g forces 10 mm either side of a centre acting in opp
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify and describe the types of orthodontic tooth movement. Add a note on the types of orthodontic force.
 * **Short Notes:** (a) Controlled versus uncontrolled tipping; (b) Continuous, intermittent and interrupted forces; (c) Pure rotation; (d) Torquing.
 * **Brief Answers:** (1) Define intrusion; (2) Define uprighting; (3) Example of an intermittent force appliance; (4) Two types of pure rotation; (5) What is generalized rotation?
@@ -9136,7 +9142,7 @@ Draw outlines of an incisor before and after for uncontrolled tipping, controlle
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define anchorage. Describe the sources of anchorage and classify anchorage.
 * **Short Notes:** (a) Intra-oral sources of anchorage; (b) Extra-oral anchorage; (c) Factors affecting the anchorage value of a tooth; (d) Moyers' classification of anchorage.
 * **Brief Answers:** (1) Graber's definition of anchorage; (2) Which root form resists displacement most? (3) Why are ankylosed teeth good anchors? (4) What is a reverse headgear? (5) Which law underlies anchorage?
@@ -9283,7 +9289,7 @@ Draw the three root cross-sections (round, flat, triangular) with arrows showing
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify anchorage. Describe the various types of anchorage and the methods of reinforcing anchorage. Add a note on anchorage planning.
 * **Short Notes:** (a) Reciprocal anchorage; (b) Baker's anchorage; (c) Reinforced anchorage; (d) Anchorage loss; (e) Maximum, moderate and minimum anchorage.
 * **Brief Answers:** (1) Define simple anchorage; (2) Example of muscular anchorage; (3) What is the Sved appliance? (4) Root surface ratio needed in simple anchorage; (5) Permissible space loss in a maximum anchorage case.
@@ -9470,7 +9476,7 @@ Draw a reciprocal diastema closure with equal opposite arrows, Class II intermax
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of age in orthodontic diagnosis, treatment and tooth movement. Compare orthodontic treatment in young and adult patients.
 * **Short Notes:** (a) Transient malocclusions; (b) Advantages of early treatment; (c) Adult orthodontics versus orthodontics in children; (d) Effect of age on tooth movement.
 * **Brief Answers:** (1) Name four self-correcting malocclusions; (2) How is skeletal age assessed? (3) How is dental age assessed? (4) Why are adults at more risk of pulpal damage? (5) Why do periodontally involved teeth give poor anchorage?
@@ -9634,7 +9640,7 @@ Draw a two-column chart, child versus adult: PDL vascularity and cellularity (hi
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define preventive orthodontics. Enumerate and describe the various preventive orthodontic procedures.
 * **Short Notes:** (a) Parent education in preventive orthodontics; (b) Management of ankylosed deciduous teeth; (c) Abnormal frenal attachments; (d) Tooth shedding time table; (e) Milwaukee brace and occlusion.
 * **Brief Answers:** (1) Preventive versus interceptive orthodontics; (2) What is a physiologic nipple? (3) Permissible quadrant difference in shedding; (4) How are deeply locked first permanent molars managed? (5) Two diagnostic signs of a thick labial frenum.
@@ -9848,7 +9854,7 @@ Draw a time line divided at the point where malocclusion appears: preventive to 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify space maintainers. Give the ideal requirements of a space maintainer and discuss removable space maintainers in detail.
 * **Short Notes:** (a) Classification of space maintainers; (b) Requirements of a space maintainer; (c) Indications and contraindications of removable space maintainers; (d) Removable distal shoe; (e) Complete dentures in children.
 * **Brief Answers:** (1) Define space maintainer; (2) Hinrichsen's Class II; (3) Functional versus non-functional space maintainer; (4) Effect of early loss of the deciduous second molar; (5) Where is the posterior border of a child's complete denture placed?
@@ -10047,7 +10053,7 @@ Draw the lower buccal segment before and after early loss of the deciduous secon
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the various fixed space maintainers with their indications. Add a note on the factors to be considered in planning space maintenance.
 * **Short Notes:** (a) Band and loop space maintainer; (b) Lingual arch; (c) Nance holding arch; (d) Distal shoe space maintainer; (e) Factors in planning for space maintenance.
 * **Brief Answers:** (1) When is a crown and loop preferred to a band and loop? (2) Wire diameter of a palatal arch; (3) Best indication for a transpalatal arch; (4) When is maximum space lost after extraction? (5) How much root is formed when a permanent tooth erupts?
@@ -10218,7 +10224,7 @@ Draw occlusal views of a lingual arch, a Nance holding arch (acrylic button on t
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define interceptive orthodontics and enumerate the interceptive procedures. Describe serial extraction in detail: rationale, indications, contra-indications, methods, advantages and disadvantages.
 * **Short Notes:** (a) Rationale of serial extraction; (b) Dewel's method; (c) Tweed's method; (d) Signs of arch length deficiency; (e) Disadvantages of serial extraction.
 * **Brief Answers:** (1) Who coined the term serial extraction? (2) Minimum arch length deficiency needed; (3) Sequence of extraction in Dewel's method; (4) Modified Dewel's technique; (5) Which model analyses are done before serial extraction?
@@ -10437,7 +10443,7 @@ Draw one buccal quadrant (incisors, C, D, E, 6, with unerupted 3, 4, 5) three ti
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify anterior crossbite and discuss its interception. Add a note on space regaining.
 * **Short Notes:** (a) Reasons for early treatment of anterior crossbite; (b) Functional anterior crossbite; (c) Interception of thumb sucking; (d) Interception of mouth breathing; (e) Gerber space regainer.
 * **Brief Answers:** (1) Orthodontic maxim on crossbite; (2) Define tongue thrust; (3) Up to what age is thumb sucking normal? (4) Ideal time for space regaining; (5) Three types of space regainer.
@@ -10592,7 +10598,7 @@ Draw (a) an incisor pair in normal overjet and in crossbite, (b) a flow chart fr
 
 #### 1. Likely Exam Questions & Principles
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of muscle exercises and growth modulation in interceptive orthodontics.
 * **Short Notes:** (a) Muscle exercises in orthodontics; (b) Button pull exercise; (c) Exercises for the tongue; (d) Interception of skeletal Class II and Class III malocclusion; (e) Surgical removal of barriers to eruption.
 * **Brief Answers:** (1) Masseter exercise; (2) Size of the elastic in tongue exercises; (3) Hold pull exercise; (4) Appliance for skeletal Class III due to maxillary retrognathism; (5) Duration of cement dressing after surgical exposure.
@@ -10741,7 +10747,7 @@ Draw a two-column chart: skeletal Class II (maxilla, mandible, both) and skeleta
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the methods of gaining space in orthodontics. Describe proximal stripping in detail.
 * **Short Notes:** (a) Proximal stripping; (b) Contra-indications of reproximation; (c) Diagnostic aids for proximal stripping; (d) Uprighting of molars; (e) Derotation and proclination as methods of gaining space.
 * **Brief Answers:** (1) Synonyms of proximal stripping; (2) How much space can stripping provide? (3) Maximum enamel that may be removed; (4) Instruments used for stripping; (5) Define therapeutic extraction.
@@ -10949,7 +10955,7 @@ Draw (a) lower incisors with the proximal enamel marked for stripping, showing n
 
 #### 1. Likely Exam Questions, Indications & Timing
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss molar distalization as a method of gaining space. Describe the extra-oral and intra-oral methods.
 * **Short Notes:** (a) Pendulum appliance; (b) Sagittal appliance; (c) Head gear for molar distalization; (d) Jones jig; (e) Intra-oral magnets.
 * **Brief Answers:** (1) Ideal time for distalization; (2) Two disadvantages of extra-oral distalization; (3) How is anterior anchorage reinforced in intra-oral distalization? (4) Parts of the face bow; (5) How is the pendulum activated?
@@ -11094,7 +11100,7 @@ Draw two upper arches: (a) pendulum appliance with the palatal Nance button, two
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define rapid maxillary expansion. Discuss its applied anatomy, indications, contraindications and effects on the maxilla and adjacent structures.
 * **Short Notes:** (a) Applied anatomy of the mid-palatal suture; (b) Indications for R.M.E.; (c) Effects of R.M.E. on the maxilla; (d) Effects of R.M.E. on the nasal cavity; (e) Contraindications of R.M.E.
 * **Brief Answers:** (1) Father of rapid maxillary expansion; (2) Most reliable clinical evidence of maxillary separation; (3) Rate of expansion; (4) Medical indications; (5) Effect on the mandible.
@@ -11264,7 +11270,7 @@ Draw (a) the palate from below with a triangular gap widest between the incisors
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify the appliances used for rapid maxillary expansion. Describe their design, the activation schedules, retention and clinical precautions.
 * **Short Notes:** (a) Hyrax appliance; (b) Hass type of expansion appliance; (c) Isaacson type and MINNE expander; (d) Activation schedules in R.M.E.; (e) Surgically assisted expansion.
 * **Brief Answers:** (1) Expand HYRAX; (2) Movement per quarter turn of the screw; (3) Alloy of cast cap splints; (4) Retention period after R.M.E.; (5) Effects of premature appliance removal.
@@ -11449,7 +11455,7 @@ Draw four small upper arches showing Derichsweiler (wire tags into split acrylic
 
 #### 1. Likely Exam Questions & Principles
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Compare slow and rapid maxillary expansion. Describe the appliances used for slow expansion.
 * **Short Notes:** (a) Coffin spring; (b) Quad helix; (c) Slow versus rapid expansion; (d) Jack screws in slow expansion; (e) Expansion with fixed appliances.
 * **Brief Answers:** (1) Rate of slow expansion; (2) Force used in slow and rapid expansion; (3) Wire thickness of the Coffin spring; (4) Wire size of the quad helix; (5) Parts of the quad helix.
@@ -11488,7 +11494,7 @@ Draw four small upper arches showing Derichsweiler (wire tags into split acrylic
 
 | Point | Detail |
 | :--- | :--- |
-| **Designer** | **Walter Coffin**. The text gives **1877** on p265 and "around the beginning of this century" on p274; both kept as printed |
+| **Designer** | **Walter Coffin**. The text gives **1877** on p265 and "around the beginning of this century" on p274; answer **1877** |
 | **Type** | **Removable**; slow dento-alveolar expansion |
 | **Design** | **Omega shaped wire, 1.25 mm** thick, in the **mid-palatal region**; free ends embedded in acrylic covering the slopes of the palate |
 | **Activation** | Pull the two sides apart **manually**, or use **three prong pliers** |
@@ -11616,7 +11622,7 @@ Draw two upper arches: a split acrylic plate with an omega shaped Coffin spring 
 
 #### 1. Likely Exam Questions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of extraction in orthodontics. Add a note on the extraction controversy.
 * **Short Notes:** (a) Extraction versus non-extraction controversy; (b) Need for extraction in orthodontics; (c) Extraction in Class I, Class II and Class III malocclusion; (d) Arch length - tooth material discrepancy.
 * **Brief Answers:** (1) Who opposed extraction? (2) Who reintroduced extraction in the late 1940's? (3) Which arch is spared in Class III and why? (4) Two types of orthodontic extraction; (5) Dental anomalies needing extraction.
@@ -11758,7 +11764,7 @@ Draw three pairs of jaw blocks (maxilla above, mandible below): Class I with an 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the choice of teeth for extraction in orthodontic treatment, giving the indications for each tooth.
 * **Short Notes:** (a) Extraction of first premolars; (b) First premolar versus second premolar extraction; (c) Extraction of lower incisors; (d) Extraction of canines; (e) Indications for extraction of maxillary incisors.
 * **Brief Answers:** (1) Most commonly extracted tooth; (2) Three reasons for choosing first premolars; (3) Effects of lower incisor extraction; (4) Effect of canine extraction on the face; (5) Premolar of choice in open bite.
@@ -11931,7 +11937,7 @@ Draw two half arches. In the first remove the first premolar: long arrow retract
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the extraction of molars in orthodontics, including Wilkinson's extraction. Add a note on balancing and compensating extractions.
 * **Short Notes:** (a) Wilkinson extraction; (b) Balancing extraction; (c) Compensating extraction; (d) Extraction of second permanent molars; (e) Driftodontics.
 * **Brief Answers:** (1) Age for Wilkinson's extraction; (2) Two drawbacks of Wilkinson's extraction; (3) Define balancing extraction; (4) Third molar angulation favourable for second molar extraction; (5) Why are third molars not extracted to gain space?
@@ -12101,7 +12107,7 @@ Draw an upper and a lower arch in outline. For balancing, cross out the same pre
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify orthodontic appliances. Discuss the advantages and disadvantages of removable and fixed appliances. Add a note on the ideal requirements of an orthodontic appliance.
 * **Short Notes:** (a) Ideal requirements of an orthodontic appliance; (b) Advantages and disadvantages of removable appliances; (c) Advantages and disadvantages of fixed appliances; (d) Mechanical versus myofunctional appliances.
 * **Brief Answers:** (1) Define orthodontic appliance; (2) Active and passive appliances; (3) Name four fixed appliances; (4) Major limitation of removable appliances; (5) Biologic requirements.
@@ -12311,7 +12317,7 @@ Draw a tree: orthodontic appliances divided into mechanical and myofunctional, e
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What are the components of a removable orthodontic appliance? Describe the retentive components in detail with special reference to the Adams clasp.
 * **Short Notes:** (a) Adams clasp and its modifications; (b) Mode of action of clasps; (c) Requirements of an ideal clasp; (d) Schwarz clasp; (e) Action of removable appliances.
 * **Brief Answers:** (1) Wire gauge of the Adams clasp; (2) Synonyms of the Adams clasp; (3) Two types of undercuts; (4) Jackson's clasp; (5) Southend clasp; (6) Crozat clasp.
@@ -12523,7 +12529,7 @@ Draw the Adams clasp on a molar in buccal view (two arrowheads in the proximal u
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the active components of removable appliances. Describe the various labial bows with their design, indications and activation.
 * **Short Notes:** (a) Short labial bow; (b) Long labial bow; (c) Robert's retractor; (d) Mills retractor; (e) High labial bow with apron springs; (f) Split labial bow; (g) Reverse labial bow.
 * **Brief Answers:** (1) Wire gauge of the short labial bow; (2) Bow used only as a retainer; (3) Activation of the reverse labial bow; (4) Gauge of the apron spring.
@@ -12658,7 +12664,7 @@ Draw the anterior teeth in front view and add, in turn, the short labial bow (U 
 
 #### 1. Likely Exam Questions, Definitions & Classification
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify springs used in removable appliances. Discuss the factors in designing a spring and describe the commonly used springs.
 * **Long Essay:** Classify canine retractors and describe each with its design, indications and activation.
 * **Short Notes:** (a) Finger spring; (b) Z spring; (c) T spring; (d) Coffin spring; (e) Ideal requisites of a spring; (f) Buccal canine retractor; (g) Palatal canine retractor.
@@ -12730,7 +12736,7 @@ h. **Remains active** over a long period of time.
 * The **direction of the coil is opposite** to the intended tooth movement.
 * Before acrylization, the helix and active arm are **boxed in wax**, so that the spring lies in a recess between the mucosa and the base plate. The **Z spring** is also boxed in wax *(p310)*.
 
-**Source note:** the Coffin spring wire is 1.2 mm here *(p310)* and 1.25 mm in Chapter 22 *(p274)*; both are kept.
+**Source note:** the Coffin spring wire is 1.2 mm here *(p310)* and 1.25 mm in Chapter 22 *(p274)*. **Answer: 1.25 mm.**
 
 
 #### 5. Canine Retractors
@@ -12831,7 +12837,7 @@ Draw a finger spring with active arm, helix and retentive arm labelled with leng
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the base plate of a removable appliance and the clinical management of a patient with a removable appliance.
 * **Short Notes:** (a) Base plate; (b) Anterior and posterior bite planes; (c) Screws in removable appliances; (d) Instructions to a patient with a removable appliance; (e) Problems in removable appliance therapy.
 * **Brief Answers:** (1) Thickness of the base plate; (2) Cold cure versus heat cure acrylic; (3) Disadvantages of elastics; (4) Hours of wear.
@@ -13011,7 +13017,7 @@ Draw (a) a sagittal section with an anterior bite plane separating the posterior
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the methods of fixing orthodontic attachments to teeth. Add a note on the advantages and disadvantages of bonding.
 * **Short Notes:** (a) Banding; (b) Bonding; (c) Acid etch technique; (d) Tooth movements possible with fixed appliances; (e) Indications for banding.
 * **Brief Answers:** (1) Who introduced acid etching; (2) Concentration and time of etching; (3) Torquing versus uprighting; (4) Cements for bands.
@@ -13177,7 +13183,7 @@ Draw six small tooth outlines, original position in solid line and new position 
 
 #### 1. Likely Exam Questions, Definitions & Components
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the components of fixed appliances. Describe the passive components in detail.
 * **Short Notes:** (a) Orthodontic brackets; (b) Ceramic brackets; (c) Edgewise versus ribbon arch bracket; (d) Buccal tubes; (e) Lingual attachments; (f) Ligature wires and lock pins.
 * **Brief Answers:** (1) Two active and two passive components; (2) Size of molar band material; (3) Diameter of ligature wire; (4) Material of lock pins; (5) Disadvantages of plastic brackets.
@@ -13337,7 +13343,7 @@ Draw an edgewise bracket with a horizontal rectangular slot facing labially, and
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify orthodontic arch wires. Discuss their ideal requirements and the materials used.
 * **Long Essay:** Describe the elastics, springs and separators used in fixed appliances.
 * **Short Notes:** (a) Nitinol; (b) Beta titanium; (c) Class II elastics; (d) Class III elastics; (e) Separators; (f) Coil springs; (g) Elastomerics.
@@ -13540,7 +13546,7 @@ Draw side views of the arches with the elastic from upper molar to upper canine 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Trace the evolution of fixed appliances. Describe the edgewise appliance with its advantages and disadvantages.
 * **Long Essay:** Discuss the stages in fixed appliance treatment.
 * **Short Notes:** (a) Begg appliance; (b) Straight wire appliance; (c) First, second and third order bends; (d) Lingual orthodontics; (e) Sliding versus loop mechanics; (f) Levelling and alignment.
@@ -13752,7 +13758,7 @@ Draw (a) first order bends in occlusal view: lateral inset and canine offset; (b
 
 #### 1. Likely Exam Questions, Definition & Theoretical Basis
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify myofunctional appliances. Describe their principles, mode of action, advantages and limitations.
 * **Short Notes:** (a) Classification of functional appliances; (b) Force application and force elimination; (c) Bite planes; (d) Visual treatment objective; (e) Case selection for functional appliances.
 * **Brief Answers:** (1) Myotonic versus myodynamic appliances; (2) Example of a tissue borne appliance; (3) Optimum age for myofunctional therapy; (4) Two limitations of functional appliances; (5) Equilibrium theory.
@@ -13798,7 +13804,7 @@ A **"new pattern of function"** dictated by the appliance leads to the developme
 | **IV** | **Group II** | **Reposition the mandible**; the resultant force is transmitted to the teeth and other structures | Activator, bionator |
 | **IV** | **Group III** | Also reposition the mandible, but the area of operation is the **vestibule, outside the dental arch** | Frankel appliance, vestibular screen |
 
-**Source note:** the oral (vestibular) screen appears under both Group I and Group III in the book; both are kept as printed.
+**Source note:** the oral (vestibular) screen appears under both Group I and Group III in the book. **Answer: Group I**, since it only passes on muscle force.
 
 
 #### 3. Treatment Principles
@@ -14008,7 +14014,7 @@ Draw the classification tree (four bases) and, beside it, the two principles: fo
 
 #### 1. Likely Exam Questions, Definitions & Principle
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the vestibular screen: principle, indications, fabrication, management and modifications.
 * **Short Notes:** (a) Oral screen; (b) Hotz modification; (c) Lip bumper; (d) Denholtz appliance.
 * **Brief Answers:** (1) Who introduced the vestibular screen; (2) Why holes are made in an oral screen; (3) Two uses of the lip bumper; (4) Diameter of lip bumper wire.
@@ -14156,7 +14162,7 @@ Draw a sagittal section of the incisors with the acrylic shield in the vestibule
 
 #### 1. Likely Exam Questions, Definitions & History
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the activator under history, indications, contraindications, mode of action, construction bite, fabrication and trimming.
 * **Short Notes:** (a) Construction bite; (b) Mode of action of the activator; (c) Trimming of the activator; (d) H and V activators; (e) Contraindications of the activator.
 * **Brief Answers:** (1) Norwegian appliance; (2) Monobloc; (3) Viscoelastic property; (4) Guiding planes; (5) Amount of forward positioning in a construction bite.
@@ -14407,7 +14413,7 @@ Draw four small sketches of acrylic against teeth: incisor intrusion (incisal ed
 
 #### 1. Likely Exam Questions & Overview
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate and describe the modifications of the activator.
 * **Short Notes:** (a) Bow activator of Schwarz; (b) Wunderer's modification; (c) Karwetzky modification; (d) Herren's modification; (e) Propulsor; (f) Palate free activator.
 * **Brief Answers:** (1) Cybernator; (2) Activator with no wire component; (3) Activator modification for Class III; (4) Three types of Karwetzky activator.
@@ -14564,7 +14570,7 @@ Draw the Karwetzky U bow in side view three times: larger lower leg behind (type
 
 #### 1. Likely Exam Questions, Definition & Treatment Effects
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the function regulator of Frankel: philosophy, mode of action, types and components of FR 2.
 * **Short Notes:** (a) Frankel philosophy; (b) Components of FR 2; (c) FR 3; (d) Lip pads and buccal shields; (e) Construction bite for the Frankel appliance.
 * **Brief Answers:** (1) Types of FR 1; (2) Pellots; (3) Functions of the lower lingual springs; (4) Oral gymnastics; (5) FR 5.
@@ -14806,7 +14812,7 @@ Draw FR 2 in front view: two buccal shields, two lower lip pads joined by an inv
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the twin block appliance: design, bite registration, orthopaedic traction and patient acceptance.
 * **Short Notes:** (a) Bionator; (b) Types of bionator; (c) Twin block appliance; (d) Concorde face bow; (e) Fixed twin blocks.
 * **Brief Answers:** (1) Who developed the bionator; (2) Gauge of the palatal arch; (3) Angle of the twin block inclined planes; (4) How the lower twin block plate is retained.
@@ -14964,7 +14970,7 @@ Draw the twin block in side view: upper block over the molars and second premola
 
 #### 1. Likely Exam Questions, Definitions & History
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What are fixed functional appliances? Describe the Herbst appliance with its indications, types, effects, advantages and disadvantages.
 * **Short Notes:** (a) Herbst appliance; (b) Banded and bonded Herbst; (c) Jasper Jumper; (d) Treatment effects of the Herbst appliance.
 * **Brief Answers:** (1) Who reintroduced the Herbst appliance; (2) Which teeth carry the tube and the plunger; (3) How the Jasper module is selected; (4) Sizes of Jasper modules.
@@ -15161,7 +15167,7 @@ Draw a side view of the arches twice: the Herbst with a rigid tube at the upper 
 
 #### 1. Likely Exam Questions, Definitions & Forces
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What are orthopaedic appliances? Describe the components of the head gear and the biomechanical principles of its use.
 * **Short Notes:** (a) Orthopaedic force; (b) Face bow; (c) Centre of resistance of the maxilla; (d) Orthodontic versus orthopaedic force.
 * **Brief Answers:** (1) Minimum orthopaedic force; (2) Hours of wear; (3) Parts of a face bow; (4) Gauge of the inner bow; (5) Centre of resistance of a molar.
@@ -15337,7 +15343,7 @@ Draw a face bow from above (outer bow, inner bow, junction, stops, hooks), and b
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify head gears. Describe each type with its effects, and discuss the uses of head gears.
 * **Short Notes:** (a) Cervical head gear; (b) Occipital head gear; (c) Combination head gear; (d) Uses of head gear; (e) Asymmetric head gear.
 * **Brief Answers:** (1) Force for anchorage augmentation; (2) Wear for molar distalization; (3) Head gear for low angle cases; (4) Effect of a line of force below the centre of resistance of the maxilla.
@@ -15465,7 +15471,7 @@ Draw the maxilla with two dots: its centre of resistance near the zygomaticomaxi
 
 #### 1. Likely Exam Questions, Definition & Principle
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the face mask: principle, indications, sites of anchorage, biomechanics, parts and types.
 * **Short Notes:** (a) Reverse pull head gear; (b) Delaire face mask; (c) Petit face mask; (d) Biomechanics of maxillary protraction.
 * **Brief Answers:** (1) Direction of pull; (2) Force per side; (3) Hickham force distribution; (4) Two indications of the face mask.
@@ -15621,7 +15627,7 @@ Draw a face in front view with a Petit mask: forehead cap, single midline rod, c
 
 #### 1. Likely Exam Questions, Definition & Parts
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the orthopaedic appliances used in the management of a growing Class III patient (combine with the face mask).
 * **Short Notes:** (a) Chin cup; (b) Occipital pull versus vertical pull chin cup; (c) Force and wear of the chin cup.
 * **Brief Answers:** (1) Types of chin cup; (2) Force at delivery; (3) Hours of wear; (4) Effect on the lower incisors.
@@ -15735,7 +15741,7 @@ Draw two heads in side view: the occipital pull strap running from the chin up a
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the steps in orthodontic treatment planning.
 * **Short Notes:** (a) Goals and objectives of treatment; (b) Role of growth in treatment planning; (c) Planning the final interincisal relationship; (d) Re-evaluation of the treatment plan.
 * **Brief Answers:** (1) Define treatment plan; (2) What are the three goals of treatment? (3) How is the incisor relation corrected in Class II division 2? (4) What is postural Class III? (5) Why must the etiology be removed?
@@ -15912,7 +15918,7 @@ Draw pairs of upper and lower incisors in side view, planned position dotted: (A
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss space, extraction and anchorage planning in orthodontic treatment.
 * **Short Notes:** (a) Conditions that require space; (b) Planning extractions in Class I, II and III; (c) Factors governing anchorage demand; (d) Selection of appliance; (e) Factors causing relapse.
 * **Brief Answers:** (1) Space needed for 1 mm of incisor retraction; (2) Define anchorage loss; (3) Molar relation after upper-only extraction; (4) Why avoid upper extractions in Class III? (5) Name three relapse factors.
@@ -16084,7 +16090,7 @@ Draw the upper and lower buccal segments in side view for the five extraction pa
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define midline diastema. Discuss its causes, diagnosis and management.
 * **Short Notes:** (a) Causes of midline diastema; (b) Blanch test; (c) Ugly duckling stage; (d) Removable and fixed appliances for midline diastema; (e) Retention of midline diastema.
 * **Brief Answers:** (1) Define midline diastema; (2) Which race shows the greatest incidence? (3) What does notching of the interdental bone show? (4) How is an M spring activated? (5) Retainer of choice after closing a diastema?
@@ -16255,7 +16261,7 @@ Draw the ugly duckling stage (canine pressing on the lateral incisor root, crown
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the etiology, diagnosis and management of crowding. Add a note on rotations.
 * **Short Notes:** (a) Etiology and treatment of spacing; (b) Causes of crowding; (c) Management of rotations; (d) Pericision.
 * **Brief Answers:** (1) Two types of rotation; (2) Why do rotated anteriors need space? (3) Name two conditions that cause generalized spacing; (4) Space needed per mm of crowding; (5) Which fibres cause relapse of rotations?
@@ -16446,7 +16452,7 @@ Draw occlusal views of a rotated premolar on an arch wire: (A) rotation wedge be
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the features, etiology and management of Class II division 1 malocclusion.
 * **Short Notes:** (a) Lip trap; (b) Growth modification in skeletal Class II; (c) Camouflage treatment; (d) Etiology of Class II malocclusion; (e) Surgical correction of Class II.
 * **Brief Answers:** (1) Define Class II division 1; (2) Three skeletal patterns in Class II; (3) Ideal requirements for camouflage; (4) Fixed functional appliances for late growth; (5) Which teeth are extracted for camouflage?
@@ -16681,7 +16687,7 @@ Draw the Table 1 flowchart (growing or not growing, skeletal or dental, treatmen
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the features and management of Class II division 2 malocclusion. How does it differ from division 1?
 * **Short Notes:** (a) Features of Class II division 2; (b) Role of functional appliances in division 2; (c) Differences between division 1 and division 2.
 * **Brief Answers:** (1) Define Class II division 2; (2) Profile and face form; (3) Path of closure; (4) Two aims in correcting the incisors; (5) Which gingiva is traumatized?
@@ -16817,7 +16823,7 @@ Draw two side views of the incisors: proclined upper incisor with large overjet 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the features, etiology, diagnosis and management of Class III malocclusion.
 * **Short Notes:** (a) Pseudo Class III; (b) Interception of Class III during growth; (c) Reasons for early treatment of Class III; (d) Surgical management of Class III.
 * **Brief Answers:** (1) Define Class III molar relation; (2) Profile in Class III; (3) Three skeletal patterns; (4) Appliance for a retrusive maxilla; (5) Path of closure in pseudo Class III.
@@ -17026,7 +17032,7 @@ Draw the Table 1 flowchart with three profile sketches (maxillary deficiency, ma
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify open bite. Discuss the etiology, features and management of anterior open bite.
 * **Short Notes:** (a) Skeletal versus dental anterior open bite; (b) Posterior open bite; (c) Box elastics; (d) Treatment of skeletal open bite during growth.
 * **Brief Answers:** (1) Define anterior open bite; (2) Four skeletal mechanisms; (3) Which Frankel appliance is used? (4) What is a submerged tooth? (5) Two causes of posterior open bite.
@@ -17091,7 +17097,7 @@ The etiology is **multifactorial**; no single factor accounts for most open bite
 * h. **Steep anterior cranial base**
 * i. Cephalometric examination may reveal a **downward and forward rotation of the mandible**; in some, an **upward tipping of the maxillary skeletal base**; **vertical maxillary increase** is another common feature
 
-**Source note:** feature i prints "downward and **forward**" rotation *(p436, left column)*, while the treatment section on the same page speaks of "downward and **backward** rotation of the mandible with increased vertical growth". Both are kept as printed.
+**Source note:** feature i prints "downward and **forward**" rotation *(p436, left column)*, while the treatment section on the same page speaks of "downward and **backward** rotation of the mandible with increased vertical growth". **Answer: downward and backward.**
 
 ### Dental Anterior Open Bite *(p436)*
 
@@ -17223,7 +17229,7 @@ Draw four small jaw outlines: (A) maxilla rotated counter-clockwise, (B) mandibl
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify crossbite. Discuss its etiology and management.
 * **Short Notes:** (a) Classification of crossbite; (b) Scissors bite; (c) Functional crossbite; (d) Skeletal versus dental crossbite; (e) Etiology of crossbite.
 * **Brief Answers:** (1) Graber's definition of crossbite; (2) What is lingual non-occlusion? (3) What is a functional crossbite? (4) How does mouth breathing cause crossbite? (5) Name two causes of single tooth anterior crossbite.
@@ -17376,7 +17382,7 @@ Draw frontal sections of the upper and lower molars for five relations: (A) norm
 
 #### 1. Likely Exam Questions & Overview
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the management of anterior and posterior crossbite.
 * **Short Notes:** (a) Tongue blade therapy; (b) Catlan's appliance; (c) Crossbite elastics; (d) Coffin spring; (e) Quad helix; (f) Removable expansion plate for unilateral crossbite.
 * **Brief Answers:** (1) Angulation of the lower inclined plane; (2) Why is it not used beyond 6 weeks? (3) When is a posterior bite plane added to a Z spring? (4) Attachment points of crossbite elastics; (5) Wire diameter of the Coffin spring.
@@ -17555,7 +17561,7 @@ Draw: (A) tongue blade resting on the lower incisor as a fulcrum; (B) lower incl
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify deep bite. Discuss its diagnosis and management.
 * **Short Notes:** (a) Skeletal versus dental deep bite; (b) Anterior bite plane; (c) Intrusion versus extrusion in deep bite; (d) Utility arch; (e) Incomplete and complete overbite.
 * **Brief Answers:** (1) Graber's definition of deep bite; (2) Average inter-occlusal clearance; (3) How far should a bite plane separate the posteriors? (4) How is a utility arch activated? (5) Two causes of dental deep bite.
@@ -17752,7 +17758,7 @@ Draw side views of normal, incomplete and complete overbite; then the anterior b
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the embryology, etiology and classification of cleft lip and palate.
 * **Short Notes:** (a) Etiology of cleft lip and palate; (b) Veau's classification; (c) Kernahan's stripped Y classification; (d) LAHSHAL classification; (e) Development of the palate.
 * **Brief Answers:** (1) Incidence; (2) Side most often involved; (3) Four teratogens; (4) When does the tongue descend? (5) What does block 9 of the stripped Y represent?
@@ -17956,7 +17962,7 @@ Draw Kernahan's stripped Y with blocks 1 to 9 (right side 1, 2, 3; left side 4, 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of the orthodontist in the management of a patient with cleft lip and palate.
 * **Short Notes:** (a) Dental problems in cleft patients; (b) Cleft palate team; (c) Passive maxillary obturator; (d) Presurgical orthopaedics; (e) Rule of ten; (f) Retention in cleft patients.
 * **Brief Answers:** (1) Four stages of treatment; (2) Age for palatal repair; (3) Aim of presurgical orthopaedics; (4) Why is no orthodontic treatment done in the primary dentition? (5) Three reasons for long term retention.
@@ -18196,7 +18202,7 @@ Draw a time line from birth to 18 years with the four stages and what is done in
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define surgical orthodontics. Classify surgical orthodontic procedures and describe the minor procedures.
 * **Short Notes:** (a) Surgical uncovering of an impacted canine; (b) Frenectomy; (c) Pericision; (d) Corticotomy; (e) Extraction of supernumerary and impacted teeth.
 * **Brief Answers:** (1) Most commonly impacted tooth; (2) Depth of the cut in pericision; (3) Attachments placed on an impacted canine; (4) Two methods of locating an impacted tooth; (5) Synonym of pericision.
@@ -18412,7 +18418,7 @@ Draw an impacted canine with its crown exposed up to the maximum height of conto
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What is orthognathic surgery? Describe the steps in planning and executing it, and list the procedures for common deformities.
 * **Short Notes:** (a) Pre-surgical orthodontics; (b) Decompensation; (c) Mock surgery; (d) Etiology of dento-facial deformities; (e) Cosmetic surgeries.
 * **Brief Answers:** (1) Duration of intermaxillary fixation; (2) Maximum duration of pre-surgical orthodontics; (3) Surgery for vertical maxillary excess; (4) Two cephalometric analyses used for orthognathic surgery; (5) What is genioplasty?
@@ -18630,7 +18636,7 @@ Draw the jaws in side view with arrows for the main procedures: sagittal split s
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define retention and relapse. Discuss the causes of relapse and the theorems of retention.
 * **Short Notes:** (a) Schools of retention; (b) Causes of relapse; (c) Theorems of retention; (d) Raleigh Williams keys; (e) Types of retention.
 * **Brief Answers:** (1) Moyers' definition of retention; (2) Time taken by gingival fibres to reorganize; (3) Who added the tenth theorem? (4) Two conditions that need no retention; (5) Two conditions that need permanent retention.
@@ -18823,7 +18829,7 @@ Draw the hexagon of six destabilizing factors, a timeline showing 4 weeks, 40 we
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify retainers. Describe removable and fixed retainers.
 * **Short Notes:** (a) Hawley's retainer and its modifications; (b) Begg retainer; (c) Kesling tooth positioner; (d) Bonded lingual retainer; (e) Band and spur retainer; (f) Retention of Class II and Class III malocclusion.
 * **Brief Answers:** (1) Graber's criteria for a retainer; (2) Who designed the Hawley's appliance and when? (3) Drawbacks of the tooth positioner; (4) Retainer for a single derotated tooth; (5) Retainer for a deep bite.
@@ -19014,7 +19020,7 @@ Draw occlusal views of the Hawley's retainer (short labial bow, molar clasps), t
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define soldering and welding. Describe the steps of soldering and the principle and procedure of spot welding.
 * **Short Notes:** (a) Dental solders; (b) Flux and anti-flux; (c) Spot welding; (d) Weld decay; (e) Practical considerations in soldering.
 * **Brief Answers:** (1) Difference between soldering and brazing; (2) Composition of flux; (3) Two anti-fluxes; (4) Duration of current in spot welding; (5) Functions of the copper electrodes.
@@ -19230,7 +19236,7 @@ Draw a weak point contact, a wrapped joint and a long area of joint; and the spo
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define study models. Give their ideal requisites and describe their fabrication and trimming.
 * **Short Notes:** (a) Parts of a study model; (b) Ideal requisites of study models; (c) Impression making for study models; (d) Trimming of study models.
 * **Brief Answers:** (1) Ratio of anatomic to artistic portion; (2) Clearance between tray and teeth; (3) Angle of the maxillary buccal cuts; (4) Shape of the mandibular anterior cut; (5) Length of the posterior cuts.
@@ -19401,7 +19407,7 @@ Draw the outline of the upper cast (pointed front) and the lower cast (curved fr
 
 #### 1. Likely Exam Questions & Role of the Base Plate
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the methods of acrylization of a removable orthodontic appliance.
 * **Short Notes:** (a) Salt and pepper method; (b) Single mix method; (c) Heat cure acrylization; (d) Thermoplastic base plates.
 * **Brief Answers:** (1) Disadvantages of the salt and pepper method; (2) Why soak the cast before acrylization? (3) Use of the pressure pot; (4) Temperature for thermoplastic sheets; (5) Resin used for base plates.
@@ -19539,7 +19545,7 @@ Draw a flowchart: prepare and soak the cast, separating medium, stabilize the wi
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the molecular basis of inheritance and classify genetic disorders.
 * **Short Notes:** (a) Law of Segregation; (b) Gene mutations and mutagens; (c) Numerical chromosomal disorders; (d) Structural chromosomal disorders; (e) Solenoid model.
 * **Brief Answers:** (1) Who is the Father of Modern Genetics? (2) Number of chromosomes in man; (3) Define a gene; (4) Name two mutagens; (5) What is trisomy?
@@ -19714,7 +19720,7 @@ Draw the DNA ladder with sugar, phosphate and base pairs, the four levels of coi
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of genetics in orthodontics and the methods of studying it.
 * **Short Notes:** (a) Patterns of genetic transmission; (b) Butler's field theory; (c) Twin studies; (d) Pedigree studies; (e) Dento-facial disturbances of genetic origin.
 * **Brief Answers:** (1) Name the three patterns of transmission; (2) Which incisor is more variable and why? (3) Most common type of genetic study; (4) Monozygotic versus dizygotic twins; (5) Genetic cause of relapse.
@@ -19871,7 +19877,7 @@ Draw three small family trees for the repetitive, discontinuous and variable pat
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the applications of computers in orthodontics.
 * **Short Notes:** (a) Characteristics of a computer; (b) Components of a computer system; (c) Electronic dental patient record; (d) Dental imaging; (e) Clinical applications of computers.
 * **Brief Answers:** (1) Data versus information; (2) Hardware versus software; (3) Parts of the CPU; (4) Expand E.D.P.R.; (5) Name three administrative uses.
@@ -20046,7 +20052,7 @@ Draw the CPU (arithmetic logic unit, register, control section) joined by the bu
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss computerized cephalometric systems.
 * **Short Notes:** (a) Advantages of computerized cephalometrics; (b) Digi Graph; (c) PorDios; (d) Computer-aided diagnosis; (e) NMR.
 * **Brief Answers:** (1) Expand JOE; (2) Which system is non-radiographic? (3) Which system is from Denmark? (4) Advantages of NMR over CAT; (5) Who first provided computer aided cephalometric diagnosis?
@@ -20212,7 +20218,7 @@ Draw the Digi Graph sequence (probe on the skin landmark, sound, microphone, X Y
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss adult orthodontics: reasons for its increase, indications, contraindications and diagnosis.
 * **Short Notes:** (a) Differences between adult and child orthodontic patients; (b) Reasons for increase in adult patients; (c) Indications and contraindications; (d) Periodontal considerations in adult diagnosis; (e) Multidisciplinary approach.
 * **Brief Answers:** (1) Define adult orthodontics; (2) Who is an adult? (3) Name three contraindications; (4) Additional diagnostic procedures for adults; (5) Changes seen in adult teeth.
@@ -20435,7 +20441,7 @@ Draw the chart of adult versus child, with the indications, contraindications an
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the biomechanical considerations and the treatment aspects of adult orthodontics.
 * **Short Notes:** (a) Adjunctive orthodontic treatment; (b) Comprehensive treatment in adults; (c) Age changes that affect tooth movement; (d) Requirements of appliances for adults; (e) Retention in adult orthodontics.
 * **Brief Answers:** (1) Define adjunctive orthodontic treatment; (2) Effect of bone loss on the centre of resistance; (3) Name three adjunctive procedures; (4) What puts adults off treatment? (5) Why are lighter forces used?
