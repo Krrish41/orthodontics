@@ -45,7 +45,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the development of occlusion from birth to the permanent dentition (with the next two topics).
 * **Short Notes:** (a) Gum pads; (b) Bell stage; (c) Dental lamina; (d) Natal and neonatal teeth; (e) Hertwig's epithelial root sheath.
 * **Brief Answers:** (1) What is the lateral sulcus? (2) What is infantile open bite? (3) What does the dental sac form? (4) Define natal teeth; (5) Name the periods of occlusal development.
@@ -198,7 +198,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the deciduous dentition period and the features of normal deciduous occlusion.
 * **Short Notes:** (a) Primate spaces; (b) Physiological spaces; (c) Eruption sequence; (d) Chronology of the permanent dentition; (e) Deep bite of the deciduous dentition.
 * **Brief Answers:** (1) First deciduous tooth to erupt; (2) Sequence of deciduous eruption; (3) Location of primate spaces; (4) When is the deciduous dentition complete? (5) Eruption age of the maxillary canine.
@@ -343,7 +343,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the mixed dentition period. Add a note on the terminal planes and their effect on the permanent molar relation.
 * **Short Notes:** (a) Leeway space of Nance; (b) Incisal liability; (c) Ugly duckling stage; (d) Terminal planes; (e) Early and late mesial shift.
 * **Brief Answers:** (1) Values of leeway space; (2) Values of incisal liability; (3) Who described the ugly duckling stage? (4) What does a mesial step lead to? (5) What is late shift?

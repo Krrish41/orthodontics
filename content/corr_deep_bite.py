@@ -39,7 +39,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify deep bite. Discuss its diagnosis and management.
 * **Short Notes:** (a) Skeletal versus dental deep bite; (b) Anterior bite plane; (c) Intrusion versus extrusion in deep bite; (d) Utility arch; (e) Incomplete and complete overbite.
 * **Brief Answers:** (1) Graber's definition of deep bite; (2) Average inter-occlusal clearance; (3) How far should a bite plane separate the posteriors? (4) How is a utility arch activated? (5) Two causes of dental deep bite.

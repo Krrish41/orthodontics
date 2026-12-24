@@ -51,7 +51,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the methods of fixing orthodontic attachments to teeth. Add a note on the advantages and disadvantages of bonding.
 * **Short Notes:** (a) Banding; (b) Bonding; (c) Acid etch technique; (d) Tooth movements possible with fixed appliances; (e) Indications for banding.
 * **Brief Answers:** (1) Who introduced acid etching; (2) Concentration and time of etching; (3) Torquing versus uprighting; (4) Cements for bands.
@@ -202,7 +202,7 @@ Stainless steel tape in different widths and thicknesses. **Molar** material is 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Components",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the components of fixed appliances. Describe the passive components in detail.
 * **Short Notes:** (a) Orthodontic brackets; (b) Ceramic brackets; (c) Edgewise versus ribbon arch bracket; (d) Buccal tubes; (e) Lingual attachments; (f) Ligature wires and lock pins.
 * **Brief Answers:** (1) Two active and two passive components; (2) Size of molar band material; (3) Diameter of ligature wire; (4) Material of lock pins; (5) Disadvantages of plastic brackets.
@@ -347,7 +347,7 @@ Brackets are usually fixed on the **anterior teeth and premolars**; tubes on mol
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify orthodontic arch wires. Discuss their ideal requirements and the materials used.
 * **Long Essay:** Describe the elastics, springs and separators used in fixed appliances.
 * **Short Notes:** (a) Nitinol; (b) Beta titanium; (c) Class II elastics; (d) Class III elastics; (e) Separators; (f) Coil springs; (g) Elastomerics.
@@ -533,7 +533,7 @@ Names and spellings (Buchler, Andersan, Talass, Ordinance) are as printed."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Trace the evolution of fixed appliances. Describe the edgewise appliance with its advantages and disadvantages.
 * **Long Essay:** Discuss the stages in fixed appliance treatment.
 * **Short Notes:** (a) Begg appliance; (b) Straight wire appliance; (c) First, second and third order bends; (d) Lingual orthodontics; (e) Sliding versus loop mechanics; (f) Levelling and alignment.

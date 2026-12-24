@@ -40,7 +40,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify crossbite. Discuss its etiology and management.
 * **Short Notes:** (a) Classification of crossbite; (b) Scissors bite; (c) Functional crossbite; (d) Skeletal versus dental crossbite; (e) Etiology of crossbite.
 * **Brief Answers:** (1) Graber's definition of crossbite; (2) What is lingual non-occlusion? (3) What is a functional crossbite? (4) How does mouth breathing cause crossbite? (5) Name two causes of single tooth anterior crossbite.
@@ -178,7 +178,7 @@ Normally the mandibular buccal cusps occlude in the **central fossae** of the ma
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Overview",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the management of anterior and posterior crossbite.
 * **Short Notes:** (a) Tongue blade therapy; (b) Catlan's appliance; (c) Crossbite elastics; (d) Coffin spring; (e) Quad helix; (f) Removable expansion plate for unilateral crossbite.
 * **Brief Answers:** (1) Angulation of the lower inclined plane; (2) Why is it not used beyond 6 weeks? (3) When is a posterior bite plane added to a Z spring? (4) Attachment points of crossbite elastics; (5) Wire diameter of the Coffin spring.

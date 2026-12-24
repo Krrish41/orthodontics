@@ -50,7 +50,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify the etiology of malocclusion. Describe the general factors, or the local factors, in detail (with the next two topics).
 * **Short Notes:** (a) Graber's classification of etiology; (b) Role of heredity in malocclusion; (c) White and Gardiner's classification; (d) Moyer's classification.
 * **Brief Answers:** (1) Differentiate local and general factors; (2) List the traits influenced by genes according to Lundstrom; (3) Name the craniofacial parameters under genetic influence.
@@ -224,7 +224,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the general factors in the etiology of malocclusion.
 * **Short Notes:** (a) Congenital defects causing malocclusion; (b) Congenital syphilis; (c) Cleidocranial dysostosis; (d) Endocrine imbalance and malocclusion; (e) Prenatal and postnatal factors.
 * **Brief Answers:** (1) Dental features of congenital syphilis; (2) Effect of Milwaukee braces; (3) Dental signs of hypothyroidism; (4) Why is hyperthyroidism a contra-indication to orthodontic treatment? (5) Effect of posture.
@@ -383,7 +383,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the local factors causing malocclusion and describe them.
 * **Short Notes:** (a) Supernumerary teeth; (b) Abnormal labial frenum; (c) Premature loss of deciduous teeth; (d) Prolonged retention of deciduous teeth; (e) Ankylosis; (f) Dilaceration.
 * **Brief Answers:** (1) What is a mesiodens? (2) Differentiate supernumerary and supplemental teeth; (3) What is the blanch test? (4) List the commonly missing teeth in order; (5) What are submerged teeth?

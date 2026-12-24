@@ -45,7 +45,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define soldering and welding. Describe the steps of soldering and the principle and procedure of spot welding.
 * **Short Notes:** (a) Dental solders; (b) Flux and anti-flux; (c) Spot welding; (d) Weld decay; (e) Practical considerations in soldering.
 * **Brief Answers:** (1) Difference between soldering and brazing; (2) Composition of flux; (3) Two anti-fluxes; (4) Duration of current in spot welding; (5) Functions of the copper electrodes.
@@ -245,7 +245,7 @@ Spot welders use the **electrode technique** with high amperage electricity. The
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define study models. Give their ideal requisites and describe their fabrication and trimming.
 * **Short Notes:** (a) Parts of a study model; (b) Ideal requisites of study models; (c) Impression making for study models; (d) Trimming of study models.
 * **Brief Answers:** (1) Ratio of anatomic to artistic portion; (2) Clearance between tray and teeth; (3) Angle of the maxillary buccal cuts; (4) Shape of the mandibular anterior cut; (5) Length of the posterior cuts.
@@ -400,7 +400,7 @@ Use **orthodontic stone or model stone**, with a **vibrator** to eliminate air b
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Role of the Base Plate",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the methods of acrylization of a removable orthodontic appliance.
 * **Short Notes:** (a) Salt and pepper method; (b) Single mix method; (c) Heat cure acrylization; (d) Thermoplastic base plates.
 * **Brief Answers:** (1) Disadvantages of the salt and pepper method; (2) Why soak the cast before acrylization? (3) Use of the pressure pot; (4) Temperature for thermoplastic sheets; (5) Resin used for base plates.

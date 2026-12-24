@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify orthodontic appliances. Discuss the advantages and disadvantages of removable and fixed appliances. Add a note on the ideal requirements of an orthodontic appliance.
 * **Short Notes:** (a) Ideal requirements of an orthodontic appliance; (b) Advantages and disadvantages of removable appliances; (c) Advantages and disadvantages of fixed appliances; (d) Mechanical versus myofunctional appliances.
 * **Brief Answers:** (1) Define orthodontic appliance; (2) Active and passive appliances; (3) Name four fixed appliances; (4) Major limitation of removable appliances; (5) Biologic requirements.

@@ -42,7 +42,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the features, etiology, diagnosis and management of Class III malocclusion.
 * **Short Notes:** (a) Pseudo Class III; (b) Interception of Class III during growth; (c) Reasons for early treatment of Class III; (d) Surgical management of Class III.
 * **Brief Answers:** (1) Define Class III molar relation; (2) Profile in Class III; (3) Three skeletal patterns; (4) Appliance for a retrusive maxilla; (5) Path of closure in pseudo Class III.

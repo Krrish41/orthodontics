@@ -47,7 +47,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define growth and development. Discuss the factors affecting physical growth and the concepts of growth.
 * **Short Notes:** (a) Growth spurts; (b) Scammon's curve of growth; (c) Cephalo-caudal gradient of growth; (d) Rhythm of growth; (e) Factors affecting growth.
 * **Brief Answers:** (1) Moyers' definition of growth; (2) What is catch-up growth? (3) What are secular trends? (4) Define differentiation; (5) Which tissue reaches 200% of adult size?
@@ -232,7 +232,7 @@ In Fig 1 the **maxillary** and **mandibular** curves lie between the neural and 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the methods of studying growth and development.
 * **Short Notes:** (a) Longitudinal versus cross sectional studies; (b) Vital staining; (c) Implants in growth study; (d) Radioisotopes; (e) Types of growth data.
 * **Brief Answers:** (1) Who introduced implants? (2) Size and metal of implants; (3) Name four vital dyes; (4) What are natural markers? (5) What is derived data?"""
@@ -381,7 +381,7 @@ Weight, height, skeletal maturation and ossification are measured and compared w
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the mechanisms of bone growth and add a note on osteogenesis.
 * **Short Notes:** (a) Cortical drift; (b) Primary and secondary displacement; (c) Endochondral bone formation; (d) Intra-membranous bone formation; (e) Bone remodeling.
 * **Brief Answers:** (1) Define cortical drift; (2) What is primary displacement? (3) What are primary areolae? (4) Role of alkaline phosphatase; (5) What are osteocytes?
@@ -519,7 +519,7 @@ Not preceded by a cartilaginous model. "Instead bone is laid down directly in a 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the theories of growth. Discuss in detail the functional matrix concept of Moss.
 * **Short Notes:** (a) Sutural theory; (b) Cartilaginous theory; (c) Functional matrix; (d) van Limborgh's theory; (e) Enlow's expanding V principle; (f) Enlow's counterpart principle; (g) Neurotrophism.
 * **Brief Answers:** (1) Who proposed the sutural theory? (2) Pacemaker for growth of the naso-maxillary complex; (3) Periosteal versus capsular matrix; (4) What is a micro-skeletal unit? (5) Name van Limborgh's five factors.

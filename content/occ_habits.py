@@ -53,7 +53,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify oral habits. Describe the etiology, effects and management of thumb sucking.
 * **Short Notes:** (a) Classification of habits; (b) Phases of thumb sucking; (c) Effects of thumb sucking; (d) Habit breakers; (e) Beta hypothesis.
 * **Brief Answers:** (1) Define habit; (2) What is the trident of factors? (3) What is the rooting reflex? (4) Name three chemicals used to discourage thumb sucking; (5) Compulsive versus non-compulsive habits.
@@ -223,7 +223,7 @@ Bitter tasting or foul smelling preparations on the thumb:
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define tongue thrust. Discuss its etiology, classification, clinical features and management.
 * **Short Notes:** (a) Simple versus complex tongue thrust; (b) Etiology of tongue thrust; (c) Management of tongue thrust; (d) Classification of tongue thrust by James S. Braner and Holt.
 * **Brief Answers:** (1) Define tongue thrust; (2) What is non-deforming tongue thrust? (3) Which conditions mechanically predispose to it? (4) Name its psychogenic cause.
@@ -365,7 +365,7 @@ Bitter tasting or foul smelling preparations on the thumb:
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the etiology, clinical features, diagnosis and management of mouth breathing.
 * **Short Notes:** (a) Adenoid facies; (b) Classification of mouth breathers; (c) Rhinomanometry; (d) Management of mouth breathing.
 * **Brief Answers:** (1) Who is an anatomic mouth breather? (2) List the causes of nasal obstruction; (3) Name the tests for mouth breathing; (4) What posture changes occur?
@@ -491,7 +491,7 @@ Lowering of the tongue and mandible upsets the **oro-facial equilibrium**. **Unr
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate oral habits. Add a note on bruxism and its management.
 * **Short Notes:** (a) Bruxism; (b) Lip biting; (c) Nail biting; (d) Night guards.
 * **Brief Answers:** (1) Define bruxism; (2) What is bruxomania? (3) What is the nut notch? (4) How does a lip bumper act?

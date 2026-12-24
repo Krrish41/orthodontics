@@ -44,7 +44,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define surgical orthodontics. Classify surgical orthodontic procedures and describe the minor procedures.
 * **Short Notes:** (a) Surgical uncovering of an impacted canine; (b) Frenectomy; (c) Pericision; (d) Corticotomy; (e) Extraction of supernumerary and impacted teeth.
 * **Brief Answers:** (1) Most commonly impacted tooth; (2) Depth of the cut in pericision; (3) Attachments placed on an impacted canine; (4) Two methods of locating an impacted tooth; (5) Synonym of pericision.
@@ -243,7 +243,7 @@ Transplantation of teeth is named in Table 1 only; the chapter gives no descript
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What is orthognathic surgery? Describe the steps in planning and executing it, and list the procedures for common deformities.
 * **Short Notes:** (a) Pre-surgical orthodontics; (b) Decompensation; (c) Mock surgery; (d) Etiology of dento-facial deformities; (e) Cosmetic surgeries.
 * **Brief Answers:** (1) Duration of intermaxillary fixation; (2) Maximum duration of pre-surgical orthodontics; (3) Surgery for vertical maxillary excess; (4) Two cephalometric analyses used for orthognathic surgery; (5) What is genioplasty?

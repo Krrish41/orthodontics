@@ -48,7 +48,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What are skeletal maturity indicators? Discuss the importance of assessing skeletal maturity and describe the hand-wrist radiograph with the anatomy of the hand-wrist region.
 * **Short Notes:** (a) Indications of hand-wrist radiographs; (b) Stages of ossification of phalanges; (c) Sesamoid bone; (d) Methods of assessing skeletal maturity.
 * **Brief Answers:** (1) Name the carpal bones; (2) Why is chronological age unreliable? (3) Which metacarpal has a proximal secondary centre? (4) Name the hand-wrist methods; (5) Where is the sesamoid bone?
@@ -193,7 +193,7 @@ A small nodular bone most often present embedded in tendons in the region of the
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the methods of assessing skeletal maturity from hand-wrist radiographs. Add a note on Fishman's skeletal maturity indicators.
 * **Short Notes:** (a) Bjork, Grave and Brown stages; (b) Fishman's SMI; (c) Hagg and Taranger method; (d) Singer's method; (e) Greulich and Pyle atlas.
 * **Brief Answers:** (1) Which stage heralds the peak of the pubertal growth spurt? (2) What is SMI 4? (3) Who gave ages for Bjork's stages? (4) Which Bjork stage marks the end of skeletal growth? (5) What is MP3-FG?"""
@@ -218,7 +218,7 @@ A small nodular bone most often present embedded in tendons in the region of the
 | **8** | 15.9 y / 13.9 y | Fusion between epiphysis and diaphysis of the **middle phalanx of the middle finger**. | - |
 | **9** | 18.5 y / 16.0 y | Fusion of epiphysis and diaphysis of the **radius**. | Last stage; **end of skeletal growth**. |
 
-*Source note:* the female age for stage 5 is printed as "1.0 y" and stage 2 female age repeats stage 1 (8.1 y); both are kept exactly as printed and not corrected."""
+*Source note:* the female age for stage 5 is printed as "1.0 y" and stage 2 female age repeats stage 1 (8.1 y); both are misprints, so do not quote these two ages."""
             },
             {
                 "title": "4. Singer's Method of Assessment",
@@ -374,7 +374,7 @@ SMI 6 carries an asterisk in the table; the page gives no footnote for it."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Background",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the assessment of skeletal maturity using cervical vertebrae.
 * **Short Notes:** (a) Hassel and Farman stages; (b) Tooth mineralization as a maturity indicator.
 * **Brief Answers:** (1) Which vertebral bodies change shape? (2) Name the six CVMI stages; (3) Growth expected at initiation; (4) Who used the lower canine? (5) Shape of C3 at completion.

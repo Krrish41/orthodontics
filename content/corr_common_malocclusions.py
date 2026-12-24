@@ -40,7 +40,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define midline diastema. Discuss its causes, diagnosis and management.
 * **Short Notes:** (a) Causes of midline diastema; (b) Blanch test; (c) Ugly duckling stage; (d) Removable and fixed appliances for midline diastema; (e) Retention of midline diastema.
 * **Brief Answers:** (1) Define midline diastema; (2) Which race shows the greatest incidence? (3) What does notching of the interdental bone show? (4) How is an M spring activated? (5) Retainer of choice after closing a diastema?
@@ -195,7 +195,7 @@ Fixed appliances with elastics or springs bring about the **most rapid** correct
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the etiology, diagnosis and management of crowding. Add a note on rotations.
 * **Short Notes:** (a) Etiology and treatment of spacing; (b) Causes of crowding; (c) Management of rotations; (d) Pericision.
 * **Brief Answers:** (1) Two types of rotation; (2) Why do rotated anteriors need space? (3) Name two conditions that cause generalized spacing; (4) Space needed per mm of crowding; (5) Which fibres cause relapse of rotations?

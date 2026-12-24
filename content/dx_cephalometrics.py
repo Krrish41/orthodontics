@@ -52,7 +52,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & History",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What is cephalometrics? Describe the cephalostat, the applications of cephalometrics in orthodontics and the sources of error in cephalometry.
 * **Short Notes:** (a) Cephalostat; (b) Applications of cephalometrics; (c) Errors in cephalometry and how to minimize them; (d) History of cephalometrics.
 * **Brief Answers:** (1) Who introduced the cephalostat and when? (2) What is the source to mid-sagittal plane distance? (3) Name the two types of cephalograms; (4) What is craniometry? (5) How is magnification error minimized?
@@ -185,7 +185,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify cephalometric landmarks. Define the important hard and soft tissue landmarks and the lines and planes used in cephalometrics.
 * **Short Notes:** (a) Requirements of a cephalometric landmark; (b) Point A and point B; (c) Frankfort horizontal plane; (d) Mandibular planes used in different analyses; (e) E plane.
 * **Brief Answers:** (1) Define nasion; (2) What is sella and why is it a constructed point? (3) Define gnathion; (4) What does SN plane represent? (5) What is the Broadbent registration point?
@@ -355,7 +355,7 @@ N - Nasion, S - Sella, O - Orbitale, ANS - Anterior nasal spine, PNS - Posterior
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Background",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the Downs analysis with its skeletal and dental parameters, their norms and significance.
 * **Short Notes:** (a) Facial angle; (b) Y axis (growth axis); (c) Angle of convexity; (d) A-B plane angle; (e) Inter-incisal angle.
 * **Brief Answers:** (1) Downs' sample; (2) Normal facial angle; (3) What does an increased mandibular plane angle suggest? (4) Normal inter-incisal angle (Downs); (5) Upper incisor to A-Pog norm.
@@ -472,7 +472,7 @@ One of the most frequently used cephalometric analyses is the Downs analysis. Do
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Background",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the Steiner analysis. Add a note on the Tweed triangle and the Wits appraisal.
 * **Short Notes:** (a) SNA, SNB and ANB angles; (b) Tweed's diagnostic triangle; (c) Wits appraisal; (d) Steiner's S line.
 * **Brief Answers:** (1) Normal ANB; (2) Normal FMIA; (3) Why is the Wits appraisal used? (4) Which mandibular plane does Steiner use? (5) Wits reading in males and females.

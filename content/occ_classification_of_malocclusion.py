@@ -50,7 +50,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify malocclusion. Describe intra-arch, inter-arch and skeletal malocclusions with suitable diagrams.
 * **Short Notes:** (a) Individual tooth malpositions; (b) Skeletal malocclusions in the sagittal plane; (c) Advantages of classifying malocclusion; (d) Crossbite.
 * **Brief Answers:** (1) Define retroclination; (2) What is transposition? (3) Pre-normal versus post-normal occlusion; (4) What is prognathism? (5) What is infraversion?
@@ -267,7 +267,7 @@ These are characterized by abnormal relationship between two teeth or groups of 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe Angle's classification of malocclusion. Add a note on its drawbacks.
 * **Short Notes:** (a) Class II division 1 malocclusion; (b) Class II division 2 malocclusion; (c) True versus pseudo Class III; (d) Drawbacks of Angle's classification; (e) Differences between Class II division 1 and division 2.
 * **Brief Answers:** (1) Year of Angle's classification; (2) What is lip trap? (3) What is Class II subdivision? (4) Causes of pseudo Class III; (5) Key to occlusion according to Angle.
@@ -471,7 +471,7 @@ A Class III molar relation on one side and a Class I relation on the other side.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify malocclusion. Describe Simon's classification and the Ackerman-Proffit system, and list the modifications of Angle's classification.
 * **Short Notes:** (a) Simon's classification; (b) Ackerman-Proffit classification; (c) Dewey's modification of Angle's classification; (d) Lischer's classification; (e) Bennet's classification.
 * **Brief Answers:** (1) Simon's Law of Canine; (2) Define attraction and abstraction; (3) What is torsiversion? (4) Dewey Class I type 5; (5) Five steps of Ackerman-Proffit.

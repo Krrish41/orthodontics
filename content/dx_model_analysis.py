@@ -88,7 +88,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Introduction",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What is model analysis? Describe Carey's analysis and Ashley Howe's analysis with their inferences.
 * **Short Notes:** (a) Carey's analysis; (b) Premolar basal arch width percentage; (c) Arch perimeter analysis.
 * **Brief Answers:** (1) On which cast is Carey's analysis done? (2) Carey's inference for a 4 mm discrepancy; (3) Where is PMBAW measured if the canine fossa is not seen? (4) Ashley Howe's ideal PMBAW %; (5) What is TTM?
@@ -214,7 +214,7 @@ Study casts are essential diagnostic aids. The study models provide a **three di
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Principle",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe Pont's analysis. How do the Linder Harth index and Korkhaus analysis differ from it?
 * **Short Notes:** (a) Pont's index; (b) Linder Harth index; (c) Korkhaus analysis.
 * **Brief Answers:** (1) Year of Pont's analysis; (2) Formula for CPV; (3) Where is MPV measured? (4) Inference when measured value is less than calculated; (5) What does an increased Korkhaus distance mean?
@@ -320,7 +320,7 @@ Very similar to Pont's analysis except that a new formula is proposed for the ca
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Bolton's Principle",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe Bolton's analysis. Add a note on mixed dentition analysis.
 * **Short Notes:** (a) Bolton's overall and anterior ratio; (b) Moyers mixed dentition analysis; (c) Radiographic method of mixed dentition analysis.
 * **Brief Answers:** (1) Normal overall ratio; (2) Normal anterior ratio; (3) Which teeth predict 3, 4, 5 in Moyers? (4) Which probability level is reliable? (5) Write the radiographic formula.

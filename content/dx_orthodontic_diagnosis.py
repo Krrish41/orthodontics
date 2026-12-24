@@ -54,7 +54,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define orthodontic diagnosis. Classify diagnostic aids and describe the case history and general examination of an orthodontic patient.
 * **Short Notes:** (a) Essential versus supplemental diagnostic aids; (b) Case history in orthodontics; (c) Body build and its relation to dental arches; (d) Pre-natal and post-natal history.
 * **Brief Answers:** (1) Define orthodontic diagnosis; (2) Why is the sex of the patient recorded? (3) Name Sheldon's body types; (4) Which drug may impede tooth movement? (5) Why is forceps delivery significant?
@@ -251,7 +251,7 @@ Many malocclusions such as **skeletal Class II, Class III** and congenital condi
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the extra-oral examination of an orthodontic patient.
 * **Short Notes:** (a) Facial profile; (b) Facial divergence; (c) Classification of lips; (d) Nasolabial angle; (e) Intra-oral examination in orthodontics; (f) Blanch test.
 * **Brief Answers:** (1) What is a leptoprosopic face? (2) Normal nasolabial angle? (3) What is a potentially incompetent lip? (4) Which ruga lies in line with the canine? (5) How is a long tongue identified?
@@ -465,7 +465,7 @@ a. Teeth present in the oral cavity; b. teeth unerupted; c. teeth missing; d. st
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the functional examination of an orthodontic patient.
 * **Short Notes:** (a) Postural rest position and freeway space - methods of recording and measuring; (b) Path of closure; (c) Tests for mode of respiration; (d) Infantile swallow.
 * **Brief Answers:** (1) Normal freeway space? (2) Normal mouth opening? (3) What is the mirror test? (4) Which malocclusion shows a backward path of closure? (5) Signs of persisting infantile swallow?
@@ -631,7 +631,7 @@ Certain malocclusions cause speech defects by interfering with tongue and lip mo
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the diagnostic aids used in orthodontics with emphasis on study models and radiographs.
 * **Short Notes:** (a) Uses of study models; (b) Diagnostic set-up; (c) Electromyography in orthodontics; (d) Panoramic radiograph - uses, advantages, disadvantages; (e) Uses of radiographs in orthodontics.
 * **Brief Answers:** (1) What are gnathostatic models? (2) Who proposed the diagnostic set-up? (3) Resting membrane potential of a muscle fibre? (4) Which periapical technique is preferred? (5) What is a cephalostat?
@@ -839,7 +839,7 @@ Estimate **skeletal age**: the many small bones of hand and wrist ossify in a pr
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Write on recent advances in orthodontic diagnostic aids.
 * **Short Notes:** (a) Xeroradiography; (b) Digi Graph; (c) Laser holography; (d) Digital subtraction radiography; (e) Occlusograms; (f) Photocephalometry.
 * **Brief Answers:** (1) Who invented xeroradiography? (2) How many times can a selenium plate be reused? (3) Expand LASER; (4) Who developed photocephalometry? (5) Frame rate in cineradiography?

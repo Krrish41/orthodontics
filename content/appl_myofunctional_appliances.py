@@ -62,7 +62,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definition & Theoretical Basis",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify myofunctional appliances. Describe their principles, mode of action, advantages and limitations.
 * **Short Notes:** (a) Classification of functional appliances; (b) Force application and force elimination; (c) Bite planes; (d) Visual treatment objective; (e) Case selection for functional appliances.
 * **Brief Answers:** (1) Myotonic versus myodynamic appliances; (2) Example of a tissue borne appliance; (3) Optimum age for myofunctional therapy; (4) Two limitations of functional appliances; (5) Equilibrium theory.
@@ -107,7 +107,7 @@ A **"new pattern of function"** dictated by the appliance leads to the developme
 | **IV** | **Group II** | **Reposition the mandible**; the resultant force is transmitted to the teeth and other structures | Activator, bionator |
 | **IV** | **Group III** | Also reposition the mandible, but the area of operation is the **vestibule, outside the dental arch** | Frankel appliance, vestibular screen |
 
-**Source note:** the oral (vestibular) screen appears under both Group I and Group III in the book; both are kept as printed."""
+**Source note:** the oral (vestibular) screen appears under both Group I and Group III in the book. **Answer: Group I**, since it only passes on muscle force."""
             },
             {
                 "title": "3. Treatment Principles",
@@ -301,7 +301,7 @@ Draw the classification tree (four bases) and, beside it, the two principles: fo
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Principle",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the vestibular screen: principle, indications, fabrication, management and modifications.
 * **Short Notes:** (a) Oral screen; (b) Hotz modification; (c) Lip bumper; (d) Denholtz appliance.
 * **Brief Answers:** (1) Who introduced the vestibular screen; (2) Why holes are made in an oral screen; (3) Two uses of the lip bumper; (4) Diameter of lip bumper wire.
@@ -434,7 +434,7 @@ Mostly used in the **mandibular arch**, rarely in the maxillary arch.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & History",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the activator under history, indications, contraindications, mode of action, construction bite, fabrication and trimming.
 * **Short Notes:** (a) Construction bite; (b) Mode of action of the activator; (c) Trimming of the activator; (d) H and V activators; (e) Contraindications of the activator.
 * **Brief Answers:** (1) Norwegian appliance; (2) Monobloc; (3) Viscoelastic property; (4) Guiding planes; (5) Amount of forward positioning in a construction bite.
@@ -667,7 +667,7 @@ In addition, a **condylar adaptation** by **backward and upward growth** occurs.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Overview",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate and describe the modifications of the activator.
 * **Short Notes:** (a) Bow activator of Schwarz; (b) Wunderer's modification; (c) Karwetzky modification; (d) Herren's modification; (e) Propulsor; (f) Palate free activator.
 * **Brief Answers:** (1) Cybernator; (2) Activator with no wire component; (3) Activator modification for Class III; (4) Three types of Karwetzky activator.
@@ -809,7 +809,7 @@ Herren modified the activator in **two ways**:
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definition & Treatment Effects",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the function regulator of Frankel: philosophy, mode of action, types and components of FR 2.
 * **Short Notes:** (a) Frankel philosophy; (b) Components of FR 2; (c) FR 3; (d) Lip pads and buccal shields; (e) Construction bite for the Frankel appliance.
 * **Brief Answers:** (1) Types of FR 1; (2) Pellots; (3) Functions of the lower lingual springs; (4) Oral gymnastics; (5) FR 5.
@@ -1034,7 +1034,7 @@ The patient performs **oral gymnastics**: talking, reading, tightly grasping the
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the twin block appliance: design, bite registration, orthopaedic traction and patient acceptance.
 * **Short Notes:** (a) Bionator; (b) Types of bionator; (c) Twin block appliance; (d) Concorde face bow; (e) Fixed twin blocks.
 * **Brief Answers:** (1) Who developed the bionator; (2) Gauge of the palatal arch; (3) Angle of the twin block inclined planes; (4) How the lower twin block plate is retained.
@@ -1177,7 +1177,7 @@ Designed for **direct fixation to the teeth by bonding**. Resembles a **Herbst a
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & History",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What are fixed functional appliances? Describe the Herbst appliance with its indications, types, effects, advantages and disadvantages.
 * **Short Notes:** (a) Herbst appliance; (b) Banded and bonded Herbst; (c) Jasper Jumper; (d) Treatment effects of the Herbst appliance.
 * **Brief Answers:** (1) Who reintroduced the Herbst appliance; (2) Which teeth carry the tube and the plunger; (3) How the Jasper module is selected; (4) Sizes of Jasper modules.

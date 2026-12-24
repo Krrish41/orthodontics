@@ -43,7 +43,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the features, etiology and management of Class II division 1 malocclusion.
 * **Short Notes:** (a) Lip trap; (b) Growth modification in skeletal Class II; (c) Camouflage treatment; (d) Etiology of Class II malocclusion; (e) Surgical correction of Class II.
 * **Brief Answers:** (1) Define Class II division 1; (2) Three skeletal patterns in Class II; (3) Ideal requirements for camouflage; (4) Fixed functional appliances for late growth; (5) Which teeth are extracted for camouflage?
@@ -259,7 +259,7 @@ Treatment: appliances with **screws or springs** that expand the maxillary arch.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the features and management of Class II division 2 malocclusion. How does it differ from division 1?
 * **Short Notes:** (a) Features of Class II division 2; (b) Role of functional appliances in division 2; (c) Differences between division 1 and division 2.
 * **Brief Answers:** (1) Define Class II division 2; (2) Profile and face form; (3) Path of closure; (4) Two aims in correcting the incisors; (5) Which gingiva is traumatized?

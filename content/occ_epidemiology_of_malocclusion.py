@@ -40,7 +40,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the epidemiology of malocclusion. Describe the indices used to measure it.
 * **Short Notes:** (a) HLD index; (b) Treatment Priority Index; (c) Requirements of an ideal orthodontic index; (d) Prevalence of malocclusion in India.
 * **Brief Answers:** (1) Define an index; (2) Who developed the HLD index? (3) What score is a physical handicap? (4) Give the TPI ranges; (5) What are the three planes used in the HLD index?
@@ -242,7 +242,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the indices of malocclusion and describe any two (with the previous topic).
 * **Short Notes:** (a) Occlusal Index of Summers; (b) Malalignment Index; (c) Handicapping Malocclusion Assessment Record; (d) Malocclusion Severity Estimate.
 * **Brief Answers:** (1) Features measured in the Occlusal Feature Index; (2) Limits used in the Malalignment Index; (3) Name the three parts of Salzmann's record; (4) Author and year of the Occlusal Index.
@@ -335,7 +335,7 @@ CHAPTERS = [
 6. Maxillary collapse syndrome
 7. Congenitally missing incisors
 
-**Source note:** the text on p130 gives **10** manifestations for this index, and Table 2 gives **11** measurements. Both are kept."""
+**Source note:** the text on p130 gives **10** manifestations for this index, and Table 2 gives **11** measurements. **Answer: ten manifestations.**"""
             },
             {
                 "title": "6. Handicapping Malocclusion Assessment Record: Salzmann (1968)",

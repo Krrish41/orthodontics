@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of age in orthodontic diagnosis, treatment and tooth movement. Compare orthodontic treatment in young and adult patients.
 * **Short Notes:** (a) Transient malocclusions; (b) Advantages of early treatment; (c) Adult orthodontics versus orthodontics in children; (d) Effect of age on tooth movement.
 * **Brief Answers:** (1) Name four self-correcting malocclusions; (2) How is skeletal age assessed? (3) How is dental age assessed? (4) Why are adults at more risk of pulpal damage? (5) Why do periodontally involved teeth give poor anchorage?

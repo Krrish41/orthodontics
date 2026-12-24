@@ -42,7 +42,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the embryology, etiology and classification of cleft lip and palate.
 * **Short Notes:** (a) Etiology of cleft lip and palate; (b) Veau's classification; (c) Kernahan's stripped Y classification; (d) LAHSHAL classification; (e) Development of the palate.
 * **Brief Answers:** (1) Incidence; (2) Side most often involved; (3) Four teratogens; (4) When does the tongue descend? (5) What does block 9 of the stripped Y represent?
@@ -231,7 +231,7 @@ Boxes are shaded where the cleft has occurred.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of the orthodontist in the management of a patient with cleft lip and palate.
 * **Short Notes:** (a) Dental problems in cleft patients; (b) Cleft palate team; (c) Passive maxillary obturator; (d) Presurgical orthopaedics; (e) Rule of ten; (f) Retention in cleft patients.
 * **Brief Answers:** (1) Four stages of treatment; (2) Age for palatal repair; (3) Aim of presurgical orthopaedics; (4) Why is no orthodontic treatment done in the primary dentition? (5) Three reasons for long term retention.

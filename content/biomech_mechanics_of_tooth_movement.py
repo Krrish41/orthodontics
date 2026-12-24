@@ -42,7 +42,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and explain the following: force, couple, centre of resistance, moment and centre of rotation. Add a note on their clinical significance.
 * **Short Notes:** (a) Centre of resistance; (b) Couple; (c) Moment of a force; (d) Centre of rotation.
 * **Brief Answers:** (1) Unit of moment; (2) Centre of resistance of a molar; (3) Define stress and strain; (4) What does a couple produce? (5) Centre of rotation in translation.
@@ -217,7 +217,7 @@ Physics, Mathematics and Engineering.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify and describe the types of orthodontic tooth movement. Add a note on the types of orthodontic force.
 * **Short Notes:** (a) Controlled versus uncontrolled tipping; (b) Continuous, intermittent and interrupted forces; (c) Pure rotation; (d) Torquing.
 * **Brief Answers:** (1) Define intrusion; (2) Define uprighting; (3) Example of an intermittent force appliance; (4) Two types of pure rotation; (5) What is generalized rotation?

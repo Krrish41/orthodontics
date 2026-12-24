@@ -45,7 +45,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of extraction in orthodontics. Add a note on the extraction controversy.
 * **Short Notes:** (a) Extraction versus non-extraction controversy; (b) Need for extraction in orthodontics; (c) Extraction in Class I, Class II and Class III malocclusion; (d) Arch length - tooth material discrepancy.
 * **Brief Answers:** (1) Who opposed extraction? (2) Who reintroduced extraction in the late 1940's? (3) Which arch is spared in Class III and why? (4) Two types of orthodontic extraction; (5) Dental anomalies needing extraction.
@@ -172,7 +172,7 @@ Severe skeletal malrelationship may not be satisfactorily treated by orthodontic
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the choice of teeth for extraction in orthodontic treatment, giving the indications for each tooth.
 * **Short Notes:** (a) Extraction of first premolars; (b) First premolar versus second premolar extraction; (c) Extraction of lower incisors; (d) Extraction of canines; (e) Indications for extraction of maxillary incisors.
 * **Brief Answers:** (1) Most commonly extracted tooth; (2) Three reasons for choosing first premolars; (3) Effects of lower incisor extraction; (4) Effect of canine extraction on the face; (5) Premolar of choice in open bite.
@@ -330,7 +330,7 @@ This is a **collapse of the lower arch**. The narrower lower inter-canine width 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the extraction of molars in orthodontics, including Wilkinson's extraction. Add a note on balancing and compensating extractions.
 * **Short Notes:** (a) Wilkinson extraction; (b) Balancing extraction; (c) Compensating extraction; (d) Extraction of second permanent molars; (e) Driftodontics.
 * **Brief Answers:** (1) Age for Wilkinson's extraction; (2) Two drawbacks of Wilkinson's extraction; (3) Define balancing extraction; (4) Third molar angulation favourable for second molar extraction; (5) Why are third molars not extracted to gain space?

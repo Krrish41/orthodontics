@@ -42,7 +42,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the functions of the oro-facial region and their role in its development.
 * **Short Notes:** (a) Infantile swallow; (b) Mature swallow; (c) Phases of deglutition; (d) Murphy's phases of mastication; (e) Role of respiration in oro-facial development.
 * **Brief Answers:** (1) Name the six phases of mastication; (2) Which nerve supplies the muscles that stabilise the mandible in the infantile swallow? (3) When is the mature swallow seen? (4) What is phonation? (5) What is articulation?
@@ -220,7 +220,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the trajectories of force in the maxilla and mandible. Add a note on Wolff's law.
 * **Short Notes:** (a) Buccinator mechanism; (b) Benninghoff's lines; (c) Trajectories of the maxilla; (d) Trajectories of the mandible; (e) Wolff's law of transformation of bone.
 * **Brief Answers:** (1) State the trajectorial theory; (2) Name the vertical trajectories of the maxilla; (3) List its horizontal trajectories; (4) What opposes the buccinator mechanism? (5) Where does the superior constrictor originate?

@@ -41,7 +41,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify open bite. Discuss the etiology, features and management of anterior open bite.
 * **Short Notes:** (a) Skeletal versus dental anterior open bite; (b) Posterior open bite; (c) Box elastics; (d) Treatment of skeletal open bite during growth.
 * **Brief Answers:** (1) Define anterior open bite; (2) Four skeletal mechanisms; (3) Which Frankel appliance is used? (4) What is a submerged tooth? (5) Two causes of posterior open bite.
@@ -103,7 +103,7 @@ The etiology is **multifactorial**; no single factor accounts for most open bite
 * h. **Steep anterior cranial base**
 * i. Cephalometric examination may reveal a **downward and forward rotation of the mandible**; in some, an **upward tipping of the maxillary skeletal base**; **vertical maxillary increase** is another common feature
 
-**Source note:** feature i prints "downward and **forward**" rotation *(p436, left column)*, while the treatment section on the same page speaks of "downward and **backward** rotation of the mandible with increased vertical growth". Both are kept as printed.
+**Source note:** feature i prints "downward and **forward**" rotation *(p436, left column)*, while the treatment section on the same page speaks of "downward and **backward** rotation of the mandible with increased vertical growth". **Answer: downward and backward.**
 
 ### Dental Anterior Open Bite *(p436)*
 

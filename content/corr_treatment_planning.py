@@ -42,7 +42,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the steps in orthodontic treatment planning.
 * **Short Notes:** (a) Goals and objectives of treatment; (b) Role of growth in treatment planning; (c) Planning the final interincisal relationship; (d) Re-evaluation of the treatment plan.
 * **Brief Answers:** (1) Define treatment plan; (2) What are the three goals of treatment? (3) How is the incisor relation corrected in Class II division 2? (4) What is postural Class III? (5) Why must the etiology be removed?
@@ -204,7 +204,7 @@ The growth status should be determined **before** treatment planning.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss space, extraction and anchorage planning in orthodontic treatment.
 * **Short Notes:** (a) Conditions that require space; (b) Planning extractions in Class I, II and III; (c) Factors governing anchorage demand; (d) Selection of appliance; (e) Factors causing relapse.
 * **Brief Answers:** (1) Space needed for 1 mm of incisor retraction; (2) Define anchorage loss; (3) Molar relation after upper-only extraction; (4) Why avoid upper extractions in Class III? (5) Name three relapse factors.

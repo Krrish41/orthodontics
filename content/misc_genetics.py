@@ -43,7 +43,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the molecular basis of inheritance and classify genetic disorders.
 * **Short Notes:** (a) Law of Segregation; (b) Gene mutations and mutagens; (c) Numerical chromosomal disorders; (d) Structural chromosomal disorders; (e) Solenoid model.
 * **Brief Answers:** (1) Who is the Father of Modern Genetics? (2) Number of chromosomes in man; (3) Define a gene; (4) Name two mutagens; (5) What is trisomy?
@@ -202,7 +202,7 @@ A change in the composition of the **base pair** of DNA may lead to an **altered
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of genetics in orthodontics and the methods of studying it.
 * **Short Notes:** (a) Patterns of genetic transmission; (b) Butler's field theory; (c) Twin studies; (d) Pedigree studies; (e) Dento-facial disturbances of genetic origin.
 * **Brief Answers:** (1) Name the three patterns of transmission; (2) Which incisor is more variable and why? (3) Most common type of genetic study; (4) Monozygotic versus dizygotic twins; (5) Genetic cause of relapse."""

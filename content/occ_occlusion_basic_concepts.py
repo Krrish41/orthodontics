@@ -41,7 +41,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define occlusion. Describe the terminology of occlusion, the types of cusps, the curves of occlusion and the concept of centric relation and centric occlusion.
 * **Short Notes:** (a) Curve of Spee, curve of Wilson and curve of Monson; (b) Centric relation versus centric occlusion; (c) Centric holding cusps and non-supporting cusps; (d) Cusp-fossa and cusp-embrasure occlusion.
 * **Brief Answers:** (1) Define ideal occlusion; (2) Define physiologic occlusion; (3) What is trauma from occlusion? (4) What are stamp cusps? (5) What is a tri-poded contact?
@@ -233,7 +233,7 @@ Centric contacts are areas of the teeth that contact the opposing teeth. They ar
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe Andrews' six keys to normal occlusion. Add a note on eccentric occlusion and disclusion.
 * **Short Notes:** (a) Andrews' six keys to normal occlusion; (b) Canine guided occlusion and group function; (c) Condylar guidance and anterior guidance; (d) Crown angulation and crown inclination.
 * **Brief Answers:** (1) Define eccentric occlusion; (2) What is disclusion? (3) What is positive crown inclination? (4) Maximum depth of curve of Spee according to Andrews; (5) How many models did Andrews study?

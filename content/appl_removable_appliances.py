@@ -51,7 +51,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What are the components of a removable orthodontic appliance? Describe the retentive components in detail with special reference to the Adams clasp.
 * **Short Notes:** (a) Adams clasp and its modifications; (b) Mode of action of clasps; (c) Requirements of an ideal clasp; (d) Schwarz clasp; (e) Action of removable appliances.
 * **Brief Answers:** (1) Wire gauge of the Adams clasp; (2) Synonyms of the Adams clasp; (3) Two types of undercuts; (4) Jackson's clasp; (5) Southend clasp; (6) Crozat clasp.
@@ -245,7 +245,7 @@ Clasps engage constricted areas of the teeth called **undercuts**, so that displ
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the active components of removable appliances. Describe the various labial bows with their design, indications and activation.
 * **Short Notes:** (a) Short labial bow; (b) Long labial bow; (c) Robert's retractor; (d) Mills retractor; (e) High labial bow with apron springs; (f) Split labial bow; (g) Reverse labial bow.
 * **Brief Answers:** (1) Wire gauge of the short labial bow; (2) Bow used only as a retainer; (3) Activation of the reverse labial bow; (4) Gauge of the apron spring.
@@ -366,7 +366,7 @@ Clasps engage constricted areas of the teeth called **undercuts**, so that displ
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Classification",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify springs used in removable appliances. Discuss the factors in designing a spring and describe the commonly used springs.
 * **Long Essay:** Classify canine retractors and describe each with its design, indications and activation.
 * **Short Notes:** (a) Finger spring; (b) Z spring; (c) T spring; (d) Coffin spring; (e) Ideal requisites of a spring; (f) Buccal canine retractor; (g) Palatal canine retractor.
@@ -435,7 +435,7 @@ h. **Remains active** over a long period of time."""
 * The **direction of the coil is opposite** to the intended tooth movement.
 * Before acrylization, the helix and active arm are **boxed in wax**, so that the spring lies in a recess between the mucosa and the base plate. The **Z spring** is also boxed in wax *(p310)*.
 
-**Source note:** the Coffin spring wire is 1.2 mm here *(p310)* and 1.25 mm in Chapter 22 *(p274)*; both are kept."""
+**Source note:** the Coffin spring wire is 1.2 mm here *(p310)* and 1.25 mm in Chapter 22 *(p274)*. **Answer: 1.25 mm.**"""
             },
             {
                 "title": "5. Canine Retractors",
@@ -524,7 +524,7 @@ h. **Remains active** over a long period of time."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the base plate of a removable appliance and the clinical management of a patient with a removable appliance.
 * **Short Notes:** (a) Base plate; (b) Anterior and posterior bite planes; (c) Screws in removable appliances; (d) Instructions to a patient with a removable appliance; (e) Problems in removable appliance therapy.
 * **Brief Answers:** (1) Thickness of the base plate; (2) Cold cure versus heat cure acrylic; (3) Disadvantages of elastics; (4) Hours of wear.

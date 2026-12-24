@@ -43,7 +43,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Enumerate the methods of gaining space in orthodontics. Describe proximal stripping in detail.
 * **Short Notes:** (a) Proximal stripping; (b) Contra-indications of reproximation; (c) Diagnostic aids for proximal stripping; (d) Uprighting of molars; (e) Derotation and proclination as methods of gaining space.
 * **Brief Answers:** (1) Synonyms of proximal stripping; (2) How much space can stripping provide? (3) Maximum enamel that may be removed; (4) Instruments used for stripping; (5) Define therapeutic extraction.
@@ -234,7 +234,7 @@ Distalization is described in the next topic."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Indications & Timing",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss molar distalization as a method of gaining space. Describe the extra-oral and intra-oral methods.
 * **Short Notes:** (a) Pendulum appliance; (b) Sagittal appliance; (c) Head gear for molar distalization; (d) Jones jig; (e) Intra-oral magnets.
 * **Brief Answers:** (1) Ideal time for distalization; (2) Two disadvantages of extra-oral distalization; (3) How is anterior anchorage reinforced in intra-oral distalization? (4) Parts of the face bow; (5) How is the pendulum activated?

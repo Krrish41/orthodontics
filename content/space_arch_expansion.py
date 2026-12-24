@@ -47,7 +47,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define rapid maxillary expansion. Discuss its applied anatomy, indications, contraindications and effects on the maxilla and adjacent structures.
 * **Short Notes:** (a) Applied anatomy of the mid-palatal suture; (b) Indications for R.M.E.; (c) Effects of R.M.E. on the maxilla; (d) Effects of R.M.E. on the nasal cavity; (e) Contraindications of R.M.E.
 * **Brief Answers:** (1) Father of rapid maxillary expansion; (2) Most reliable clinical evidence of maxillary separation; (3) Rate of expansion; (4) Medical indications; (5) Effect on the mandible.
@@ -201,7 +201,7 @@ Angell's and Coffin's efforts were not accepted by the orthodontic community at 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify the appliances used for rapid maxillary expansion. Describe their design, the activation schedules, retention and clinical precautions.
 * **Short Notes:** (a) Hyrax appliance; (b) Hass type of expansion appliance; (c) Isaacson type and MINNE expander; (d) Activation schedules in R.M.E.; (e) Surgically assisted expansion.
 * **Brief Answers:** (1) Expand HYRAX; (2) Movement per quarter turn of the screw; (3) Alloy of cast cap splints; (4) Retention period after R.M.E.; (5) Effects of premature appliance removal."""
@@ -370,7 +370,7 @@ Bonded with **glass ionomer** or other bonding adhesives after adequate **etchin
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Principles",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Compare slow and rapid maxillary expansion. Describe the appliances used for slow expansion.
 * **Short Notes:** (a) Coffin spring; (b) Quad helix; (c) Slow versus rapid expansion; (d) Jack screws in slow expansion; (e) Expansion with fixed appliances.
 * **Brief Answers:** (1) Rate of slow expansion; (2) Force used in slow and rapid expansion; (3) Wire thickness of the Coffin spring; (4) Wire size of the quad helix; (5) Parts of the quad helix.
@@ -407,7 +407,7 @@ Bonded with **glass ionomer** or other bonding adhesives after adequate **etchin
 
 | Point | Detail |
 | :--- | :--- |
-| **Designer** | **Walter Coffin**. The text gives **1877** on p265 and "around the beginning of this century" on p274; both kept as printed |
+| **Designer** | **Walter Coffin**. The text gives **1877** on p265 and "around the beginning of this century" on p274; answer **1877** |
 | **Type** | **Removable**; slow dento-alveolar expansion |
 | **Design** | **Omega shaped wire, 1.25 mm** thick, in the **mid-palatal region**; free ends embedded in acrylic covering the slopes of the palate |
 | **Activation** | Pull the two sides apart **manually**, or use **three prong pliers** |

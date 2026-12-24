@@ -48,7 +48,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Forces",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** What are orthopaedic appliances? Describe the components of the head gear and the biomechanical principles of its use.
 * **Short Notes:** (a) Orthopaedic force; (b) Face bow; (c) Centre of resistance of the maxilla; (d) Orthodontic versus orthopaedic force.
 * **Brief Answers:** (1) Minimum orthopaedic force; (2) Hours of wear; (3) Parts of a face bow; (4) Gauge of the inner bow; (5) Centre of resistance of a molar.
@@ -209,7 +209,7 @@ Outer bows of different lengths and angulations can still give the **same line o
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify head gears. Describe each type with its effects, and discuss the uses of head gears.
 * **Short Notes:** (a) Cervical head gear; (b) Occipital head gear; (c) Combination head gear; (d) Uses of head gear; (e) Asymmetric head gear.
 * **Brief Answers:** (1) Force for anchorage augmentation; (2) Wear for molar distalization; (3) Head gear for low angle cases; (4) Effect of a line of force below the centre of resistance of the maxilla."""
@@ -323,7 +323,7 @@ Vary the **length of the outer bow**: the **larger force is on the side of the l
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definition & Principle",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the face mask: principle, indications, sites of anchorage, biomechanics, parts and types.
 * **Short Notes:** (a) Reverse pull head gear; (b) Delaire face mask; (c) Petit face mask; (d) Biomechanics of maxillary protraction.
 * **Brief Answers:** (1) Direction of pull; (2) Force per side; (3) Hickham force distribution; (4) Two indications of the face mask.
@@ -463,7 +463,7 @@ Vary the **length of the outer bow**: the **larger force is on the side of the l
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definition & Parts",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the orthopaedic appliances used in the management of a growing Class III patient (combine with the face mask).
 * **Short Notes:** (a) Chin cup; (b) Occipital pull versus vertical pull chin cup; (c) Force and wear of the chin cup.
 * **Brief Answers:** (1) Types of chin cup; (2) Force at delivery; (3) Hours of wear; (4) Effect on the lower incisors.

@@ -54,7 +54,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the histological changes seen during orthodontic tooth movement following the application of mild and extreme forces.
 * **Short Notes:** (a) Theories of tooth eruption; (b) Secondary remodeling changes; (c) Frontal versus undermining resorption; (d) Physiologic tooth movement.
 * **Brief Answers:** (1) What are Howship's lacunae? (2) What is frontal resorption? (3) Name the physiologic tooth movements; (4) Who proposed the hammock ligament theory? (5) To what extent is the PDL compressed with a mild force?
@@ -235,7 +235,7 @@ Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone fo
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define optimum orthodontic force. Describe hyalinization and the phases of tooth movement.
 * **Short Notes:** (a) Optimum orthodontic force; (b) Hyalinization of the periodontal ligament; (c) Phases of tooth movement; (d) Lag phase.
 * **Brief Answers:** (1) Value of optimum force per Oppenheim and Schwarz; (2) Is PDL hyalinization reversible? (3) Duration of the lag phase; (4) Who described the phases? (5) Where does hyalinization occur in bodily movement?
@@ -384,7 +384,7 @@ Y axis: tooth movement (0, 1 mm, 2 mm); X axis: initial phase, lag phase, post l
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the theories of orthodontic tooth movement.
 * **Short Notes:** (a) Pressure tension theory; (b) Fluid dynamic (blood flow) theory; (c) Piezoelectric theory; (d) Squeeze film effect.
 * **Brief Answers:** (1) Who proposed the blood flow theory? (2) Who first noted bone bending? (3) Sources of piezoelectricity; (4) Charge at areas of concavity; (5) Year of the pressure tension theory.
@@ -528,7 +528,7 @@ When force is applied the alveolar wall is compressed and the alveolar and medul
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the cellular and biochemical events of bone deposition and resorption during orthodontic tooth movement.
 * **Short Notes:** (a) Osteoblast histogenesis; (b) Osteoclasts; (c) First and second messengers; (d) Stages of new bone formation.
 * **Brief Answers:** (1) Enzyme degrading bone matrix; (2) Name the second messengers; (3) Origin of osteoclasts; (4) Three stages of new bone; (5) What is transduction?

@@ -45,7 +45,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss adult orthodontics: reasons for its increase, indications, contraindications and diagnosis.
 * **Short Notes:** (a) Differences between adult and child orthodontic patients; (b) Reasons for increase in adult patients; (c) Indications and contraindications; (d) Periodontal considerations in adult diagnosis; (e) Multidisciplinary approach.
 * **Brief Answers:** (1) Define adult orthodontics; (2) Who is an adult? (3) Name three contraindications; (4) Additional diagnostic procedures for adults; (5) Changes seen in adult teeth.
@@ -252,7 +252,7 @@ Most adults who seek orthodontic treatment have **some form of periodontal break
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the biomechanical considerations and the treatment aspects of adult orthodontics.
 * **Short Notes:** (a) Adjunctive orthodontic treatment; (b) Comprehensive treatment in adults; (c) Age changes that affect tooth movement; (d) Requirements of appliances for adults; (e) Retention in adult orthodontics.
 * **Brief Answers:** (1) Define adjunctive orthodontic treatment; (2) Effect of bone loss on the centre of resistance; (3) Name three adjunctive procedures; (4) What puts adults off treatment? (5) Why are lighter forces used?

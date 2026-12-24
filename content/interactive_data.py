@@ -5805,28 +5805,28 @@ COMPARISON_PAIRS = [
 
 EXAM_RUBRIC_CRITERIA = [
     {
-        "section": "1. Verbatim Definitions & Terms",
+        "section": "1. Definitions & Terms",
         "weight": "2 Marks",
-        "criteria": "Exact OAS Reference definitions with page citation, no paraphrasing."
+        "criteria": "The textbook definition word for word."
     },
     {
         "section": "2. Classifications With Authors",
         "weight": "3 Marks",
-        "criteria": "Every system named with its author and year, each class described (Angle, Dewey, Lischer, Simon, Bennet, Ackerman-Proffit, Andrews' keys)."
+        "criteria": "Every system named with its author, each class described."
     },
     {
         "section": "3. Principles, Landmarks & Clinical Features",
         "weight": "4 Marks",
-        "criteria": "Molar relations, curves, contacts and clinical features of each class stated precisely with numbers."
+        "criteria": "The mechanism, landmark, appliance part or clinical feature stated precisely, with numbers."
     },
     {
         "section": "4. Comparison Tables",
         "weight": "3 Marks",
-        "criteria": "Differentiate-between tables such as Class II division 1 versus division 2, true versus pseudo Class III, CR versus CO."
+        "criteria": "Differences set out in a table with matching rows."
     },
     {
-        "section": "5. Diagrams & Viva Numbers",
+        "section": "5. Diagrams & Numbers",
         "weight": "3 Marks",
-        "criteria": "Labelled must-draw diagrams (molar relations, curves, Simon's planes) and exact numbers."
-    },
+        "criteria": "Labelled diagrams and exact values: angles, forces, distances and ages."
+    }
 ]

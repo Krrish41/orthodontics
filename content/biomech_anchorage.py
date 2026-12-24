@@ -44,7 +44,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define anchorage. Describe the sources of anchorage and classify anchorage.
 * **Short Notes:** (a) Intra-oral sources of anchorage; (b) Extra-oral anchorage; (c) Factors affecting the anchorage value of a tooth; (d) Moyers' classification of anchorage.
 * **Brief Answers:** (1) Graber's definition of anchorage; (2) Which root form resists displacement most? (3) Why are ankylosed teeth good anchors? (4) What is a reverse headgear? (5) Which law underlies anchorage?
@@ -176,7 +176,7 @@ Areas of the basal jaw bones available intraorally: the **hard palate** and the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify anchorage. Describe the various types of anchorage and the methods of reinforcing anchorage. Add a note on anchorage planning.
 * **Short Notes:** (a) Reciprocal anchorage; (b) Baker's anchorage; (c) Reinforced anchorage; (d) Anchorage loss; (e) Maximum, moderate and minimum anchorage.
 * **Brief Answers:** (1) Define simple anchorage; (2) Example of muscular anchorage; (3) What is the Sved appliance? (4) Root surface ratio needed in simple anchorage; (5) Permissible space loss in a maximum anchorage case.

@@ -47,7 +47,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define preventive orthodontics. Enumerate and describe the various preventive orthodontic procedures.
 * **Short Notes:** (a) Parent education in preventive orthodontics; (b) Management of ankylosed deciduous teeth; (c) Abnormal frenal attachments; (d) Tooth shedding time table; (e) Milwaukee brace and occlusion.
 * **Brief Answers:** (1) Preventive versus interceptive orthodontics; (2) What is a physiologic nipple? (3) Permissible quadrant difference in shedding; (4) How are deeply locked first permanent molars managed? (5) Two diagnostic signs of a thick labial frenum.
@@ -246,7 +246,7 @@ The remaining preventive procedure is dealt with in the next two topics *(p237-2
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify space maintainers. Give the ideal requirements of a space maintainer and discuss removable space maintainers in detail.
 * **Short Notes:** (a) Classification of space maintainers; (b) Requirements of a space maintainer; (c) Indications and contraindications of removable space maintainers; (d) Removable distal shoe; (e) Complete dentures in children.
 * **Brief Answers:** (1) Define space maintainer; (2) Hinrichsen's Class II; (3) Functional versus non-functional space maintainer; (4) Effect of early loss of the deciduous second molar; (5) Where is the posterior border of a child's complete denture placed?
@@ -429,7 +429,7 @@ Adjacent teeth drift into the space. This can cause **abnormal axial inclination
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the various fixed space maintainers with their indications. Add a note on the factors to be considered in planning space maintenance.
 * **Short Notes:** (a) Band and loop space maintainer; (b) Lingual arch; (c) Nance holding arch; (d) Distal shoe space maintainer; (e) Factors in planning for space maintenance.
 * **Brief Answers:** (1) When is a crown and loop preferred to a band and loop? (2) Wire diameter of a palatal arch; (3) Best indication for a transpalatal arch; (4) When is maximum space lost after extraction? (5) How much root is formed when a permanent tooth erupts?

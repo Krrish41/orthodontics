@@ -38,7 +38,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define orthodontics. Discuss the unfavourable sequelae of malocclusion and the aims and scope of orthodontic treatment.
 * **Short Notes:** (a) Jackson's triad; (b) Sequelae of malocclusion; (c) Scope of orthodontic treatment; (d) Services offered by the orthodontist.
 * **Brief Answers:** (1) Derivation of the word orthodontics; (2) Who coined the term? (3) Define preventive orthodontics; (4) Name the three tissue systems; (5) When is surgical orthodontics done?
@@ -167,7 +167,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Trace the history and evolution of orthodontics.
 * **Short Notes:** (a) Contributions of E.H. Angle; (b) Calvin Case; (c) The European contribution to functional appliances; (d) Introduction of cephalometric radiography.
 * **Brief Answers:** (1) Father of Modern Orthodontics; (2) What is a Bandelette? (3) What is Baker's anchorage? (4) Who introduced acid etching and when? (5) Who first banded teeth for active movement?"""

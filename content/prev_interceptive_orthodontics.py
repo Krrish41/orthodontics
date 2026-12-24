@@ -45,7 +45,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define interceptive orthodontics and enumerate the interceptive procedures. Describe serial extraction in detail: rationale, indications, contra-indications, methods, advantages and disadvantages.
 * **Short Notes:** (a) Rationale of serial extraction; (b) Dewel's method; (c) Tweed's method; (d) Signs of arch length deficiency; (e) Disadvantages of serial extraction.
 * **Brief Answers:** (1) Who coined the term serial extraction? (2) Minimum arch length deficiency needed; (3) Sequence of extraction in Dewel's method; (4) Modified Dewel's technique; (5) Which model analyses are done before serial extraction?
@@ -247,7 +247,7 @@ Most cases need **fixed appliance therapy** for the correction of **axial inclin
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Classify anterior crossbite and discuss its interception. Add a note on space regaining.
 * **Short Notes:** (a) Reasons for early treatment of anterior crossbite; (b) Functional anterior crossbite; (c) Interception of thumb sucking; (d) Interception of mouth breathing; (e) Gerber space regainer.
 * **Brief Answers:** (1) Orthodontic maxim on crossbite; (2) Define tongue thrust; (3) Up to what age is thumb sucking normal? (4) Ideal time for space regaining; (5) Three types of space regainer.
@@ -387,7 +387,7 @@ Removable appliances that incorporate simple **finger springs** distalize the mo
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Principles",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the role of muscle exercises and growth modulation in interceptive orthodontics.
 * **Short Notes:** (a) Muscle exercises in orthodontics; (b) Button pull exercise; (c) Exercises for the tongue; (d) Interception of skeletal Class II and Class III malocclusion; (e) Surgical removal of barriers to eruption.
 * **Brief Answers:** (1) Masseter exercise; (2) Size of the elastic in tongue exercises; (3) Hold pull exercise; (4) Appliance for skeletal Class III due to maxillary retrognathism; (5) Duration of cement dressing after surgical exposure.

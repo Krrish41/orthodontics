@@ -44,7 +44,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss the applications of computers in orthodontics.
 * **Short Notes:** (a) Characteristics of a computer; (b) Components of a computer system; (c) Electronic dental patient record; (d) Dental imaging; (e) Clinical applications of computers.
 * **Brief Answers:** (1) Data versus information; (2) Hardware versus software; (3) Parts of the CPU; (4) Expand E.D.P.R.; (5) Name three administrative uses.
@@ -202,7 +202,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Discuss computerized cephalometric systems.
 * **Short Notes:** (a) Advantages of computerized cephalometrics; (b) Digi Graph; (c) PorDios; (d) Computer-aided diagnosis; (e) NMR.
 * **Brief Answers:** (1) Expand JOE; (2) Which system is non-radiographic? (3) Which system is from Denmark? (4) Advantages of NMR over CAT; (5) Who first provided computer aided cephalometric diagnosis?"""

@@ -44,7 +44,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define retention and relapse. Discuss the causes of relapse and the theorems of retention.
 * **Short Notes:** (a) Schools of retention; (b) Causes of relapse; (c) Theorems of retention; (d) Raleigh Williams keys; (e) Types of retention.
 * **Brief Answers:** (1) Moyers' definition of retention; (2) Time taken by gingival fibres to reorganize; (3) Who added the tenth theorem? (4) Two conditions that need no retention; (5) Two conditions that need permanent retention.
@@ -220,7 +220,7 @@ The **principal fibres** and the **gingival fibres** are stretched when teeth ar
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Define and classify retainers. Describe removable and fixed retainers.
 * **Short Notes:** (a) Hawley's retainer and its modifications; (b) Begg retainer; (c) Kesling tooth positioner; (d) Bonded lingual retainer; (e) Band and spur retainer; (f) Retention of Class II and Class III malocclusion.
 * **Brief Answers:** (1) Graber's criteria for a retainer; (2) Who designed the Hawley's appliance and when? (3) Drawbacks of the tooth positioner; (4) Retainer for a single derotated tooth; (5) Retainer for a deep bite.

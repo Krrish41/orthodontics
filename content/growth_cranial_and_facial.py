@@ -49,7 +49,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the prenatal and post-natal growth of the cranial base.
 * **Short Notes:** (a) Spheno-occipital synchondrosis; (b) Flexure of the cranial base; (c) Synchondroses of the cranial base; (d) Chondro-cranial ossification; (e) Periods of pre-natal life.
 * **Brief Answers:** (1) What is the ectomenix? (2) Name the four regions of chondrification; (3) Age of fusion of the spheno-occipital synchondrosis; (4) What is a synchondrosis? (5) Percentage of adult cranial base size at birth.
@@ -229,7 +229,7 @@ Bands of **primary cartilage** left at the junction of cranial base bones.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the prenatal development of the maxilla and palate.
 * **Short Notes:** (a) Development of palate; (b) Elevation of palatal shelves; (c) Fronto-nasal process; (d) Development of maxillary sinus; (e) Ossification of palate.
 * **Brief Answers:** (1) What is the stomodeum? (2) What are nasal placodes? (3) What forms the premaxillary region? (4) When does the mid-palatal suture ossify? (5) Name the first branchial arch."""
@@ -341,7 +341,7 @@ Bands of **primary cartilage** left at the junction of cranial base bones.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the prenatal development of the mandible.
 * **Short Notes:** (a) Meckel's cartilage; (b) Condylar cartilage; (c) Remnants of Meckel's cartilage; (d) Endochondral ossification in the mandible; (e) Pharyngeal arches.
 * **Brief Answers:** (1) From which arch is Meckel's cartilage derived? (2) First structure in the lower jaw primordium; (3) Where and when does the mandible begin to ossify? (4) Name the three endochondral areas; (5) Fate of the coronoid cartilage."""
@@ -453,7 +453,7 @@ The mandibular arch forms the lateral wall of the stomodeum and gives off the **
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the post-natal growth of the maxilla (naso-maxillary complex).
 * **Short Notes:** (a) Displacement of the maxilla; (b) Sutures of the maxilla; (c) Surface remodeling of the naso-maxillary complex; (d) Role of the maxillary tuberosity.
 * **Brief Answers:** (1) Name the sutures attaching the maxilla; (2) Why are they parallel? (3) How does the palate descend? (4) How does the face widen? (5) How does the antrum enlarge?"""
@@ -554,7 +554,7 @@ The palate shows the **V pattern** of growth (Fig 10.D)."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Describe the post-natal growth of the mandible. Discuss the role of the condyle.
 * **Short Notes:** (a) Remodeling of the ramus; (b) Role of the condyle in mandibular growth; (c) Lingual tuberosity; (d) Growth of the chin; (e) Coronoid process and the V principle.
 * **Brief Answers:** (1) What is the carry away phenomenon? (2) What is point B? (3) How is space made for the lower third molar? (4) When does condylar growth peak? (5) What is the lingual fossa?
