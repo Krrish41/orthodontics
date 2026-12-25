@@ -8,9 +8,10 @@ Current coverage: all 42 chapters. Section 1, Chapter 1; Section 2, Chapters 2-5
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Occlusion, Malocclusion and Diagnosis",
-        "badge": "Rapid Revision Master Cheat Sheet",
-        "category": "Rapid Revision & Cheat Sheet",
+        "title": "Cheat sheet: Occlusion, Malocclusion and Diagnosis",
+        "address": "rapid-revision-master-cheat-sheet-occlusion-malocclusion-and-diagnosis",
+        "badge": "Cheat sheet",
+        "category": "Cheat sheet",
         "reading_time": "6 min read",
         "key_points": [
             "Angle's definition of occlusion (p73): the normal relation of the occlusal inclined planes of the teeth when the jaws are closed.",
@@ -138,7 +139,7 @@ CHAPTERS = [
 | Wolff's law | Just enough bone, greatest economy of structure | p72 |"""
             },
             {
-                "title": "6. Master Classification Matrix (Chapter 6)",
+                "title": "6. All Classifications (Chapter 6)",
                 "content": """| Grouping | Author / Source | Types | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
 | **Occlusion terms** | OAS Reference | Ideal, physiologic, balanced, functional, therapeutic, traumatic, trauma from occlusion | Physiologic = deviates from ideal but adapted, esthetic, no dysfunction |
@@ -149,7 +150,7 @@ CHAPTERS = [
 | **Six keys** | Andrews (1970s; Am J Orthod 1972) | Molar relation, angulation, inclination, no rotation, tight contacts, curve of Spee | 120 models; Spee not more than 1.5 mm |"""
             },
             {
-                "title": "7. Master Classification Matrix (Chapter 7)",
+                "title": "7. All Classifications (Chapter 7)",
                 "content": """| Classification | Author | Classes / Categories | Highest-Yield Note |
 | :--- | :--- | :--- | :--- |
 | **Types of malocclusion** | OAS Reference | Intra-arch, inter-arch, skeletal | Often occur in combination (p81) |
@@ -175,7 +176,7 @@ CHAPTERS = [
 | Malar process | Not prominent | Prominent |"""
             },
             {
-                "title": "9. High-Yield Numbers",
+                "title": "9. Numbers to Remember",
                 "content": """| Item | Value | Page |
 | :--- | :--- | :--- |
 | Curve of Spee extended | Circle of about 4 inch diameter | p74 |

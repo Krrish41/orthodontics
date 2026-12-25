@@ -3,7 +3,7 @@
 
 CLASSIFICATION_PRESETS = {
     "occ_ch06_occlusion_terminology_curves_centric": {
-        "title": "Occlusion Terminology Explorer (OAS p73-74)",
+        "title": "Occlusion Terminology (OAS p73-74)",
         "types": [
             {
                 "name": "Ideal Occlusion",
@@ -38,7 +38,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch06_eccentric_disclusion_andrews_keys": {
-        "title": "Andrews' Six Keys Explorer (OAS p79-80)",
+        "title": "Andrews' Six Keys (OAS p79-80)",
         "types": [
             {
                 "name": "Key 1: Molar Inter-arch Relationship",
@@ -67,7 +67,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch07_types_of_malocclusion": {
-        "title": "Types of Malocclusion Explorer (OAS p81-87)",
+        "title": "Types of Malocclusion (OAS p81-87)",
         "types": [
             {
                 "name": "Intra-arch Malocclusion",
@@ -90,7 +90,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch07_angle_classification": {
-        "title": "Angle's Classification Explorer (1899, OAS p87-94)",
+        "title": "Angle's Classification (1899, OAS p87-94)",
         "types": [
             {
                 "name": "Class I",
@@ -119,7 +119,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch07_other_classifications": {
-        "title": "Other Classifications Explorer (OAS p94-98)",
+        "title": "Other Classifications (OAS p94-98)",
         "types": [
             {
                 "name": "Dewey",
@@ -148,7 +148,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch11_diagnostic_aids_case_history": {
-        "title": "Diagnostic Aids Explorer (OAS p133-139)",
+        "title": "Diagnostic Aids (OAS p133-139)",
         "types": [
             {
                 "name": "Essential Diagnostic Aids",
@@ -177,7 +177,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch11_extraoral_intraoral_examination": {
-        "title": "Extra-oral Examination Explorer (OAS p139-145)",
+        "title": "Extra-oral Examination (OAS p139-145)",
         "types": [
             {
                 "name": "Head and Face Types",
@@ -206,7 +206,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch11_functional_examination": {
-        "title": "Functional Examination Explorer (OAS p146-148)",
+        "title": "Functional Examination (OAS p146-148)",
         "types": [
             {
                 "name": "Rest Position and Freeway Space",
@@ -235,7 +235,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch11_records_models_radiographs": {
-        "title": "Diagnostic Records Explorer (OAS p148-156)",
+        "title": "Diagnostic Records (OAS p148-156)",
         "types": [
             {
                 "name": "Study Models and Set-up",
@@ -264,7 +264,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch11_recent_advances_diagnostic_aids": {
-        "title": "Recent Diagnostic Aids Explorer (OAS p156-160)",
+        "title": "Recent Diagnostic Aids (OAS p156-160)",
         "types": [
             {
                 "name": "Xeroradiography",
@@ -293,7 +293,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch12_cephalometrics_intro_errors": {
-        "title": "Cephalometrics Basics Explorer (OAS p161-163, p177)",
+        "title": "Cephalometrics Basics (OAS p161-163, p177)",
         "types": [
             {
                 "name": "History",
@@ -322,7 +322,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch12_landmarks_planes": {
-        "title": "Landmarks and Planes Explorer (OAS p163-167)",
+        "title": "Landmarks and Planes (OAS p163-167)",
         "types": [
             {
                 "name": "Cranial Base Points",
@@ -351,7 +351,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch12_downs_analysis": {
-        "title": "Downs Analysis Explorer (OAS p169-172)",
+        "title": "Downs Analysis (OAS p169-172)",
         "types": [
             {
                 "name": "Facial Angle",
@@ -380,7 +380,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch12_steiner_tweed_wits": {
-        "title": "Steiner, Tweed and Wits Explorer (OAS p171-178)",
+        "title": "Steiner, Tweed and Wits (OAS p171-178)",
         "types": [
             {
                 "name": "Steiner Skeletal",
@@ -409,7 +409,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch13_maturity_hand_wrist_anatomy": {
-        "title": "Hand-Wrist Anatomy Explorer (OAS p179-182)",
+        "title": "Hand-Wrist Anatomy (OAS p179-182)",
         "types": [
             {
                 "name": "Forearm Bones",
@@ -438,7 +438,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch13_hand_wrist_methods": {
-        "title": "Hand-Wrist Methods Explorer (OAS p182-189)",
+        "title": "Hand-Wrist Methods (OAS p182-189)",
         "types": [
             {
                 "name": "Greulich and Pyle",
@@ -467,7 +467,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch13_cervical_vertebrae_tooth_mineralization": {
-        "title": "Cervical Vertebrae Stages Explorer (OAS p189-192)",
+        "title": "Cervical Vertebrae Stages (OAS p189-192)",
         "types": [
             {
                 "name": "Initiation and Acceleration",
@@ -496,7 +496,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch14_carey_ashley_howe": {
-        "title": "Arch Length and Basal Width Explorer (OAS p193-195)",
+        "title": "Arch Length and Basal Width (OAS p193-195)",
         "types": [
             {
                 "name": "Carey's Analysis",
@@ -525,7 +525,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch14_pont_linder_harth_korkhaus": {
-        "title": "Arch Width Index Explorer (OAS p195-196)",
+        "title": "Arch Width Indices (OAS p195-196)",
         "types": [
             {
                 "name": "Pont (1909)",
@@ -554,7 +554,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dx_ch14_bolton_mixed_dentition": {
-        "title": "Tooth Size and Mixed Dentition Explorer (OAS p196-198)",
+        "title": "Tooth Size and Mixed Dentition (OAS p196-198)",
         "types": [
             {
                 "name": "Bolton Overall",
@@ -583,7 +583,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch15_physiologic_histology_tooth_movement": {
-        "title": "Tissue Response Explorer (OAS p199-203)",
+        "title": "Tissue Response (OAS p199-203)",
         "types": [
             {
                 "name": "Physiologic Movement",
@@ -612,7 +612,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch15_optimum_force_hyalinization_phases": {
-        "title": "Force and Phase Explorer (OAS p203-206)",
+        "title": "Force and Phases (OAS p203-206)",
         "types": [
             {
                 "name": "Optimum Force",
@@ -641,7 +641,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch15_theories_tooth_movement": {
-        "title": "Theories of Tooth Movement Explorer (OAS p206-208)",
+        "title": "Theories of Tooth Movements (OAS p206-208)",
         "types": [
             {
                 "name": "Pressure Tension",
@@ -670,7 +670,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch15_bone_deposition_resorption_biochemistry": {
-        "title": "Bone Cell and Messenger Explorer (OAS p208-212)",
+        "title": "Bone Cell and Messenger (OAS p208-212)",
         "types": [
             {
                 "name": "Osteoblast",
@@ -699,7 +699,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch16_force_couple_resistance_moment": {
-        "title": "Force System Explorer (OAS p213-216)",
+        "title": "Force Systems (OAS p213-216)",
         "types": [
             {
                 "name": "Force",
@@ -734,7 +734,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch16_types_tooth_movement_force": {
-        "title": "Tooth Movement and Force Type Explorer (OAS p216-220)",
+        "title": "Tooth Movement and Force Types (OAS p216-220)",
         "types": [
             {
                 "name": "Pure Translation",
@@ -769,7 +769,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch17_anchorage_sources_classification": {
-        "title": "Anchorage Source Explorer (OAS p221-223)",
+        "title": "Anchorage Source (OAS p221-223)",
         "types": [
             {
                 "name": "Teeth",
@@ -798,7 +798,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch17_types_reinforcement_planning": {
-        "title": "Anchorage Type and Demand Explorer (OAS p223-228)",
+        "title": "Anchorage Type and Demand (OAS p223-228)",
         "types": [
             {
                 "name": "Simple",
@@ -833,7 +833,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "biomech_ch18_age_factor": {
-        "title": "Age Factor Explorer (OAS p229-232)",
+        "title": "Age Factors (OAS p229-232)",
         "types": [
             {
                 "name": "Transient Malocclusions",
@@ -862,7 +862,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch19_preventive_procedures": {
-        "title": "Preventive Procedure Explorer (OAS p233-237)",
+        "title": "Preventive Procedures (OAS p233-237)",
         "types": [
             {
                 "name": "Parent Education",
@@ -903,7 +903,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch19_space_maintainers_classification_removable": {
-        "title": "Space Maintainer Classification Explorer (OAS p238-240)",
+        "title": "Space Maintainer Classification (OAS p238-240)",
         "types": [
             {
                 "name": "Hitchcock",
@@ -944,7 +944,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch19_fixed_space_maintainers_planning": {
-        "title": "Fixed Space Maintainer Explorer (OAS p241-243)",
+        "title": "Fixed Space Maintainers (OAS p241-243)",
         "types": [
             {
                 "name": "Band and Loop",
@@ -985,7 +985,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch20_interceptive_serial_extraction": {
-        "title": "Serial Extraction Explorer (OAS p246-251)",
+        "title": "Serial Extraction (OAS p246-251)",
         "types": [
             {
                 "name": "Rationale",
@@ -1026,7 +1026,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch20_crossbite_habits_space_regaining": {
-        "title": "Crossbite, Habit and Regainer Explorer (OAS p251-254)",
+        "title": "Crossbite, Habit and Regainers (OAS p251-254)",
         "types": [
             {
                 "name": "Dento-alveolar Crossbite",
@@ -1067,7 +1067,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch20_exercises_skeletal_interception_barriers": {
-        "title": "Exercise and Growth Modulation Explorer (OAS p254-256)",
+        "title": "Exercise and Growth Modulation (OAS p254-256)",
         "types": [
             {
                 "name": "Lip Exercises",
@@ -1102,7 +1102,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "space_ch21_methods_proximal_stripping": {
-        "title": "Space Gaining Method Explorer (OAS p257-264)",
+        "title": "Space Gaining Methods (OAS p257-264)",
         "types": [
             {
                 "name": "Proximal Stripping",
@@ -1143,7 +1143,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "space_ch21_molar_distalization": {
-        "title": "Molar Distalization Explorer (OAS p261-263)",
+        "title": "Molar Distalization (OAS p261-263)",
         "types": [
             {
                 "name": "Head Gear",
@@ -1178,7 +1178,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "space_ch22_rme_indications_effects": {
-        "title": "Rapid Maxillary Expansion Explorer (OAS p265-273)",
+        "title": "Rapid Maxillary Expansion (OAS p265-273)",
         "types": [
             {
                 "name": "Anatomy",
@@ -1219,7 +1219,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "space_ch22_rme_appliances_activation": {
-        "title": "Rapid Expander Explorer (OAS p269-274)",
+        "title": "Rapid Expanders (OAS p269-274)",
         "types": [
             {
                 "name": "Derichsweiler",
@@ -1260,7 +1260,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "space_ch22_slow_expansion": {
-        "title": "Slow Expansion Explorer (OAS p274-276)",
+        "title": "Slow Expansion (OAS p274-276)",
         "types": [
             {
                 "name": "Principle",
@@ -1295,7 +1295,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "space_ch23_extraction_need_controversy": {
-        "title": "Extraction Need Explorer (OAS p277-279)",
+        "title": "Extraction Need (OAS p277-279)",
         "types": [
             {
                 "name": "Angle",
@@ -1336,7 +1336,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "space_ch23_choice_incisors_canines_premolars": {
-        "title": "Tooth Choice Explorer (OAS p280-284)",
+        "title": "Tooth Choice (OAS p280-284)",
         "types": [
             {
                 "name": "Upper Incisors",
@@ -1371,7 +1371,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "space_ch23_molars_balancing_compensating": {
-        "title": "Molar and Paired Extraction Explorer (OAS p284-287)",
+        "title": "Molar and Paired Extraction (OAS p284-287)",
         "types": [
             {
                 "name": "First Molar",
@@ -1412,7 +1412,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch24_general_concepts": {
-        "title": "Appliance Type Explorer (OAS p289-293)",
+        "title": "Appliance Types (OAS p289-293)",
         "types": [
             {
                 "name": "Mechanical Removable",
@@ -1447,7 +1447,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch25_action_components_clasps": {
-        "title": "Clasp Explorer (OAS p297-304)",
+        "title": "Clasps (OAS p297-304)",
         "types": [
             {
                 "name": "Circumferential",
@@ -1488,7 +1488,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch25_labial_bows": {
-        "title": "Labial Bow Explorer (OAS p304-307)",
+        "title": "Labial Bow (OAS p304-307)",
         "types": [
             {
                 "name": "Short",
@@ -1541,7 +1541,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch25_springs_canine_retractors": {
-        "title": "Spring and Retractor Explorer (OAS p308-312)",
+        "title": "Spring and Retractors (OAS p308-312)",
         "types": [
             {
                 "name": "Finger",
@@ -1594,7 +1594,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch25_screws_baseplate_management": {
-        "title": "Base Plate and Care Explorer (OAS p312-318)",
+        "title": "Base Plate and Care (OAS p312-318)",
         "types": [
             {
                 "name": "Screw",
@@ -1629,7 +1629,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch26_movements_banding_bonding": {
-        "title": "Movement and Attachment Explorer (OAS p319-327)",
+        "title": "Movement and Attachments (OAS p319-327)",
         "types": [
             {
                 "name": "Tipping",
@@ -1670,7 +1670,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch26_passive_components": {
-        "title": "Bracket and Attachment Explorer (OAS p327-331)",
+        "title": "Bracket and Attachments (OAS p327-331)",
         "types": [
             {
                 "name": "Edgewise Bracket",
@@ -1711,7 +1711,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch26_active_components": {
-        "title": "Arch Wire and Elastic Explorer (OAS p331-338)",
+        "title": "Arch Wire and Elastics (OAS p331-338)",
         "types": [
             {
                 "name": "Stainless Steel",
@@ -1758,7 +1758,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch26_techniques_stages": {
-        "title": "Technique Explorer (OAS p338-346)",
+        "title": "Techniques (OAS p338-346)",
         "types": [
             {
                 "name": "Pin and Tube",
@@ -1846,7 +1846,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch27_vestibular_screen_lip_bumper": {
-        "title": "Screen and Bumper Explorer (OAS p353-356)",
+        "title": "Screen and Bumper (OAS p353-356)",
         "types": [
             {
                 "name": "Vestibular Screen",
@@ -1887,7 +1887,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch27_activator": {
-        "title": "Construction Bite Explorer (OAS p357-359)",
+        "title": "Construction Bite (OAS p357-359)",
         "types": [
             {
                 "name": "Usual Bite",
@@ -1922,7 +1922,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch27_activator_modifications": {
-        "title": "Activator Modification Explorer (OAS p362-366)",
+        "title": "Activator Modifications (OAS p362-366)",
         "types": [
             {
                 "name": "Schwarz",
@@ -2016,7 +2016,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch27_bionator_twin_block": {
-        "title": "Bionator and Twin Block Explorer (OAS p373-376)",
+        "title": "Bionator and Twin Blocks (OAS p373-376)",
         "types": [
             {
                 "name": "Standard Bionator",
@@ -2051,7 +2051,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch27_herbst_jasper_jumper": {
-        "title": "Fixed Functional Explorer (OAS p376-380)",
+        "title": "Fixed Functional (OAS p376-380)",
         "types": [
             {
                 "name": "Banded Herbst",
@@ -2074,7 +2074,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch28_orthopaedic_force_head_gear": {
-        "title": "Head Gear Assembly Explorer (OAS p384)",
+        "title": "Head Gear Assembly (OAS p384)",
         "types": [
             {
                 "name": "Outer Bow",
@@ -2109,7 +2109,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch28_head_gear_types_uses": {
-        "title": "Head Gear Type Explorer (OAS p386-387)",
+        "title": "Head Gear Types (OAS p386-387)",
         "types": [
             {
                 "name": "Cervical",
@@ -2132,7 +2132,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch28_face_mask": {
-        "title": "Face Mask Explorer (OAS p392-393)",
+        "title": "Face Mask (OAS p392-393)",
         "types": [
             {
                 "name": "Hickham",
@@ -2161,7 +2161,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "appl_ch28_chin_cup": {
-        "title": "Chin Cup Explorer (OAS p393-394)",
+        "title": "Chin Cup (OAS p393-394)",
         "types": [
             {
                 "name": "Occipital Pull",
@@ -2178,7 +2178,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch29_goals_incisor_relationship": {
-        "title": "Final Interincisal Relation Explorer (OAS p396-398)",
+        "title": "Final Interincisal Relation (OAS p396-398)",
         "types": [
             {
                 "name": "Class I",
@@ -2207,7 +2207,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch29_space_extraction_anchorage_retention": {
-        "title": "Extraction Planning Explorer (OAS p399-401)",
+        "title": "Extraction Planning (OAS p399-401)",
         "types": [
             {
                 "name": "Class I: Both Arches",
@@ -2242,7 +2242,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch30_midline_diastema": {
-        "title": "Midline Diastema Cause Explorer (OAS p403-406)",
+        "title": "Midline Diastema Causes (OAS p403-406)",
         "types": [
             {
                 "name": "Transient",
@@ -2283,7 +2283,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch30_spacing_crowding_rotations": {
-        "title": "Spacing, Crowding and Rotation Explorer (OAS p409-414)",
+        "title": "Spacing, Crowding and Rotation (OAS p409-414)",
         "types": [
             {
                 "name": "Spacing",
@@ -2312,7 +2312,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch31_class_ii_division_1": {
-        "title": "Class II Treatment Explorer (OAS p418-423)",
+        "title": "Class II Treatment (OAS p418-423)",
         "types": [
             {
                 "name": "Growing: Maxillary Prognathism",
@@ -2353,7 +2353,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch31_class_ii_division_2": {
-        "title": "Class II Division 2 Explorer (OAS p423-424)",
+        "title": "Class II Division 2 (OAS p423-424)",
         "types": [
             {
                 "name": "Classical Type",
@@ -2382,7 +2382,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch32_class_iii_malocclusion": {
-        "title": "Class III Treatment Explorer (OAS p428-432)",
+        "title": "Class III Treatment (OAS p428-432)",
         "types": [
             {
                 "name": "Growing: Maxillary Retrognathism",
@@ -2423,7 +2423,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch33_open_bite": {
-        "title": "Open Bite Explorer (OAS p433-440)",
+        "title": "Open Bite (OAS p433-440)",
         "types": [
             {
                 "name": "Skeletal Anterior",
@@ -2452,7 +2452,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch34_crossbite_classification_etiology": {
-        "title": "Crossbite Type Explorer (OAS p441-443)",
+        "title": "Crossbite Types (OAS p441-443)",
         "types": [
             {
                 "name": "Skeletal",
@@ -2487,7 +2487,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch34_crossbite_management": {
-        "title": "Crossbite Appliance Explorer (OAS p446-448)",
+        "title": "Crossbite Appliances (OAS p446-448)",
         "types": [
             {
                 "name": "Tongue Blade",
@@ -2528,7 +2528,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch35_deep_bite": {
-        "title": "Deep Bite Explorer (OAS p451-456)",
+        "title": "Deep Bite (OAS p451-456)",
         "types": [
             {
                 "name": "Skeletal",
@@ -2563,7 +2563,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch36_cleft_embryology_classification": {
-        "title": "Cleft Classification Explorer (OAS p459-461)",
+        "title": "Cleft Classification (OAS p459-461)",
         "types": [
             {
                 "name": "Davis and Ritchie (1922)",
@@ -2604,7 +2604,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "corr_ch36_cleft_management": {
-        "title": "Cleft Management Stage Explorer (OAS p463-466)",
+        "title": "Cleft Management Stages (OAS p463-466)",
         "types": [
             {
                 "name": "Stage One",
@@ -2633,7 +2633,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch37_minor_procedures": {
-        "title": "Minor Surgical Procedures Explorer (OAS p467-472)",
+        "title": "Minor Surgical Procedures (OAS p467-472)",
         "types": [
             {
                 "name": "Extraction",
@@ -2668,7 +2668,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch37_orthognathic_surgery": {
-        "title": "Orthognathic Surgery Explorer (OAS p472-478)",
+        "title": "Orthognathic Surgery (OAS p472-478)",
         "types": [
             {
                 "name": "Mandibular Prognathism",
@@ -2709,7 +2709,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch38_retention_relapse": {
-        "title": "Causes of Relapse Explorer (OAS p479-481)",
+        "title": "Causes of Relapse (OAS p479-481)",
         "types": [
             {
                 "name": "Stretched Fibres",
@@ -2750,7 +2750,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch38_retainers": {
-        "title": "Retainer Explorer (OAS p484-488)",
+        "title": "Retainers (OAS p484-488)",
         "types": [
             {
                 "name": "Hawley's",
@@ -2791,7 +2791,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch39_soldering_welding": {
-        "title": "Joining Metals Explorer (OAS p491-495)",
+        "title": "Joining Metals (OAS p491-495)",
         "types": [
             {
                 "name": "Soldering",
@@ -2820,7 +2820,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch39_study_models": {
-        "title": "Model Trimming Explorer (OAS p499)",
+        "title": "Model Trimming (OAS p499)",
         "types": [
             {
                 "name": "Lower Buccal Cut",
@@ -2855,7 +2855,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch39_acrylization": {
-        "title": "Acrylization Explorer (OAS p500-502)",
+        "title": "Acrylization (OAS p500-502)",
         "types": [
             {
                 "name": "Heat Cure",
@@ -2884,7 +2884,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch40_basis_of_genetics": {
-        "title": "Chromosomal Disorders Explorer (OAS p506)",
+        "title": "Chromosomal Disorders (OAS p506)",
         "types": [
             {
                 "name": "Polyploidy",
@@ -2919,7 +2919,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch40_genetics_in_orthodontics": {
-        "title": "Genetic Transmission and Study Explorer (OAS p505-508)",
+        "title": "Genetic Transmission and Study (OAS p505-508)",
         "types": [
             {
                 "name": "Repetitive",
@@ -2960,7 +2960,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch41_computers_applications": {
-        "title": "Uses of Computers Explorer (OAS p512-517)",
+        "title": "Uses of Computers (OAS p512-517)",
         "types": [
             {
                 "name": "Administrative",
@@ -2989,7 +2989,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch41_computerized_cephalometrics": {
-        "title": "Cephalometric Systems Explorer (OAS p517-519)",
+        "title": "Cephalometric Systems (OAS p517-519)",
         "types": [
             {
                 "name": "JOE",
@@ -3018,7 +3018,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch42_adult_scope_diagnosis": {
-        "title": "Adult Patient Explorer (OAS p521-526)",
+        "title": "Adult Patient (OAS p521-526)",
         "types": [
             {
                 "name": "Young Adult",
@@ -3047,7 +3047,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "misc_ch42_adult_treatment": {
-        "title": "Adult Treatment Explorer (OAS p526-528)",
+        "title": "Adult Treatment (OAS p526-528)",
         "types": [
             {
                 "name": "Adjunctive",
@@ -3076,7 +3076,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "intro_ch01_definition_aims_scope": {
-        "title": "Orthodontic Services Explorer (OAS p21-22)",
+        "title": "Orthodontic Services (OAS p21-22)",
         "types": [
             {
                 "name": "Preventive Orthodontics",
@@ -3105,7 +3105,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "intro_ch01_history_of_orthodontics": {
-        "title": "Pioneers of Orthodontics Explorer (OAS p22-24)",
+        "title": "Pioneers of Orthodontics (OAS p22-24)",
         "types": [
             {
                 "name": "Pierre Fauchard",
@@ -3146,7 +3146,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch02_definitions_factors_concepts": {
-        "title": "Scammon's Tissues Explorer (OAS p28)",
+        "title": "Scammon's Tissues (OAS p28)",
         "types": [
             {
                 "name": "Lymphoid",
@@ -3175,7 +3175,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch02_methods_of_studying_growth": {
-        "title": "Growth Study Methods Explorer (OAS p29-32)",
+        "title": "Growth Study Methods (OAS p29-32)",
         "types": [
             {
                 "name": "Longitudinal Study",
@@ -3216,7 +3216,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch02_bone_growth_osteogenesis": {
-        "title": "Bone Growth Explorer (OAS p32-34)",
+        "title": "Bone Growth (OAS p32-34)",
         "types": [
             {
                 "name": "Cortical Drift",
@@ -3251,7 +3251,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch02_theories_of_growth": {
-        "title": "Theories of Growth Explorer (OAS p34-38)",
+        "title": "Theories of Growth (OAS p34-38)",
         "types": [
             {
                 "name": "Genetic Theory",
@@ -3298,7 +3298,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch03_cranial_base": {
-        "title": "Synchondroses Explorer (OAS p48-49)",
+        "title": "Synchondroses (OAS p48-49)",
         "types": [
             {
                 "name": "Spheno-occipital",
@@ -3327,7 +3327,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch03_prenatal_maxilla_palate": {
-        "title": "Facial Processes Explorer (OAS p44-45)",
+        "title": "Facial Processes (OAS p44-45)",
         "types": [
             {
                 "name": "Fronto-nasal Process",
@@ -3362,7 +3362,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch03_prenatal_mandible": {
-        "title": "Prenatal Mandible Explorer (OAS p45-47)",
+        "title": "Prenatal Mandible (OAS p45-47)",
         "types": [
             {
                 "name": "Meckel's Cartilage",
@@ -3397,7 +3397,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch03_postnatal_maxilla": {
-        "title": "Maxillary Growth Explorer (OAS p49-51)",
+        "title": "Maxillary Growth (OAS p49-51)",
         "types": [
             {
                 "name": "Secondary Displacement",
@@ -3432,7 +3432,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch03_postnatal_mandible": {
-        "title": "Mandibular Growth Explorer (OAS p51-54)",
+        "title": "Mandibular Growth (OAS p51-54)",
         "types": [
             {
                 "name": "Ramus",
@@ -3473,7 +3473,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch04_tooth_development_gum_pads": {
-        "title": "Stages of Tooth Development Explorer (OAS p55-58)",
+        "title": "Stages of Tooth Development (OAS p55-58)",
         "types": [
             {
                 "name": "Bud Stage",
@@ -3508,7 +3508,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch04_deciduous_permanent_chronology": {
-        "title": "Deciduous Dentition Explorer (OAS p59-60)",
+        "title": "Deciduous Dentition (OAS p59-60)",
         "types": [
             {
                 "name": "Physiological Spaces",
@@ -3537,7 +3537,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch04_mixed_dentition": {
-        "title": "Mixed Dentition Explorer (OAS p60-66)",
+        "title": "Mixed Dentition (OAS p60-66)",
         "types": [
             {
                 "name": "Flush Terminal Plane",
@@ -3578,7 +3578,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch05_oral_functions": {
-        "title": "Oral Functions Explorer (OAS p67-70)",
+        "title": "Oral Functions (OAS p67-70)",
         "types": [
             {
                 "name": "Infantile Swallow",
@@ -3613,7 +3613,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch05_buccinator_trajectories": {
-        "title": "Trajectories of Force Explorer (OAS p71-72)",
+        "title": "Trajectories of Forces (OAS p71-72)",
         "types": [
             {
                 "name": "Fronto-Nasal Buttress",
@@ -3648,7 +3648,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch08_classification_heredity": {
-        "title": "Etiology Classification Explorer (OAS p99-101)",
+        "title": "Etiology Classification (OAS p99-101)",
         "types": [
             {
                 "name": "Graber",
@@ -3677,7 +3677,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch08_general_factors": {
-        "title": "General Factors Explorer (OAS p101-113)",
+        "title": "General Factors (OAS p101-113)",
         "types": [
             {
                 "name": "Congenital Syphilis",
@@ -3718,7 +3718,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch08_local_factors": {
-        "title": "Local Factors Explorer (OAS p103-112)",
+        "title": "Local Factors (OAS p103-112)",
         "types": [
             {
                 "name": "Extra Teeth",
@@ -3759,7 +3759,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch09_thumb_sucking": {
-        "title": "Thumb Sucking Explorer (OAS p115-120)",
+        "title": "Thumb Sucking (OAS p115-120)",
         "types": [
             {
                 "name": "Phase I",
@@ -3794,7 +3794,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch09_tongue_thrust": {
-        "title": "Tongue Thrust Explorer (OAS p120-121)",
+        "title": "Tongue Thrust (OAS p120-121)",
         "types": [
             {
                 "name": "Simple Tongue Thrust",
@@ -3829,7 +3829,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch09_mouth_breathing": {
-        "title": "Mouth Breathing Explorer (OAS p122-124)",
+        "title": "Mouth Breathing (OAS p122-124)",
         "types": [
             {
                 "name": "Obstructive",
@@ -3864,7 +3864,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch09_bruxism_lip_nail_biting": {
-        "title": "Bruxism and Biting Habits Explorer (OAS p124-126)",
+        "title": "Bruxism and Biting Habits (OAS p124-126)",
         "types": [
             {
                 "name": "Bruxism",
@@ -3893,7 +3893,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch10_prevalence_hld_tpi": {
-        "title": "Malocclusion Index Explorer (OAS p127-130)",
+        "title": "Malocclusion Indices (OAS p127-130)",
         "types": [
             {
                 "name": "Prevalence in India",
@@ -3922,7 +3922,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "occ_ch10_summary_of_indices": {
-        "title": "Summary of Indices Explorer (OAS p130-132)",
+        "title": "Summary of Indices (OAS p130-132)",
         "types": [
             {
                 "name": "Malalignment Index",
