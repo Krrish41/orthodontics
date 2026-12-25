@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 3: Occlusion and Malocclusion
+Orthodontics - Section 3: Occlusion and Malocclusion
 Chapter 8: Etiology of Malocclusion (OAS Reference, PDF pages 99-114)
 
 Essay topics:

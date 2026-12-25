@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 11: Miscellaneous
+Orthodontics - Section 11: Miscellaneous
 Chapter 41: Computers in Orthodontics (OAS Reference, PDF pages 509-520)
 
 Essay topics:

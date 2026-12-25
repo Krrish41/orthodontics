@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 3: Occlusion and Malocclusion
+Orthodontics - Section 3: Occlusion and Malocclusion
 Chapter 7: Classification of Malocclusion (OAS Reference, PDF pages 81-98)
 
 Essay topics:

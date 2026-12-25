@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 9: Corrective Orthodontics
+Orthodontics - Section 9: Corrective Orthodontics
 Chapter 31: Management of Class II Malocclusion (OAS Reference, PDF pages 415-424)
 
 Essay topics:

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 8: Orthodontic Appliances
+Orthodontics - Section 8: Orthodontic Appliances
 Chapter 25: Removable Appliances (OAS Reference, PDF pages 295-318)
 
 Essay topics:

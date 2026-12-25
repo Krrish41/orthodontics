@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 8: Orthodontic Appliances
+Orthodontics - Section 8: Orthodontic Appliances
 Chapter 24: Orthodontic Appliances - General Concepts (OAS Reference, PDF pages 289-294)
 
 Essay topics:

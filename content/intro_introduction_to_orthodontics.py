@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 1: Introduction
+Orthodontics - Section 1: Introduction
 Chapter 1: Introduction to Orthodontics (OAS Reference, PDF pages 19-24)
 
 Essay topics:

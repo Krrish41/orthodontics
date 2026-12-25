@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro: Rapid Revision Master Cheat Sheet
+Orthodontics: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (OAS Reference).
 Current coverage: all 42 chapters. Section 1, Chapter 1; Section 2, Chapters 2-5; Section 3, Chapters 6-10; Section 4, Chapters 11-14; Section 5, Chapters 15-18; Section 6, Chapters 19-20; Section 7, Chapters 21-23; Section 8, Chapters 24-28; Section 9, Chapters 29-36; Section 10, Chapters 37-38; Section 11, Chapters 39-42.
 """

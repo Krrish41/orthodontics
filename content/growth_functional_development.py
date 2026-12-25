@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 2: Growth and Development
+Orthodontics - Section 2: Growth and Development
 Chapter 5: Functional Development (OAS Reference, PDF pages 67-72)
 
 Essay topics:

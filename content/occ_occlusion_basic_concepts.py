@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 3: Occlusion and Malocclusion
+Orthodontics - Section 3: Occlusion and Malocclusion
 Chapter 6: Occlusion - Basic Concepts (OAS Reference, PDF pages 73-80)
 
 Essay topics:

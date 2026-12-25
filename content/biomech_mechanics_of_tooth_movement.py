@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 5: Biomechanics
+Orthodontics - Section 5: Biomechanics
 Chapter 16: The Mechanics of Tooth Movement (OAS Reference, PDF pages 213-220)
 
 Essay topics:

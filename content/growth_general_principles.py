@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 2: Growth and Development
+Orthodontics - Section 2: Growth and Development
 Chapter 2: Growth and Development - General Principles and Concepts (OAS Reference, PDF pages 25-38)
 
 Essay topics:

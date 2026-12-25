@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 9: Corrective Orthodontics
+Orthodontics - Section 9: Corrective Orthodontics
 Chapter 36: Management of Cleft Lip and Palate (OAS Reference, PDF pages 457-466)
 
 Essay topics:

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 2: Growth and Development
+Orthodontics - Section 2: Growth and Development
 Chapter 3: Growth and Development of Cranial and Facial Region (OAS Reference, PDF pages 39-54)
 
 Essay topics:

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 7: Space Gaining
+Orthodontics - Section 7: Space Gaining
 Chapter 21: Methods of Gaining Space (OAS Reference, PDF pages 257-264)
 
 Essay topics:

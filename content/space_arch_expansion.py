@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 7: Space Gaining
+Orthodontics - Section 7: Space Gaining
 Chapter 22: Arch Expansion (OAS Reference, PDF pages 265-276)
 
 Essay topics:

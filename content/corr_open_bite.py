@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 9: Corrective Orthodontics
+Orthodontics - Section 9: Corrective Orthodontics
 Chapter 33: Management of Open Bite (OAS Reference, PDF pages 433-440)
 
 Essay topics:

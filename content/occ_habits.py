@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 3: Occlusion and Malocclusion
+Orthodontics - Section 3: Occlusion and Malocclusion
 Chapter 9: Habits (OAS Reference, PDF pages 115-126)
 
 Essay topics:

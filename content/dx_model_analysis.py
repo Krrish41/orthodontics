@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 4: Diagnosis
+Orthodontics - Section 4: Diagnosis
 Chapter 14: Model Analysis (OAS Reference, PDF pages 193-198)
 
 Essay topics:

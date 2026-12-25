@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 2: Growth and Development
+Orthodontics - Section 2: Growth and Development
 Chapter 4: Development of Dentition and Occlusion (OAS Reference, PDF pages 55-66)
 
 Essay topics:

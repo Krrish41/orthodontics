@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 5: Biomechanics
+Orthodontics - Section 5: Biomechanics
 Chapter 17: Anchorage (OAS Reference, PDF pages 221-228)
 
 Essay topics:

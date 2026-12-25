@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 9: Corrective Orthodontics
+Orthodontics - Section 9: Corrective Orthodontics
 Chapter 34: Management of Crossbite (OAS Reference, PDF pages 441-450)
 
 Essay topics:

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 10: Surgical Orthodontics and Retention and Relapse
+Orthodontics - Section 10: Surgical Orthodontics and Retention and Relapse
 Chapter 37: Surgical Orthodontics (OAS Reference, PDF pages 467-478)
 
 Essay topics:

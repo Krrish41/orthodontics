@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 9: Corrective Orthodontics
+Orthodontics - Section 9: Corrective Orthodontics
 Chapter 35: Management of Deep Bite (OAS Reference, PDF pages 451-456)
 
 Essay topics:

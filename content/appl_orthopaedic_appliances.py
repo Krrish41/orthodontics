@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 8: Orthodontic Appliances
+Orthodontics - Section 8: Orthodontic Appliances
 Chapter 28: Orthopaedic Appliances (OAS Reference, PDF pages 383-394)
 
 Essay topics:

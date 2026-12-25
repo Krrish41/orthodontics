@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 8: Orthodontic Appliances
+Orthodontics - Section 8: Orthodontic Appliances
 Chapter 27: Myofunctional Appliances (OAS Reference, PDF pages 347-382)
 
 Essay topics:

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
-for Orthodontics Pro. Zero textbook images or Unicode emojis.
+for Orthodontics. Zero textbook images or Unicode emojis.
 Coverage: Section 3, Chapter 6 (Occlusion - Basic Concepts).
 """
 
@@ -2524,7 +2524,7 @@ def _svg_ch34_appliances():
     parts.append('<path d="M474 122 Q500 152 530 182" fill="none" stroke="#34d399" stroke-width="2.6"/><circle cx="474" cy="122" r="4" fill="#fb7185"/><circle cx="530" cy="182" r="4" fill="#fb7185"/>')
     parts.append(_lines(508, 206, ["Buccal is to the right"], colour="#94a3b8", size=9.6, anchor="middle"))
     parts.append(_lines(508, 238, ["Upper palatal to lower buccal", "Day and night; maximum", "six weeks (extrudes teeth)"], anchor="middle", step=16))
-    parts.append('<path d="M650 206 Q642 104 704 92 Q766 104 758 206 Q738 214 726 198 Q704 176 682 198 Q670 214 650 206 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><path d="M724 97 L716 184" stroke="#0b1329" stroke-width="5"/><path d="M702 142 L740 146" stroke="#f59e0b" stroke-width="7"/>')
+    parts.append('<path d="M650 206 Q642 104 704 92 Q766 104 758 206 Q738 214 726 198 Q704 176 682 198 Q670 214 650 206 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6" data-tint=""/><path d="M724 97 L716 184" stroke="#0b1329" stroke-width="5" data-paper=""/><path d="M702 142 L740 146" stroke="#f59e0b" stroke-width="7"/>')
     parts.append(_lines(682, 164, ["Large:"], size=9.6, anchor="middle") + _lines(682, 176, ["anchorage"], size=9.6, anchor="middle") + _lines(742, 170, ["Small"], size=9.6, anchor="middle", colour="#fbbf24") + _arrow(752, 130, 780, 130))
     parts.append(_lines(704, 238, ["Jack screw joins the segments;", "small segment lies next to", "the crossbite"], anchor="middle", step=16))
     parts.append(_card(24, 302, 252, 200, "ANTERIOR CROSSBITE", ["Developing single tooth: tongue blade", "Palatal incisor with space: Catlan's", "One or two teeth: Z spring", "Deep bite: add a posterior bite plane", "Fixed: multilooped archwires", "", "Growing skeletal: face mask (maxilla)", "or chin cap (mandible)"], step=19))

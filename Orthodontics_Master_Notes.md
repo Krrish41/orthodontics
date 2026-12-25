@@ -1,4 +1,4 @@
-# Orthodontics Pro: Master Notes
+# Orthodontics: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,7 +6,7 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- **OAS** = Orthodontics: The Art and Science, 3rd edition (SI Bhalajhi). Printed page = page shown minus 18.
+- **Orthodontics: The Art and Science, 3rd edition** (OAS), SI Bhalajhi. Printed page = page shown minus 18.
 
 ## Contents
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 9: Corrective Orthodontics
+Orthodontics - Section 9: Corrective Orthodontics
 Chapter 30: Management of Some Common Malocclusions (OAS Reference, PDF pages 403-414)
 
 Essay topics:

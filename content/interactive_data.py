@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Interactive classification presets, spotters, comparison pairs and exam rubric for Orthodontics Pro."""
+"""Interactive classification presets, spotters, comparison pairs and exam rubric for Orthodontics."""
 
 CLASSIFICATION_PRESETS = {
     "occ_ch06_occlusion_terminology_curves_centric": {

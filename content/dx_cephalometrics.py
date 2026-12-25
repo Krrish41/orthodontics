@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 4: Diagnosis
+Orthodontics - Section 4: Diagnosis
 Chapter 12: Cephalometrics (OAS Reference, PDF pages 161-178)
 
 Essay topics:

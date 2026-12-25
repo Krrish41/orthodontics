@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 9: Corrective Orthodontics
+Orthodontics - Section 9: Corrective Orthodontics
 Chapter 32: Management of Class III Malocclusion (OAS Reference, PDF pages 425-432)
 
 Essay topics:

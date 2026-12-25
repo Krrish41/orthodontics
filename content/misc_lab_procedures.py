@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 11: Miscellaneous
+Orthodontics - Section 11: Miscellaneous
 Chapter 39: Lab Procedures (OAS Reference, PDF pages 491-502)
 
 Essay topics:

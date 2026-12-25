@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 11: Miscellaneous
+Orthodontics - Section 11: Miscellaneous
 Chapter 42: Adult Orthodontics (OAS Reference, PDF pages 521-528)
 
 Essay topics:

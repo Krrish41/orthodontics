@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 6: Preventive and Interceptive Orthodontics
+Orthodontics - Section 6: Preventive and Interceptive Orthodontics
 Chapter 19: Preventive Orthodontics (OAS Reference, PDF pages 233-244)
 
 Essay topics:

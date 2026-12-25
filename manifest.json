@@ -1,6 +1,6 @@
 {
-  "name": "Orthodontics Pro | BDS Clinical Vault",
-  "short_name": "Orthodontics Pro",
+  "name": "Orthodontics | BDS Clinical Vault",
+  "short_name": "Orthodontics",
   "description": "Growth and development, Angle's classification, cephalometric analysis, anchorage and tooth movement, and removable, functional, and fixed appliances.",
   "start_url": "./index.html",
   "scope": "./",

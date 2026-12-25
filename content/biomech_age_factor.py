@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 5: Biomechanics
+Orthodontics - Section 5: Biomechanics
 Chapter 18: Age Factor in Orthodontics (OAS Reference, PDF pages 229-232)
 
 Essay topics:

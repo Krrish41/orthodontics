@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 7: Space Gaining
+Orthodontics - Section 7: Space Gaining
 Chapter 23: Extractions (OAS Reference, PDF pages 277-288)
 
 Essay topics:

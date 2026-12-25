@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Orthodontics Pro - Section 11: Miscellaneous
+Orthodontics - Section 11: Miscellaneous
 Chapter 40: Genetics in Orthodontics (OAS Reference, PDF pages 503-508)
 
 Essay topics:
