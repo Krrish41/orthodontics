@@ -96,7 +96,7 @@ def _svg_ch06_andrews_keys():
                 <path d="M96 84 L110 98 L124 84" fill="#f59e0b"/>
                 <line x1="110" y1="98" x2="172" y2="100" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4,3"/>
                 <text x="80" y="68" fill="#94a3b8" font-size="9.5" text-anchor="middle">Upper 6</text>
-                <text x="190" y="116" fill="#94a3b8" font-size="9.5" text-anchor="middle">Lower 6 groove</text>''')
+                <text x="195" y="107" fill="#94a3b8" font-size="9.5" text-anchor="middle">Lower 6</text><text x="195" y="120" fill="#94a3b8" font-size="9.5" text-anchor="middle">groove</text>''')
         elif i == 1:
             parts.append('''
                 <rect x="94" y="46" width="60" height="80" rx="14" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5" transform="rotate(-10 124 86)"/>
@@ -268,8 +268,8 @@ def _svg_ch07_other():
             <line x1="150" y1="120" x2="150" y2="340" stroke="#10b981" stroke-width="2" stroke-dasharray="6,4"/>
             <text x="150" y="356" fill="#34d399" font-size="10" text-anchor="middle">Orbital plane (under pupil)</text>
             <rect x="140" y="292" width="16" height="22" rx="4" fill="#4c1d95" stroke="#a78bfa"/>
-            <text x="196" y="306" fill="#c4b5fd" font-size="9.5">upper canine,</text>
-            <text x="196" y="318" fill="#c4b5fd" font-size="9.5">distal third</text>
+            <text x="251" y="306" fill="#c4b5fd" font-size="9.5">upper canine,</text>
+            <text x="251" y="318" fill="#c4b5fd" font-size="9.5">distal third</text>
             <text x="209" y="382" fill="#cbd5e1" font-size="10" text-anchor="middle">FH: attraction (closer) / abstraction (farther)</text>
             <text x="209" y="400" fill="#cbd5e1" font-size="10" text-anchor="middle">Orbital: retraction (closer) / protraction (farther)</text>
             <text x="209" y="418" fill="#cbd5e1" font-size="10" text-anchor="middle">Mid-sagittal: contraction / distraction</text>
@@ -288,8 +288,8 @@ def _svg_ch07_other():
             <text x="690" y="192" fill="#cbd5e1" font-size="9" text-anchor="middle">Class I / II / III</text>
             <text x="609" y="318" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">Vertical</text>
             <text x="609" y="332" fill="#cbd5e1" font-size="9" text-anchor="middle">open / deep / collapsed</text>
-            <text x="609" y="236" fill="#f8fafc" font-size="8.5" text-anchor="middle">trans-sagitto-</text>
-            <text x="609" y="246" fill="#f8fafc" font-size="8.5" text-anchor="middle">vertical</text>
+            <text stroke="#313c4b" stroke-width="4" paint-order="stroke" x="609" y="236" fill="#f8fafc" font-size="8.5" text-anchor="middle">trans-sagitto-</text>
+            <text stroke="#1e3151" stroke-width="4" paint-order="stroke" x="609" y="246" fill="#f8fafc" font-size="8.5" text-anchor="middle">vertical</text>
             <text x="476" y="110" fill="#94a3b8" font-size="9.5" text-anchor="middle">Profile</text>
             <text x="450" y="420" fill="#94a3b8" font-size="9.5">Intra-arch alignment (outer)</text>
             <text x="603" y="440" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Steps: 1 alignment, 2 profile, 3 type, 4 class, 5 bite depth</text>
@@ -403,12 +403,12 @@ def _svg_ch11_records():
             <path d="M120 120 L150 120 L156 200 L150 300 L120 300 L114 200 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
             <line x1="190" y1="110" x2="190" y2="310" stroke="#10b981" stroke-width="4"/><text x="200" y="104" fill="#34d399" font-size="10">Film</text>
             <line x1="60" y1="210" x2="186" y2="210" stroke="#f59e0b" stroke-width="2"/><path d="M186 210 L176 204 L176 216 Z" fill="#f59e0b"/>
-            <text x="70" y="200" fill="#fbbf24" font-size="10">Central ray</text>''' +
+            <text x="52" y="200" fill="#fbbf24" font-size="10">Central ray</text>''' +
             _lines(149, 350, ["Film parallel to long axis", "Ray at right angles to", "tooth and film; preferred"], size=10, step=16, anchor="middle") +
             _panel(286, 48, 250, 370, "BISECTING ANGLE") + '''
             <path d="M370 120 L400 120 L406 200 L400 300 L370 300 L364 200 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
             <line x1="404" y1="300" x2="470" y2="120" stroke="#10b981" stroke-width="4"/><text x="474" y="116" fill="#34d399" font-size="10">Film</text>
-            <line x1="404" y1="300" x2="440" y2="120" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5,4"/><text x="446" y="160" fill="#c4b5fd" font-size="9.5">Bisector</text>
+            <line x1="404" y1="300" x2="440" y2="120" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5,4"/><text x="442" y="112" fill="#c4b5fd" font-size="9.5" text-anchor="end">Bisector</text>
             <line x1="330" y1="196" x2="424" y2="214" stroke="#f59e0b" stroke-width="2"/><path d="M424 214 L412 206 L410 218 Z" fill="#f59e0b"/>''' +
             _lines(411, 350, ["Ray at right angles to the", "plane bisecting the angle", "between tooth axis and film"], size=10, step=16, anchor="middle") +
             _panel(548, 48, 248, 370, "SET-UP CUTS (Kesling)") + '''
@@ -474,7 +474,9 @@ def _ceph_outline(ox, oy, labels=True, only=None):
         X, Y = t(x, y)
         out.append(f'<circle cx="{X}" cy="{Y}" r="3.5" fill="#f59e0b"/>')
         if labels:
-            out.append(f'<text x="{X + 6}" y="{Y - 5}" fill="#fbbf24" font-size="9.5">{k}</text>')
+            # points that lie close together or on a line get their name on the free side
+            dx, dy, side = {"Ba": (-7, 4, "end"), "B": (-7, 3, "end"), "Me": (0, -8, "middle"), "Gn": (7, 9, "start")}.get(k, (6, -5, "start"))
+            out.append(f'<text x="{X + dx}" y="{Y + dy}" fill="#fbbf24" font-size="9.5" text-anchor="{side}">{k}</text>')
     return "".join(out)
 
 
@@ -496,14 +498,14 @@ def _svg_ch12_cephalostat():
             _panel(24, 48, 470, 364, "TOP VIEW: SOURCE, HEAD HOLDER, FILM") + '''
             <rect x="44" y="200" width="60" height="40" rx="6" fill="#4c1d95" stroke="#a78bfa"/><text x="74" y="224" fill="#f8fafc" font-size="10" text-anchor="middle">X-ray</text>
             <ellipse cx="360" cy="220" rx="46" ry="58" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>
-            <text x="360" y="224" fill="#94a3b8" font-size="9.5" text-anchor="middle">Head</text>
+            <text x="337" y="212" fill="#94a3b8" font-size="9.5" text-anchor="middle">Head</text>
             <line x1="360" y1="150" x2="360" y2="290" stroke="#64748b" stroke-dasharray="4,3"/><text x="360" y="304" fill="#94a3b8" font-size="9" text-anchor="middle">mid-sagittal plane</text>
             <rect x="308" y="214" width="8" height="12" fill="#10b981"/><rect x="404" y="214" width="8" height="12" fill="#10b981"/>
-            <text x="300" y="206" fill="#34d399" font-size="9.5" text-anchor="end">Ear rod</text><text x="420" y="206" fill="#34d399" font-size="9.5">Ear rod</text>
+            <text x="300" y="206" fill="#34d399" font-size="9.5" text-anchor="end">Ear rod</text><text x="412" y="206" fill="#34d399" font-size="9.5">Ear rod</text>
             <rect x="452" y="150" width="12" height="140" fill="#10b981"/><text x="458" y="140" fill="#34d399" font-size="10" text-anchor="middle">Film</text>
             <line x1="104" y1="220" x2="314" y2="220" stroke="#f59e0b" stroke-width="2"/>
             <path d="M104 250 L360 250" stroke="#fbbf24" stroke-width="1.2"/><path d="M104 246 L104 254 M360 246 L360 254" stroke="#fbbf24"/>
-            <text x="232" y="268" fill="#fbbf24" font-size="10.5" text-anchor="middle">5 feet (152.4 cm) source to mid-sagittal plane</text>''' +
+            <text x="214" y="268" fill="#fbbf24" font-size="10.5" text-anchor="middle">5 feet (152.4 cm) source to mid-sagittal plane</text>''' +
             _lines(44, 330, ["Ear rods: stop movement in the horizontal plane", "Orbital pointer: lower border of LEFT orbit - vertical stabilization",
                              "Forehead clamp: above the nasal bridge - supports upper face", "Constant head position and distance: serial films comparable"], size=10, step=18) +
             _panel(510, 48, 286, 364, "ERRORS (TABLE 4) AND FIXES") +
@@ -570,10 +572,10 @@ def _svg_ch12_tweed_wits():
             _lines(40, 352, ["SNA 82 | SNB 80 | ANB 2", "SN-GoGn 32 | occlusal 14.5", "U1-NA 22 deg, 4 mm", "L1-NB 25 deg, 4 mm"], size=10, step=15) +
             _panel(286, 48, 250, 364, "TWEED TRIANGLE") + '''
             <line x1="300" y1="120" x2="524" y2="120" stroke="#10b981" stroke-width="2"/><text x="304" y="112" fill="#34d399" font-size="9.5">FH</text>
-            <line x1="300" y1="120" x2="470" y2="320" stroke="#ef4444" stroke-width="2"/><text x="330" y="200" fill="#fca5a5" font-size="9.5">Mandibular plane</text>
+            <line x1="300" y1="120" x2="470" y2="320" stroke="#ef4444" stroke-width="2"/><text x="304" y="240" fill="#fca5a5" font-size="9.5">Mandibular plane</text>
             <line x1="470" y1="320" x2="500" y2="120" stroke="#f59e0b" stroke-width="2"/><text x="500" y="240" fill="#fbbf24" font-size="9.5">L1 axis</text>
-            <text x="340" y="138" fill="#e2e8f0" font-size="10">FMPA 25</text><text x="470" y="138" fill="#e2e8f0" font-size="10">FMIA 65</text>
-            <text x="452" y="302" fill="#e2e8f0" font-size="10">IMPA 90</text>''' +
+            <text x="340" y="138" fill="#e2e8f0" font-size="10">FMPA 25</text><text x="450" y="138" fill="#e2e8f0" font-size="10">FMIA 65</text>
+            <text x="482" y="318" fill="#e2e8f0" font-size="10">IMPA 90</text>''' +
             _lines(300, 352, ["FMPA 25 (16-35)", "IMPA 90 (85-95)", "FMIA 65 (60-75)", "Lower incisor position; prognosis"], size=10, step=15) +
             _panel(548, 48, 248, 364, "WITS APPRAISAL") + '''
             <line x1="560" y1="220" x2="784" y2="220" stroke="#a78bfa" stroke-width="2"/><text x="566" y="212" fill="#c4b5fd" font-size="9">Functional occlusal plane</text>
@@ -644,11 +646,13 @@ def _svg_ch13_growth_curve():
              '<text x="290" y="406" fill="#94a3b8" font-size="9.5" text-anchor="middle">Age</text>',
              '<text x="48" y="230" fill="#94a3b8" font-size="9.5" text-anchor="middle" transform="rotate(-90 48 230)">Velocity</text>',
              '<path d="M60 300 Q150 320 200 300 Q260 270 300 120 Q330 90 360 200 Q400 330 520 360" fill="none" stroke="#a78bfa" stroke-width="2.5"/>']
-    marks = [(110, 312, "1", "3 yr before peak"), (250, 260, "4", "onset: sesamoid"), (305, 112, "5", "peak: capping"),
-             (370, 230, "6", "end of spurt"), (500, 356, "9", "radius fused")]
-    for x, y, s, t in marks:
-        parts.append(f'<circle cx="{x}" cy="{y}" r="6" fill="#f59e0b"/><text x="{x}" y="{y - 12}" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">{s}</text>')
-        parts.append(f'<text x="{x}" y="{y + 20}" fill="#cbd5e1" font-size="9" text-anchor="middle">{t}</text>')
+    # the number and the words stand beside the curve, not on it: (x, y, side) of each
+    below, right, left = ((0, -12, "middle"), (0, 20, "middle")), ((-12, -2, "end"), (12, 14, "start")), ((0, -12, "middle"), (-14, 2, "end"))
+    marks = [(110, 312, "1", "3 yr before peak", below), (250, 260, "4", "onset: sesamoid", right), (305, 112, "5", "peak: capping", left),
+             (370, 230, "6", "end of spurt", ((14, -4, "start"), (14, 9, "start"))), (500, 356, "9", "radius fused", below)]
+    for x, y, s, t, (n, w) in marks:
+        parts.append(f'<circle cx="{x}" cy="{y}" r="6" fill="#f59e0b"/><text x="{x + n[0]}" y="{y + n[1]}" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="{n[2]}">{s}</text>')
+        parts.append(f'<text x="{x + w[0]}" y="{y + w[1]}" fill="#cbd5e1" font-size="9" text-anchor="{w[2]}">{t}</text>')
     parts.append(_panel(560, 48, 236, 374, "AGES (M / F, Schopf)"))
     parts.append(_lines(576, 92, ["1  10.6 / 8.1  PP2 equal", "2  12.0 / 8.1  MP3 equal", "3  12.6 / 9.6  hamate, pisiform,", "      radius equal",
                                   "4  13.0 / 10.6  ulnar sesamoid", "5  14.0 / 1.0 (as printed)", "      MP3, PP1, radius cap",
@@ -795,7 +799,7 @@ def _svg_ch15_pressure_tension():
              _root_socket(234, 110, h=220, pdl_left=4, pdl_right=20)]
     parts.append('<path d="M410 150 L330 150" stroke="#f59e0b" stroke-width="3"/><path d="M322 150 L334 144 L334 156 Z" fill="#f59e0b"/>')
     parts.append('<text x="424" y="140" fill="#fbbf24" font-size="10.5" text-anchor="end">Orthodontic force</text>')
-    parts.append('<text x="150" y="330" fill="#fca5a5" font-size="9.5" text-anchor="middle">Pressure</text><text x="300" y="330" fill="#6ee7b7" font-size="9.5" text-anchor="middle">Tension</text>')
+    parts.append('<text x="150" y="330" fill="#fca5a5" font-size="9.5" text-anchor="middle">Pressure</text><text x="332" y="330" fill="#6ee7b7" font-size="9.5" text-anchor="middle">Tension</text>')
     for yy in (190, 230, 270):
         parts.append(f'<path d="M{176} {yy} q-6 6 0 12" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="170" cy="{yy + 6}" r="3" fill="#f87171"/>')
         parts.append(f'<circle cx="{300}" cy="{yy + 6}" r="3.5" fill="#34d399"/>')
@@ -923,7 +927,7 @@ def _svg_ch16_mechanics():
                                    "Longer root: more apical", "Higher crest: more coronal"], size=9.6, step=15, anchor="middle"))
     parts.append(_panel(548, 48, 248, 384, "3. MOMENT (Fig 4)"))
     parts.append(_incisor(640, 230, ang=-20) + '<circle cx="660" cy="170" r="6" fill="#f87171"/>')
-    parts.append('<path d="M760 250 L690 250" stroke="#f59e0b" stroke-width="3"/><path d="M698 244 L686 250 L698 256 Z" fill="#f59e0b"/><text x="740" y="242" fill="#fbbf24" font-size="10">100 g</text>')
+    parts.append('<path d="M760 250 L690 250" stroke="#f59e0b" stroke-width="3"/><path d="M698 244 L686 250 L698 256 Z" fill="#f59e0b"/><text x="706" y="242" fill="#fbbf24" font-size="10">100 g</text>')
     parts.append('<line x1="752" y1="172" x2="752" y2="248" stroke="#38bdf8" stroke-dasharray="3,3"/><text x="760" y="214" fill="#7dd3fc" font-size="9.5">10 mm</text>')
     parts.append(_lines(672, 340, ["M = F x perpendicular distance", "100 g x 10 mm = 1000 gm mm", "Unit: gram millimetres"], size=9.8, step=15, anchor="middle"))
     parts.append('</svg>')
@@ -957,14 +961,14 @@ def _svg_ch16_movements():
         else:
             parts.append(_incisor(x, y, ang=ang, dash=True, colour="#f87171", cx=pivot[0], cy=pivot[1]))
             parts.append(f'<circle cx="{pivot[0]}" cy="{pivot[1]}" r="4.5" fill="#f87171"/>')
-        parts.append(f'<text x="{x}" y="{y + 66}" fill="#cbd5e1" font-size="10.5" text-anchor="middle" stroke="#101a33" stroke-width="4" paint-order="stroke">{lab}</text>')
+        parts.append(f'<text x="{x}" y="{y + 59}" fill="#cbd5e1" font-size="10.5" text-anchor="middle" stroke="#101a33" stroke-width="4" paint-order="stroke">{lab}</text>')
     parts.append(_panel(540, 48, 256, 428, "FORCE vs DURATION (Fig 7)"))
     ox, oy = 572, 330
     parts.append(f'<line x1="{ox}" y1="{oy}" x2="776" y2="{oy}" stroke="#94a3b8"/><line x1="{ox}" y1="{oy}" x2="{ox}" y2="90" stroke="#94a3b8"/>')
     parts.append(f'<text x="674" y="{oy + 18}" fill="#94a3b8" font-size="10" text-anchor="middle">Duration</text><text x="560" y="210" fill="#94a3b8" font-size="10" text-anchor="middle" transform="rotate(-90 560 210)">Force</text>')
     parts.append(f'<path d="M{ox} 120 L620 120 M632 120 L680 120 M692 120 L730 120 M742 120 L770 120" stroke="#f59e0b" stroke-width="2.5"/><text x="672" y="110" fill="#fbbf24" font-size="9.5" text-anchor="middle">Interrupted</text>')
     parts.append(f'<path d="M{ox} 190 Q620 220 770 226" fill="none" stroke="#34d399" stroke-width="2.5"/><text x="730" y="216" fill="#6ee7b7" font-size="9.5" text-anchor="middle">Continuous</text>')
-    parts.append(f'<path d="M{ox + 4} 122 Q600 280 700 {oy}" fill="none" stroke="#f472b6" stroke-width="2.5"/><text x="660" y="290" fill="#f9a8d4" font-size="9.5" text-anchor="middle">Intermittent</text>')
+    parts.append(f'<path d="M{ox + 4} 122 Q600 280 700 {oy}" fill="none" stroke="#f472b6" stroke-width="2.5"/><text x="692" y="278" fill="#f9a8d4" font-size="9.5" text-anchor="middle">Intermittent</text>')
     parts.append(_lines(560, 372, ["Continuous: light wire appliance", "Intermittent: removable active plate", "Interrupted: night extra-oral,",
                                    "  200-300 g, 10-14 h a day"], size=9.5, step=15))
     parts.append('</svg>')
@@ -989,7 +993,7 @@ def _svg_ch17_sources():
     parts.append(_panel(420, 48, 376, 374, "EXTRA-ORAL SOURCES (p222-223)"))
     parts.append('<path d="M540 330 Q520 250 548 190 Q560 120 630 100 Q710 96 730 160 Q742 220 716 260 L716 330" fill="none" stroke="#e2e8f0" stroke-width="2"/>')
     parts.append('<path d="M548 190 Q534 214 548 236 Q540 260 556 280 Q546 300 566 312" fill="none" stroke="#e2e8f0" stroke-width="2"/>')
-    parts.append('<circle cx="700" cy="120" r="8" fill="#f59e0b"/><text x="712" y="100" fill="#fbbf24" font-size="10">Occipital / parietal</text>')
+    parts.append('<circle cx="700" cy="120" r="8" fill="#f59e0b"/><text x="786" y="87" fill="#fbbf24" font-size="10" text-anchor="end">Occipital / parietal</text>')
     parts.append('<circle cx="716" cy="300" r="8" fill="#38bdf8"/><text x="728" y="304" fill="#7dd3fc" font-size="10">Cervical</text>')
     parts.append('<circle cx="556" cy="150" r="8" fill="#f472b6"/><circle cx="560" cy="312" r="8" fill="#f472b6"/><text x="462" y="146" fill="#f9a8d4" font-size="10">Forehead</text><text x="482" y="336" fill="#f9a8d4" font-size="10">Chin</text>')
     parts.append(_lines(440, 370, ["Head gear + face bow: restrict maxilla, distalize", "Cervical head gear: back of neck",
@@ -1646,7 +1650,7 @@ def _svg_ch25_springs():
             parts.append(f'<path d="M{c - 26} {y + 44} L{c + 14} {y + 44} L{c + 8} {y + 86} Q{c - 6} {y + 98} {c - 20} {y + 86} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
             parts.append(f'<path d="M{c + 6} {y + 62} L{c + 18} {y + 62} L{c + 34} {y + 132}" fill="none" stroke="#38bdf8" stroke-width="2.6"/><circle cx="{c + 28}" cy="{y + 138}" r="8" fill="none" stroke="#38bdf8" stroke-width="2.6"/><path d="M{c + 26} {y + 146} L{c + 32} {y + 158} L{c + 24} {y + 162}" fill="none" stroke="#38bdf8" stroke-width="2.6"/>')
             parts.append(f'<path d="M{c - 34} {y + 66} L{c - 62} {y + 66}" stroke="#34d399" stroke-width="3"/><path d="M{c - 60} {y + 60} L{c - 72} {y + 66} L{c - 60} {y + 72} Z" fill="#34d399"/>')
-            parts.append(f'<text x="{c + 36}" y="{y + 96}" fill="#7dd3fc" font-size="9.5">Active arm 12-15 mm</text><text x="{c + 14}" y="{y + 141}" fill="#7dd3fc" font-size="9.5" text-anchor="end">Helix 3 mm</text><text x="{c + 40}" y="{y + 160}" fill="#7dd3fc" font-size="9.5">Retentive 4-5 mm</text>')
+            parts.append(f'<text x="{c + 31}" y="{y + 92}" fill="#7dd3fc" font-size="9">Active arm 12-15 mm</text><text x="{c + 14}" y="{y + 141}" fill="#7dd3fc" font-size="9.5" text-anchor="end">Helix 3 mm</text><text x="{c + 40}" y="{y + 160}" fill="#7dd3fc" font-size="9.5">Retentive 4-5 mm</text>')
         elif i == 1:
             parts.append(f'<path d="M{c - 32} {y + 50} L{c + 32} {y + 50} L{c + 22} {y + 94} Q{c} {y + 106} {c - 22} {y + 94} Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>')
             parts.append(f'<path d="M{c + 24} {y + 88} L{c - 20} {y + 88} M{c - 20} {y + 100} L{c + 22} {y + 112} M{c + 22} {y + 124} L{c - 4} {y + 126} L{c - 4} {y + 162}" fill="none" stroke="#38bdf8" stroke-width="2.6"/><circle cx="{c - 22}" cy="{y + 94}" r="6" fill="none" stroke="#38bdf8" stroke-width="2.6"/><circle cx="{c + 24}" cy="{y + 118}" r="6" fill="none" stroke="#38bdf8" stroke-width="2.6"/>')
@@ -2653,7 +2657,7 @@ def _svg_ch37_minor():
     parts.append('<path d="M570 240 L570 176 Q610 168 644 174 L656 240 Z" fill="#101a33" stroke="#94a3b8" stroke-width="1.4"/><path d="M774 240 L774 176 Q734 168 700 174 L688 240 Z" fill="#101a33" stroke="#94a3b8" stroke-width="1.4"/>')
     parts.append('<path d="M570 160 Q620 152 640 126 L646 172 Q610 164 570 172 Z" fill="#fda4af" opacity="0.55"/><path d="M774 160 Q724 152 704 126 L698 172 Q734 164 774 172 Z" fill="#fda4af" opacity="0.55"/>')
     parts.append('<path d="M712 74 L722 78 L701 190 L696 188 Z" fill="#cbd5e1" stroke="#7dd3fc" stroke-width="1.2"/>')
-    parts.append('<path d="M712 174 L742 174 M712 190 L742 190" stroke="#fbbf24" stroke-width="1.5"/><text x="748" y="198" fill="#fbbf24" font-size="10.5">2 mm</text><text x="578" y="206" fill="#94a3b8" font-size="10">Bone</text><text x="730" y="92" fill="#7dd3fc" font-size="10">Scalpel</text>')
+    parts.append('<path d="M712 174 L742 174 M712 190 L742 190" stroke="#fbbf24" stroke-width="1.5"/><text x="743" y="198" fill="#fbbf24" font-size="10.5">2 mm</text><text x="578" y="206" fill="#94a3b8" font-size="10">Bone</text><text x="730" y="92" fill="#7dd3fc" font-size="10">Scalpel</text>')
     parts.append(_lines(670, 268, ["Through the sulcus, 2 mm apical to the crest", "Cuts trans-septal and alveolar crestal fibres", "after correction of rotations"], anchor="middle", size=10.2, step=15))
     parts.append(_card(24, 328, 252, 174, "IMPACTED TOOTH: 5 STEPS", ["1. Location: tube shift or right angle", "2. Favourable: apex near normal", "3. Space: remove deciduous canine", "4. Excise soft tissue and bone", "5. Attachment: crown with hook,", "celluloid crown, bracket or button"], step=20))
     parts.append(_card(284, 328, 252, 174, "FRENECTOMY", ["Thick, fleshy, fibrous frenum", "Excise totally to the bone level", "Remove palatal fibrous tissue", "Clear the inter-maxillary suture", "Undermine the lip mucosa", "After closure: less scar risk"], step=20))
