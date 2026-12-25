@@ -21455,9 +21455,9 @@ Push the top of a post set deep in soil and it hardly tips. Wash away half the s
 
 - Angle's definition of occlusion (p73): the normal relation of the occlusal inclined planes of the teeth when the jaws are closed.
 - Stamp (centric holding) cusps: mandibular facial and maxillary palatal; shearing / guiding cusps: maxillary buccal and mandibular lingual (p74).
-- Curve of Spee extended = circle of about 4 inch diameter; Andrews' limit = 1.5 mm (p74, p80).
-- Maximum intercuspation lies 1-2 mm forward of centric in most people (p75).
-- Andrews' six keys from 120 models of ideal occlusion (p77).
+- Curve of Spee: extended = circle of about 4 inch diameter; Andrews' limit = 1.5 mm (p74, p80).
+- Maximum intercuspation: lies 1-2 mm forward of centric in most people (p75).
+- Andrews' six keys: from 120 models of ideal occlusion (p77).
 - Angle (1899): Class I upper 6 MB cusp in lower buccal groove; Class II upper 6 DB cusp in lower buccal groove; Class III upper 6 MB cusp between lower 6 and 7 (p88-92).
 - Simon's Law of Canine: orbital plane passes through the distal third of the upper canine (p96).
 - Ackerman-Profitt five steps: alignment, profile, type, class, bite depth (p97-98).
