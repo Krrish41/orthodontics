@@ -448,20 +448,20 @@ Time line of orthodontic pioneers from 1000 B.C. to the straight wire appliance.
 
 ### Definitions & Terminology
 
-### Definitions of Growth (OAS Reference, p25; read from the page image)
+### Definitions of Growth (OAS Reference, p25)
 There is no universally accepted definition of growth.
 
-> **J.S. Huxley:** "The self multiplication of living substance."
+> **Growth (J.S. Huxley):** "The self multiplication of living substance."
 
-> **Krogman:** "Increase in size, change in proportion and progressive complexity."
+> **Growth (Krogman):** "Increase in size, change in proportion and progressive complexity."
 
-> **Todd:** "An increase in size."
+> **Growth (Todd):** "An increase in size."
 
-> **Meridith:** "Entire series of sequential anatomic and physiologic changes taking place from the beginning of prenatal life to senility."
+> **Growth (Meridith):** "Entire series of sequential anatomic and physiologic changes taking place from the beginning of prenatal life to senility."
 
-> **Moyers:** "Quantitative aspect of biologic development per unit of time."
+> **Growth (Moyers):** "Quantitative aspect of biologic development per unit of time."
 
-> **Moss:** "Change in any morphological parameter which is measurable."
+> **Growth (Moss):** "Change in any morphological parameter which is measurable."
 
 ### Definitions of Development and Differentiation (OAS Reference, p26)
 > **Development (Todd):** "Development is progress towards maturity."
@@ -511,7 +511,7 @@ They affect the **rate, timing and character** of growth (OAS Reference, p26-27)
 
 ### Rhythm of Growth (p27)
 
-> **Hooton:** "Human growth is not a steady and uniform process wherein all parts of the body enlarge at the same rate and the increments of one year are equal to that of the preceeding or succeeding year." *(spelling as printed)*
+> **Rhythm of growth (Hooton):** "Human growth is not a steady and uniform process wherein all parts of the body enlarge at the same rate and the increments of one year are equal to that of the preceeding or succeeding year." *(spelling as printed)*
 
 The rhythm is most clearly seen in **stature or body height**.
 
@@ -522,7 +522,7 @@ The rhythm is most clearly seen in **stature or body height**.
 | **Adolescent acceleration**, completed | Through 16th or 18th year | Between 14th and 16th year |
 | **Final slow growth**, ends | About the 25th year | Between 18th and 20th years |
 
-### Growth Spurts (p27; read from the page image)
+### Growth Spurts (p27)
 
 The cause is believed to be the physiological alteration in **hormonal secretion**.
 
@@ -697,7 +697,7 @@ Weight, height, skeletal maturation and ossification are measured and compared w
 * Dyes given to the experimental animal get incorporated in the bones. They show the manner in which bone is laid down, the **site** of growth, and its **direction, duration and amount**.
 * **Dyes:** a. Alizarin Red 5 (as printed); b. Acid Alizarin Blue; c. Trypon Blue; d. Tetracycline; e. Lead acetate.
 
-### Radioisotopes (p30-31; read from the page image)
+### Radioisotopes (p30-31)
 * Injected into tissue, they get incorporated in developing bone and act as **in vivo markers**, detected later by the radioactivity they emit.
 * a. **Technetium - 33**; b. **Calcium - 45**; c. **Potassium - 32** (numbers as printed).
 
@@ -854,7 +854,7 @@ Most bones grow by an interplay of deposition and resorption; the movement is **
 | **Primary** | The bone's **own growth** | Growth of the maxilla at the **tuberosity** pushes it against the cranial base, displacing it **forward and downward** |
 | **Secondary** | Growth and enlargement of an **adjacent bone** | Growth of the **cranial base** displaces the maxilla **forward and downward** |
 
-**Source note:** the text calls primary displacement Fig 4.a and secondary Fig 4.b, but the two drawings appear in the reverse order to Fig 9 of Chapter 3 (p50); a reader has corrected the labels by hand in the scanned copy.
+**Source note:** the text calls primary displacement Fig 4.a and secondary Fig 4.b, but the two drawings appear in the reverse order to Fig 9 of Chapter 3 (p50), so their labels are probably exchanged.
 
 ### Osteogenesis
 
@@ -870,7 +870,7 @@ Bone formation is preceded by a **cartilaginous model**, which is subsequently r
 7. The osteogenic cells become **osteoblasts** and arrange along these bars.
 8. Osteoblasts lay down **osteoid**, which calcifies to form a **lamella of bone**; another layer follows, and this goes on. The calcified cartilage matrix acts as a **support** for bone formation.
 
-### Intra-Membranous Bone Formation (p34; read from the page image)
+### Intra-Membranous Bone Formation (p34)
 Not preceded by a cartilaginous model. "Instead bone is laid down directly in a fibrous membrane."
 
 1. Mesenchymal cells become **aggregated** at the site.
@@ -1226,7 +1226,7 @@ The separate centres fuse into a single, irregular and greatly **perforated** cr
 
 ### Chondro-Cranial Ossification
 
-Both **endochondral and intramembranous** (OAS Reference, p41-42; read from the page image).
+Both **endochondral and intramembranous** (OAS Reference, p41-42).
 
 | Bone | Part | Type | Centres and Time |
 | :--- | :--- | :--- | :--- |
@@ -1534,7 +1534,7 @@ The mandibular arch forms the lateral wall of the stomodeum and gives off the **
 
 ### Meckel's Cartilage
 
-(OAS Reference, p45-46, Fig 5; list read from the page image)
+(OAS Reference, p45-46, Fig 5)
 
 * Derived from the **first branchial arch** around the **41st - 45th day** of intra-uterine life.
 * Extends from the cartilaginous **otic capsule** to the **midline or symphysis**; provides a **template** for guiding the growth of the mandible.
@@ -1786,7 +1786,7 @@ Fig 11.D also shows **bone resorption leading to formation of the antigonial not
 
 ### Angle, Lingual Tuberosity, Alveolar Process and Chin
 
-*(OAS Reference, p53; the angle read from the page image)*
+(OAS Reference, p53)
 
 ### Angle of the Mandible
 
@@ -2122,7 +2122,7 @@ The enamel organ hangs from the dental lamina like a clapperless bell on a strin
 
 ### Chronology of the Primary Dentition (Table 1)
 
-*(OAS Reference, p63; read from the page image. The column headings are printed out of line in the book and are given here in the order of Table 2.)*
+*(OAS Reference, p63. The column headings are printed out of line in the book and are given here in the order of Table 2.)*
 
 | Tooth | Hard Tissue Begins (in utero) | Enamel at Birth | Enamel Completed | Eruption | Root Completed |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2152,7 +2152,7 @@ The enamel organ hangs from the dental lamina like a clapperless bell on a strin
 
 ### Chronology of the Permanent Dentition (Table 2)
 
-*(OAS Reference, p64; read from the page image. Enamel at birth: only the first molars, "sometimes a trace".)*
+*(OAS Reference, p64. Enamel at birth: only the first molars, "sometimes a trace".)*
 
 | Tooth | Hard Tissue Begins | Enamel Completed | Eruption | Root Completed |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2308,7 +2308,7 @@ The arches consist of sets of deciduous and permanent teeth, with the deciduous 
 
 ### Second Transitional Period: Leeway Space of Nance
 
-(OAS Reference, p66, Fig 9; read from the page image)
+(OAS Reference, p66, Fig 9)
 
 | Arch | Total | Each Side |
 | :--- | :--- | :--- |
@@ -2785,7 +2785,7 @@ The terms 'normal' and 'malocclusion' as used in orthodontics refer mainly to th
 
 The book calls Angle's definition an over-simplification: occlusion is a complex phenomenon involving the **teeth, periodontal ligament, the jaws, the temporomandibular joint, the muscles and the nervous system** (p73).
 
-### Terminology (Verbatim) (OAS Reference, p73-74)
+### Terminology (OAS Reference, p73-74)
 > **Ideal occlusion:** "It is a pre-conceived theoretical concept of occlusal structural & functional relationships that include idealized principles & characteristics that an occlusion should have." (OAS Reference, p73)
 
 > **Physiologic occlusion:** "This refers to an occlusion that deviates in one or more ways from ideal yet it is well adapted to that particular environment, is esthetic and shows no pathologic manifestations or dysfunction." (OAS Reference, p73-74)
@@ -2983,7 +2983,7 @@ Think of the stamp cusps as pestles and the opposing fossae and marginal ridges 
 
 ### Definitions & Terminology
 
-### Definitions (Verbatim) (OAS Reference, p76-77)
+### Definitions (OAS Reference, p76-77)
 > **Eccentric occlusion:** "Eccentric occlusion refers to contact of teeth that occurs during movement of the mandible." (OAS Reference, p76)
 
 > **Functional occlusion (working side occlusion):** "Functional occlusion (also called working side occlusion) refers to tooth contacts that occur in the segment of the arch towards which the mandible moves." (OAS Reference, p77)
@@ -2996,7 +2996,7 @@ Think of the stamp cusps as pestles and the opposing fossae and marginal ridges 
 
 > **Anterior guidance:** "Anterior guidance refers to anterior tooth functions which separate the posterior teeth during eccentric motions of the jaw." (OAS Reference, p77)
 
-> **Long axis of the clinical crown:** the line passing along the long axis of the crown through the most prominent part in the center of the labial or buccal surface (OAS Reference, p79).
+> **Long axis of the clinical crown:** "The second key makes use of a line that passes along the long axis of the crown through the most prominent part in the center of the labial or buccal surface. This line is called the long axis of the clinical crown." (OAS Reference, p79)
 
 ### Classification: Eccentric Occlusion and Andrews' Six Keys
 
@@ -3182,7 +3182,7 @@ In order to have a system of classification, standards should be set up that rep
 * c. Classification helps in communicating the problem.
 * d. Comparison of the various malocclusions is made easy by classification.
 
-### Definitions of Individual Tooth Malpositions (Verbatim) (OAS Reference, p84)
+### Definitions of Individual Tooth Malpositions (OAS Reference, p84)
 > **Distal inclination or distal tipping:** "This refers to a condition where the crown of the tooth is tilted or inclined distally." (p84)
 
 > **Mesial inclination or mesial tipping:** "This is a condition where the crown of the tooth is tilted or inclined mesially." (p84)
@@ -3270,7 +3270,7 @@ These are characterized by abnormal relationship between two teeth or groups of 
 | **Transverse** | **Crossbite** | "The term crossbite refers to abnormal transverse relationship between the upper and lower arches." (p85) |
 
 ### Skeletal Malocclusions (OAS Reference, p85-87)
-> **Skeletal malocclusions:** "They are malocclusions caused due to abanormalities [sic] in the maxilla or mandible." The defects can be in **size, position or relationship** between the jaws, and occur in the sagittal, vertical and transverse planes (p85).
+> **Skeletal malocclusions:** "They are malocclusions caused due to abanormalities [sic] in the maxilla or mandible. The defects can be in **size, position or relationship** between the jaws. The skeletal malocclusions can also occur in the three planes of space namely sagittal, vertical and transverse planes." (p85)
 
 * **Sagittal plane:** "the forward placement of a jaw is referred to as prognathism while retrognathism refers to a more backward placement of a jaw." These can occur in one or both jaws and in various combinations (p85).
 * **Transverse plane:** usually a result of narrowing or widening of the jaws, described as narrow maxilla, wide mandible etc., and usually referred to as **crossbites** (p87).
@@ -3488,7 +3488,7 @@ A Class III molar relation on one side and a Class I relation on the other side.
 
 ### Comparison Tables
 
-### Table 1: Class II Division 1 versus Division 2 *(OAS Reference, p93, verified from page image)*
+### Table 1: Class II Division 1 versus Division 2 (OAS Reference, p93)
 | Feature | Division 1 | Division 2 |
 | :--- | :--- | :--- |
 | **Overjet** | Increased | Decreased |
@@ -3628,14 +3628,18 @@ Angle treated the upper first molar like a fixed signpost and asked where the lo
 
 ### Definitions & Terminology
 
-### Terms Defined in the Chapter (Verbatim)
+### Definitions
 > **Frankfort horizontal plane:** "This is a plane that connects the upper margin of the external auditory meatus to the infra-orbital margin." (OAS Reference, p95)
 
 > **Orbital plane:** "This plane is perpendicular to the Frankfort horizontal plane, dropped down from the bony orbital margin directly under the pupil of the eye." (OAS Reference, p96)
 
 > **Simon's Law of Canine:** "According to Simon, this plane should pass through the distal third of the upper canine. This is called Simon's Law of Canine." (OAS Reference, p96)
 
-> **Neutrocclusion / Distocclusion / Mesioclusion (Lischer):** synonymous with Angle's Class I, Class II and Class III malocclusion respectively (OAS Reference, p95).
+> **Neutrocclusion (Lischer):** "Synonymous with Angle's Class I malocclusion." (OAS Reference, p95)
+
+> **Distocclusion (Lischer):** "Synonymous with Angle's Class II malocclusion." (OAS Reference, p95)
+
+> **Mesioclusion (Lischer):** "Synonymous with Angle's Class III malocclusion." (OAS Reference, p95)
 
 ### Classifications With Authors: Dewey, Lischer and Bennet
 
@@ -5476,7 +5480,7 @@ The first index only counted crooked teeth. The next added a ruler (1.5 mm) and 
 
 ### Definitions & Terminology
 
-### Definitions (Verbatim) (OAS Reference, p133-134)
+### Definitions (OAS Reference, p133-134)
 > **Orthodontic diagnosis:** "Orthodontic diagnosis deals with recognition of the various characteristics of the malocclusion. It involves collection of pertinent data in a systematic manner to help in identifying the nature and cause of the problem." (OAS Reference, p133)
 
 Orthodontic diagnosis should be based on sound scientific knowledge combined at times with clinical experience and common sense. Diagnosis involves development of a comprehensive data base of pertinent information, derived from case history, clinical examination and other diagnostic aids such as study casts, radiographs and photographs. A systematic approach to the examination is essential to ensure that nothing is overlooked (p133).
@@ -5539,7 +5543,7 @@ Many malocclusions such as **skeletal Class II, Class III** and congenital condi
 
 ### Orthodontics Case Record (Table 1, OAS p135-137)
 
-The book gives a printed case record (proforma). Its fields, in order (OAS Reference, p135-137, read from the page images):
+The book gives a printed case record (proforma). Its fields, in order (OAS Reference, p135-137):
 
 | Part | Fields and Options |
 | :--- | :--- |
@@ -5693,7 +5697,7 @@ Flowchart of orthodontic diagnostic aids: essential (case history, clinical exam
 
 ### Definitions & Terminology
 
-### Definitions (Verbatim) (OAS Reference, p141-145)
+### Definitions (OAS Reference, p141-145)
 > **Facial divergence:** "Facial divergence is defined as an anterior or posterior inclination of the lower face relative to the forehead." (OAS Reference, p141)
 
 > **Nasolabial angle:** "It is the angle formed between the lower border of the nose and a line connecting the intersection of nose and upper lip with the tip of the lip (labrale superius)." (OAS Reference, p144)
@@ -5713,7 +5717,7 @@ Flowchart of orthodontic diagnostic aids: essential (case history, clinical exam
 | **Facial form (scientific)** | Mesoprosopic; Euryprosopic; Leptoprosopic | Average or normal; broad and short; long and narrow | p139 |
 | **Facial profile** | Straight; Convex; Concave | Two reference lines nearly straight; angle with concavity facing the tissue; angle with convexity towards the tissue | p140-141 |
 | **Facial divergence** | Anterior divergent; Posterior divergent; Straight (orthognathic) | Forehead-chin line inclined anteriorly towards chin; slants posteriorly towards chin; straight, perpendicular to floor | p141 |
-| **Lips** | Competent; Incompetent; Potentially incompetent; Everted | See section 3 | p143 |
+| **Lips** | Competent; Incompetent; Potentially incompetent; Everted | See "Extra-oral Examination" | p143 |
 
 ### Extra-oral Examination: Landmarks and Their Significance
 
@@ -5923,7 +5927,7 @@ Before opening the door you read the facade: its overall shape (head and face ty
 
 ### Definitions & Terminology
 
-### Definitions (Verbatim) (OAS Reference, p146-147)
+### Definitions (OAS Reference, p146-147)
 > **Postural rest position:** "The postural rest position is the position of the mandible at which the muscles that close the jaws and those that open them are, in a state of minimal contraction to maintain the posture of the mandible." (OAS Reference, p146)
 
 > **Inter-occlusal clearance (freeway space):** "At the postural rest position, a space exists between the upper and lower jaws. This space is called the inter-occlusal clearance or the freeway space." (OAS Reference, p146)
@@ -6106,7 +6110,7 @@ A car can look perfect parked yet pull to one side when driven. The functional e
 
 ### Definitions & Terminology
 
-### Definitions (Verbatim) (OAS Reference, p148-155)
+### Definitions (OAS Reference, p148-155)
 > **Orthodontic study models:** "Orthodontic study models are accurate plaster reproductions of the teeth and their surrounding soft tissues." (OAS Reference, p148)
 
 > **Gnathostatic models:** "They are orthodontic study models where the base of the maxillary cast is trimmed to correspond to the Frankfort horizontal plane." (OAS Reference, p148)
@@ -6171,7 +6175,7 @@ EMG can be repeated after therapy to see if **muscle balance** is achieved.
 
 **William Conrad Roentgen discovered X-rays in 1895** (OAS Reference, p152). Radiographs are grouped as (1) intra-oral and (2) extra-oral.
 
-### Uses of Radiographs in Orthodontics (Table 1, p152, read from the page image)
+### Uses of Radiographs in Orthodontics (Table 1, p152)
 1. To assess general development of the dentition, presence, absence and state of eruption of the teeth.
 2. To establish the presence or absence of supernumerary teeth.
 3. To determine the extent of root resorption of deciduous teeth.
@@ -6332,7 +6336,7 @@ Models are a 3-D copy of the crime scene you can turn in your hands, a set-up is
 
 ### Definitions & Terminology
 
-### Definitions (Verbatim) (OAS Reference, p156-160)
+### Definitions (OAS Reference, p156-160)
 > **Xeroradiography:** "Xeroradiography is a completely dry, non-chemical process which makes use of the electrostatic process as in Xerox machines." (OAS Reference, p156)
 
 > **Conventional tomography:** "This is a process by which a layer of an image within the body is produced while the images of structures above and below that layer are made invisible by blurring." (OAS Reference, p158)
@@ -6522,7 +6526,7 @@ Each advance fixes one limit of the plain film: xeroradiography sharpens the out
 
 ### Definitions & History
 
-### Definitions (Verbatim) (OAS Reference, p161)
+### Definitions (OAS Reference, p161)
 > **Cephalometrics:** "The term cephalometrics is used to describe the analysis and measurements made on the cephalometric radiographs." (OAS Reference, p161)
 
 > **Craniometry:** "Craniometry involved measurements of cranio-facial dimensions of skulls of dead persons." (OAS Reference, p161)
@@ -6571,7 +6575,7 @@ The cephalometric radiographs are taken using an apparatus that consists of an *
 
 A number of possible errors may creep in during cephalometry as it involves a number of steps such as obtaining a good radiograph, use of geometric constructions, and analysis and interpretation of the values obtained without any observer bias. Although conventional cephalometry may be associated with a number of sources of errors, it still offers **vital information** for the orthodontist in diagnosis and treatment planning (OAS Reference, p178).
 
-### Table 4: Sources of Errors in Cephalometry (OAS Reference, p177, read from the page image)
+### Table 4: Sources of Errors in Cephalometry (OAS Reference, p177)
 | Error | Cause of Error | How to Minimize the Error |
 | :--- | :--- | :--- |
 | **1A. Radiographic projection - Magnification:** a certain amount of enlargement is seen in cephalometric radiographs | X-ray beams are not parallel with all points of the object | Long focus-object distance and short object-film distance; use angular rather than linear measurements |
@@ -6672,7 +6676,7 @@ A cephalostat is a tripod bolted to the floor with the subject's head clamped at
 
 ### Definitions
 
-### Definitions (Verbatim) (OAS Reference, p163)
+### Definitions (OAS Reference, p163)
 > **Anatomic landmarks:** "These landmarks represent actual anatomic structures of the skull." (OAS Reference, p163)
 
 > **Derived landmarks:** "These are landmarks that have been obtained secondarily from anatomic structures in a cephalogram." (OAS Reference, p163)
@@ -6695,10 +6699,10 @@ N - Nasion, S - Sella, O - Orbitale, ANS - Anterior nasal spine, PNS - Posterior
 
 ### Landmarks: Definition and Significance
 
-Each landmark is quoted as printed (OAS Reference, p165-166, read from the page images).
+Each landmark is quoted as printed (OAS Reference, p165-166).
 
 ### Cranial and Cranial Base Landmarks
-| Landmark | Definition (verbatim) | Why It Matters |
+| Landmark | Definition | Why It Matters |
 | :--- | :--- | :--- |
 | **Nasion (N)** | "The most anterior point midway between the frontal and nasal bones on the fronto-nasal suture." (p165) | Anterior end of SN, facial plane and basion-nasion plane. |
 | **Sella (S)** | "The point representing the midpoint of the pituitary fossa or sella turcica. It is a constructed point in the mid-sagittal plane." (p165) | Posterior end of SN (anterior cranial base); with gnathion forms the Y axis. |
@@ -6712,7 +6716,7 @@ Each landmark is quoted as printed (OAS Reference, p165-166, read from the page 
 | **Glabella** | "It is the most prominent point of the forehead in the mid-sagittal plane." (p166) | Soft tissue / forehead reference. |
 
 ### Maxillary Landmarks
-| Landmark | Definition (verbatim) | Why It Matters |
+| Landmark | Definition | Why It Matters |
 | :--- | :--- | :--- |
 | **Point A (subspinale)** | "It is the deepest point in the midline between the anterior nasal spine and alveolar crest between the two central incisors. It is also called subspinale." (p165) | Antero-posterior position of maxillary base (SNA, ANB, A-Pog line, Wits AO). |
 | **Anterior nasal spine (ANS)** | "It is the anterior tip of the sharp bony process of the maxilla in the midline of the lower margin of anterior nasal opening." (p166) | Anterior end of palatal plane. |
@@ -6722,7 +6726,7 @@ Each landmark is quoted as printed (OAS Reference, p165-166, read from the page 
 | **Ptm point** | "It is the intersection of the inferior border of the foraman rotundum with the posterior wall of the pterygo-maxillary fissure." (p166) | Origin of the facial axis (Ptm to gnathion). |
 
 ### Mandibular Landmarks
-| Landmark | Definition (verbatim) | Why It Matters |
+| Landmark | Definition | Why It Matters |
 | :--- | :--- | :--- |
 | **Point B (supramentale)** | "It is the deepest point in the midline between the alveolar crest of mandible and the mental process. It is also called supramentale." (p165) | Antero-posterior position of mandibular base (SNB, ANB, Wits BO). |
 | **Infradentale** | "The highest and most anterior point on the alveolar process, in the median plane between the mandibular central incisors." (p166) | Lower alveolar crest. |
@@ -6732,7 +6736,7 @@ Each landmark is quoted as printed (OAS Reference, p165-166, read from the page 
 | **Gonion (Go)** | "It is a constructed point at the junction of ramal plane and the mandibular plane." (p166) | Posterior end of mandibular planes. |
 
 ### Soft Tissue Landmarks
-| Landmark | Definition (verbatim) | Why It Matters |
+| Landmark | Definition | Why It Matters |
 | :--- | :--- | :--- |
 | **Chelion** | "It is the lateral terminus of the oral slit on the outer corner of the mouth." (p166) | Corner of mouth. |
 | **Subnasale** | "The point where the lowest border of the nose meets the outer contour of the upper lip." (p166) | Junction of nose and upper lip. |
@@ -6863,9 +6867,9 @@ One of the most frequently used cephalometric analyses is the Downs analysis. Do
 
 ### Skeletal Parameters: Definition, Norm and Significance
 
-Definitions are quoted as printed (OAS Reference, p169, read from the page image).
+Definitions are quoted as printed (OAS Reference, p169).
 
-| Parameter | Definition (verbatim) | Mean (Range) | Significance |
+| Parameter | Definition | Mean (Range) | Significance |
 | :--- | :--- | :--- | :--- |
 | **Facial angle** | "It is the inside inferior angle formed by the intersection of nasion-pogonion plane and the F.H. plane." (fig 5.a) | 87.8 deg (82 to 95) | Antero-posterior positioning of the mandible in relation to the upper face. **Increases** in skeletal Class III with prominent chin; **decreases** in skeletal Class II. |
 | **Angle of convexity** | "This angle is formed by the intersection of a line from nasion to point A and a line from point A to pogonion." (fig 5.b) | 0 deg (-8.5 to 10) | Reveals convexity or concavity of the skeletal profile. Positive or increased: prominent maxillary denture base relative to mandible. Decreased or negative: prognathic profile. |
@@ -6875,7 +6879,7 @@ Definitions are quoted as printed (OAS Reference, p169, read from the page image
 
 ### Dental Parameters: Definition, Norm and Significance
 
-(OAS Reference, p169, p171, read from the page images)
+(OAS Reference, p169, p171)
 
 | Parameter | Definition (as printed) | Mean (Range) | Significance |
 | :--- | :--- | :--- | :--- |
@@ -6887,7 +6891,7 @@ Definitions are quoted as printed (OAS Reference, p169, read from the page image
 
 ### Table 1: Variables and Norms for Downs Analysis
 
-(OAS Reference, p172, read from the page image)
+(OAS Reference, p172)
 
 | Variable | Mean value | Range |
 | :--- | :--- | :--- |
@@ -7024,7 +7028,7 @@ According to Steiner the lips in a well balanced face should **touch** a line ex
 * Lips beyond the line: **protrusive**, interpreted as a **convex** profile.
 * Lips behind the line: **retrusive**; the patient may have a **concave** profile.
 
-### Table 2: Variables and Norms for Steiner Analysis (p175, read from the page image)
+### Table 2: Variables and Norms for Steiner Analysis (p175)
 | Variable | Mean value |
 | :--- | :--- |
 | **Skeletal** | |
@@ -7174,9 +7178,9 @@ Steiner measures from a fixed lamp post at nasion; but if that post is itself se
 ### Definitions & Terminology
 
 ### Terms (OAS Reference, p179)
-> "Biologic age, skeletal age, bone age, and skeletal maturation are nearly synonymous terms used to describe the stages of maturation of a person." (OAS Reference, p179)
+> **Skeletal maturation:** "Biologic age, skeletal age, bone age, and skeletal maturation are nearly synonymous terms used to describe the stages of maturation of a person." (OAS Reference, p179)
 
-> **The sesamoid bone:** "The sesamoid bone is a small nodular bone most often present embedded in tendons in the region of the thumb." (OAS Reference, p182)
+> **Sesamoid bone:** "The sesamoid bone is a small nodular bone most often present embedded in tendons in the region of the thumb." (OAS Reference, p182)
 
 ### Classification: Methods of Assessing Skeletal Maturity
 
@@ -7213,7 +7217,7 @@ The hand-wrist region is made up of numerous small bones which show a predictabl
 
 ### Indications of Hand-Wrist Radiographs (Table 1)
 
-(OAS Reference, p182, Table 1, read from the page image)
+(OAS Reference, p182, Table 1)
 
 | No. | Indication |
 | :--- | :--- |
@@ -7341,7 +7345,7 @@ Greulich and Pyle published an **atlas** containing ideal skeletal age pictures 
 
 ### Bjork, Grave and Brown: Nine Stages
 
-They divided skeletal development into **9 stages**, each representing a level of skeletal maturity (Fig 3). Appropriate chronological age for each stage was given by **Schopf in 1978** (OAS Reference, p182, p185, read from the page images).
+They divided skeletal development into **9 stages**, each representing a level of skeletal maturity (Fig 3). Appropriate chronological age for each stage was given by **Schopf in 1978** (OAS Reference, p182, p185).
 
 | Stage | Males / Females | Features | Significance |
 | :--- | :--- | :--- | :--- |
@@ -7376,7 +7380,7 @@ A system proposed by **Leonard S. Fishman in 1982** (printed "Leonord"). It uses
 
 **Four stages of bone maturation** used (p186): (1) epiphysis equal in width to diaphysis; (2) appearance of adductor sesamoid of the thumb; (3) capping of epiphysis; (4) fusion of epiphysis.
 
-### Table 2: Fishman's Skeletal Maturity Indicators (p186, read from the page image)
+### Table 2: Fishman's Skeletal Maturity Indicators (p186)
 | SMI | Feature |
 | :--- | :--- |
 | 1 | The third finger proximal phalanx shows equal width of epiphysis and diaphysis. |
@@ -7391,7 +7395,7 @@ A system proposed by **Leonard S. Fishman in 1982** (printed "Leonord"). It uses
 | 10 | Fusion of epiphysis and diaphysis in the middle phalanx of third finger. |
 | 11 | Fusion of epiphysis and diaphysis seen in the radius. |
 
-### Table 3: Approximate Chronological Age and Percentage of Growth Completed (p187, read from the page image)
+### Table 3: Approximate Chronological Age and Percentage of Growth Completed (p187)
 **Female**
 | SMI | Age (years) | % adolescent growth completed | % of max growth completed | % of mand. growth completed |
 | :--- | :--- | :--- | :--- | :--- |
@@ -7546,7 +7550,7 @@ Pubertal growth velocity curve with Bjork stages 1, 4, 5, 6 and 9 marked; and th
 
 ### Hassel and Farman: Six Stages of Vertebral Development
 
-(OAS Reference, p189, p191, read from the page images)
+(OAS Reference, p189, p191)
 
 | Stage | Name | Growth Expected | Inferior Borders | C3 and C4 Bodies |
 | :--- | :--- | :--- | :--- | :--- |
@@ -7657,7 +7661,7 @@ Study casts are essential diagnostic aids. The study models provide a **three di
 
 **Principle** (OAS Reference, p193): Many malocclusions occur as a result of **discrepancy between arch length and tooth material**. Carey's analysis helps in determining the extent of the discrepancy. It is performed on the **lower cast**. The same analysis on the upper cast is called **Arch Perimeter Analysis**.
 
-### Step-by-Step (p193, read from the page image)
+### Step-by-Step (p193)
 1. **Determination of arch length:** the arch length anterior to the first permanent molar is measured using a **soft brass wire**. The wire is placed contacting the **mesial surface of the first permanent molar** of one side and is passed over the **buccal cusps of the premolars** and along the anteriors, and is continued on the opposite side in the same way up to the mesial surface of the opposite first permanent molar.
 
 | Anterior teeth | Path of the brass wire |
@@ -7671,7 +7675,7 @@ Study casts are essential diagnostic aids. The study models provide a **three di
 
 ### Carey's Inference (Table 1)
 
-(OAS Reference, p194, Table 1, read from the page image)
+(OAS Reference, p194, Table 1)
 
 | Discrepancy | Inference |
 | :--- | :--- |
@@ -7697,7 +7701,7 @@ Study casts are essential diagnostic aids. The study models provide a **three di
 
 **P.M.B.A.W. % = P.M.B.A.W. x 100 / T.T.M.**
 
-### Table 2: Ashley Howe's Analysis Inference (p195, read from the page image)
+### Table 2: Ashley Howe's Analysis Inference (p195)
 | PMBAW % | Inference |
 | :--- | :--- |
 | 37 or less | Need for extraction |
@@ -7803,7 +7807,7 @@ Pont's analysis helps in (OAS Reference, p195):
 
 ### Pont's Analysis: Measurements, Formulas and Inference
 
-(OAS Reference, p195-196, Fig 2, read from the page images)
+(OAS Reference, p195-196, Fig 2)
 
 | Value | How It Is Obtained |
 | :--- | :--- |
@@ -7925,7 +7929,7 @@ Tooth size is an important factor in orthodontic diagnosis and treatment plannin
 | **Sum of mandibular 6** | All teeth mesial to the mandibular first premolars |
 | **Sum of maxillary 6** | All teeth mesial to the maxillary first premolars |
 
-### Overall Ratio (p197, read from the page image)
+### Overall Ratio (p197)
 According to Bolton, the sum of mesio-distal widths of the mandibular teeth anterior to the second permanent molars is **91.3%** of the mesio-distal width of the maxillary teeth mesial to the second molars.
 
 **Overall ratio = sum of mandibular 12 x 100 / sum of maxillary 12**
@@ -7959,7 +7963,7 @@ The sum of mesio-distal width of the mandibular anteriors should be **77.2%** of
 
 ### Table 3: Probability Tables for Predicting the Sizes of Unerupted Cuspids and Bicuspids
 
-*(OAS Reference, p198, read from page images at high magnification. Column heads are the sum of the four mandibular incisors (21/12) in mm; rows are probability levels; cells are the predicted width of 3, 4 and 5 in mm.)*
+*(OAS Reference, p198. Column heads are the sum of the four mandibular incisors (21/12) in mm; rows are probability levels; cells are the predicted width of 3, 4 and 5 in mm.)*
 
 ### A. Mandibular Bicuspids and Cuspids - Males
 | 21/12 (%) | 19.5 | 20 | 20.5 | 21 | 21.5 | 22 | 22.5 | 23 | 23.5 | 24 | 24.5 | 25 | 25.5 |
@@ -8118,7 +8122,7 @@ Bolton checks that the lower teeth (the box) and upper teeth (the lid) are cut t
 ### Definitions & Terminology
 
 ### Terms (OAS Reference)
-> "Orthodontic tooth movement is a unique process where a solid object (tooth) is made to move through a solid medium (bone)." (OAS Reference, p199)
+> **Orthodontic tooth movement:** "Orthodontic tooth movement is a unique process where a solid object (tooth) is made to move through a solid medium (bone)." (OAS Reference, p199)
 
 > **Physiologic tooth movements:** "Physiologic tooth movements are naturally occurring tooth movements that take place during and after tooth eruption." (OAS Reference, p199)
 
@@ -8321,11 +8325,11 @@ Push a post through firm wet sand and it will not budge; but if the sand in fron
 
 > **Hyalinization:** "Hyalinization is a form of tissue degeneration characterized by formation of a clear, eosinophilic homogenous substance." (OAS Reference, p204)
 
-> "Hyalinization of the periodontal ligament denotes a compressed and locally degenerated periodontal ligament." (OAS Reference, p204)
+> **Hyalinization:** "Hyalinization of the periodontal ligament denotes a compressed and locally degenerated periodontal ligament." (OAS Reference, p204)
 
 ### Principles: Optimum Orthodontic Force
 
-### Magnitude (OAS Reference, p204, read from the page image)
+### Magnitude (OAS Reference, p204)
 **Oppenheim and Schwarz**, following extensive studies, state that the optimum force is equivalent to the **capillary pulse pressure**, which is **20-26 gm/ sq. cm of root surface area**.
 
 ### Characteristics (p204)
@@ -8392,7 +8396,7 @@ Studies show tooth movement progresses through three stages; **Burstone** catego
 * **Age** of the patient.
 * **Extent** of the hyalinized tissue.
 
-### Fig 4 Graph (p206, read from the page image)
+### Fig 4 Graph (p206)
 Y axis: tooth movement (0, 1 mm, 2 mm); X axis: initial phase, lag phase, post lag phase. A steep rise in the initial phase reaching a plateau below 1 mm, a flat lag phase labelled **undermining resorption**, then a steady rise in the post lag phase labelled **frontal resorption**.
 
 ### Phases of Tooth Movement (OAS Reference, p205-206)
@@ -8711,7 +8715,7 @@ Osteoid on the tension side calcifies to form bone lamellae; periodontal fibres 
 ### Alternative Biologic Pathway (p210, p212)
 Orthodontic force causes some **tissue injury**; **hydrolytic enzymes** are released which **activate the enzyme collagenase**, contributing to bone resorption.
 
-### Summary of Biochemical Reactions (chart, p211, read from the page image)
+### Summary of Biochemical Reactions (chart, p211)
 **Orthodontic force** -> **Bio-physical reactions** (bone deformation, compression of periodontal ligament, tissue injury) -> **Production of first messengers** (hormones e.g. P.T.H., prostaglandins, neurotransmitters) -> **Production of second messengers** (C amp, C gmp, Ca++) -> **+VE increase in cells of resorption; -VE increase in cells of deposition** -> **Bone remodeling** -> **Orthodontic tooth movement**.
 
 Side pathways on the chart: **piezoelectric response** from the bio-physical reactions directly to the +VE / -VE cell step; **inflammation -> activation of collagenase** from the bio-physical reactions to bone remodeling.
@@ -8857,7 +8861,7 @@ Physics, Mathematics and Engineering.
 
 * Two forces of the same magnitude, parallel, acting in opposite directions, with **non-collinear** lines of action.
 * A couple acting upon a body brings about **pure rotation**.
-* **Fig 1 (read from the page image):** (A) a bar with **50 grams** acting downward and **50 grams** acting upward, each **10 mm** from the centre; (B) clinical application of a couple in the **treatment of rotations** (opposite forces on the labial and lingual of a rotated tooth).
+* **Fig 1:** (A) a bar with **50 grams** acting downward and **50 grams** acting upward, each **10 mm** from the centre; (B) clinical application of a couple in the **treatment of rotations** (opposite forces on the labial and lingual of a rotated tooth).
 
 ### Centre of Resistance (p214-215, Figs 2 and 3)
 
@@ -8889,7 +8893,7 @@ Physics, Mathematics and Engineering.
 * **Moment = Magnitude of force x distance** (perpendicular distance from the centre of resistance to the line of action of the force).
 * Unit: **gram millimetres**.
 * Two variables: **magnitude of force** and **distance from the centre of resistance**; either can be manipulated to produce the desired force system.
-* **Fig 4 (read from the page image):** **100 grams** at **10 mm** from the centre of resistance gives a **moment of 1000 gm mm**.
+* **Fig 4:** **100 grams** at **10 mm** from the centre of resistance gives a **moment of 1000 gm mm**.
 
 ### Centre of Rotation
 
@@ -8996,7 +9000,7 @@ Couple (two 50 g forces, 10 mm either side, opposite directions); centre of resi
 ### Definitions & Terminology
 
 ### Definitions (OAS Reference)
-> **Tipping:** "Tipping is a simple type of tooth movement where a single force is applied to the crown which results in movement of the crown in the direction of the force and the root in the opposite direction." *(OAS Reference, p216; OCR "the-ract" read as "the root")*
+> **Tipping:** "Tipping is a simple type of tooth movement where a single force is applied to the crown which results in movement of the crown in the direction of the force and the root in the opposite direction." (OAS Reference, p216)
 
 > **Controlled tipping:** "Controlled tipping of a tooth occurs when a tooth tips about a centre of rotation at its apex." (OAS Reference, p217)
 
@@ -9097,7 +9101,7 @@ Any movement that is not pure translation or rotation is a **combination of both
 * c. A specific magnitude-time pattern, for example **200 - 300 gms** of force **10 - 14 hours a day**.
 * d. The inactive period each day must be sufficient to keep the PDL healthy over the total period of use.
 
-### Fig 7 Graph (p219, read from the page image)
+### Fig 7 Graph (p219)
 Force against duration: **interrupted** force is a high flat line broken into segments; **continuous** force declines slowly and stays fairly level; **intermittent** force starts high and falls steeply to zero.
 
 ### Notes (p220)
@@ -9199,11 +9203,11 @@ Tipping is a door swinging on a hinge - the hinge at the root tip (controlled) o
 ### Definitions & Terminology
 
 ### Definitions (OAS Reference, p221)
-> "The resistance that the anchorage areas offer to these unwanted tooth movements is called anchorage." (OAS Reference, p221)
+> **Anchorage:** "The resistance that the anchorage areas offer to these unwanted tooth movements is called anchorage." (OAS Reference, p221)
 
-> **Graber:** "Graber has defined anchorage in orthodontics as the nature and degree of resistance to displacement offered by an anatomic unit for the purpose of effecting tooth movement." (OAS Reference, p221)
+> **Anchorage (Graber):** "Graber has defined anchorage in orthodontics as the nature and degree of resistance to displacement offered by an anatomic unit for the purpose of effecting tooth movement." (OAS Reference, p221)
 
-> **White and Gardiner:** "Anchorage is the site of delivery from which a force is exerted." (OAS Reference, p221)
+> **Anchorage (White and Gardiner):** "Anchorage is the site of delivery from which a force is exerted." (OAS Reference, p221)
 
 ### Basis (p221)
 Tooth movement is brought about by forces generated by the active components of an appliance; the force is derived from anatomic areas which act as **anchors**. By **Newton's third law of motion** - for every action there is an equal and opposite reaction - forces moving teeth may induce an equal and opposite force on the anchorage units, tending to cause their movement, which is **not desirable**.
@@ -9252,7 +9256,7 @@ Used mainly when adequate resistance cannot be obtained intraorally; to bring ab
 
 ### Classification of Anchorage (Moyers)
 
-(OAS Reference, p223, Table, read from the page image)
+(OAS Reference, p223, Table)
 
 | Basis | Types |
 | :--- | :--- |
@@ -9400,7 +9404,7 @@ To push a small boat away you brace against something that should not move - a p
 | **Intermaxillary (Baker's)** | Units in one jaw move teeth in the opposing jaw | **Class II elastics** (lower molar to upper anteriors); **Class III elastics** (upper molar to lower anteriors) (Fig 5) (p225) |
 | **Single or primary** | One tooth with greater alveolar support moves another with lesser support | - (p226) |
 | **Compound** | More than one tooth with greater support moves teeth with lesser support | - (p226) |
-| **Multiple or reinforced** | More than one type of resistance unit | See section 4 (p226) |
+| **Multiple or reinforced** | More than one type of resistance unit | See "Reinforcement of Anchorage" (p226) |
 
 ### Reinforcement of Anchorage
 
@@ -9541,7 +9545,7 @@ Reciprocal anchorage is a tug of war between two equal teams - both move to the 
 
 ### Classification: Transient (Self-Correcting) Malocclusions
 
-(OAS Reference, p229, list read from the page image)
+(OAS Reference, p229)
 
 * a. Open bite seen in the gum pads
 * b. Spacing in deciduous dentition
@@ -9925,7 +9929,7 @@ Time line of preventive versus interceptive procedures; loss of arch length from
 
 ### Classification of Space Maintainers
 
-(OAS Reference, p238, Table 1, read from the page image)
+(OAS Reference, p238, Table 1)
 
 | Author | Classification |
 | :--- | :--- |
@@ -10699,7 +10703,7 @@ The patient **clenches the teeth while counting to ten**, repeated for some dura
 
 Skeletal malocclusion diagnosed at an early age can be intercepted to **reduce its severity**. These **growth modulation** procedures aim at normalizing the skeletal relationship (OAS Reference, p255).
 
-**Table 1 (read from the page image)**
+**Table 1**
 
 | Skeletal Malocclusion | Interception |
 | :--- | :--- |
@@ -11600,7 +11604,7 @@ Slow dento-alveolar expansion; in the **deciduous and early mixed dentition** a 
 * **Mild expansion**: **expanded arch wires**.
 * **Quad helix** or **transpalatal arch** can be used along with fixed mechanotherapy.
 
-### Table 1: Slow versus Rapid Expansion (OAS Reference, p274, read from the page image)
+### Table 1: Slow versus Rapid Expansion (OAS Reference, p274)
 
 | Feature | Slow expansion | Rapid expansion |
 | --- | --- | --- |
@@ -11702,7 +11706,7 @@ A shoe stretched a little each evening keeps its new shape; one forced wide in a
 * Most extractions are part of a **general plan of treatment** which also involves an appliance.
 * The **nature of malocclusion** and the **age of the patient** are important factors in the decision.
 
-> "To extract or not to extract has always been and will always remain a controversy in orthodontics." (OAS Reference, p277)
+> **Extraction controversy:** "To extract or not to extract has always been and will always remain a controversy in orthodontics." (OAS Reference, p277)
 
 ### Classification and the Extraction Controversy
 
@@ -11840,13 +11844,15 @@ Jaw blocks for Angle's Class I, II and III showing the arch from which teeth are
 4. Effect of canine extraction on the face
 5. Premolar of choice in open bite.
 
-### Definitions
+### Basis of the Decision
 
-The decision to extract should be based on a **sound diagnostic exercise** (OAS Reference, p279).
+(OAS p279)
+
+The decision to extract should be based on a **sound diagnostic exercise**.
 
 ### Classification: Indications for Extraction by Tooth
 
-(OAS Reference, p287, Table 1, read from the page image)
+(OAS Reference, p287, Table 1)
 
 | Teeth | Indications |
 | :--- | :--- |
@@ -12238,7 +12244,7 @@ Active and passive appliances can each also be removable or fixed.
 
 ### Removable Appliances: Advantages and Disadvantages
 
-(Table 1, OAS Reference, p290; read from the page image)
+(Table 1, OAS Reference, p290)
 
 ### Advantages
 
@@ -12270,7 +12276,7 @@ The book's own numbering of the disadvantages jumps from 4 to 6; there are eight
 
 ### Fixed Appliances: Advantages and Disadvantages
 
-(Table 2, OAS Reference, p292; read from the page image)
+(Table 2, OAS Reference, p292)
 
 ### Advantages
 
@@ -12759,7 +12765,7 @@ A thick short rod pulls hard and hardly bends: that is the short labial bow, fit
 
 > **Canine retractors:** "Canine retractors are springs that are used to move canines in a distal direction." (OAS Reference, p310)
 
-### Classification of Springs (Table 1, p308; read from the page image)
+### Classification of Springs (Table 1, p308)
 
 | Basis | Classes |
 | :--- | :--- |
@@ -12767,7 +12773,7 @@ A thick short rod pulls hard and hardly bends: that is the short labial bow, fit
 | Presence of **loops or helix** | a. **Helical springs** - have a helix. b. **Looped springs** - have a loop |
 | **Nature of stability** | a. **Self-supported** - thicker gauge wire, can support themselves. b. **Supported** - thinner gauge wire, lack adequate stability, so a section is **encased in metallic tubing** |
 
-### Classification of Canine Retractors (Table 2, p311; read from the page image)
+### Classification of Canine Retractors (Table 2, p311)
 
 | Basis | Classes |
 | :--- | :--- |
@@ -13286,7 +13292,7 @@ Banding is a steel hoop hammered around a barrel: strong, but you must first mak
 
 > **Bondable and weldable brackets:** "Brackets that are bonded directly over the enamel are called bondable brackets, while those that are welded or soldered over bands are called weldable brackets." (OAS Reference, p328)
 
-### Components of Fixed Appliances (Table 1, p327; read from the page image)
+### Components of Fixed Appliances (Table 1, p327)
 
 | Active components | Passive components |
 | :--- | :--- |
@@ -13301,7 +13307,7 @@ Banding is a steel hoop hammered around a barrel: strong, but you must first mak
 
 Made of **soft stainless steel**; molar tubes and brackets are soldered or welded on them (OAS Reference, p327). **Preformed or seamless bands** (Fig 6) reduce chairside time by avoiding pinching and are more comfortable (p327-328).
 
-### Band Sizes (Table 2, p327; read from the page image)
+### Band Sizes (Table 2, p327)
 
 | Tooth | Thickness (inches) | Width (inches) |
 | :--- | :--- | :--- |
@@ -13456,7 +13462,7 @@ A bracket is a door handle: it does no work itself, it only gives the hand (the 
 
 ### Classification of Arch Wires
 
-(Table 3, OAS Reference, p332; read from the page image)
+(Table 3, OAS Reference, p332)
 
 | Based on material used | Based on cross section (Fig 14) |
 | :--- | :--- |
@@ -13884,7 +13890,7 @@ A **"new pattern of function"** dictated by the appliance leads to the developme
 
 ### Classification of Functional Appliances
 
-(OAS Reference, Table 1 and text, p348; read from the page image)
+(OAS Reference, Table 1 and text, p348)
 
 | Basis | Type | Description | Examples in the text |
 | :--- | :--- | :--- | :--- |
@@ -13968,7 +13974,7 @@ Upper posterior teeth erupt **vertically and anteriorly**.
 
 ### Advantages and Limitations
 
-(OAS Reference, Table 2, p350; read from the page image)
+(OAS Reference, Table 2, p350)
 
 ### Advantages
 1. Enables **elimination of abnormal muscle function**, aiding normal development.
@@ -14008,6 +14014,15 @@ The traditional view that functional appliances suit only **Class II, division 1
 | **High angle** with **open bite** | A special problem: vertical development of the posterior dentoalveolar structures may induce **unwanted backward rotation** of the mandible |
 | **Class II, division 2** | After correcting the **axial inclinations of the maxillary anteriors** |
 | **Mild Class III** with reverse overjet and average overbite | Potentially treatable; **no strong clinical evidence** of beneficial skeletal effect, and most reported cases show only **dento-alveolar** change |
+
+### Visual Treatment Objective
+
+An **important diagnostic test** done before deciding to use a functional appliance. It shows how the patient's profile would be **after functional appliance therapy** (OAS Reference, p353, Fig 2).
+
+1. Ask the patient to **bring the mandible forward**.
+2. **Profile improves:** a **positive indication** for a functional appliance.
+3. **Profile worsens:** consider **other treatment modalities**.
+4. **Photographs** taken with the mandible forward are a valuable aid in **motivating** the patient and parents.
 
 ### Force Application versus Force Elimination (OAS Reference, p348-349)
 
@@ -14050,15 +14065,6 @@ A spring appliance carries its own engine. A functional appliance has none: like
 
 Classification tree of functional appliances with the two treatment principles and the three basic components.
 
-### Visual Treatment Objective (OAS Reference, p353, Fig 2)
-An **important diagnostic test** done before deciding to use a functional appliance. It shows how the patient's profile would be **after functional appliance therapy**.
-
-1. Ask the patient to **bring the mandible forward**.
-2. **Profile improves:** a **positive indication** for a functional appliance.
-3. **Profile worsens:** consider **other treatment modalities**.
-4. **Photographs** taken with the mandible forward are a valuable aid in **motivating** the patient and parents.
-
-### Must-Draw
 Draw the classification tree (four bases) and, beside it, the two principles: force application (form first, function follows) and force elimination (function first, form follows).
 
 ### Viva questions
@@ -14288,7 +14294,7 @@ Draw a sagittal section of the incisors with the acrylic shield in the vestibule
 
 Primarily for **actively growing** individuals with a **favorable growth pattern**. The maxillary and mandibular teeth should be **well aligned** and the mandibular incisors **upright over the basal bone** (OAS Reference, p357).
 
-### Indications (Table 3, p356; read from the page image)
+### Indications (Table 3, p356)
 1. Class II, division 1 malocclusion.
 2. Class II, division 2 malocclusion.
 3. Class III malocclusion.
@@ -14348,7 +14354,7 @@ The bite registration repositions the mandible in a **forward direction** and **
 2. Forward positioning of **7-8 mm**: vertical opening slight to moderate, **2-4 mm**.
 3. Forward positioning **not more than 3-5 mm**: vertical opening can be **4-6 mm**.
 
-### Types *(p358-359; numbers read from the page image)*
+### Types (p358-359)
 
 | Construction bite | Sagittal position | Vertical opening | Used in |
 | :--- | :--- | :--- | :--- |
@@ -14570,7 +14576,7 @@ Maxillary and mandibular plates joined by a **"U" bow** in the region of the **f
 
 ### Herren's Modification
 
-*(OAS Reference, p365-366; numbers read from the page image)*
+(OAS Reference, p365-366)
 
 Herren modified the activator in **two ways**:
 
@@ -14687,7 +14693,7 @@ Also called **Frankel appliance, vestibular appliance and oral gymnastic applian
 
 ### The Frankel Philosophy
 
-*(OAS Reference, p366-367; garbled lines read from the page image)*
+(OAS Reference, p366-367)
 
 | Principle | What it means |
 | :--- | :--- |
@@ -14918,7 +14924,7 @@ Draw FR 2 in front view: two buccal shields, two lower lip pads joined by an inv
 
 ### Definitions
 
-### Description in the Book's Words (OAS Reference)
+### Definitions (OAS Reference)
 > **Bionator:** "The bionator was developed by Balters during the early 1950's. It had much in common with the activator. However it differed from the conventional activator in that it was less bulky and more elastic." (OAS Reference, p373)
 
 > **Twin block:** "The twin block technique effectively combines inclined planes with intermaxillary and extraoral traction." (OAS Reference, p375)
@@ -15156,7 +15162,7 @@ Actions are similar to the Herbst appliance, but it **lacks the rigidity** (OAS 
 
 ### Jasper Jumper: Effects and Advantages
 
-**Rankin, Parker and Blackwood:** skeletal and dento-alveolar changes in the ratio **40:60** (OAS Reference, p380; read from the page image).
+**Rankin, Parker and Blackwood:** skeletal and dento-alveolar changes in the ratio **40:60** (OAS Reference, p380).
 
 | Skeletal effects | Dental changes |
 | :--- | :--- |
@@ -15465,7 +15471,7 @@ Classified by the **site of anchorage** (OAS Reference, p386-387, Fig 5).
 
 If the line of force passes **through** the centre of resistance of the maxilla there is **no rotation**. If it passes **below**, a **clockwise rotation** of the maxilla is expected. Similar considerations apply to the dental arch (OAS Reference, p386-387).
 
-The book gives the same result for **cervical** (Fig 6) and **occipital** (Fig 7) head gears (p388-389; read from the page images):
+The book gives the same result for **cervical** (Fig 6) and **occipital** (Fig 7) head gears (p388-389):
 
 | Line of force passes | Maxilla | Dentition |
 | :--- | :--- | :--- |
@@ -15615,7 +15621,7 @@ Draw the maxilla with two dots: its centre of resistance near the zygomaticomaxi
 
 ### Biomechanical Considerations
 
-*(OAS Reference, p390; numbers read from the page image)*
+(OAS Reference, p390)
 
 | Factor | Value | Effect |
 | :--- | :--- | :--- |
@@ -15917,7 +15923,7 @@ The growth status should be determined **before** treatment planning.
 
 ### Planning the Final Interincisal Relationship
 
-An ideal inter-incisal relationship is one of the **prime objectives** that should be planned (OAS Reference, p396-398; Fig 1 read from the page image).
+An ideal inter-incisal relationship is one of the **prime objectives** that should be planned (OAS Reference, p396-398; Fig 1).
 
 | Presenting Relation | Skeletal Pattern | Plan | Fig |
 | :--- | :--- | :--- | :--- |
@@ -16052,7 +16058,7 @@ Most malocclusions require space to move teeth to more ideal positions (OAS Refe
 
 The orthodontist **sums up** the space required and then explores the avenues to acquire it.
 
-### Methods of Gaining Space (p399, list read from the page image)
+### Methods of Gaining Space (p399)
 
 * a. Use of existing spacing
 * b. Proximal stripping
@@ -16264,7 +16270,7 @@ Treatment is done in **three phases**: 1. removal of cause, 2. active treatment,
 * **Finger springs** given **distal to the two central incisors**.
 * **Split labial bow** of **0.7 mm hard stainless steel wire**; the bows extend up to the **distal aspect of the opposite central incisor**.
 
-### Phase 2: Fixed Appliances (p406-407; Fig 6 read from the page image)
+### Phase 2: Fixed Appliances (p406-407; Fig 6)
 
 Fixed appliances with elastics or springs bring about the **most rapid** correction.
 
@@ -16462,7 +16468,7 @@ Treatment of an anterior rotation requires space, so provision must be made in t
 
 ### Treatment and Retention of Rotations
 
-(OAS Reference, p414; Fig 14 read from the page image, p413)
+(OAS Reference, p414; Fig 14, p413)
 
 | Appliance | Use |
 | :--- | :--- |
@@ -16633,7 +16639,7 @@ The major objectives are to relieve crowding and irregularity and to establish a
 * e. Correction of **posterior crossbites**, if any
 * f. **Normalizing the musculature**
 
-### Table 1: Flowchart for Treatment of Class II (p418, read from the page image)
+### Table 1: Flowchart for Treatment of Class II (p418)
 
 | Patient | Type | Problem | Treatment |
 | :--- | :--- | :--- | :--- |
@@ -16666,7 +16672,7 @@ In patients **beyond growth** the skeletal discrepancy can be **camouflaged by o
 
 **The concept:** major skeletal changes are not possible after growth ceases; the orthodontist achieves the **best possible occlusion under the limitations of the skeletal jaw relation**. Correct molar and incisor relations are possible although the skeletal discrepancy is not addressed. Facial esthetics is likely to benefit.
 
-### Table 2: Ideal Requirements for Camouflage (p420, read from the page image)
+### Table 2: Ideal Requirements for Camouflage (p420)
 
 1. Patient **too old for successful growth modification** using myofunctional appliances
 2. **Mild to moderate** skeletal Class II malocclusion
@@ -16825,7 +16831,7 @@ Flowchart for treatment of Class II malocclusion with three profile sketches: ma
 * **Mild** forms may be perfectly acceptable in function and facial appearance.
 * **Severe** cases: the bite is often very deep, with a risk of **periodontal trauma** on the **upper palatal** and **lower labial** aspects.
 
-### List of Features (p423, read from the page image)
+### List of Features (p423)
 
 * a. Molars in **disto-occlusion**
 * b. **Retroclined central incisors**, and rarely other anteriors as well
@@ -16996,7 +17002,7 @@ The diagnosis should determine the type of Class III: **dental or skeletal, true
 
 ### Treatment Flowchart
 
-### Table 1: Flow Chart for Treatment of Class III (OAS Reference, p428, read from the page image)
+### Table 1: Flow Chart for Treatment of Class III (OAS Reference, p428)
 
 | Patient | Type | Problem | Treatment |
 | :--- | :--- | :--- | :--- |
@@ -17165,7 +17171,7 @@ Anterior open bites are esthetically unattractive, particularly **during speech*
 | **Region** | **Anterior** open bite; **posterior** open bite |
 | **Anterior open bite** | a. **Skeletal**; b. **Dental** |
 
-### Skeletal Mechanisms (Fig 3, p435, read from the page image)
+### Skeletal Mechanisms (Fig 3, p435)
 
 * A. **Counter-clockwise maxillary rotation**
 * B. **Clockwise mandibular rotation**
@@ -17374,7 +17380,7 @@ Two gate leaves that do not meet may have something wedged between them (a thumb
 * May involve a **single tooth** or an **entire segment** of the arch.
 * Most reported cases involve **permanent** teeth, but it is well documented in the **deciduous** dentition too.
 
-### Posterior (p441-442; Fig 1 read from the page image)
+### Posterior (p441-442; Fig 1)
 
 Normally the mandibular buccal cusps occlude in the **central fossae** of the maxillary posterior teeth. In crossbite they occlude **buccal to the maxillary buccal cusps**, from lack of co-ordination in the lateral dimension between the arches.
 
@@ -17705,7 +17711,7 @@ Some overbite is **normal**, because the maxillary arch is larger than the mandi
 
 ### Skeletal Deep Bite
 
-(OAS Reference, p452; Fig 3 read from the page image, p454)
+(OAS Reference, p452; Fig 3, p454)
 
 * Usually of **genetic origin**.
 * Caused by **upward and forward rotation of the mandible**; worsened by a **downward and forward inclination of the maxilla**.
@@ -17768,7 +17774,7 @@ The most commonly used removable appliance for deep bite.
 
 ### Fixed Appliance Therapy: Intrusion of Anteriors
 
-(OAS Reference, p455-456; Fig 5 and 6 read from the page image)
+(OAS Reference, p455-456; Fig 5 and 6)
 
 | Method | Design | How It Intrudes |
 | :--- | :--- | :--- |
@@ -17926,7 +17932,7 @@ Clefts are believed to be due to **genetic and environmental** factors; no singl
 
 ### Morphological Classifications
 
-(OAS Reference, p459-460, read from the page images)
+(OAS Reference, p459-460)
 
 ### Davis and Ritchie (1922)
 Based on the location of the cleft **relative to the alveolar process**.
@@ -17963,7 +17969,7 @@ Based on the location of the cleft **relative to the alveolar process**.
 * Areas affected are **shaded**; the key separates **total** and **partial** cleft.
 * **Advantage:** simplicity. **Disadvantages:** difficulty in writing, typing and communication.
 
-### Kernahan's Stripped Y (Kernahan and Stark) (p460-461, Fig 3 read from the page image)
+### Kernahan's Stripped Y (Kernahan and Stark) (p460-461, Fig 3)
 
 | Block | Area |
 | :--- | :--- |
@@ -18091,7 +18097,7 @@ The face forms like several zips closing toward the midline. If one zip stops ea
 
 Broadly: 1. **dental**, 2. **esthetic**, 3. **speech and hearing**, 4. **psychologic** (OAS Reference, p461-462).
 
-### Dental Problems (p461, list read from the page image)
+### Dental Problems (p461)
 
 The cleft is associated with **division, displacement and deficiency** of oral tissue.
 
@@ -18336,7 +18342,7 @@ Cleft care is a relay from birth to adulthood. Each runner (surgeon, orthodontis
 
 ### Classification of Surgical Orthodontic Procedures
 
-(OAS Reference, Table 1, p468; read from the page image)
+(OAS Reference, Table 1, p468)
 
 | Minor Procedures | Major Procedures |
 | :--- | :--- |
@@ -18548,7 +18554,7 @@ It is performed as a **team**, with the oral surgeon and the orthodontist as imp
 
 ### Etiology of Dento-Facial Deformities
 
-Dento-facial deformities can be **congenital, developmental or acquired**, and can affect the maxilla, the mandible or both jaws (OAS Reference, p472; Table 2, p473, read from the page image).
+Dento-facial deformities can be **congenital, developmental or acquired**, and can affect the maxilla, the mandible or both jaws (OAS Reference, p472; Table 2, p473).
 
 | Group | Factors |
 | :--- | :--- |
@@ -18622,7 +18628,7 @@ It helps to evaluate and possibly **modify the surgical plan**, and to prepare a
 
 ### Surgical Treatment Options of Common Deformities
 
-(OAS Reference, Table 3, p475; read from the page image. Figures on p476-478)
+(OAS Reference, Table 3, p475. Figures on p476-478)
 
 | Problem / Deformity | Treatment Options |
 | :--- | :--- |
@@ -18758,7 +18764,7 @@ When the shelves (jaws) are fixed at the wrong level, sliding the books (teeth) 
 
 Teeth moved through bone with any orthodontic appliance tend to **return to their original position**. Retention is an **integral part** of orthodontic therapy, so provision for it is made in the **treatment plan** (p479).
 
-### Destabilizing Factors (Fig 1, p479; read from the page image)
+### Destabilizing Factors (Fig 1, p479)
 
 * Persistent etiology
 * Erupting third molar
@@ -18819,7 +18825,7 @@ The **principal fibres** and the **gingival fibres** are stretched when teeth ar
 
 **Riedel** summarized the existing philosophies into **nine theories**; **Moyers** added the **tenth** (OAS Reference, p481-483).
 
-| No. | Theorem (Verbatim) | Explanation |
+| No. | Theorem | Explanation |
 | :--- | :--- | :--- |
 | **1** | "Teeth that have been moved tend to return to their former position" | General agreement; many causes, no single etiology |
 | **2** | "Elimination of the cause of malocclusion will prevent relapse" | Applies only where the cause is **obvious**, such as **thumb sucking or tongue thrusting**, not where it is elusive |
@@ -18834,7 +18840,7 @@ The **principal fibres** and the **gingival fibres** are stretched when teeth ar
 
 ### Raleigh Williams Keys to Eliminate Lower Retention
 
-Six keys for **lower arch stability** after fixed appliance therapy (OAS Reference, p483; read from the page image)
+Six keys for **lower arch stability** after fixed appliance therapy (OAS Reference, p483)
 
 1. The **incisal edge of the lower incisor** is placed on the **A-P line or 1 mm in front of it**. This ensures stability and creates optimum balance of the soft tissues in the lower third of the face.
 2. The **lower incisor apices** are spread **distally** to the crowns more than is generally considered appropriate; the **lateral** incisor apices are spread more than the central. The lower incisor roots should be **diverging**.
@@ -18845,7 +18851,7 @@ Six keys for **lower arch stability** after fixed appliance therapy (OAS Referen
 
 ### Types of Retention
 
-*(OAS Reference, p483-484; lists read from the page images)*
+(OAS Reference, p483-484)
 
 | Type | Conditions |
 | :--- | :--- |
@@ -19401,7 +19407,7 @@ Use **orthodontic stone or model stone**, with a **vibrator** to eliminate air b
 
 ### Basing and Trimming: Mandibular and Common Steps
 
-*(OAS Reference, p497-499; angles read from the page image)*
+(OAS Reference, p497-499)
 
 **Basing:** fill a **rubber base former** with plaster, invert the poured impression and push it in. Set for **30-60 minutes**. Trim on an **electric plaster trimmer** with a **medium-grit carborundum wheel**.
 
@@ -19735,7 +19741,7 @@ Shown in **1956** by **Tjio and Levan**, and independently by **Ford and Hamerto
 
 ### Genetic Disorders
 
-(OAS Reference, p506; read from the page image)
+(OAS Reference, p506)
 
 ### Numerical Disorders: change in the number of chromosomes
 
@@ -19853,7 +19859,7 @@ Within the dento-facial complex there are generally **three types** (OAS Referen
 * Haemophilia, the **Rh factor** in pregnancy and Down's syndrome show the importance of genetic studies and **genetic counselling** (OAS Reference, p506).
 * **1836, Frederick G. Kussel:** malocclusion, both **skeletal and dental**, can be transmitted from one generation to another (p507). Later investigators attributed malocclusion more to **inheritance** than to environment.
 
-### Dento-Facial Disturbances of Genetic Origin (p507; read from the page image)
+### Dento-Facial Disturbances of Genetic Origin (p507)
 
 | Jaw and Occlusion | Syndromes and Bone Disorders | Teeth |
 | :--- | :--- | :--- |
@@ -20039,7 +20045,7 @@ Three pedigree patterns; Butler's fields in an arch; origin of twins.
 
 ### Uses of Computers in Orthodontics
 
-*(OAS Reference, p512-513; lists read from the page images)*
+(OAS Reference, p512-513)
 
 | Administrative | Clinical | Other |
 | :--- | :--- | :--- |
@@ -20198,7 +20204,7 @@ Manual measurement of angles and lines is **time consuming** and open to **human
 
 ### Digi Graph
 
-Product of **Dolphin Imaging Systems, USA**: a synthesis of **video imaging, computer technology and sonic digitizing** (OAS Reference, p518; read from the page image).
+Product of **Dolphin Imaging Systems, USA**: a synthesis of **video imaging, computer technology and sonic digitizing** (OAS Reference, p518).
 
 | Feature | Detail |
 | :--- | :--- |
@@ -20391,7 +20397,7 @@ In children the concern is **tooth movement plus growth**; in adults it is **str
 | **Cooperation** | Usually well motivated; not a problem | Ranges from poor to excellent |
 | **Treatment appreciation** | Usually very appreciative | Not very appreciative |
 
-(Table 1, p523, read from the page image)
+(Table 1, p523)
 
 **Need for treatment:** in adults often **symptom** related and detected by the patient; in children more often based on **signs** detected by the parents or the practitioner (p523).
 
