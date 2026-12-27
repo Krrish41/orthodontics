@@ -75,7 +75,7 @@ CHAPTERS = [
 * May involve a **single tooth** or an **entire segment** of the arch.
 * Most reported cases involve **permanent** teeth, but it is well documented in the **deciduous** dentition too.
 
-### Posterior *(p441-442; Fig 1 read from the page image)*
+### Posterior *(p441-442; Fig 1)*
 
 Normally the mandibular buccal cusps occlude in the **central fossae** of the maxillary posterior teeth. In crossbite they occlude **buccal to the maxillary buccal cusps**, from lack of co-ordination in the lateral dimension between the arches.
 

@@ -455,7 +455,7 @@ Slow dento-alveolar expansion; in the **deciduous and early mixed dentition** a 
         ],
         "comparisons": [
             {
-                "title": "Table 1: Slow versus Rapid Expansion (OAS Reference, p274, read from the page image)",
+                "title": "Table 1: Slow versus Rapid Expansion (OAS Reference, p274)",
                 "headers": ["Feature", "Slow expansion", "Rapid expansion"],
                 "rows": [
                     ["Type of expansion", "Mostly dental", "Skeletal"],

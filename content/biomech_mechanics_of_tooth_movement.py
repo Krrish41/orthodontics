@@ -102,7 +102,7 @@ Physics, Mathematics and Engineering.
 
 * Two forces of the same magnitude, parallel, acting in opposite directions, with **non-collinear** lines of action.
 * A couple acting upon a body brings about **pure rotation**.
-* **Fig 1 (read from the page image):** (A) a bar with **50 grams** acting downward and **50 grams** acting upward, each **10 mm** from the centre; (B) clinical application of a couple in the **treatment of rotations** (opposite forces on the labial and lingual of a rotated tooth).
+* **Fig 1:** (A) a bar with **50 grams** acting downward and **50 grams** acting upward, each **10 mm** from the centre; (B) clinical application of a couple in the **treatment of rotations** (opposite forces on the labial and lingual of a rotated tooth).
 
 ### Centre of Resistance *(p214-215, Figs 2 and 3)*
 
@@ -134,7 +134,7 @@ Physics, Mathematics and Engineering.
 * **Moment = Magnitude of force x distance** (perpendicular distance from the centre of resistance to the line of action of the force).
 * Unit: **gram millimetres**.
 * Two variables: **magnitude of force** and **distance from the centre of resistance**; either can be manipulated to produce the desired force system.
-* **Fig 4 (read from the page image):** **100 grams** at **10 mm** from the centre of resistance gives a **moment of 1000 gm mm**."""
+* **Fig 4:** **100 grams** at **10 mm** from the centre of resistance gives a **moment of 1000 gm mm**."""
             },
             {
                 "title": "5. Centre of Rotation",
@@ -223,7 +223,7 @@ Physics, Mathematics and Engineering.
 * **Brief Answers:** (1) Define intrusion; (2) Define uprighting; (3) Example of an intermittent force appliance; (4) Two types of pure rotation; (5) What is generalized rotation?
 
 ### Definitions *(OAS Reference)*
-> **Tipping:** "Tipping is a simple type of tooth movement where a single force is applied to the crown which results in movement of the crown in the direction of the force and the root in the opposite direction." *(OAS Reference, p216; OCR "the-ract" read as "the root")*
+> **Tipping:** "Tipping is a simple type of tooth movement where a single force is applied to the crown which results in movement of the crown in the direction of the force and the root in the opposite direction." *(OAS Reference, p216)*
 
 > **Controlled tipping:** "Controlled tipping of a tooth occurs when a tooth tips about a centre of rotation at its apex." *(OAS Reference, p217)*
 
@@ -324,7 +324,7 @@ Any movement that is not pure translation or rotation is a **combination of both
 * c. A specific magnitude-time pattern, for example **200 - 300 gms** of force **10 - 14 hours a day**.
 * d. The inactive period each day must be sufficient to keep the PDL healthy over the total period of use.
 
-### Fig 7 Graph *(p219, read from the page image)*
+### Fig 7 Graph *(p219)*
 Force against duration: **interrupted** force is a high flat line broken into segments; **continuous** force declines slowly and stays fairly level; **intermittent** force starts high and falls steeply to zero.
 
 ### Notes *(p220)*

@@ -100,7 +100,7 @@ It is one of the most frequently seen malocclusions: considered **easy to treat 
 * **Finger springs** given **distal to the two central incisors**.
 * **Split labial bow** of **0.7 mm hard stainless steel wire**; the bows extend up to the **distal aspect of the opposite central incisor**.
 
-### Phase 2: Fixed Appliances *(p406-407; Fig 6 read from the page image)*
+### Phase 2: Fixed Appliances *(p406-407; Fig 6)*
 
 Fixed appliances with elastics or springs bring about the **most rapid** correction.
 
@@ -282,7 +282,7 @@ Treatment of an anterior rotation requires space, so provision must be made in t
             },
             {
                 "title": "5. Treatment and Retention of Rotations",
-                "content": """*(OAS Reference, p414; Fig 14 read from the page image, p413)*
+                "content": """*(OAS Reference, p414; Fig 14, p413)*
 
 | Appliance | Use |
 | :--- | :--- |

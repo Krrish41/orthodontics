@@ -64,7 +64,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Classification of Surgical Orthodontic Procedures",
-                "content": """*(OAS Reference, Table 1, p468; read from the page image)*
+                "content": """*(OAS Reference, Table 1, p468)*
 
 | Minor Procedures | Major Procedures |
 | :--- | :--- |
@@ -261,7 +261,7 @@ It is performed as a **team**, with the oral surgeon and the orthodontist as imp
             },
             {
                 "title": "2. Etiology of Dento-Facial Deformities",
-                "content": """Dento-facial deformities can be **congenital, developmental or acquired**, and can affect the maxilla, the mandible or both jaws *(OAS Reference, p472; Table 2, p473, read from the page image)*.
+                "content": """Dento-facial deformities can be **congenital, developmental or acquired**, and can affect the maxilla, the mandible or both jaws *(OAS Reference, p472; Table 2, p473)*.
 
 | Group | Factors |
 | :--- | :--- |
@@ -335,7 +335,7 @@ It helps to evaluate and possibly **modify the surgical plan**, and to prepare a
             },
             {
                 "title": "6. Surgical Treatment Options of Common Deformities",
-                "content": """*(OAS Reference, Table 3, p475; read from the page image. Figures on p476-478)*
+                "content": """*(OAS Reference, Table 3, p475. Figures on p476-478)*
 
 | Problem / Deformity | Treatment Options |
 | :--- | :--- |

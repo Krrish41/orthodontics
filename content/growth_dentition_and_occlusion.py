@@ -238,7 +238,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Chronology of the Primary Dentition (Table 1)",
-                "content": """*(OAS Reference, p63; read from the page image. The column headings are printed out of line in the book and are given here in the order of Table 2.)*
+                "content": """*(OAS Reference, p63. The column headings are printed out of line in the book and are given here in the order of Table 2.)*
 
 | Tooth | Hard Tissue Begins (in utero) | Enamel at Birth | Enamel Completed | Eruption | Root Completed |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -268,7 +268,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Chronology of the Permanent Dentition (Table 2)",
-                "content": """*(OAS Reference, p64; read from the page image. Enamel at birth: only the first molars, "sometimes a trace".)*
+                "content": """*(OAS Reference, p64. Enamel at birth: only the first molars, "sometimes a trace".)*
 
 | Tooth | Hard Tissue Begins | Enamel Completed | Eruption | Root Completed |
 | :--- | :--- | :--- | :--- | :--- |
@@ -406,7 +406,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Second Transitional Period: Leeway Space of Nance",
-                "content": """*(OAS Reference, p66, Fig 9; read from the page image)*
+                "content": """*(OAS Reference, p66, Fig 9)*
 
 | Arch | Total | Each Side |
 | :--- | :--- | :--- |

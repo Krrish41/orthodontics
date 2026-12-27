@@ -100,7 +100,7 @@ Study casts are essential diagnostic aids. The study models provide a **three di
                 "title": "2. Carey's Analysis: Principle and Measurements",
                 "content": """**Principle** *(OAS Reference, p193)*: Many malocclusions occur as a result of **discrepancy between arch length and tooth material**. Carey's analysis helps in determining the extent of the discrepancy. It is performed on the **lower cast**. The same analysis on the upper cast is called **Arch Perimeter Analysis**.
 
-### Step-by-Step *(p193, read from the page image)*
+### Step-by-Step *(p193)*
 1. **Determination of arch length:** the arch length anterior to the first permanent molar is measured using a **soft brass wire**. The wire is placed contacting the **mesial surface of the first permanent molar** of one side and is passed over the **buccal cusps of the premolars** and along the anteriors, and is continued on the opposite side in the same way up to the mesial surface of the opposite first permanent molar.
 
 | Anterior teeth | Path of the brass wire |
@@ -114,7 +114,7 @@ Study casts are essential diagnostic aids. The study models provide a **three di
             },
             {
                 "title": "3. Carey's Inference (Table 1)",
-                "content": """*(OAS Reference, p194, Table 1, read from the page image)*
+                "content": """*(OAS Reference, p194, Table 1)*
 
 | Discrepancy | Inference |
 | :--- | :--- |
@@ -140,7 +140,7 @@ Study casts are essential diagnostic aids. The study models provide a **three di
 
 **P.M.B.A.W. % = P.M.B.A.W. x 100 / T.T.M.**
 
-### Table 2: Ashley Howe's Analysis Inference *(p195, read from the page image)*
+### Table 2: Ashley Howe's Analysis Inference *(p195)*
 | PMBAW % | Inference |
 | :--- | :--- |
 | 37 or less | Need for extraction |
@@ -231,7 +231,7 @@ Study casts are essential diagnostic aids. The study models provide a **three di
             },
             {
                 "title": "3. Pont's Analysis: Measurements, Formulas and Inference",
-                "content": """*(OAS Reference, p195-196, Fig 2, read from the page images)*
+                "content": """*(OAS Reference, p195-196, Fig 2)*
 
 | Value | How It Is Obtained |
 | :--- | :--- |
@@ -338,7 +338,7 @@ Tooth size is an important factor in orthodontic diagnosis and treatment plannin
 | **Sum of mandibular 6** | All teeth mesial to the mandibular first premolars |
 | **Sum of maxillary 6** | All teeth mesial to the maxillary first premolars |
 
-### Overall Ratio *(p197, read from the page image)*
+### Overall Ratio *(p197)*
 According to Bolton, the sum of mesio-distal widths of the mandibular teeth anterior to the second permanent molars is **91.3%** of the mesio-distal width of the maxillary teeth mesial to the second molars.
 
 **Overall ratio = sum of mandibular 12 x 100 / sum of maxillary 12**
@@ -372,7 +372,7 @@ The sum of mesio-distal width of the mandibular anteriors should be **77.2%** of
             },
             {
                 "title": "4. Table 3: Probability Tables for Predicting the Sizes of Unerupted Cuspids and Bicuspids",
-                "content": """*(OAS Reference, p198, read from page images at high magnification. Column heads are the sum of the four mandibular incisors (21/12) in mm; rows are probability levels; cells are the predicted width of 3, 4 and 5 in mm.)*
+                "content": """*(OAS Reference, p198. Column heads are the sum of the four mandibular incisors (21/12) in mm; rows are probability levels; cells are the predicted width of 3, 4 and 5 in mm.)*
 
 ### A. Mandibular Bicuspids and Cuspids - Males
 """ + _moyers(_MAND_M) + """

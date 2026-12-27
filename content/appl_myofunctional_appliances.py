@@ -92,7 +92,7 @@ A **"new pattern of function"** dictated by the appliance leads to the developme
             },
             {
                 "title": "2. Classification of Functional Appliances",
-                "content": """*(OAS Reference, Table 1 and text, p348; read from the page image)*
+                "content": """*(OAS Reference, Table 1 and text, p348)*
 
 | Basis | Type | Description | Examples in the text |
 | :--- | :--- | :--- | :--- |
@@ -176,7 +176,7 @@ Upper posterior teeth erupt **vertically and anteriorly**.
             },
             {
                 "title": "6. Advantages and Limitations",
-                "content": """*(OAS Reference, Table 2, p350; read from the page image)*
+                "content": """*(OAS Reference, Table 2, p350)*
 
 ### Advantages
 1. Enables **elimination of abnormal muscle function**, aiding normal development.
@@ -218,17 +218,17 @@ Upper posterior teeth erupt **vertically and anteriorly**.
 | **Mild Class III** with reverse overjet and average overbite | Potentially treatable; **no strong clinical evidence** of beneficial skeletal effect, and most reported cases show only **dento-alveolar** change |"""
             },
             {
-                "title": "8. Visual Treatment Objective and Must-Draw",
-                "content": """### Visual Treatment Objective *(OAS Reference, p353, Fig 2)*
-An **important diagnostic test** done before deciding to use a functional appliance. It shows how the patient's profile would be **after functional appliance therapy**.
+                "title": "8. Visual Treatment Objective",
+                "content": """An **important diagnostic test** done before deciding to use a functional appliance. It shows how the patient's profile would be **after functional appliance therapy** *(OAS Reference, p353, Fig 2)*.
 
 1. Ask the patient to **bring the mandible forward**.
 2. **Profile improves:** a **positive indication** for a functional appliance.
 3. **Profile worsens:** consider **other treatment modalities**.
-4. **Photographs** taken with the mandible forward are a valuable aid in **motivating** the patient and parents.
-
-### Must-Draw
-Draw the classification tree (four bases) and, beside it, the two principles: force application (form first, function follows) and force elimination (function first, form follows). View the interactive vector diagram in the **Diagrams & Spotters** tab."""
+4. **Photographs** taken with the mandible forward are a valuable aid in **motivating** the patient and parents."""
+            },
+            {
+                "title": "9. Must-Draw",
+                "content": """Draw the classification tree (four bases) and, beside it, the two principles: force application (form first, function follows) and force elimination (function first, form follows). View the interactive vector diagram in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -462,7 +462,7 @@ Mostly used in the **mandibular arch**, rarely in the maxillary arch.
                 "title": "2. Indications and Contraindications",
                 "content": """Primarily for **actively growing** individuals with a **favorable growth pattern**. The maxillary and mandibular teeth should be **well aligned** and the mandibular incisors **upright over the basal bone** *(OAS Reference, p357)*.
 
-### Indications *(Table 3, p356; read from the page image)*
+### Indications *(Table 3, p356)*
 1. Class II, division 1 malocclusion.
 2. Class II, division 2 malocclusion.
 3. Class III malocclusion.
@@ -522,7 +522,7 @@ In addition, a **condylar adaptation** by **backward and upward growth** occurs.
 2. Forward positioning of **7-8 mm**: vertical opening slight to moderate, **2-4 mm**.
 3. Forward positioning **not more than 3-5 mm**: vertical opening can be **4-6 mm**.
 
-### Types *(p358-359; numbers read from the page image)*
+### Types *(p358-359)*
 
 | Construction bite | Sagittal position | Vertical opening | Used in |
 | :--- | :--- | :--- | :--- |
@@ -726,7 +726,7 @@ In addition, a **condylar adaptation** by **backward and upward growth** occurs.
             },
             {
                 "title": "5. Herren's Modification",
-                "content": """*(OAS Reference, p365-366; numbers read from the page image)*
+                "content": """*(OAS Reference, p365-366)*
 
 Herren modified the activator in **two ways**:
 
@@ -825,7 +825,7 @@ Also called **Frankel appliance, vestibular appliance and oral gymnastic applian
             },
             {
                 "title": "2. The Frankel Philosophy",
-                "content": """*(OAS Reference, p366-367; garbled lines read from the page image)*
+                "content": """*(OAS Reference, p366-367)*
 
 | Principle | What it means |
 | :--- | :--- |
@@ -1039,7 +1039,7 @@ The patient performs **oral gymnastics**: talking, reading, tightly grasping the
 * **Short Notes:** (a) Bionator; (b) Types of bionator; (c) Twin block appliance; (d) Concorde face bow; (e) Fixed twin blocks.
 * **Brief Answers:** (1) Who developed the bionator; (2) Gauge of the palatal arch; (3) Angle of the twin block inclined planes; (4) How the lower twin block plate is retained.
 
-### Description in the Book's Words *(OAS Reference)*
+### Definitions *(OAS Reference)*
 > **Bionator:** "The bionator was developed by Balters during the early 1950's. It had much in common with the activator. However it differed from the conventional activator in that it was less bulky and more elastic." *(OAS Reference, p373)*
 
 > **Twin block:** "The twin block technique effectively combines inclined planes with intermaxillary and extraoral traction." *(OAS Reference, p375)*"""
@@ -1262,7 +1262,7 @@ Developed by **Emil Herbst** in the early 1900's and introduced at the **Interna
             },
             {
                 "title": "6. Jasper Jumper: Effects and Advantages",
-                "content": """**Rankin, Parker and Blackwood:** skeletal and dento-alveolar changes in the ratio **40:60** *(OAS Reference, p380; read from the page image)*.
+                "content": """**Rankin, Parker and Blackwood:** skeletal and dento-alveolar changes in the ratio **40:60** *(OAS Reference, p380)*.
 
 | Skeletal effects | Dental changes |
 | :--- | :--- |

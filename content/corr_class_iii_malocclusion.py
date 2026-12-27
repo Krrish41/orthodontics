@@ -100,7 +100,7 @@ The condition represents **pre-normalcy**: the mandible is in a **mesial** relat
             },
             {
                 "title": "6. Treatment Flowchart",
-                "content": """### Table 1: Flow Chart for Treatment of Class III *(OAS Reference, p428, read from the page image)*
+                "content": """### Table 1: Flow Chart for Treatment of Class III *(OAS Reference, p428)*
 
 | Patient | Type | Problem | Treatment |
 | :--- | :--- | :--- | :--- |

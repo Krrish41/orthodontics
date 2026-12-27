@@ -57,7 +57,7 @@ The terms 'normal' and 'malocclusion' as used in orthodontics refer mainly to th
 
 The book calls Angle's definition an over-simplification: occlusion is a complex phenomenon involving the **teeth, periodontal ligament, the jaws, the temporomandibular joint, the muscles and the nervous system** *(p73)*.
 
-### Terminology (Verbatim) *(OAS Reference, p73-74)*
+### Terminology *(OAS Reference, p73-74)*
 > **Ideal occlusion:** "It is a pre-conceived theoretical concept of occlusal structural & functional relationships that include idealized principles & characteristics that an occlusion should have." *(OAS Reference, p73)*
 
 > **Physiologic occlusion:** "This refers to an occlusion that deviates in one or more ways from ideal yet it is well adapted to that particular environment, is esthetic and shows no pathologic manifestations or dysfunction." *(OAS Reference, p73-74)*
@@ -238,7 +238,7 @@ Centric contacts are areas of the teeth that contact the opposing teeth. They ar
 * **Short Notes:** (a) Andrews' six keys to normal occlusion; (b) Canine guided occlusion and group function; (c) Condylar guidance and anterior guidance; (d) Crown angulation and crown inclination.
 * **Brief Answers:** (1) Define eccentric occlusion; (2) What is disclusion? (3) What is positive crown inclination? (4) Maximum depth of curve of Spee according to Andrews; (5) How many models did Andrews study?
 
-### Definitions (Verbatim) *(OAS Reference, p76-77)*
+### Definitions *(OAS Reference, p76-77)*
 > **Eccentric occlusion:** "Eccentric occlusion refers to contact of teeth that occurs during movement of the mandible." *(OAS Reference, p76)*
 
 > **Functional occlusion (working side occlusion):** "Functional occlusion (also called working side occlusion) refers to tooth contacts that occur in the segment of the arch towards which the mandible moves." *(OAS Reference, p77)*
@@ -251,7 +251,7 @@ Centric contacts are areas of the teeth that contact the opposing teeth. They ar
 
 > **Anterior guidance:** "Anterior guidance refers to anterior tooth functions which separate the posterior teeth during eccentric motions of the jaw." *(OAS Reference, p77)*
 
-> **Long axis of the clinical crown:** the line passing along the long axis of the crown through the most prominent part in the center of the labial or buccal surface *(OAS Reference, p79)*."""
+> **Long axis of the clinical crown:** "The second key makes use of a line that passes along the long axis of the crown through the most prominent part in the center of the labial or buccal surface. This line is called the long axis of the clinical crown." *(OAS Reference, p79)*"""
             },
             {
                 "title": "2. Classification: Eccentric Occlusion and Andrews' Six Keys",

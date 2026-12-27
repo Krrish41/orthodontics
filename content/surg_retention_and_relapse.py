@@ -56,7 +56,7 @@ CHAPTERS = [
 
 Teeth moved through bone with any orthodontic appliance tend to **return to their original position**. Retention is an **integral part** of orthodontic therapy, so provision for it is made in the **treatment plan** *(p479)*.
 
-### Destabilizing Factors *(Fig 1, p479; read from the page image)*
+### Destabilizing Factors *(Fig 1, p479)*
 
 * Persistent etiology
 * Erupting third molar
@@ -117,7 +117,7 @@ The **principal fibres** and the **gingival fibres** are stretched when teeth ar
                 "title": "5. Theorems of Retention",
                 "content": """**Riedel** summarized the existing philosophies into **nine theories**; **Moyers** added the **tenth** *(OAS Reference, p481-483)*.
 
-| No. | Theorem (Verbatim) | Explanation |
+| No. | Theorem | Explanation |
 | :--- | :--- | :--- |
 | **1** | "Teeth that have been moved tend to return to their former position" | General agreement; many causes, no single etiology |
 | **2** | "Elimination of the cause of malocclusion will prevent relapse" | Applies only where the cause is **obvious**, such as **thumb sucking or tongue thrusting**, not where it is elusive |
@@ -132,7 +132,7 @@ The **principal fibres** and the **gingival fibres** are stretched when teeth ar
             },
             {
                 "title": "6. Raleigh Williams Keys to Eliminate Lower Retention",
-                "content": """Six keys for **lower arch stability** after fixed appliance therapy *(OAS Reference, p483; read from the page image)*
+                "content": """Six keys for **lower arch stability** after fixed appliance therapy *(OAS Reference, p483)*
 
 1. The **incisal edge of the lower incisor** is placed on the **A-P line or 1 mm in front of it**. This ensures stability and creates optimum balance of the soft tissues in the lower third of the face.
 2. The **lower incisor apices** are spread **distally** to the crowns more than is generally considered appropriate; the **lateral** incisor apices are spread more than the central. The lower incisor roots should be **diverging**.
@@ -143,7 +143,7 @@ The **principal fibres** and the **gingival fibres** are stretched when teeth ar
             },
             {
                 "title": "7. Types of Retention",
-                "content": """*(OAS Reference, p483-484; lists read from the page images)*
+                "content": """*(OAS Reference, p483-484)*
 
 | Type | Conditions |
 | :--- | :--- |

@@ -377,7 +377,7 @@ Clasps engage constricted areas of the teeth called **undercuts**, so that displ
 
 > **Canine retractors:** "Canine retractors are springs that are used to move canines in a distal direction." *(OAS Reference, p310)*
 
-### Classification of Springs *(Table 1, p308; read from the page image)*
+### Classification of Springs *(Table 1, p308)*
 
 | Basis | Classes |
 | :--- | :--- |
@@ -385,7 +385,7 @@ Clasps engage constricted areas of the teeth called **undercuts**, so that displ
 | Presence of **loops or helix** | a. **Helical springs** - have a helix. b. **Looped springs** - have a loop |
 | **Nature of stability** | a. **Self-supported** - thicker gauge wire, can support themselves. b. **Supported** - thinner gauge wire, lack adequate stability, so a section is **encased in metallic tubing** |
 
-### Classification of Canine Retractors *(Table 2, p311; read from the page image)*
+### Classification of Canine Retractors *(Table 2, p311)*
 
 | Basis | Classes |
 | :--- | :--- |

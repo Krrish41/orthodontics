@@ -110,7 +110,7 @@ The major objectives are to relieve crowding and irregularity and to establish a
 * e. Correction of **posterior crossbites**, if any
 * f. **Normalizing the musculature**
 
-### Table 1: Flowchart for Treatment of Class II *(p418, read from the page image)*
+### Table 1: Flowchart for Treatment of Class II *(p418)*
 
 | Patient | Type | Problem | Treatment |
 | :--- | :--- | :--- | :--- |
@@ -143,7 +143,7 @@ The major objectives are to relieve crowding and irregularity and to establish a
 
 **The concept:** major skeletal changes are not possible after growth ceases; the orthodontist achieves the **best possible occlusion under the limitations of the skeletal jaw relation**. Correct molar and incisor relations are possible although the skeletal discrepancy is not addressed. Facial esthetics is likely to benefit.
 
-### Table 2: Ideal Requirements for Camouflage *(p420, read from the page image)*
+### Table 2: Ideal Requirements for Camouflage *(p420)*
 
 1. Patient **too old for successful growth modification** using myofunctional appliances
 2. **Mild to moderate** skeletal Class II malocclusion
@@ -283,7 +283,7 @@ Treatment: appliances with **screws or springs** that expand the maxillary arch.
 * **Mild** forms may be perfectly acceptable in function and facial appearance.
 * **Severe** cases: the bite is often very deep, with a risk of **periodontal trauma** on the **upper palatal** and **lower labial** aspects.
 
-### List of Features *(p423, read from the page image)*
+### List of Features *(p423)*
 
 * a. Molars in **disto-occlusion**
 * b. **Retroclined central incisors**, and rarely other anteriors as well

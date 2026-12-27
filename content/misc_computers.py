@@ -91,7 +91,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Uses of Computers in Orthodontics",
-                "content": """*(OAS Reference, p512-513; lists read from the page images)*
+                "content": """*(OAS Reference, p512-513)*
 
 | Administrative | Clinical | Other |
 | :--- | :--- | :--- |
@@ -235,7 +235,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Digi Graph",
-                "content": """Product of **Dolphin Imaging Systems, USA**: a synthesis of **video imaging, computer technology and sonic digitizing** *(OAS Reference, p518; read from the page image)*.
+                "content": """Product of **Dolphin Imaging Systems, USA**: a synthesis of **video imaging, computer technology and sonic digitizing** *(OAS Reference, p518)*.
 
 | Feature | Detail |
 | :--- | :--- |

@@ -59,7 +59,7 @@ CHAPTERS = [
 * **Short Notes:** (a) Essential versus supplemental diagnostic aids; (b) Case history in orthodontics; (c) Body build and its relation to dental arches; (d) Pre-natal and post-natal history.
 * **Brief Answers:** (1) Define orthodontic diagnosis; (2) Why is the sex of the patient recorded? (3) Name Sheldon's body types; (4) Which drug may impede tooth movement? (5) Why is forceps delivery significant?
 
-### Definitions (Verbatim) *(OAS Reference, p133-134)*
+### Definitions *(OAS Reference, p133-134)*
 > **Orthodontic diagnosis:** "Orthodontic diagnosis deals with recognition of the various characteristics of the malocclusion. It involves collection of pertinent data in a systematic manner to help in identifying the nature and cause of the problem." *(OAS Reference, p133)*
 
 Orthodontic diagnosis should be based on sound scientific knowledge combined at times with clinical experience and common sense. Diagnosis involves development of a comprehensive data base of pertinent information, derived from case history, clinical examination and other diagnostic aids such as study casts, radiographs and photographs. A systematic approach to the examination is essential to ensure that nothing is overlooked *(p133)*.
@@ -122,7 +122,7 @@ Many malocclusions such as **skeletal Class II, Class III** and congenital condi
             },
             {
                 "title": "4. Orthodontics Case Record (Table 1, OAS p135-137)",
-                "content": """The book gives a printed case record (proforma). Its fields, in order *(OAS Reference, p135-137, read from the page images)*:
+                "content": """The book gives a printed case record (proforma). Its fields, in order *(OAS Reference, p135-137)*:
 
 | Part | Fields and Options |
 | :--- | :--- |
@@ -256,7 +256,7 @@ Many malocclusions such as **skeletal Class II, Class III** and congenital condi
 * **Short Notes:** (a) Facial profile; (b) Facial divergence; (c) Classification of lips; (d) Nasolabial angle; (e) Intra-oral examination in orthodontics; (f) Blanch test.
 * **Brief Answers:** (1) What is a leptoprosopic face? (2) Normal nasolabial angle? (3) What is a potentially incompetent lip? (4) Which ruga lies in line with the canine? (5) How is a long tongue identified?
 
-### Definitions (Verbatim) *(OAS Reference, p141-145)*
+### Definitions *(OAS Reference, p141-145)*
 > **Facial divergence:** "Facial divergence is defined as an anterior or posterior inclination of the lower face relative to the forehead." *(OAS Reference, p141)*
 
 > **Nasolabial angle:** "It is the angle formed between the lower border of the nose and a line connecting the intersection of nose and upper lip with the tip of the lip (labrale superius)." *(OAS Reference, p144)*
@@ -276,7 +276,7 @@ Many malocclusions such as **skeletal Class II, Class III** and congenital condi
 | **Facial form (scientific)** | Mesoprosopic; Euryprosopic; Leptoprosopic | Average or normal; broad and short; long and narrow | p139 |
 | **Facial profile** | Straight; Convex; Concave | Two reference lines nearly straight; angle with concavity facing the tissue; angle with convexity towards the tissue | p140-141 |
 | **Facial divergence** | Anterior divergent; Posterior divergent; Straight (orthognathic) | Forehead-chin line inclined anteriorly towards chin; slants posteriorly towards chin; straight, perpendicular to floor | p141 |
-| **Lips** | Competent; Incompetent; Potentially incompetent; Everted | See section 3 | p143 |"""
+| **Lips** | Competent; Incompetent; Potentially incompetent; Everted | See "Extra-oral Examination" | p143 |"""
             },
             {
                 "title": "3. Extra-oral Examination: Landmarks and Their Significance",
@@ -470,7 +470,7 @@ a. Teeth present in the oral cavity; b. teeth unerupted; c. teeth missing; d. st
 * **Short Notes:** (a) Postural rest position and freeway space - methods of recording and measuring; (b) Path of closure; (c) Tests for mode of respiration; (d) Infantile swallow.
 * **Brief Answers:** (1) Normal freeway space? (2) Normal mouth opening? (3) What is the mirror test? (4) Which malocclusion shows a backward path of closure? (5) Signs of persisting infantile swallow?
 
-### Definitions (Verbatim) *(OAS Reference, p146-147)*
+### Definitions *(OAS Reference, p146-147)*
 > **Postural rest position:** "The postural rest position is the position of the mandible at which the muscles that close the jaws and those that open them are, in a state of minimal contraction to maintain the posture of the mandible." *(OAS Reference, p146)*
 
 > **Inter-occlusal clearance (freeway space):** "At the postural rest position, a space exists between the upper and lower jaws. This space is called the inter-occlusal clearance or the freeway space." *(OAS Reference, p146)*
@@ -636,7 +636,7 @@ Certain malocclusions cause speech defects by interfering with tongue and lip mo
 * **Short Notes:** (a) Uses of study models; (b) Diagnostic set-up; (c) Electromyography in orthodontics; (d) Panoramic radiograph - uses, advantages, disadvantages; (e) Uses of radiographs in orthodontics.
 * **Brief Answers:** (1) What are gnathostatic models? (2) Who proposed the diagnostic set-up? (3) Resting membrane potential of a muscle fibre? (4) Which periapical technique is preferred? (5) What is a cephalostat?
 
-### Definitions (Verbatim) *(OAS Reference, p148-155)*
+### Definitions *(OAS Reference, p148-155)*
 > **Orthodontic study models:** "Orthodontic study models are accurate plaster reproductions of the teeth and their surrounding soft tissues." *(OAS Reference, p148)*
 
 > **Gnathostatic models:** "They are orthodontic study models where the base of the maxillary cast is trimmed to correspond to the Frankfort horizontal plane." *(OAS Reference, p148)*
@@ -701,7 +701,7 @@ EMG can be repeated after therapy to see if **muscle balance** is achieved."""
                 "title": "4. Radiographs Used in Orthodontic Diagnosis",
                 "content": """**William Conrad Roentgen discovered X-rays in 1895** *(OAS Reference, p152)*. Radiographs are grouped as (1) intra-oral and (2) extra-oral.
 
-### Uses of Radiographs in Orthodontics (Table 1, p152, read from the page image)
+### Uses of Radiographs in Orthodontics (Table 1, p152)
 1. To assess general development of the dentition, presence, absence and state of eruption of the teeth.
 2. To establish the presence or absence of supernumerary teeth.
 3. To determine the extent of root resorption of deciduous teeth.
@@ -844,7 +844,7 @@ Estimate **skeletal age**: the many small bones of hand and wrist ossify in a pr
 * **Short Notes:** (a) Xeroradiography; (b) Digi Graph; (c) Laser holography; (d) Digital subtraction radiography; (e) Occlusograms; (f) Photocephalometry.
 * **Brief Answers:** (1) Who invented xeroradiography? (2) How many times can a selenium plate be reused? (3) Expand LASER; (4) Who developed photocephalometry? (5) Frame rate in cineradiography?
 
-### Definitions (Verbatim) *(OAS Reference, p156-160)*
+### Definitions *(OAS Reference, p156-160)*
 > **Xeroradiography:** "Xeroradiography is a completely dry, non-chemical process which makes use of the electrostatic process as in Xerox machines." *(OAS Reference, p156)*
 
 > **Conventional tomography:** "This is a process by which a layer of an image within the body is produced while the images of structures above and below that layer are made invisible by blurring." *(OAS Reference, p158)*

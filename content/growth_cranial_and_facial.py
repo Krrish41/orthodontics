@@ -90,7 +90,7 @@ The separate centres fuse into a single, irregular and greatly **perforated** cr
             },
             {
                 "title": "4. Chondro-Cranial Ossification",
-                "content": """Both **endochondral and intramembranous** *(OAS Reference, p41-42; read from the page image)*.
+                "content": """Both **endochondral and intramembranous** *(OAS Reference, p41-42)*.
 
 | Bone | Part | Type | Centres and Time |
 | :--- | :--- | :--- | :--- |
@@ -364,7 +364,7 @@ The mandibular arch forms the lateral wall of the stomodeum and gives off the **
             },
             {
                 "title": "3. Meckel's Cartilage",
-                "content": """*(OAS Reference, p45-46, Fig 5; list read from the page image)*
+                "content": """*(OAS Reference, p45-46, Fig 5)*
 
 * Derived from the **first branchial arch** around the **41st - 45th day** of intra-uterine life.
 * Extends from the cartilaginous **otic capsule** to the **midline or symphysis**; provides a **template** for guiding the growth of the mandible.
@@ -582,7 +582,7 @@ Fig 11.D also shows **bone resorption leading to formation of the antigonial not
             },
             {
                 "title": "3. Angle, Lingual Tuberosity, Alveolar Process and Chin",
-                "content": """*(OAS Reference, p53; the angle read from the page image)*
+                "content": """*(OAS Reference, p53)*
 
 ### Angle of the Mandible
 

@@ -52,20 +52,20 @@ CHAPTERS = [
 * **Short Notes:** (a) Growth spurts; (b) Scammon's curve of growth; (c) Cephalo-caudal gradient of growth; (d) Rhythm of growth; (e) Factors affecting growth.
 * **Brief Answers:** (1) Moyers' definition of growth; (2) What is catch-up growth? (3) What are secular trends? (4) Define differentiation; (5) Which tissue reaches 200% of adult size?
 
-### Definitions of Growth *(OAS Reference, p25; read from the page image)*
+### Definitions of Growth *(OAS Reference, p25)*
 There is no universally accepted definition of growth.
 
-> **J.S. Huxley:** "The self multiplication of living substance."
+> **Growth (J.S. Huxley):** "The self multiplication of living substance."
 
-> **Krogman:** "Increase in size, change in proportion and progressive complexity."
+> **Growth (Krogman):** "Increase in size, change in proportion and progressive complexity."
 
-> **Todd:** "An increase in size."
+> **Growth (Todd):** "An increase in size."
 
-> **Meridith:** "Entire series of sequential anatomic and physiologic changes taking place from the beginning of prenatal life to senility."
+> **Growth (Meridith):** "Entire series of sequential anatomic and physiologic changes taking place from the beginning of prenatal life to senility."
 
-> **Moyers:** "Quantitative aspect of biologic development per unit of time."
+> **Growth (Moyers):** "Quantitative aspect of biologic development per unit of time."
 
-> **Moss:** "Change in any morphological parameter which is measurable."
+> **Growth (Moss):** "Change in any morphological parameter which is measurable."
 
 ### Definitions of Development and Differentiation *(OAS Reference, p26)*
 > **Development (Todd):** "Development is progress towards maturity."
@@ -115,7 +115,7 @@ There is no universally accepted definition of growth.
 
 ### Rhythm of Growth *(p27)*
 
-> **Hooton:** "Human growth is not a steady and uniform process wherein all parts of the body enlarge at the same rate and the increments of one year are equal to that of the preceeding or succeeding year." *(spelling as printed)*
+> **Rhythm of growth (Hooton):** "Human growth is not a steady and uniform process wherein all parts of the body enlarge at the same rate and the increments of one year are equal to that of the preceeding or succeeding year." *(spelling as printed)*
 
 The rhythm is most clearly seen in **stature or body height**.
 
@@ -126,7 +126,7 @@ The rhythm is most clearly seen in **stature or body height**.
 | **Adolescent acceleration**, completed | Through 16th or 18th year | Between 14th and 16th year |
 | **Final slow growth**, ends | About the 25th year | Between 18th and 20th years |
 
-### Growth Spurts *(p27; read from the page image)*
+### Growth Spurts *(p27)*
 
 The cause is believed to be the physiological alteration in **hormonal secretion**.
 
@@ -285,7 +285,7 @@ Weight, height, skeletal maturation and ossification are measured and compared w
 * Dyes given to the experimental animal get incorporated in the bones. They show the manner in which bone is laid down, the **site** of growth, and its **direction, duration and amount**.
 * **Dyes:** a. Alizarin Red 5 (as printed); b. Acid Alizarin Blue; c. Trypon Blue; d. Tetracycline; e. Lead acetate.
 
-### Radioisotopes *(p30-31; read from the page image)*
+### Radioisotopes *(p30-31)*
 * Injected into tissue, they get incorporated in developing bone and act as **in vivo markers**, detected later by the radioactivity they emit.
 * a. **Technetium - 33**; b. **Calcium - 45**; c. **Potassium - 32** (numbers as printed)."""
             },
@@ -426,7 +426,7 @@ Weight, height, skeletal maturation and ossification are measured and compared w
 | **Primary** | The bone's **own growth** | Growth of the maxilla at the **tuberosity** pushes it against the cranial base, displacing it **forward and downward** |
 | **Secondary** | Growth and enlargement of an **adjacent bone** | Growth of the **cranial base** displaces the maxilla **forward and downward** |
 
-**Source note:** the text calls primary displacement Fig 4.a and secondary Fig 4.b, but the two drawings appear in the reverse order to Fig 9 of Chapter 3 (p50); a reader has corrected the labels by hand in the scanned copy."""
+**Source note:** the text calls primary displacement Fig 4.a and secondary Fig 4.b, but the two drawings appear in the reverse order to Fig 9 of Chapter 3 (p50), so their labels are probably exchanged."""
             },
             {
                 "title": "5. Osteogenesis",
@@ -442,7 +442,7 @@ Bone formation is preceded by a **cartilaginous model**, which is subsequently r
 7. The osteogenic cells become **osteoblasts** and arrange along these bars.
 8. Osteoblasts lay down **osteoid**, which calcifies to form a **lamella of bone**; another layer follows, and this goes on. The calcified cartilage matrix acts as a **support** for bone formation.
 
-### Intra-Membranous Bone Formation *(p34; read from the page image)*
+### Intra-Membranous Bone Formation *(p34)*
 Not preceded by a cartilaginous model. "Instead bone is laid down directly in a fibrous membrane."
 
 1. Mesenchymal cells become **aggregated** at the site.

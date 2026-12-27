@@ -260,7 +260,7 @@ The remaining preventive procedure is dealt with in the next two topics *(p237-2
             },
             {
                 "title": "2. Classification of Space Maintainers",
-                "content": """*(OAS Reference, p238, Table 1, read from the page image)*
+                "content": """*(OAS Reference, p238, Table 1)*
 
 | Author | Classification |
 | :--- | :--- |

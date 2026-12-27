@@ -56,7 +56,7 @@ CHAPTERS = [
 * Most extractions are part of a **general plan of treatment** which also involves an appliance.
 * The **nature of malocclusion** and the **age of the patient** are important factors in the decision.
 
-> "To extract or not to extract has always been and will always remain a controversy in orthodontics." *(OAS Reference, p277)*"""
+> **Extraction controversy:** "To extract or not to extract has always been and will always remain a controversy in orthodontics." *(OAS Reference, p277)*"""
             },
             {
                 "title": "2. Classification and the Extraction Controversy",
@@ -177,11 +177,12 @@ Severe skeletal malrelationship may not be satisfactorily treated by orthodontic
 * **Short Notes:** (a) Extraction of first premolars; (b) First premolar versus second premolar extraction; (c) Extraction of lower incisors; (d) Extraction of canines; (e) Indications for extraction of maxillary incisors.
 * **Brief Answers:** (1) Most commonly extracted tooth; (2) Three reasons for choosing first premolars; (3) Effects of lower incisor extraction; (4) Effect of canine extraction on the face; (5) Premolar of choice in open bite.
 
-The decision to extract should be based on a **sound diagnostic exercise** *(OAS Reference, p279)*."""
+### Basis of the Decision *(OAS p279)*
+The decision to extract should be based on a **sound diagnostic exercise**."""
             },
             {
                 "title": "2. Classification: Indications for Extraction by Tooth",
-                "content": """*(OAS Reference, p287, Table 1, read from the page image)*
+                "content": """*(OAS Reference, p287, Table 1)*
 
 | Teeth | Indications |
 | :--- | :--- |

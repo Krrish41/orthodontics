@@ -110,7 +110,7 @@ The growth status should be determined **before** treatment planning.
             },
             {
                 "title": "4. Planning the Final Interincisal Relationship",
-                "content": """An ideal inter-incisal relationship is one of the **prime objectives** that should be planned *(OAS Reference, p396-398; Fig 1 read from the page image)*.
+                "content": """An ideal inter-incisal relationship is one of the **prime objectives** that should be planned *(OAS Reference, p396-398; Fig 1)*.
 
 | Presenting Relation | Skeletal Pattern | Plan | Fig |
 | :--- | :--- | :--- | :--- |
@@ -227,7 +227,7 @@ The growth status should be determined **before** treatment planning.
 
 The orthodontist **sums up** the space required and then explores the avenues to acquire it.
 
-### Methods of Gaining Space *(p399, list read from the page image)*
+### Methods of Gaining Space *(p399)*
 
 * a. Use of existing spacing
 * b. Proximal stripping

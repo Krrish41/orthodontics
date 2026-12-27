@@ -98,7 +98,7 @@ Clefts of the lip and palate are "the most commonly seen congenital deformities 
             },
             {
                 "title": "4. Morphological Classifications",
-                "content": """*(OAS Reference, p459-460, read from the page images)*
+                "content": """*(OAS Reference, p459-460)*
 
 ### Davis and Ritchie (1922)
 Based on the location of the cleft **relative to the alveolar process**.
@@ -135,7 +135,7 @@ Based on the location of the cleft **relative to the alveolar process**.
 * Areas affected are **shaded**; the key separates **total** and **partial** cleft.
 * **Advantage:** simplicity. **Disadvantages:** difficulty in writing, typing and communication.
 
-### Kernahan's Stripped Y (Kernahan and Stark) *(p460-461, Fig 3 read from the page image)*
+### Kernahan's Stripped Y (Kernahan and Stark) *(p460-461, Fig 3)*
 
 | Block | Area |
 | :--- | :--- |
@@ -247,7 +247,7 @@ Boxes are shaded where the cleft has occurred.
                 "title": "2. Problems Associated With Clefts",
                 "content": """Broadly: 1. **dental**, 2. **esthetic**, 3. **speech and hearing**, 4. **psychologic** *(OAS Reference, p461-462)*.
 
-### Dental Problems *(p461, list read from the page image)*
+### Dental Problems *(p461)*
 
 The cleft is associated with **division, displacement and deficiency** of oral tissue.
 

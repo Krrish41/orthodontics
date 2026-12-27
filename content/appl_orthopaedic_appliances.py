@@ -228,7 +228,7 @@ Outer bows of different lengths and angulations can still give the **same line o
                 "title": "3. Line of Force and Rotation of the Maxilla and Dentition",
                 "content": """If the line of force passes **through** the centre of resistance of the maxilla there is **no rotation**. If it passes **below**, a **clockwise rotation** of the maxilla is expected. Similar considerations apply to the dental arch *(OAS Reference, p386-387)*.
 
-The book gives the same result for **cervical** (Fig 6) and **occipital** (Fig 7) head gears *(p388-389; read from the page images)*:
+The book gives the same result for **cervical** (Fig 6) and **occipital** (Fig 7) head gears *(p388-389)*:
 
 | Line of force passes | Maxilla | Dentition |
 | :--- | :--- | :--- |
@@ -362,7 +362,7 @@ Vary the **length of the outer bow**: the **larger force is on the side of the l
             },
             {
                 "title": "4. Biomechanical Considerations",
-                "content": """*(OAS Reference, p390; numbers read from the page image)*
+                "content": """*(OAS Reference, p390)*
 
 | Factor | Value | Effect |
 | :--- | :--- | :--- |

@@ -106,7 +106,7 @@ Social and business activity, affluence and third party participation have also 
 | **Cooperation** | Usually well motivated; not a problem | Ranges from poor to excellent |
 | **Treatment appreciation** | Usually very appreciative | Not very appreciative |
 
-*(Table 1, p523, read from the page image)*
+*(Table 1, p523)*
 
 **Need for treatment:** in adults often **symptom** related and detected by the patient; in children more often based on **signs** detected by the parents or the practitioner *(p523)*."""
             },

@@ -90,7 +90,7 @@ Active and passive appliances can each also be removable or fixed.
             },
             {
                 "title": "3. Removable Appliances: Advantages and Disadvantages",
-                "content": """*(Table 1, OAS Reference, p290; read from the page image)*
+                "content": """*(Table 1, OAS Reference, p290)*
 
 ### Advantages
 
@@ -122,7 +122,7 @@ The book's own numbering of the disadvantages jumps from 4 to 6; there are eight
             },
             {
                 "title": "4. Fixed Appliances: Advantages and Disadvantages",
-                "content": """*(Table 2, OAS Reference, p292; read from the page image)*
+                "content": """*(Table 2, OAS Reference, p292)*
 
 ### Advantages
 

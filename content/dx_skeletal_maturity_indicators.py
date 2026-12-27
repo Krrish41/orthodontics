@@ -54,9 +54,9 @@ CHAPTERS = [
 * **Brief Answers:** (1) Name the carpal bones; (2) Why is chronological age unreliable? (3) Which metacarpal has a proximal secondary centre? (4) Name the hand-wrist methods; (5) Where is the sesamoid bone?
 
 ### Terms *(OAS Reference, p179)*
-> "Biologic age, skeletal age, bone age, and skeletal maturation are nearly synonymous terms used to describe the stages of maturation of a person." *(OAS Reference, p179)*
+> **Skeletal maturation:** "Biologic age, skeletal age, bone age, and skeletal maturation are nearly synonymous terms used to describe the stages of maturation of a person." *(OAS Reference, p179)*
 
-> **The sesamoid bone:** "The sesamoid bone is a small nodular bone most often present embedded in tendons in the region of the thumb." *(OAS Reference, p182)*"""
+> **Sesamoid bone:** "The sesamoid bone is a small nodular bone most often present embedded in tendons in the region of the thumb." *(OAS Reference, p182)*"""
             },
             {
                 "title": "2. Classification: Methods of Assessing Skeletal Maturity",
@@ -93,7 +93,7 @@ The hand-wrist region is made up of numerous small bones which show a predictabl
             },
             {
                 "title": "4. Indications of Hand-Wrist Radiographs (Table 1)",
-                "content": """*(OAS Reference, p182, Table 1, read from the page image)*
+                "content": """*(OAS Reference, p182, Table 1)*
 
 | No. | Indication |
 | :--- | :--- |
@@ -204,7 +204,7 @@ A small nodular bone most often present embedded in tendons in the region of the
             },
             {
                 "title": "3. Bjork, Grave and Brown: Nine Stages",
-                "content": """They divided skeletal development into **9 stages**, each representing a level of skeletal maturity (Fig 3). Appropriate chronological age for each stage was given by **Schopf in 1978** *(OAS Reference, p182, p185, read from the page images)*.
+                "content": """They divided skeletal development into **9 stages**, each representing a level of skeletal maturity (Fig 3). Appropriate chronological age for each stage was given by **Schopf in 1978** *(OAS Reference, p182, p185)*.
 
 | Stage | Males / Females | Features | Significance |
 | :--- | :--- | :--- | :--- |
@@ -239,7 +239,7 @@ A small nodular bone most often present embedded in tendons in the region of the
 
 **Four stages of bone maturation** used *(p186)*: (1) epiphysis equal in width to diaphysis; (2) appearance of adductor sesamoid of the thumb; (3) capping of epiphysis; (4) fusion of epiphysis.
 
-### Table 2: Fishman's Skeletal Maturity Indicators *(p186, read from the page image)*
+### Table 2: Fishman's Skeletal Maturity Indicators *(p186)*
 | SMI | Feature |
 | :--- | :--- |
 | 1 | The third finger proximal phalanx shows equal width of epiphysis and diaphysis. |
@@ -254,7 +254,7 @@ A small nodular bone most often present embedded in tendons in the region of the
 | 10 | Fusion of epiphysis and diaphysis in the middle phalanx of third finger. |
 | 11 | Fusion of epiphysis and diaphysis seen in the radius. |
 
-### Table 3: Approximate Chronological Age and Percentage of Growth Completed *(p187, read from the page image)*
+### Table 3: Approximate Chronological Age and Percentage of Growth Completed *(p187)*
 **Female**
 | SMI | Age (years) | % adolescent growth completed | % of max growth completed | % of mand. growth completed |
 | :--- | :--- | :--- | :--- | :--- |
@@ -393,7 +393,7 @@ SMI 6 carries an asterisk in the table; the page gives no footnote for it."""
             },
             {
                 "title": "3. Hassel and Farman: Six Stages of Vertebral Development",
-                "content": """*(OAS Reference, p189, p191, read from the page images)*
+                "content": """*(OAS Reference, p189, p191)*
 
 | Stage | Name | Growth Expected | Inferior Borders | C3 and C4 Bodies |
 | :--- | :--- | :--- | :--- | :--- |

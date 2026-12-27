@@ -57,7 +57,7 @@ CHAPTERS = [
 * **Short Notes:** (a) Cephalostat; (b) Applications of cephalometrics; (c) Errors in cephalometry and how to minimize them; (d) History of cephalometrics.
 * **Brief Answers:** (1) Who introduced the cephalostat and when? (2) What is the source to mid-sagittal plane distance? (3) Name the two types of cephalograms; (4) What is craniometry? (5) How is magnification error minimized?
 
-### Definitions (Verbatim) *(OAS Reference, p161)*
+### Definitions *(OAS Reference, p161)*
 > **Cephalometrics:** "The term cephalometrics is used to describe the analysis and measurements made on the cephalometric radiographs." *(OAS Reference, p161)*
 
 > **Craniometry:** "Craniometry involved measurements of cranio-facial dimensions of skulls of dead persons." *(OAS Reference, p161)*
@@ -106,7 +106,7 @@ CHAPTERS = [
                 "title": "5. Errors in Cephalometry (Table 4)",
                 "content": """A number of possible errors may creep in during cephalometry as it involves a number of steps such as obtaining a good radiograph, use of geometric constructions, and analysis and interpretation of the values obtained without any observer bias. Although conventional cephalometry may be associated with a number of sources of errors, it still offers **vital information** for the orthodontist in diagnosis and treatment planning *(OAS Reference, p178)*.
 
-### Table 4: Sources of Errors in Cephalometry *(OAS Reference, p177, read from the page image)*
+### Table 4: Sources of Errors in Cephalometry *(OAS Reference, p177)*
 | Error | Cause of Error | How to Minimize the Error |
 | :--- | :--- | :--- |
 | **1A. Radiographic projection - Magnification:** a certain amount of enlargement is seen in cephalometric radiographs | X-ray beams are not parallel with all points of the object | Long focus-object distance and short object-film distance; use angular rather than linear measurements |
@@ -190,7 +190,7 @@ CHAPTERS = [
 * **Short Notes:** (a) Requirements of a cephalometric landmark; (b) Point A and point B; (c) Frankfort horizontal plane; (d) Mandibular planes used in different analyses; (e) E plane.
 * **Brief Answers:** (1) Define nasion; (2) What is sella and why is it a constructed point? (3) Define gnathion; (4) What does SN plane represent? (5) What is the Broadbent registration point?
 
-### Definitions (Verbatim) *(OAS Reference, p163)*
+### Definitions *(OAS Reference, p163)*
 > **Anatomic landmarks:** "These landmarks represent actual anatomic structures of the skull." *(OAS Reference, p163)*
 
 > **Derived landmarks:** "These are landmarks that have been obtained secondarily from anatomic structures in a cephalogram." *(OAS Reference, p163)*
@@ -213,10 +213,10 @@ N - Nasion, S - Sella, O - Orbitale, ANS - Anterior nasal spine, PNS - Posterior
             },
             {
                 "title": "3. Landmarks: Definition and Significance",
-                "content": """Each landmark is quoted as printed *(OAS Reference, p165-166, read from the page images)*.
+                "content": """Each landmark is quoted as printed *(OAS Reference, p165-166)*.
 
 ### Cranial and Cranial Base Landmarks
-| Landmark | Definition (verbatim) | Why It Matters |
+| Landmark | Definition | Why It Matters |
 | :--- | :--- | :--- |
 | **Nasion (N)** | "The most anterior point midway between the frontal and nasal bones on the fronto-nasal suture." *(p165)* | Anterior end of SN, facial plane and basion-nasion plane. |
 | **Sella (S)** | "The point representing the midpoint of the pituitary fossa or sella turcica. It is a constructed point in the mid-sagittal plane." *(p165)* | Posterior end of SN (anterior cranial base); with gnathion forms the Y axis. |
@@ -230,7 +230,7 @@ N - Nasion, S - Sella, O - Orbitale, ANS - Anterior nasal spine, PNS - Posterior
 | **Glabella** | "It is the most prominent point of the forehead in the mid-sagittal plane." *(p166)* | Soft tissue / forehead reference. |
 
 ### Maxillary Landmarks
-| Landmark | Definition (verbatim) | Why It Matters |
+| Landmark | Definition | Why It Matters |
 | :--- | :--- | :--- |
 | **Point A (subspinale)** | "It is the deepest point in the midline between the anterior nasal spine and alveolar crest between the two central incisors. It is also called subspinale." *(p165)* | Antero-posterior position of maxillary base (SNA, ANB, A-Pog line, Wits AO). |
 | **Anterior nasal spine (ANS)** | "It is the anterior tip of the sharp bony process of the maxilla in the midline of the lower margin of anterior nasal opening." *(p166)* | Anterior end of palatal plane. |
@@ -240,7 +240,7 @@ N - Nasion, S - Sella, O - Orbitale, ANS - Anterior nasal spine, PNS - Posterior
 | **Ptm point** | "It is the intersection of the inferior border of the foraman rotundum with the posterior wall of the pterygo-maxillary fissure." *(p166)* | Origin of the facial axis (Ptm to gnathion). |
 
 ### Mandibular Landmarks
-| Landmark | Definition (verbatim) | Why It Matters |
+| Landmark | Definition | Why It Matters |
 | :--- | :--- | :--- |
 | **Point B (supramentale)** | "It is the deepest point in the midline between the alveolar crest of mandible and the mental process. It is also called supramentale." *(p165)* | Antero-posterior position of mandibular base (SNB, ANB, Wits BO). |
 | **Infradentale** | "The highest and most anterior point on the alveolar process, in the median plane between the mandibular central incisors." *(p166)* | Lower alveolar crest. |
@@ -250,7 +250,7 @@ N - Nasion, S - Sella, O - Orbitale, ANS - Anterior nasal spine, PNS - Posterior
 | **Gonion (Go)** | "It is a constructed point at the junction of ramal plane and the mandibular plane." *(p166)* | Posterior end of mandibular planes. |
 
 ### Soft Tissue Landmarks
-| Landmark | Definition (verbatim) | Why It Matters |
+| Landmark | Definition | Why It Matters |
 | :--- | :--- | :--- |
 | **Chelion** | "It is the lateral terminus of the oral slit on the outer corner of the mouth." *(p166)* | Corner of mouth. |
 | **Subnasale** | "The point where the lowest border of the nose meets the outer contour of the upper lip." *(p166)* | Junction of nose and upper lip. |"""
@@ -365,9 +365,9 @@ One of the most frequently used cephalometric analyses is the Downs analysis. Do
             },
             {
                 "title": "2. Skeletal Parameters: Definition, Norm and Significance",
-                "content": """Definitions are quoted as printed *(OAS Reference, p169, read from the page image)*.
+                "content": """Definitions are quoted as printed *(OAS Reference, p169)*.
 
-| Parameter | Definition (verbatim) | Mean (Range) | Significance |
+| Parameter | Definition | Mean (Range) | Significance |
 | :--- | :--- | :--- | :--- |
 | **Facial angle** | "It is the inside inferior angle formed by the intersection of nasion-pogonion plane and the F.H. plane." (fig 5.a) | 87.8 deg (82 to 95) | Antero-posterior positioning of the mandible in relation to the upper face. **Increases** in skeletal Class III with prominent chin; **decreases** in skeletal Class II. |
 | **Angle of convexity** | "This angle is formed by the intersection of a line from nasion to point A and a line from point A to pogonion." (fig 5.b) | 0 deg (-8.5 to 10) | Reveals convexity or concavity of the skeletal profile. Positive or increased: prominent maxillary denture base relative to mandible. Decreased or negative: prognathic profile. |
@@ -377,7 +377,7 @@ One of the most frequently used cephalometric analyses is the Downs analysis. Do
             },
             {
                 "title": "3. Dental Parameters: Definition, Norm and Significance",
-                "content": """*(OAS Reference, p169, p171, read from the page images)*
+                "content": """*(OAS Reference, p169, p171)*
 
 | Parameter | Definition (as printed) | Mean (Range) | Significance |
 | :--- | :--- | :--- | :--- |
@@ -389,7 +389,7 @@ One of the most frequently used cephalometric analyses is the Downs analysis. Do
             },
             {
                 "title": "4. Table 1: Variables and Norms for Downs Analysis",
-                "content": """*(OAS Reference, p172, read from the page image)*
+                "content": """*(OAS Reference, p172)*
 
 | Variable | Mean value | Range |
 | :--- | :--- | :--- |
@@ -508,7 +508,7 @@ According to Steiner the lips in a well balanced face should **touch** a line ex
 * Lips beyond the line: **protrusive**, interpreted as a **convex** profile.
 * Lips behind the line: **retrusive**; the patient may have a **concave** profile.
 
-### Table 2: Variables and Norms for Steiner Analysis *(p175, read from the page image)*
+### Table 2: Variables and Norms for Steiner Analysis *(p175)*
 | Variable | Mean value |
 | :--- | :--- |
 | **Skeletal** | |

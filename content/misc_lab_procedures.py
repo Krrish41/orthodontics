@@ -298,7 +298,7 @@ Use **orthodontic stone or model stone**, with a **vibrator** to eliminate air b
             },
             {
                 "title": "4. Basing and Trimming: Mandibular and Common Steps",
-                "content": """*(OAS Reference, p497-499; angles read from the page image)*
+                "content": """*(OAS Reference, p497-499)*
 
 **Basing:** fill a **rubber base former** with plaster, invert the poured impression and push it in. Set for **30-60 minutes**. Trim on an **electric plaster trimmer** with a **medium-grit carborundum wheel**.
 

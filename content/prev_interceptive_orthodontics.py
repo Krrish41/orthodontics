@@ -427,7 +427,7 @@ The patient **clenches the teeth while counting to ten**, repeated for some dura
                 "title": "3. Interception of Skeletal Malrelations",
                 "content": """Skeletal malocclusion diagnosed at an early age can be intercepted to **reduce its severity**. These **growth modulation** procedures aim at normalizing the skeletal relationship *(OAS Reference, p255)*.
 
-**Table 1 (read from the page image)**
+**Table 1**
 
 | Skeletal Malocclusion | Interception |
 | :--- | :--- |

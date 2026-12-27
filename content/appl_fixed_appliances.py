@@ -216,7 +216,7 @@ Stainless steel tape in different widths and thicknesses. **Molar** material is 
 
 > **Bondable and weldable brackets:** "Brackets that are bonded directly over the enamel are called bondable brackets, while those that are welded or soldered over bands are called weldable brackets." *(OAS Reference, p328)*
 
-### Components of Fixed Appliances *(Table 1, p327; read from the page image)*
+### Components of Fixed Appliances *(Table 1, p327)*
 
 | Active components | Passive components |
 | :--- | :--- |
@@ -231,7 +231,7 @@ Stainless steel tape in different widths and thicknesses. **Molar** material is 
                 "title": "2. Bands",
                 "content": """Made of **soft stainless steel**; molar tubes and brackets are soldered or welded on them *(OAS Reference, p327)*. **Preformed or seamless bands** (Fig 6) reduce chairside time by avoiding pinching and are more comfortable *(p327-328)*.
 
-### Band Sizes *(Table 2, p327; read from the page image)*
+### Band Sizes *(Table 2, p327)*
 
 | Tooth | Thickness (inches) | Width (inches) |
 | :--- | :--- | :--- |
@@ -368,7 +368,7 @@ Brackets are usually fixed on the **anterior teeth and premolars**; tubes on mol
             },
             {
                 "title": "2. Classification of Arch Wires",
-                "content": """*(Table 3, OAS Reference, p332; read from the page image)*
+                "content": """*(Table 3, OAS Reference, p332)*
 
 | Based on material used | Based on cross section (Fig 14) |
 | :--- | :--- |

@@ -69,7 +69,7 @@ Some overbite is **normal**, because the maxillary arch is larger than the mandi
             },
             {
                 "title": "3. Skeletal Deep Bite",
-                "content": """*(OAS Reference, p452; Fig 3 read from the page image, p454)*
+                "content": """*(OAS Reference, p452; Fig 3, p454)*
 
 * Usually of **genetic origin**.
 * Caused by **upward and forward rotation of the mandible**; worsened by a **downward and forward inclination of the maxilla**.
@@ -132,7 +132,7 @@ The most commonly used removable appliance for deep bite.
             },
             {
                 "title": "8. Fixed Appliance Therapy: Intrusion of Anteriors",
-                "content": """*(OAS Reference, p455-456; Fig 5 and 6 read from the page image)*
+                "content": """*(OAS Reference, p455-456; Fig 5 and 6)*
 
 | Method | Design | How It Intrudes |
 | :--- | :--- | :--- |

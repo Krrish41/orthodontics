@@ -67,7 +67,7 @@ In order to have a system of classification, standards should be set up that rep
 * c. Classification helps in communicating the problem.
 * d. Comparison of the various malocclusions is made easy by classification.
 
-### Definitions of Individual Tooth Malpositions (Verbatim) *(OAS Reference, p84)*
+### Definitions of Individual Tooth Malpositions *(OAS Reference, p84)*
 > **Distal inclination or distal tipping:** "This refers to a condition where the crown of the tooth is tilted or inclined distally." *(p84)*
 
 > **Mesial inclination or mesial tipping:** "This is a condition where the crown of the tooth is tilted or inclined mesially." *(p84)*
@@ -155,7 +155,7 @@ These are characterized by abnormal relationship between two teeth or groups of 
 | **Transverse** | **Crossbite** | "The term crossbite refers to abnormal transverse relationship between the upper and lower arches." *(p85)* |
 
 ### Skeletal Malocclusions *(OAS Reference, p85-87)*
-> **Skeletal malocclusions:** "They are malocclusions caused due to abanormalities [sic] in the maxilla or mandible." The defects can be in **size, position or relationship** between the jaws, and occur in the sagittal, vertical and transverse planes *(p85)*.
+> **Skeletal malocclusions:** "They are malocclusions caused due to abanormalities [sic] in the maxilla or mandible. The defects can be in **size, position or relationship** between the jaws. The skeletal malocclusions can also occur in the three planes of space namely sagittal, vertical and transverse planes." *(p85)*
 
 * **Sagittal plane:** "the forward placement of a jaw is referred to as prognathism while retrognathism refers to a more backward placement of a jaw." These can occur in one or both jaws and in various combinations *(p85)*.
 * **Transverse plane:** usually a result of narrowing or widening of the jaws, described as narrow maxilla, wide mandible etc., and usually referred to as **crossbites** *(p87)*.
@@ -355,7 +355,7 @@ A Class III molar relation on one side and a Class I relation on the other side.
             },
             {
                 "title": "5. Comparison Tables",
-                "content": """### Table 1: Class II Division 1 versus Division 2 *(OAS Reference, p93, verified from page image)*
+                "content": """### Table 1: Class II Division 1 versus Division 2 *(OAS Reference, p93)*
 | Feature | Division 1 | Division 2 |
 | :--- | :--- | :--- |
 | **Overjet** | Increased | Decreased |
@@ -476,14 +476,18 @@ A Class III molar relation on one side and a Class I relation on the other side.
 * **Short Notes:** (a) Simon's classification; (b) Ackerman-Proffit classification; (c) Dewey's modification of Angle's classification; (d) Lischer's classification; (e) Bennet's classification.
 * **Brief Answers:** (1) Simon's Law of Canine; (2) Define attraction and abstraction; (3) What is torsiversion? (4) Dewey Class I type 5; (5) Five steps of Ackerman-Proffit.
 
-### Terms Defined in the Chapter (Verbatim)
+### Definitions
 > **Frankfort horizontal plane:** "This is a plane that connects the upper margin of the external auditory meatus to the infra-orbital margin." *(OAS Reference, p95)*
 
 > **Orbital plane:** "This plane is perpendicular to the Frankfort horizontal plane, dropped down from the bony orbital margin directly under the pupil of the eye." *(OAS Reference, p96)*
 
 > **Simon's Law of Canine:** "According to Simon, this plane should pass through the distal third of the upper canine. This is called Simon's Law of Canine." *(OAS Reference, p96)*
 
-> **Neutrocclusion / Distocclusion / Mesioclusion (Lischer):** synonymous with Angle's Class I, Class II and Class III malocclusion respectively *(OAS Reference, p95)*."""
+> **Neutrocclusion (Lischer):** "Synonymous with Angle's Class I malocclusion." *(OAS Reference, p95)*
+
+> **Distocclusion (Lischer):** "Synonymous with Angle's Class II malocclusion." *(OAS Reference, p95)*
+
+> **Mesioclusion (Lischer):** "Synonymous with Angle's Class III malocclusion." *(OAS Reference, p95)*"""
             },
             {
                 "title": "2. Classifications With Authors: Dewey, Lischer and Bennet",

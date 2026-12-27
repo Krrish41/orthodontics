@@ -64,7 +64,7 @@ Anterior open bites are esthetically unattractive, particularly **during speech*
 | **Region** | **Anterior** open bite; **posterior** open bite |
 | **Anterior open bite** | a. **Skeletal**; b. **Dental** |
 
-### Skeletal Mechanisms *(Fig 3, p435, read from the page image)*
+### Skeletal Mechanisms *(Fig 3, p435)*
 
 * A. **Counter-clockwise maxillary rotation**
 * B. **Clockwise mandibular rotation**

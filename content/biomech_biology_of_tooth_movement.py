@@ -60,7 +60,7 @@ CHAPTERS = [
 * **Brief Answers:** (1) What are Howship's lacunae? (2) What is frontal resorption? (3) Name the physiologic tooth movements; (4) Who proposed the hammock ligament theory? (5) To what extent is the PDL compressed with a mild force?
 
 ### Terms *(OAS Reference)*
-> "Orthodontic tooth movement is a unique process where a solid object (tooth) is made to move through a solid medium (bone)." *(OAS Reference, p199)*
+> **Orthodontic tooth movement:** "Orthodontic tooth movement is a unique process where a solid object (tooth) is made to move through a solid medium (bone)." *(OAS Reference, p199)*
 
 > **Physiologic tooth movements:** "Physiologic tooth movements are naturally occurring tooth movements that take place during and after tooth eruption." *(OAS Reference, p199)*
 
@@ -245,11 +245,11 @@ Bone subject to **pressure** (compression of the PDL) **resorbs**, while bone fo
 
 > **Hyalinization:** "Hyalinization is a form of tissue degeneration characterized by formation of a clear, eosinophilic homogenous substance." *(OAS Reference, p204)*
 
-> "Hyalinization of the periodontal ligament denotes a compressed and locally degenerated periodontal ligament." *(OAS Reference, p204)*"""
+> **Hyalinization:** "Hyalinization of the periodontal ligament denotes a compressed and locally degenerated periodontal ligament." *(OAS Reference, p204)*"""
             },
             {
                 "title": "2. Principles: Optimum Orthodontic Force",
-                "content": """### Magnitude *(OAS Reference, p204, read from the page image)*
+                "content": """### Magnitude *(OAS Reference, p204)*
 **Oppenheim and Schwarz**, following extensive studies, state that the optimum force is equivalent to the **capillary pulse pressure**, which is **20-26 gm/ sq. cm of root surface area**.
 
 ### Characteristics *(p204)*
@@ -316,7 +316,7 @@ The form and outline of the adjacent alveolar bone also plays a role: **bony pro
 * **Age** of the patient.
 * **Extent** of the hyalinized tissue.
 
-### Fig 4 Graph *(p206, read from the page image)*
+### Fig 4 Graph *(p206)*
 Y axis: tooth movement (0, 1 mm, 2 mm); X axis: initial phase, lag phase, post lag phase. A steep rise in the initial phase reaching a plateau below 1 mm, a flat lag phase labelled **undermining resorption**, then a steady rise in the post lag phase labelled **frontal resorption**."""
             },
             {
@@ -603,7 +603,7 @@ Osteoid on the tension side calcifies to form bone lamellae; periodontal fibres 
 ### Alternative Biologic Pathway *(p210, p212)*
 Orthodontic force causes some **tissue injury**; **hydrolytic enzymes** are released which **activate the enzyme collagenase**, contributing to bone resorption.
 
-### Summary of Biochemical Reactions *(chart, p211, read from the page image)*
+### Summary of Biochemical Reactions *(chart, p211)*
 **Orthodontic force** -> **Bio-physical reactions** (bone deformation, compression of periodontal ligament, tissue injury) -> **Production of first messengers** (hormones e.g. P.T.H., prostaglandins, neurotransmitters) -> **Production of second messengers** (C amp, C gmp, Ca++) -> **+VE increase in cells of resorption; -VE increase in cells of deposition** -> **Bone remodeling** -> **Orthodontic tooth movement**.
 
 Side pathways on the chart: **piezoelectric response** from the bio-physical reactions directly to the +VE / -VE cell step; **inflammation -> activation of collagenase** from the bio-physical reactions to bone remodeling."""

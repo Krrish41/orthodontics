@@ -48,7 +48,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Classification: Transient (Self-Correcting) Malocclusions",
-                "content": """*(OAS Reference, p229, list read from the page image)*
+                "content": """*(OAS Reference, p229)*
 
 * a. Open bite seen in the gum pads
 * b. Spacing in deciduous dentition

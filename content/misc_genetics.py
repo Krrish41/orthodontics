@@ -119,7 +119,7 @@ A change in the composition of the **base pair** of DNA may lead to an **altered
             },
             {
                 "title": "6. Genetic Disorders",
-                "content": """*(OAS Reference, p506; read from the page image)*
+                "content": """*(OAS Reference, p506)*
 
 ### Numerical Disorders: change in the number of chromosomes
 
@@ -222,7 +222,7 @@ A change in the composition of the **base pair** of DNA may lead to an **altered
                 "content": """* Haemophilia, the **Rh factor** in pregnancy and Down's syndrome show the importance of genetic studies and **genetic counselling** *(OAS Reference, p506)*.
 * **1836, Frederick G. Kussel:** malocclusion, both **skeletal and dental**, can be transmitted from one generation to another *(p507)*. Later investigators attributed malocclusion more to **inheritance** than to environment.
 
-### Dento-Facial Disturbances of Genetic Origin *(p507; read from the page image)*
+### Dento-Facial Disturbances of Genetic Origin *(p507)*
 
 | Jaw and Occlusion | Syndromes and Bone Disorders | Teeth |
 | :--- | :--- | :--- |
